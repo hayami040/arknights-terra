@@ -5,6 +5,7 @@
 //   focus()                               键盘焦点落到该落的地方
 //   resize(宽, 高, 清晰度)、destroy()
 
+import { arrivals } from './arrivals.js'
 import { addressOf } from './marks.js'
 
 const LEAVES = 700            // 退出去以后多久把画面拆掉（毫秒），中途回来就不拆
@@ -17,6 +18,7 @@ export class Orgs {
     this.current = null       // { id, view, root }
     this.old = null           // 从一家直接去另一家时，前一家还没退完的画面
     this.id = null            // 该开着哪一家；null 是都收起来
+    this.expected = null      // 正在外面等哪一家的图，见 prepare()
     this.state = null         // 该看谁
   }
 
@@ -40,7 +42,34 @@ export class Orgs {
   /** 指到那座建筑时：取好、搭好、藏着，点下去就不用在推镜头的半路上搭 */
   async warm(id) {
     const { module, data } = await this.fetch(id)
-    if (this.id === null && this.current?.id !== id && !this.stage.moving) this.mount(id, module, data)
+    if (this.id === null && !this.expected && this.current?.id !== id && !this.stage.moving) this.mount(id, module, data)
+  }
+
+  /** 要去这一家，人还在外面：搭好、藏着，让它把要的图都取来。齐没齐问 progress()，不去了叫 forget() */
+  async prepare(id, state) {
+    this.expected = id
+    clearTimeout(this.leaving)
+    try {
+      const { module, data } = await this.fetch(id)
+      if (this.expected !== id) return
+      if (this.current?.id !== id) this.mount(id, module, data)
+      this.current.view.show(state, { instant: true })
+    } catch (error) {
+      console.error(`${this.orgs[id].name}打不开`, error)
+      if (this.expected === id) this.onFail(id)
+    }
+  }
+
+  /** 等着的那一家到了几个文件、一共几个；all 是里面的和推进去的几档都齐了，可以走了 */
+  progress() {
+    const { expected: id, current } = this
+    if (!id || current?.id !== id) return { done: 0, asked: 0, all: false }
+    const { done, asked, all } = arrivals(id, current.root)
+    return { done, asked, all: all && this.stage.stocked(id) }
+  }
+
+  forget() {
+    this.expected = null
   }
 
   mount(id, module, data) {
@@ -174,7 +203,7 @@ export class Orgs {
     if (this.current && place === this.current.id && this.id === place) {
       this.maybeEnter()
       this.current.root.style.opacity = 1
-    } else if (!this.id) this.remove()
+    } else if (!this.id && !(this.expected && this.current?.id === this.expected)) this.remove()
   }
 
   resize() {

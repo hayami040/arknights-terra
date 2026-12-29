@@ -1,4 +1,4 @@
-/* 泰拉。画面铺满整屏，字只有四种：回去的按钮、线的概括、远景角上的出处、读屏用的名字。 */
+/* 泰拉。画面铺满整屏，字只有五种：回去的按钮、线的概括、正在打开哪一家、远景角上的出处、读屏用的名字。 */
 
 :root {
   --night: #070a0e;
@@ -158,6 +158,33 @@ canvas { display: block; width: 100%; height: 100%; }
   text-decoration-thickness: 1px;
 }
 
+/* 点了一座建筑，里面的图还没到齐：停在近景，建筑旁边写着正在打开。底下可能是任何颜色，所以垫一块暗底 */
+.opening {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background: rgb(7 10 14 / .84);
+  font-size: 14px;
+  line-height: 24px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .18s, visibility 0s .18s;
+}
+
+.opening.shown { opacity: 1; visibility: visible; transition: opacity .18s; }
+.opening::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--line-glow); animation: opening 1.2s ease-in-out infinite alternate; }
+.opening span + span { font-variant-numeric: tabular-nums; }
+@keyframes opening { from { opacity: .3; } }
+
 /* 出处和“禁止商用”：只在远景的左下角，那里各种窗口都是空的暗地 */
 .credit {
   position: absolute;
@@ -216,5 +243,6 @@ canvas { display: block; width: 100%; height: 100%; }
 .back[data-corner~="right"] { right: 20px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .caption, .back, .credit, .credit.shown, .marks path { transition: none; }
+  .caption, .back, .credit, .credit.shown, .opening, .opening.shown, .marks path { transition: none; }
+  .opening::before { animation: none; }
 }

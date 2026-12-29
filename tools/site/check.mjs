@@ -173,11 +173,31 @@ const tests = {
     report('不认识的国名当泰拉', await page.run('check.place()') === 'terra')
   },
 
+  async '等图（建筑）：里面的图没到齐，先停在近景写着正在打开，中途可以不去'(open, report) {
+    const page = await open('?n=yan')
+    const click = () => page.run(`document.querySelector('.building[href*="o=lungmen"]').click()`)
+    const hint = `document.querySelector('.opening.shown')?.firstElementChild.textContent`
+    await page.send('Fetch.enable', { patterns: [{ urlPattern: '*/orgs/lungmen/img/street-*' }] })      // 街景那张扣着不给
+    await click()
+    await page.until(hint)
+    await sleep(1500)
+    report('停在近景，写着正在打开哪一家', await page.run(`terra.stage.place === 'yan' && !terra.stage.moving && ${hint}`) === '正在打开龙门')
+    report('提示在画面里，几个到了几个写得出来', await page.run(`(() => { const e = document.querySelector('.opening'), r = e.getBoundingClientRect(); return r.left >= 0 && r.top >= 0 && r.right <= innerWidth && r.bottom <= innerHeight && /^\\d+\\/\\d+$/.test(e.lastElementChild.textContent) })()`))
+    await page.key('Escape')
+    await sleep(300)
+    report('按 Esc 就不去了，近景照旧', await page.run(`location.search === '?n=yan' && !(${hint}) && document.querySelectorAll('.building').length > 0 && !document.querySelector('.back').hidden`))
+    await click()
+    await page.until(hint)
+    await page.send('Fetch.disable')     // 放行
+    await page.until(`terra.stage.place === 'lungmen' && !terra.stage.moving && terra.orgs.current && getComputedStyle(terra.orgs.current.root).opacity === '1'`)
+    report('图一到就推进去，提示收起', !await page.run(hint))
+  },
+
   async '地址（翻张）：一份档案分好几张时，翻到哪张写进地址，后退直接离开档案'(open, report) {
     // 莱茵的档案只有一张，借它的壳试：看地址、历史和交给画面的 sheet 对不对
     const page = await open('?n=columbia')
     const file = '?n=columbia&o=rhine&p=赫默&f=1'
-    const still = () => page.until(`terra.stage.place === 'rhine' && !terra.stage.moving && terra.orgs.current && !terra.orgs.current.view.frame`)
+    const still = () => page.until(`terra.stage.place === 'rhine' && !terra.stage.moving && terra.orgs.id === 'rhine' && !terra.orgs.current.view.frame`)
     const now = () => page.run(`[decodeURIComponent(location.search), history.length, terra.orgs.state?.sheet ?? null]`)
     const click = sheet => page.run(`{ const a = document.createElement('a'); a.href = terra.orgs.current.view.href({ person: '赫默', file: true${sheet ? `, sheet: '${sheet}'` : ''} }); terra.orgs.current.root.append(a); a.click(); a.remove() }`)
     const visit = async address => { await page.run(`history.pushState(null, '', ${JSON.stringify(address)}); dispatchEvent(new PopStateEvent('popstate'))`); await still() }

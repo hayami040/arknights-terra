@@ -187,13 +187,22 @@ export class Stage {
     this.pictures.want(near, this.neededWidth(near))
     if (near !== FAR) this.pictures.want(FAR, this.neededWidth(FAR))      // 直接打开某一国时，远景也得备着
     const inner = this.inners.get(place)
-    const active = [...new Set([inner, this.diving].filter(Boolean))]
+    const active = [...new Set([inner, this.diving, this.inners.get(this.expected)].filter(Boolean))]
     const levels = active.flatMap(({ levels }) => levels)
     const nearDepths = active.filter(d => d.nearDepth).map(d => `${d.id}/0`)
     // 推进去的那几档都要放大着看，按窗口要的宽度取；前几档先取
     if (inner?.nearDepth) this.pictures.wantDepth(`${inner.id}/0`, inner.nearDepth.file)
     if (inner) for (const level of inner.levels) this.pictures.want(level.id, this.neededWidth(near), level.file, level.depth?.file ?? null)
     this.pictures.tidy(new Set([FAR, this.outside(this.place ?? near), near, ...this.shown.keys(), ...levels.map(level => level.id), ...nearDepths]))
+  }
+
+  /** 推进这座建筑要的几档图齐了没有。取不到的也算，不把人关在外面 */
+  stocked(place) {
+    const { id, levels, nearDepth } = this.inners.get(place)
+    return [...levels.map(level => level.id), ...(nearDepth ? [`${id}/0`] : [])].every(key => {
+      const entry = this.pictures.entries.get(key)
+      return entry && (!entry.loading || entry.failed)
+    })
   }
 
   /** 要多宽的图才够清楚。远景在推镜头时会先放大一段，多备半倍 */

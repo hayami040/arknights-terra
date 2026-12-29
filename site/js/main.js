@@ -10,11 +10,13 @@ import { Places } from './places.js'
 import { FAR, Stage } from './stage.js'
 
 const BACK_HIDES_AFTER = 2600        // 鼠标不动多久以后，“回到泰拉”自己隐去（毫秒）
+const OPENING_AFTER = 600            // 点了建筑，等这么久图还没齐才写“正在打开”，快的时候不闪一下（毫秒）
 
 const main = document.querySelector('main')
 const back = document.querySelector('.back')
 const caption = document.querySelector('.caption')
 const credit = document.querySelector('.credit')
+const opening = document.querySelector('.opening')
 const [captionText, captionOther] = caption.querySelectorAll('span')
 const captionLink = caption.querySelector('a')
 
@@ -92,11 +94,22 @@ function follow(next) {
   enteredBy = next.person
   earlyClick = null
   document.title = titleOf(next)
+  const stayed = Boolean(orgs.expected)                 // 上一次说要去的那一家，图还没齐，人没动
+  stopWaiting()
+  if (next.org && !orgs.id) return waitFor(next.org, () => depart(next))
+  if (stayed && targetOf(next) === stage.place) {      // 不去了，留在原地
+    if (!stage.moving) settleSpot()
+    return
+  }
   if (samePlace) {
     if (next.org) orgs.open(next.org, next)
     else if (!stage.moving) settleSpot()
     return
   }
+  depart(next)
+}
+
+function depart(next) {
   places.close(true)
   marks.container.inert = false
   const hadFocus = marks.container.contains(document.activeElement)
@@ -108,6 +121,56 @@ function follow(next) {
   stage.travel(targetOf(next))
   if (next.org) orgs.open(next.org, next)
   else orgs.close()
+}
+
+// ---------- 等图到齐 ----------
+
+let waitTimer = 0
+
+/** 里面的图齐了再叫 enter：先停在原地，旁边写着正在打开。不然镜头推到底，图没到，只剩一片底色 */
+function waitFor(id, enter) {
+  const since = performance.now()
+  let before = null                    // 这一家以前看过的不算，只数这一次的
+  stage.expected = id
+  stage.fetchPictures(id)
+  orgs.prepare(id, wanted)
+  const look = () => {
+    const { done, asked, all } = orgs.progress()
+    if (asked) before ??= done
+    if (all) {
+      stopWaiting()
+      return enter()
+    }
+    waitTimer = setTimeout(look, 50)
+    if (performance.now() - since < OPENING_AFTER) return
+    const [words, count] = opening.children
+    if (!opening.classList.contains('shown')) words.textContent = `正在打开${orgList[id].city}`
+    count.textContent = asked > before ? `${done - before}/${asked - before}` : ''
+    placeOpening()
+    opening.classList.add('shown')
+  }
+  waitTimer = setTimeout(look)
+}
+
+function stopWaiting() {
+  clearTimeout(waitTimer)
+  orgs.forget()
+  stage.expected = null
+  opening.classList.remove('shown')
+}
+
+/** 写在那座建筑的徽记底下；人不在它那张近景上（直接打开的地址）就写在正中 */
+function placeOpening() {
+  const { place, badge: { at: [x, y], width } } = orgList[orgs.expected]
+  const { offsetWidth: wide, offsetHeight: high } = opening
+  let [left, top] = [(stage.width - wide) / 2, (stage.height - high) / 2]
+  if (stage.place === place && !stage.moving) {
+    const frame = stage.frame(place)
+    left = x * frame.scale + frame.left - wide / 2
+    top = (y + width / 2) * frame.scale + frame.top + 8
+  }
+  const within = (value, most) => Math.round(Math.max(16, Math.min(most - 16, value)))
+  opening.style.transform = `translate(${within(left, stage.width - wide)}px, ${within(top, stage.height - high)}px)`
 }
 
 function titleOf({ place, org, spot }) {
@@ -126,7 +189,7 @@ function arrived(place) {
   credit.classList.toggle('shown', place === FAR)
   orgs.rested(place)
   if (orgList[place]) {                // 停在建筑里面：这里没有地图的热点，焦点交给里面的界面
-    if (firstArrival) orgs.open(place, wanted, true).then(() => orgs.maybeEnter())
+    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => orgs.maybeEnter()))
     else orgs.current?.view.focus()
     firstArrival = false
     return
@@ -394,6 +457,7 @@ function resize() {
     marks.arrange(stage.frame(stage.place))
     if (stage.place !== FAR && !back.hidden) placeBack()
     if (marks.active?.kind === 'tie') showCaption(marks.active.tie)      // 字跟着线重新摆
+    if (opening.classList.contains('shown')) placeOpening()
   }
 }
 

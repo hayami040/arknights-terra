@@ -126,11 +126,14 @@ export class Pictures {
 }
 
 /**
- * no-store：每次都重新取，不用浏览器存着的，不然重出图以后刷新还是旧图。
- * 不能只问服务器“变了没有”（no-cache）：换回一张日期更早的图时，python 的简单服务会答“没变”
+ * 在自己电脑上看（no-store）：每次都重新取，不用浏览器存着的，不然重出图以后刷新还是旧图。
+ * 不能只问服务器“变了没有”（no-cache）：换回一张日期更早的图时，python 的简单服务会答“没变”。
+ * 在网上看（default）：看过的先用浏览器存着的，过期了再问一声变了没有
  */
+const CACHE = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'no-store' : 'default'
+
 async function fetchFile(address) {
-  const response = await fetch(address, { cache: 'no-store' })
+  const response = await fetch(address, { cache: CACHE })
   if (!response.ok) throw new Error(`${response.status} ${address}`)
   return response.blob()
 }
