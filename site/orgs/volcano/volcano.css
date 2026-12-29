@@ -1,0 +1,123 @@
+/* 新汐斯塔的风情街。街、灯串是 street.js 用显卡画的，这里是牌子上的字、标题、说明牌、大路牌。所有选择器都写在 .volcano 底下 */
+.org.volcano {
+  --cream: #fff1dc; --ink: #2b1819; --soft: #6a4a43; --red: #a81f2c; --night: #2c1730;
+  overflow: hidden; background: #339c9a; color: var(--ink);
+  font: 400 14px/1.5 "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}
+@media (width < 700px) { .org.volcano { overflow: auto hidden; } }
+@media (height < 560px) { .org.volcano { overflow-y: auto; } }
+.volcano:lang(zh) { font-synthesis-style: none; text-autospace: normal; }
+.volcano a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.volcano :is(i, em) { font-style: normal; }
+.volcano .stage { position: relative; overflow: hidden; }
+.volcano :is(.street, .faces, .bonds, .pile) { position: absolute; inset: 0; width: 100%; height: 100%; }
+.volcano .street { pointer-events: none; }
+.volcano .street[hidden], .volcano .still[hidden] { display: none; }
+.volcano .still { position: absolute; }
+.volcano .still i { position: absolute; inset: 0; background: center / 100% 100% no-repeat; }
+.volcano :is(.faces, .bonds, .pile) { pointer-events: none; transform-origin: 0 0; }
+
+/* ---------- 街上的路牌 ---------- */
+.volcano .token { position: absolute; pointer-events: auto; outline: none; }
+.volcano .token::before { content: ""; position: absolute; inset: -5px -8px -44px; }
+.volcano .hex { display: block; flex: none; }
+.volcano .token .hex { position: absolute; inset: 0; width: 100%; height: 100%; transition: filter .14s; }
+.volcano .words { position: absolute; left: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; white-space: nowrap; border-radius: 5px; }
+.volcano .token b { font-size: var(--name); line-height: 1.2; font-weight: 600; transition: color .14s; }
+.volcano .token span { display: flex; align-items: center; font-size: var(--role); line-height: 1.3; color: var(--soft); transition: color .14s; }
+.volcano .token.chosen span { color: var(--red); font-weight: 600; }
+.volcano .token .arrow { width: 11px; height: 11px; margin-right: -4px; stroke-width: 2; color: inherit; }
+.volcano .token.off .hex { filter: brightness(.42) saturate(.7); }
+.volcano .token.off b { color: #e6d3d8; font-weight: 500; }
+.volcano .token.off span { color: #c0a6b2; }
+.volcano .token:hover b { text-decoration: underline 1.5px; text-underline-offset: .25em; }
+.volcano .token:focus-visible .words { box-shadow: 0 0 0 3px var(--ink), 0 0 0 5px var(--cream); }
+.volcano .token.off:hover .hex { filter: brightness(.7); }
+
+/* ---------- 标题和退路 ---------- */
+.volcano .brand { position: absolute; left: 44px; top: 36px; display: flex; align-items: center; gap: 14px; margin: 0; font-size: 30px; font-weight: 700; line-height: 1.2; white-space: nowrap; color: #fff; text-shadow: 0 1px 10px rgb(12 24 70 / .45); outline: none; }
+.volcano .brand svg { width: 50px; height: 43px; filter: drop-shadow(0 1px 6px rgb(12 24 70 / .4)); }
+.volcano .brand:focus-visible { box-shadow: 0 0 0 3px #fff; border-radius: 4px; }
+.volcano .tall .brand, .volcano.tall .brand { left: 24px; top: 24px; }
+.volcano .ways { position: absolute; left: 32px; bottom: 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; z-index: 3; pointer-events: none; }
+.volcano.tall .ways { left: 16px; bottom: 16px; }
+.volcano .ways .leave { pointer-events: auto; padding: 2px 8px 2px 4px; font-size: 14px; color: #3f2621; --leave-shade: 0 0 6px rgb(255 246 232 / .9), 0 0 2px rgb(255 246 232 / .9); --leave-arrow-shade: none; transition: color .14s; }
+.volcano.dusk .ways .leave { color: var(--cream); --leave-shade: 0 1px 6px rgb(30 8 40 / .85), 0 0 2px rgb(30 8 40 / .7); }
+
+/* ---------- 灯串：看得见的是显卡画的，这里只有点得到的那一条 ---------- */
+.volcano .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.volcano .bond[hidden] { display: none; }
+.volcano .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.volcano .bond path { fill: none; stroke-linecap: round; }
+.volcano .bond .hit { stroke: transparent; stroke-width: 20; }
+.volcano .bond.on .hit { pointer-events: stroke; cursor: pointer; }
+.volcano .bond .line { stroke: transparent; stroke-width: 3; }
+.volcano .bond:focus-visible .line { stroke: #fff; stroke-width: 9; stroke-opacity: .5; }
+.volcano[data-plain] .bond .line { stroke: #ffd27a; stroke-dasharray: .1 12; stroke-width: 5; }
+.volcano[data-plain] .bond.s1 .line { stroke-width: 7; }
+
+/* 一句概括：一块小牌，挂在灯串底下 */
+.volcano .say { position: absolute; left: 0; top: 0; z-index: 2; margin: 0; padding: 9px 16px 10px; max-width: min(340px, 90vw); border-radius: 6px; background: linear-gradient(#fff6e2, #ffecca); box-shadow: 0 0 0 2px #2c2428, 0 8px 24px rgb(20 4 40 / .45); text-align: center; white-space: nowrap; pointer-events: none; visibility: hidden; }
+.volcano .say.narrow { width: 188px; white-space: normal; text-wrap: balance; }
+.volcano .say.shown { visibility: visible; animation: volcano-say .16s ease-out; }
+@keyframes volcano-say { from { opacity: 0; } }
+.volcano .say b { display: block; font-size: 12px; font-weight: 500; line-height: 1.5; color: var(--soft); }
+.volcano .say i { position: absolute; width: 1.5px; background: #2c2428; transform-origin: 50% 0; }
+.volcano .say i[hidden] { display: none; }
+
+/* ---------- 大路牌 ---------- */
+.volcano .sheet { position: absolute; inset: 0; }
+.volcano :is(.field, .head) { position: absolute; inset: 0; pointer-events: none; }
+.volcano .head { will-change: transform, opacity; }
+.volcano .plate { position: absolute; max-width: none; filter: drop-shadow(8px 14px 14px rgb(24 4 36 / .42)); }
+.volcano .face { position: absolute; }
+.volcano .face .hex { width: 100%; height: 100%; }
+.volcano .who { position: absolute; text-align: center; color: var(--cream); }
+.volcano .sheet:is(.city, .street) .who { color: #2a1512; }
+.volcano h2 { margin: 0; font-size: var(--name); line-height: 1.2; font-weight: 700; letter-spacing: .04em; outline: none; }
+.volcano h2 b { font-weight: inherit; }
+.volcano h2:focus-visible b { text-decoration: underline 2px; text-underline-offset: .25em; }
+.volcano .who em { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 14px; margin-top: 4px; font-size: max(12px, var(--k)); line-height: 1.45; }
+.volcano .who h2 { text-wrap: balance; }
+.volcano .who p { margin: 10px 0 0; text-wrap: pretty; font-size: max(13px, var(--k)); line-height: 1.6; }
+.volcano .who p span { display: inline-block; }
+.volcano .tall .who { display: flex; flex-direction: column; justify-content: center; text-align: left; }
+.volcano .tall .who em { justify-content: flex-start; }
+
+.volcano .pole { position: absolute; box-sizing: border-box; border-style: solid; border-color: transparent; border-image: url(img/pole.webp) 140 0 0 fill / auto; }
+.volcano .board { position: absolute; isolation: isolate; padding: var(--pad) 26px var(--pad) 50px; box-sizing: border-box; }
+.volcano .tall .board { padding-left: 24px; padding-right: 20px; }
+.volcano .board::before { content: ""; position: absolute; inset: calc(var(--rim) * -1.5); z-index: -1; border: calc(var(--rim) * 2.2) solid transparent; border-image: var(--board) 84 fill; filter: drop-shadow(8px 14px 14px rgb(24 4 36 / .42)); }
+.volcano .file .board { pointer-events: auto; }
+.volcano .list { position: relative; height: 100%; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.volcano .list::-webkit-scrollbar { display: none; }
+.volcano .list[data-more-above] { --above: 40px; }
+.volcano .list[data-more-below] { --below: 56px; }
+.volcano .list { display: grid; grid-template-columns: 24px minmax(78px, max-content) minmax(0, 1fr) auto 14px; align-content: start; }
+.volcano .roomy .list { grid-template-columns: 30px minmax(92px, max-content) minmax(0, 1fr) auto 14px; font-size: 16px; }
+.volcano :is(.list, .list ul, .list li, .list a) { column-gap: 14px; }
+.volcano :is(.list ul, .list li, .list a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.volcano .list ul { margin: 0; padding: 0; list-style: none; }
+.volcano .list ul + .beyond { margin-top: var(--gap); }
+.volcano .list a { align-items: center; height: var(--row); box-sizing: border-box; padding-bottom: 3px; outline: 2px solid transparent; outline-offset: -3px; line-height: 1.35; text-shadow: 0 1px 0 rgb(255 250 235 / .9); background: linear-gradient(transparent, transparent) 0 0 / 100% calc(100% - 3px) no-repeat, linear-gradient(#a3776a, #8a5f55) 0 100% / 100% 2px no-repeat; box-shadow: inset 0 -3px 0 rgb(255 248 230 / 0); }
+.volcano .list .hex { width: 24px; height: 27.600px; }
+.volcano .roomy .list .hex { width: 30px; height: 34.500px; }
+.volcano .list b { font-weight: 500; white-space: nowrap; }
+.volcano .list .strong b { font-weight: 700; }
+.volcano .list span { text-wrap: pretty; }
+.volcano .list i { justify-self: end; font-size: 12px; color: #7a5a4c; white-space: nowrap; }
+.volcano .list .arrow { grid-column: 5; justify-self: end; width: 14px; height: 14px; }
+.volcano .arrow { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; color: #a07c68; }
+.volcano .list a:hover { background-image: linear-gradient(rgb(168 31 44 / .10), rgb(168 31 44 / .10)), linear-gradient(#a3776a, #8a5f55); }
+.volcano .list a:hover .arrow { color: var(--red); }
+.volcano .list a:focus-visible { outline-color: var(--red); }
+.volcano .hop { position: absolute; left: 50%; bottom: 12px; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fffaf0; color: var(--ink); box-shadow: 0 3px 10px rgb(60 30 20 / .3); cursor: pointer; transform: rotate(90deg); }
+.volcano .hop.up { bottom: auto; top: 12px; transform: rotate(-90deg); }
+.volcano .hop[hidden] { display: none; }
+
+@supports (hanging-punctuation: first) { .volcano :is(.who p, .list span):lang(zh) { text-wrap: wrap; } }
+@media (prefers-reduced-motion: reduce) {
+  .volcano :is(.token .hex, .token b, .token span, .ways .leave) { transition: none; }
+  .volcano .say.shown { animation: none; }
+}
+.volcano[data-plain] .token.off .words { background: #3b2036; }

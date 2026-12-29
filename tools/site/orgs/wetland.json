@@ -1,0 +1,23 @@
+{
+  "id": "wetland",
+  "name": "泽地部族",
+  "place": "sami",
+  "city": "泽地部族",
+  "building": "zedi",
+  "colour": [0.184, 0.231, 0.267],
+  "badge": { "file": "orgs/wetland/badge.svg" },
+  "note": "部族没有自己的徽记，badge 用萨米鹿首国徽（《大地巡旅》5_187，Logo_萨米.png）。“霜槭部族”就是泽地部族：寒檀说“因此萨米才会警示霜槭部族，必须迁走”（FD-ST6:578），要迁走的正是这一族；远山自称“我们泽地部族”（FD-ST5:765）。只有远山、拉瑟是本族人；另外四人是那一夜到场的外人（FD-ST5、FD-ST6）。两组都没有头领：原文没写谁是族长。没有人有全名可填（拉格娜、西蒙娜是本名，不是全名；“薇恩塔·麦哲伦”没查到出处）。extra.from 照 research/factions/sami.json 的 branch 逐字抄，只有拉瑟加了“已故”（遗体被商队带回来，FD-ST5:177–179）；提丰没有部族（FD-ST3:140），不写。extra.stand 是首屏在哪：boat 长船，bier 载遗体的小舟，ice 寒檀封住的冰上，fence 木篱前；在什么地方有原文，左右远近是设计时排的，见 docs/次级势力/泽地部族/设计卡.md 第 2 节。",
+  "sections": {
+    "tribe": { "name": "霜槭部族" },
+    "visit": { "name": "来到泽地的人" }
+  },
+  "members": { "远山": "tribe", "拉瑟": "tribe", "寒檀": "visit", "提丰": "visit", "麦哲伦": "visit", "埃克提尔尼尔": "visit" },
+  "extra": {
+    "远山": { "from": "霜槭部族（已离开）", "stand": "boat" },
+    "拉瑟": { "from": "霜槭部族（已故）", "stand": "bier" },
+    "寒檀": { "from": "亡寒部族（已离开）", "stand": "ice" },
+    "提丰": { "from": "", "stand": "boat" },
+    "麦哲伦": { "from": "莱茵生命", "stand": "boat" },
+    "埃克提尔尼尔": { "from": "树痕部族", "stand": "fence" }
+  }
+}

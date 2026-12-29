@@ -1,0 +1,143 @@
+{
+ "id": "milliarium",
+ "name": "弥利亚留姆",
+ "place": "aegir",
+ "city": "弥利亚留姆",
+ "note": "分块照原文里的单位名，逐条出处在 docs/次级势力/深海猎人和弥利亚留姆/资料.md 第 1 节，核对结果在同一文件夹的 进度.md。安妮娅没有写明归属，填 null，名字底下空着。卡西娅本职在设施管理所，暗里是深海教徒（BP-8 BEG，关系文件 why），按本职分块。布兰都斯原是深海猎人计划技术顾问，按现职放航道计划。extra.unit 是名字底下那一行的身份，extra.state 是现在怎么样，合起来写成“身份（状态）”，没有状态的不写，身份空着的只写状态。状态只有五种，逐条出处：已离队：乌尔比安，关系文件 branch。已卸任：克莱门莎，关系文件 branch，YW-1 BEG“前执政官”。已故：布兰都斯，BP-7 END“杀害了航道计划的武器技术顾问”、关系文件 note“死在信标塔中控室”；图利娅，BP-4 END 化成海嗣后由深巡了结、关系文件 note；安妮娅，海霓干员密录“牺牲了，是的”；布雷奥甘，BP-8 END“他的死亡凄凉而寂寥”、关系文件 note“早已去世”。被捕：帕波斯，海霓档案里卡西娅的笔记“令帕波斯被捕”；卡西娅，关系文件 note“被捕”，BP-4 END“对她实施逮捕”是打算，BP-ST-3“会得到她应有的惩罚”是之后。已成海嗣：玛利图斯，关系文件 why。身份出处：歌蕾蒂娅二队长（SV-7 BEG）；幽灵鲨二队（SV-1 BEG）；斯卡蒂哪一队没有明写；深巡（BP-1 END 自报）；布兰都斯（BP-4 END“航道计划的武器技术顾问”）；图利娅（BP-1 END“航道计划的技术人员”）；海霓（干员档案3“穹顶管理员”）；阿维图斯（BP-1 BEG）；布雷奥甘（BP-3 END“曾是技术院最有天赋的设计师”）；玛利图斯（BP-ST-3）。extra.outside 为真的站在城的圆盘外面：关系文件 place 写明离开了、不住在城里、或没写在城里的五位。盘里盘外说的是这个人的事发生在哪，不说他还在不在。安哲拉只有官方“所属组织”一栏写深海猎人，档案和剧情没说她当过。没有 fullNames：原文没有给任何一位姓氏。近景名字底下那枚徽记（badge）用阿戈尔国徽，不用章鱼。",
+ "sections": {
+  "hunter": {
+   "name": "深海猎人"
+  },
+  "consul": {
+   "name": "弥利亚留姆执政官"
+  },
+  "patrol": {
+   "name": "海巡队"
+  },
+  "route": {
+   "name": "航道计划"
+  },
+  "facility": {
+   "name": "技术院设施管理所"
+  },
+  "history": {
+   "name": "科学院先史研究所"
+  },
+  "tech": {
+   "name": "技术院"
+  },
+  "church": {
+   "name": "深海教会"
+  }
+ },
+ "members": {
+  "歌蕾蒂娅": "hunter",
+  "斯卡蒂": "hunter",
+  "幽灵鲨": "hunter",
+  "乌尔比安": "hunter",
+  "安哲拉": "hunter",
+  "克莱门莎": "consul",
+  "深巡": "patrol",
+  "布兰都斯": "route",
+  "图利娅": "route",
+  "海霓": "facility",
+  "卡西娅": "facility",
+  "阿维图斯": "history",
+  "布雷奥甘": "tech",
+  "玛利图斯": "church",
+  "帕波斯": "church",
+  "安妮娅": null
+ },
+ "fullNames": {},
+ "colour": [
+  0.043,
+  0.082,
+  0.102
+ ],
+ "extra": {
+  "歌蕾蒂娅": {
+   "unit": "深海猎人二队队长",
+   "state": "",
+   "outside": false
+  },
+  "斯卡蒂": {
+   "unit": "深海猎人",
+   "state": "",
+   "outside": false
+  },
+  "幽灵鲨": {
+   "unit": "深海猎人二队",
+   "state": "",
+   "outside": false
+  },
+  "乌尔比安": {
+   "unit": "深海猎人",
+   "state": "已离队",
+   "outside": true
+  },
+  "安哲拉": {
+   "unit": "深海猎人",
+   "state": "",
+   "outside": true
+  },
+  "克莱门莎": {
+   "unit": "弥利亚留姆执政官",
+   "state": "已卸任",
+   "outside": true
+  },
+  "深巡": {
+   "unit": "海巡队指挥官",
+   "state": "",
+   "outside": false
+  },
+  "布兰都斯": {
+   "unit": "武器技术顾问",
+   "state": "已故",
+   "outside": false
+  },
+  "图利娅": {
+   "unit": "航道计划技术人员",
+   "state": "已故",
+   "outside": false
+  },
+  "海霓": {
+   "unit": "穹顶管理员",
+   "state": "",
+   "outside": false
+  },
+  "卡西娅": {
+   "unit": "深海教徒",
+   "state": "被捕",
+   "outside": false
+  },
+  "阿维图斯": {
+   "unit": "科学院先史研究所",
+   "state": "",
+   "outside": false
+  },
+  "布雷奥甘": {
+   "unit": "技术院设计师",
+   "state": "已故",
+   "outside": true
+  },
+  "玛利图斯": {
+   "unit": "深海教会创立者",
+   "state": "已成海嗣",
+   "outside": true
+  },
+  "帕波斯": {
+   "unit": "深海教徒",
+   "state": "被捕",
+   "outside": false
+  },
+  "安妮娅": {
+   "unit": "",
+   "state": "已故",
+   "outside": false
+  }
+ },
+ "badge": {
+  "file": "orgs/milliarium/badge.svg"
+ },
+ "building": "milliarium"
+}

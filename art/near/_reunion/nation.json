@@ -1,0 +1,177 @@
+{
+ "id": "ursus",
+ "name": "乌萨斯",
+ "color": "#c0483c",
+ "camera": {
+  "target": [
+   617,
+   184
+  ],
+  "dist": 247,
+  "fov": 54
+ },
+ "sun": {
+  "el": 17,
+  "energy": 6.4,
+  "color": [
+   0.8,
+   0.9,
+   1.0
+  ]
+ },
+ "hero": "junburg",
+ "cities": {
+  "junburg": {
+   "name": "圣骏堡",
+   "at": [
+    534.5,
+    186
+   ],
+   "r": 28.5,
+   "sit": 90
+  },
+  "zelgrad": {
+   "name": "泽尔格勒",
+   "at": [
+    659,
+    226
+   ],
+   "r": 16,
+   "sit": 80,
+   "zh": 0.66
+  },
+  "bresk": {
+   "name": "布列斯克",
+   "at": [
+    730,
+    118.5
+   ],
+   "r": 18.2
+  },
+  "mine": {
+   "name": "远北中心矿区",
+   "at": [
+    731,
+    151
+   ],
+   "r": 18
+  },
+  "warship": {
+   "name": "第四集团军旗舰",
+   "at": [
+    592,
+    185
+   ],
+   "r": 14.5,
+   "rot": -14,
+   "label": false,
+   "zh": 0.3
+  },
+  "chernobog": {
+   "name": "切尔诺伯格",
+   "at": [
+    710.5,
+    203
+   ],
+   "r": 17.5,
+   "sit": 80,
+   "base": 7.9984,
+   "zh": 0.45
+  }
+ },
+ "hamlets": {
+  "sentry": {
+   "at": [
+    580,
+    167.5
+   ],
+   "r": 7,
+   "sit": 85
+  }
+ },
+ "gain": {
+  "junburg": 3.6,
+  "zelgrad": 2.2,
+  "bresk": 3.4,
+  "mine": 3.4,
+  "warship": 2.6,
+  "sentry": 2.4,
+  "chernobog": 2.8
+ },
+ "glow": {
+  "junburg": "#e08d40",
+  "zelgrad": "#8fb0b8",
+  "bresk": "#6f93c8",
+  "mine": "#6f93c8",
+  "warship": "#33405a",
+  "chernobog": "#6d7f96"
+ },
+ "marks": {
+  "neva_n": [
+   570,
+   176
+  ],
+  "neva_m": [
+   567.5,
+   189
+  ],
+  "neva_s": [
+   565.5,
+   202
+  ]
+ },
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "curve": {},
+ "labels": {
+  "junburg": [
+   0.3,
+   0.139
+  ],
+  "zelgrad": [
+   -0.024,
+   0.05
+  ],
+  "bresk": [
+   0.7,
+   -1.1
+  ],
+  "mine": [
+   -0.011,
+   0.045
+  ],
+  "chernobog": [
+   -0.02,
+   0.26
+  ]
+ },
+ "outside_ok": [
+  [
+   492,
+   204,
+   574,
+   224
+  ]
+ ],
+ "sky": "#4c6c98",
+ "sky_energy": 0.46,
+ "city_tint": [
+  1.03,
+  1.0,
+  0.97
+ ],
+ "rim": {
+  "glow": "#182638",
+  "line": "#55729c"
+ },
+ "grey_tint": 0.5,
+ "grey_haze": "#3f4a58",
+ "hero_foot": "#101a28",
+ "scale": 1.017119073462385,
+ "note": "reunion 推近用的副本，由 art/near/_push/new.py 从 art/near/ursus/ 复制。镜头在 view_1.json 起的几份里"
+}

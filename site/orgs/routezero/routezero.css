@@ -1,0 +1,162 @@
+/* 零号公路：木桌、旅途照片、公路、信。--u 是跟着窗口走的单位，--t 是文字的（不小于 .8）。颜色取自哪张官方图见 docs/次级势力/零号公路/设计卡.md 第 6 节 */
+.org.routezero {
+  --ink: #2b2622; --soft: #5d534b; --blue: #1f6fc4; --pen: #1f5fa8; --home: #e87a4a; --hand: "HanziPen SC", "Hannotate SC", "Kaiti SC", cursive;
+  --label: max(12px, calc(var(--t) * 14px)); --body: max(12px, calc(var(--t) * 15px));
+  overflow: hidden; background: #c49e70; color: var(--ink); font: 400 15px/1.5 "PingFang SC", sans-serif;
+}
+.routezero:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; font-synthesis-style: none; }
+.routezero :is(a, img) { -webkit-user-drag: none; user-select: none; }
+.routezero a { color: inherit; text-decoration: none; }
+.routezero :is(i, em, cite) { font-style: normal; }
+.routezero :is(.desk, .dusk) { position: absolute; inset: 0; will-change: transform, opacity; }
+.routezero .desk { background: url(img/desk.webp) 50% 40% / cover; transform-origin: 50% 40%; }
+.routezero .dusk { background: radial-gradient(120% 130% at 36% 30%, transparent 42%, rgb(48 27 9 / .16) 70%, rgb(40 22 7 / .46) 100%); opacity: 0; }
+.routezero :is(.prints, .faces, .bonds) { position: absolute; inset: 0; pointer-events: none; }
+
+/* 照片和贴住它的胶带。影子、相纸面上的光是渲出来的图，跟着照片大小拉伸；影子那张中间是空的 */
+.routezero .print { position: absolute; padding: var(--rim) var(--rim) calc(var(--rim) * 1.8); background: url(img/letter.webp) 0 0 / 512px; }
+.routezero .print::before { content: ""; position: absolute; inset: -9.45% -12.51% -16.53% -7.46%; background: url(img/print-shadow.webp) 0 0 / 100% 100%; pointer-events: none; }
+.routezero .print::after { content: ""; position: absolute; inset: 0; background: url(img/print-light.webp) 0 0 / 100% 100%; pointer-events: none; }
+.routezero .view { width: 100%; height: 100%; background: #b9a68c 50% 60% / cover; }
+.routezero .tape {
+  position: absolute; z-index: 1; left: calc(var(--rim) * 2.4); top: calc(var(--rim) * -1); padding: calc(var(--t) * 3px) calc(var(--t) * 16px); font-size: var(--body); line-height: 1.4; white-space: nowrap; transform: rotate(-2deg);
+  background: url(img/tape.webp) var(--piece, 0) 0 / auto 100%;
+  clip-path: polygon(3px 0, calc(100% - 3px) 0, 100% 10%, calc(100% - 4px) 20%, 100% 30%, calc(100% - 4px) 40%, 100% 50%, calc(100% - 4px) 60%, 100% 70%, calc(100% - 4px) 80%, 100% 90%, calc(100% - 3px) 100%, 3px 100%, 0 90%, 4px 80%, 0 70%, 4px 60%, 0 50%, 4px 40%, 0 30%, 4px 20%, 0 10%);
+}
+.routezero .print:nth-child(even) .tape { --piece: 38%; }
+.routezero .print:nth-child(3n) .tape { --piece: 76%; }
+.routezero .bundle { position: absolute; }
+
+/* 公路和车：桌面前面的一层 */
+.routezero .way { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.routezero .way path { fill: none; }
+.routezero .way .shade { stroke: rgb(70 42 16 / .20); stroke-width: calc(var(--u) * 32); }
+.routezero .way .kerb { stroke: #fbfaf7; stroke-width: calc(var(--u) * 20); }
+.routezero :is(.jeep, .lane) { position: absolute; left: 0; pointer-events: none; }
+
+/* 人：贴在照片上的贴纸 */
+.routezero .face { position: absolute; display: grid; justify-items: center; width: max-content; margin-left: 0; translate: -50% 0; transform-origin: 50% var(--r); pointer-events: auto; outline: none; }
+.routezero .hex { display: block; overflow: visible; }
+.routezero .face .hex { width: calc(var(--r) * 1.732); }
+.routezero .hex .paper { fill: #fff; stroke: #fff; stroke-width: 11; stroke-linejoin: round; }
+.routezero .hex .dark { fill: #3b3f46; }
+.routezero .hex .edge { fill: none; stroke: var(--home); stroke-width: 7; }
+.routezero .hex .card { fill: #eadfca; }
+.routezero .hex .rind { fill: #c3925c; }
+.routezero .hex .pith { fill: #eee3cf; }
+.routezero .hex .flesh { fill: #d0a472; }
+.routezero .hex .ink { fill: #231f1e; }
+.routezero .hex .bolts { fill: #f4f2ee; }
+.routezero .hex .nobody { fill: #ddd6ca; }
+.routezero .plain .hex .edge { stroke-width: 5; }
+.routezero .name { display: flex; align-items: center; margin-top: calc(var(--t) * -3px); padding: 1px 7px; border-radius: 4px; background: #fff; font-size: var(--label); line-height: 1.45; white-space: nowrap; }
+.routezero .name em { display: none; align-items: center; gap: 4px; margin-left: 10px; }
+.routezero .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.routezero .chosen .name { background: var(--blue); color: #fff; }
+.routezero .chosen .name em { display: flex; }
+.routezero .chosen .hex .edge { stroke: var(--blue); stroke-width: 11; }
+.routezero .face:focus-visible .name { outline: 2px solid var(--blue); outline-offset: 2px; }
+.routezero .face:focus-visible .hex .paper { stroke: var(--blue); stroke-width: 15; }
+
+/* 关系线：蓝墨水，外面一圈白 */
+.routezero .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.routezero .bond[hidden] { display: none; }
+.routezero .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.routezero .bond path { fill: none; stroke-linecap: round; --w: max(2.6px, calc(var(--u) * 3px)); }
+.routezero .bond.s1 path { --w: max(4.6px, calc(var(--u) * 5.5px)); }
+.routezero .bond .halo { stroke: #fff; stroke-width: calc(var(--w) + 4px); }
+.routezero .bond .core { stroke: var(--blue); stroke-width: var(--w); }
+.routezero .bond.hot .core { stroke-width: calc(var(--w) + 2px); }
+.routezero .bond.hot .halo { stroke-width: calc(var(--w) + 6px); }
+.routezero .bond:focus-visible .core { stroke: #123f73; stroke-width: calc(var(--w) + 2px); }
+.routezero .bond .hit { stroke: transparent; stroke-width: 18; pointer-events: stroke; }
+
+.routezero .say { position: absolute; top: 0; left: 0; display: flex; gap: 10px; width: max-content; max-width: calc(100% - 32px); margin: 0; padding: 5px 12px; border-radius: 4px; background: #fff; font-size: max(13px, calc(var(--t) * 16px)); line-height: 1.5; white-space: nowrap; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .12s, visibility 0s .12s; box-shadow: 0 1px 2px rgb(70 42 16 / .3), 0 4px 10px rgb(70 42 16 / .2); }
+.routezero .say.shown { opacity: 1; visibility: visible; transition: opacity .12s; }
+.routezero .say b { font-weight: 600; }
+
+.routezero .brand { position: absolute; margin: 0; outline: none; text-wrap: balance; }
+.routezero .brand svg { display: block; width: 100%; overflow: visible; fill: #1f86c6; }
+.routezero .brand .cut { fill: #fff; stroke: #fff; stroke-width: 11; stroke-linejoin: round; }
+.routezero .brand .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); font-size: 14px; }
+.routezero .ways { position: absolute; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.routezero .ways .leave { color: #fffaf0; font-size: var(--label); font-weight: 600; }
+.routezero .ways .leave:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+/* 信 */
+.routezero .envelope { position: absolute; visibility: hidden; pointer-events: none; }
+.routezero .sheet {
+  --g: calc(var(--t) * 34px); --words: var(--body); --quote: max(13px, calc(var(--t) * 18px)); --col: calc(var(--u) * 380px); --name: calc(var(--t) * 112px); --mini: calc(var(--t) * 26px); --big: calc(var(--u) * 300px); --high: calc(var(--u) * 216px); --face: calc(var(--u) * 149px);
+  position: absolute; display: grid; grid-template-columns: var(--col) minmax(0, 1fr); visibility: hidden;
+}
+/* 信纸：影子、纸、字，最上面盖一层光影，字也跟着落进折痕里。光影是带透明度的图，效果等于正片叠底 */
+.routezero :is(.cast, .leaf, .sheen) { position: absolute; inset: 0; pointer-events: none; }
+.routezero .cast { inset: -7.5% -10.02% -12.5% -5.97%; background: url(img/sheet-shadow.webp) 0 0 / 100% 100%; }
+.routezero .leaf { background: url(img/letter.webp) 0 0 / 512px; mask: url(img/sheet-shape.webp) 0 0 / 100% 100%; }
+.routezero .sheen { z-index: 1; background: url(img/sheet-light.webp) 0 0 / 100% 100%; }
+.routezero .sheet.few { --g: calc(var(--t) * 42px); --words: max(12px, calc(var(--t) * 18px)); --quote: calc(var(--t) * 20px); --name: calc(var(--t) * 114px); --mini: calc(var(--t) * 34px); }
+.routezero .sheet.past { pointer-events: none; }
+.routezero .who { position: relative; align-self: start; padding: calc(var(--u) * 46px) calc(var(--u) * 32px) calc(var(--u) * 12px) calc(var(--u) * 38px); }
+.routezero .who .print { --rim: calc(var(--u) * 9px); position: relative; z-index: 2; width: var(--big); height: var(--high); margin-bottom: calc(var(--u) * 24px); }
+.routezero .who .hex { position: absolute; z-index: 1; left: 50%; top: 47%; width: var(--face); translate: -50% -50%; }
+.routezero .who h2 { margin: 0; font-size: calc(var(--t) * 30px); line-height: 1.3; font-weight: 600; outline: none; text-wrap: balance; }
+.routezero .who small { display: block; margin-top: 2px; color: var(--soft); font-size: var(--label); }
+.routezero .who p { margin: calc(var(--t) * 8px) 0 0; max-width: 20em; font-size: max(13px, calc(var(--t) * 16px)); line-height: 1.65; text-wrap: pretty; }
+.routezero .who .tape { left: calc(var(--u) * 20px); font-size: var(--label); }
+.routezero .faceless { --face: calc(var(--u) * 76px); --big: calc(var(--u) * 356px); --high: calc(var(--u) * 256px); --col: calc(var(--u) * 428px); }
+.routezero .faceless .who .hex { top: 72%; }
+.routezero .faceless .who .edge { stroke-width: 5; }
+
+.routezero .scroll { position: relative; min-width: 0; min-height: 0; margin: calc(var(--u) * 40px) calc(var(--u) * 4px) calc(var(--u) * 20px) 0; }
+.routezero .scroll::before { content: ""; position: absolute; left: calc(var(--u) * -13px); top: calc(var(--u) * -36px); bottom: calc(var(--u) * -17px); width: 1px; background: rgb(196 78 66 / .34); }
+.routezero .list { height: 100%; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); margin-left: calc(var(--u) * -13px); padding: 0 calc(var(--u) * 20px) 0 calc(var(--u) * 13px); background: url(img/rules.webp) 0 0 / 1024px calc(var(--g) * 6) local; }
+.routezero .list::-webkit-scrollbar { display: none; }
+.routezero .list[data-more-above] { --above: 40px; }
+.routezero .list[data-more-below] { --below: 56px; }
+.routezero .list ul { margin: 0; padding: 0; list-style: none; }
+.routezero .list .beyond { margin-top: var(--g); }
+.routezero .few .list li + li { margin-top: var(--g); }
+.routezero .few .beyond li + li { margin-top: 0; }
+.routezero .list a { position: relative; display: grid; grid-template-columns: var(--mini) var(--name) minmax(0, 1fr) auto auto; column-gap: calc(var(--t) * 10px); padding: 0 8px 0 10px; line-height: var(--g); font-size: var(--words); outline: none; }
+.routezero .list .hex { grid-area: 1 / 1; width: var(--mini); align-self: center; margin-top: 2px; }
+.routezero .list .hex .edge { stroke-width: 10; }
+.routezero .list b { grid-area: 1 / 2; font-weight: 400; white-space: nowrap; }
+.routezero .list small { grid-area: 1 / 2; justify-self: end; margin-right: 8px; color: var(--soft); font-size: max(12px, calc(var(--t) * 13px)); }
+.routezero .list .strong b { font-weight: 600; }
+.routezero .list span { grid-area: 1 / 3; overflow-wrap: anywhere; }
+.routezero .list i { grid-area: 1 / 4; color: var(--soft); font-size: var(--label); }
+.routezero .list .arrow { grid-area: 1 / 5; align-self: center; color: var(--soft); }
+.routezero .list q { grid-area: 2 / 3 / 3 / 6; quotes: none; color: var(--pen); font-family: var(--hand); font-size: var(--quote); }
+.routezero .list q em { display: inline-block; background: url(img/ink.webp) var(--blot, 0) 0 / 384px; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }          /* 一截一截的，换行只在标点后面 */
+.routezero .list li:nth-child(even) q em { --blot: 137px; }
+.routezero .list q::before, .routezero .list q::after { content: none; }
+.routezero .list cite { margin-right: 10px; color: var(--soft); font-family: "PingFang SC", sans-serif; font-size: max(12px, calc(var(--words) - 1px)); }
+.routezero .list a:hover { background: rgb(31 111 196 / .07); }
+.routezero .list a:hover .arrow { color: var(--blue); }
+.routezero .list a:focus-visible { box-shadow: inset 0 0 0 2px var(--blue); border-radius: 4px; }
+.routezero .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--ink); box-shadow: 0 4px 12px rgb(70 42 16 / .28); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.routezero .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.routezero .more.up { top: 0; }
+.routezero .more.down { bottom: 0; }
+.routezero .list[data-more-above] ~ .up, .routezero .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+/* Safari 的 pretty 会把中文每一行都排短 */
+@supports (hanging-punctuation: first) { .routezero .who p:lang(zh) { text-wrap: wrap; } }
+
+/* 竖窗：照片和名字在上，字在下 */
+.routezero[data-mode="tall"] .sheet { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); }
+.routezero[data-mode="tall"] .who { display: grid; grid-template-columns: var(--big) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: calc(var(--u) * 36px); padding: calc(var(--u) * 42px) calc(var(--u) * 32px) 0; }
+.routezero[data-mode="tall"] .who .print { grid-row: span 3; margin-bottom: calc(var(--u) * 20px); }
+.routezero[data-mode="tall"] .who > :not(.print) { grid-column: 2; }
+.routezero[data-mode="tall"] .who h2 { margin-top: calc(var(--u) * 14px); }
+.routezero[data-mode="tall"] .faceless { --big: calc(var(--u) * 320px); --high: calc(var(--u) * 230px); }
+.routezero[data-mode="tall"] .scroll { margin: 8px calc(var(--u) * 3px) calc(var(--u) * 24px) calc(var(--u) * 22px); }
+.routezero[data-mode="tall"] .scroll::before { display: none; }
+.routezero[data-mode="tall"] .ways { flex-direction: row; }
+
+@media (prefers-reduced-motion: reduce) {
+  .routezero .say, .routezero .say.shown, .routezero .more { transition: none; }
+}
+
+/* 会动的各自一层，挪的时候不用重画 */
+.routezero :is(.prints > .print, .face, .jeep, .lane, .way, .bundle, .envelope, .sheet) { will-change: transform, opacity; }

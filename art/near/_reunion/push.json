@@ -1,0 +1,14 @@
+{
+ "near": "ursus",
+ "city": "chernobog",
+ "end": {
+  "at": [
+   701.41,
+   206.1,
+   9.311
+  ],
+  "h": 1.0
+ },
+ "smooth": [],
+ "levels": 8
+}

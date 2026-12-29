@@ -1,0 +1,13 @@
+# 主席台两头的骑士石像（由 arena.py 接着跑）：披甲、披风、拄着长枪。远看三四十像素高，只求轮廓对：头盔有翎、肩甲宽、枪比人高一截
+def knight(name, at, turn, k=3.1):
+    from mathutils import Matrix
+    P = []; cap = lambda a, b, r0, r1: P.append((V3(*a), V3(*b), r0, r1))
+    for s in (-1, 1): cap((0, s * .13, 0), (0, s * .12, .48), .085, .075); cap((0, s * .12, .48), (0, s * .10, .92), .085, .115); cap((.05, s * .13, .03), (.15, s * .14, .03), .06, .045); cap((0, s * .30, 1.46), (0, s * .27, 1.40), .135, .12); cap((.02, s * .30, 1.38), (.12, s * .30, 1.10), .075, .07)
+    cap((.0, 0, .90), (0, 0, 1.12), .19, .165); cap((.02, 0, 1.14), (.01, 0, 1.42), .185, .215); cap((0, 0, 1.52), (.0, 0, 1.60), .07, .08); cap((0, 0, 1.68), (0, 0, 1.76), .115, .110); cap((.09, 0, 1.68), (.13, 0, 1.66), .05, .03); cap((-.02, 0, 1.86), (-.16, 0, 1.94), .035, .055); cap((-.16, 0, 1.94), (-.26, 0, 1.70), .055, .02); cap((.12, .30, 1.10), (.20, .30, 1.22), .06, .05); cap((.12, -.30, 1.10), (.22, -.16, 1.05), .06, .05)
+    for y in (-.2, -.1, 0, .1, .2): cap((-.13, y, 1.42), (-.27, y * 1.7, .12), .06, .085)
+    v, f, n = [], [], 0; import bmesh; bm = bmesh.new()
+    for a, b, r0, r1 in P:
+        M = frame([b - a])[0]; L = np.linalg.norm(b - a); prof = [(r0 * math.cos(q), r0 * math.sin(q)) for q in np.linspace(-PI / 2, 0, 6)] + [(r1 * math.cos(q), L + r1 * math.sin(q)) for q in np.linspace(0, PI / 2, 6)]; t = np.arange(14) / 14 * 2 * PI; q = np.array([[max(r, 1e-4) * math.cos(u), max(r, 1e-4) * math.sin(u), z] for r, z in prof for u in t]) @ M.T + a; v.append(q); f += [[n + i * 14 + j, n + i * 14 + (j + 1) % 14, n + (i + 1) * 14 + (j + 1) % 14, n + (i + 1) * 14 + j] for i in range(11) for j in range(14)]; n += len(q)
+    o = mesh(name, np.concatenate(v), f, pale); bpy.context.view_layer.objects.active = o; o.select_set(True); o.data.remesh_voxel_size = .018; bpy.ops.object.voxel_remesh(); o.data.polygons.foreach_set('use_smooth', np.ones(len(o.data.polygons), bool)); o.scale = (k,) * 3; o.location = at; o.rotation_euler = (0, 0, turn); o.select_set(False)
+    R_ = np.array([[math.cos(turn), -math.sin(turn)], [math.sin(turn), math.cos(turn)]]); g = R_ @ V3(.22, .31) * k; rods(name + '枪', [[at[0] + g[0], at[1] + g[1], at[2]]], [[at[0] + g[0], at[1] + g[1], at[2] + 2.75 * k]], .035 * k, pale, 8); lathe(name + '枪尖', (at[0] + g[0], at[1] + g[1], at[2] + 2.72 * k), [(0, 0), (.07 * k, .08 * k), (0, .42 * k)], pale, 8, False); boxes(name + '座', [[at[0], at[1], at[2] - .45]], [[2.1, 2.1, .9]], pale)
+for s in (-1, 1): knight(f'像{s}', (s * 16.5, TY + 1.2, TH + 1.05), -PI / 2 + s * .22); spot('像灯', (s * 16.5 - 6, TY - 4.5, TH + 5.), (s * 16.5, TY + 1.2, TH + 3.6), 1500, 60, (.80, .93, 1), .8, .3)

@@ -1,0 +1,188 @@
+/* 新沃尔西尼的界面。颜色照新城大街白天、夜里两张官方图；红只给关系线、钉子、选中的人和街口那颗星 */
+
+.org.nuova {
+  --night: #0a0e16;
+  --cream: #f6ecdb;
+  --ink: #2c2620;
+  --soft: #63574a;
+  --red: #e3242a;
+  --red-deep: #940c12;
+  --paper: #f1e7d2;
+  --glow: 0 0 4px rgb(0 0 0 / .85), 0 1px 3px #000, 0 0 14px #000;
+  --song: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: var(--cream);
+  font: 400 15px/1.5 "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.nuova a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.nuova i, .nuova em { font-style: normal; }
+.nuova h1, .nuova h2 { text-wrap: balance; }
+.nuova :is(.scene, .city, .lamps, .names, .bonds, .faces, .pins, .file, .hall, .photo) { position: absolute; inset: 0; pointer-events: none; }
+.nuova svg.pins { width: 100%; height: 100%; overflow: visible; }
+
+/* ---------- 城：白天一张，天黑一张，八家的灯各一块 ---------- */
+
+.nuova .city { background: var(--night); transform-origin: 0 0; }
+.nuova .city img { position: absolute; max-width: none; -webkit-user-drag: none; }
+.nuova :is(.city, .day, .night, .lamps img, .photo, .paper, .page, .body) { will-change: transform, opacity; }
+.nuova .rim { position: absolute; box-shadow: inset 0 0 90px 60px var(--night); }          /* 图盖不满窗口时，边上沉进夜色 */
+.nuova .names span { position: absolute; translate: -50% -50%; margin-left: .07em; font: 700 var(--title)/1.4 var(--song); letter-spacing: .14em; white-space: nowrap; text-shadow: var(--glow); }
+
+/* ---------- 人：屋顶上的招牌 ---------- */
+
+.nuova .faces { z-index: 3; }
+.nuova .bonds { z-index: 2; }
+.nuova .pins { z-index: 4; }
+.nuova .token { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: auto; outline: none; }
+.nuova .faces[inert] .token { pointer-events: none; }
+.nuova .token::before { content: ""; position: absolute; left: calc(var(--r) * -1.06); top: calc(var(--r) * -1.12); width: calc(var(--r) * 2.12); height: calc(var(--r) * 2.12 + var(--text) * 1.5); }          /* 点得到、指得到的范围：不动的外层 */
+.nuova .token :is(span, em) { pointer-events: none; }
+.nuova .token .body { position: absolute; left: 0; top: 0; transform-origin: 0 calc(var(--r) * 1.42); }
+.nuova .board { position: absolute; width: var(--cell-w); height: var(--cell-h); translate: var(--board); background: var(--signs-day) var(--at) / var(--sheet) no-repeat; }
+.nuova .board.moon { background-image: var(--signs-night); }
+.nuova .token :is(.hex, .ring) { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
+.nuova .hex .ground { fill: #221e1d; }
+.nuova .hex .a { fill: #ecdcbc; }
+.nuova .hex .b { fill: #b3976c; }
+.nuova .hex .c { fill: #231e1c; }
+.nuova .hex .sa { stroke: #ecdcbc; }
+.nuova .hex .sb { stroke: #b3976c; }
+.nuova .hex .sc { stroke: #231e1c; }
+.nuova .hex :is(.sa, .sb, .sc) { stroke-linecap: round; stroke-linejoin: round; }
+.nuova .hex.small .fine { display: none; }
+.nuova .hex .veil { fill: #0d1119; opacity: 0; }
+.nuova .hex .edge { fill: none; stroke: #e9a7b4; stroke-width: 4; }
+.nuova .token:hover .edge { stroke: #f7cdd5; }
+.nuova .token.chosen .edge { stroke: var(--red); stroke-width: 5.4; }
+.nuova .ring path { fill: none; stroke: #fff; stroke-width: 3.4; opacity: 0; }
+.nuova .token:focus-visible .ring path { opacity: 1; }
+.nuova .called { position: absolute; left: 0; top: calc(var(--r) + 4px); translate: -50% 0; font: 700 var(--text)/1.34 var(--song); white-space: nowrap; text-shadow: var(--glow); }
+.nuova .token em { position: absolute; left: 0; top: calc(var(--r) + 4px + var(--text) * 1.34); translate: -50% 0; display: flex; align-items: center; gap: 4px; font: 600 max(12px, var(--text) * .92)/1.4 "PingFang SC", "Noto Sans CJK SC", sans-serif; padding: 0 8px; border-radius: 4px; background: #221e1d; color: #ff9186; white-space: nowrap; opacity: 0; }   /* 深底和牌子同色：没有它，威尼斯家族三个人的这行字会糊在屋檐上 */
+.nuova .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- 红线：从屋顶拉到屋顶，影子落在下面的街上 ---------- */
+
+.nuova .pins .under { fill: #000; opacity: .5; }
+.nuova .pins .head { fill: url(#nuova-pin); }
+
+.nuova .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; cursor: default; }
+.nuova .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.nuova .bond path { fill: none; stroke-linecap: round; }
+.nuova .bond .soft { stroke: rgb(0 0 0 / .16); }
+.nuova .bond .shade { stroke: rgb(0 0 0 / .34); }
+.nuova .bond .rim { stroke: #6d080d; }
+.nuova .bond .core { stroke: var(--red); }
+.nuova .bond .twist { stroke: #ff9488; stroke-dasharray: 3.2 2.6; stroke-linecap: butt; opacity: .55; }
+.nuova .bond .hit { stroke: transparent; stroke-width: 18px; pointer-events: stroke; }
+.nuova .bond:focus-visible .rim { stroke: #fff; }
+.nuova .bonds[inert] .hit { pointer-events: none; }
+
+.nuova .say { position: absolute; z-index: 7; left: 0; top: 0; display: grid; justify-items: start; width: max-content; max-width: calc(100vw - 32px); margin: 0; padding: 8px 14px 10px; background: var(--paper) url(img/paper.webp) 0 0 / 256px; color: var(--ink); box-shadow: 0 6px 18px rgb(0 0 0 / .5); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.nuova .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.nuova .say b { font: 700 14px/1.5 var(--song); color: var(--red-deep); }
+.nuova .say span { font-size: 16px; line-height: 1.5; text-wrap: pretty; }
+
+/* ---------- 左上的路牌、左下的路 ---------- */
+
+.nuova .brand { position: absolute; z-index: 8; left: 48px; top: 34px; display: flex; align-items: center; gap: 13px; margin: 0; font: 700 26px/1.4 var(--song); white-space: nowrap; outline: none; text-shadow: 0 1px 3px #000, 0 0 16px #000; }
+.nuova .brand .sign { flex: none; width: 71px; height: 40px; display: grid; place-items: center; background: #a22521; clip-path: polygon(0 3%, 100% 0, 99% 100%, 1% 96%); }
+.nuova .brand .sign svg { width: 64px; height: auto; fill: #f5e6cd; }
+.nuova .ways { position: absolute; z-index: 8; left: 48px; bottom: 28px; display: grid; justify-items: start; gap: 8px; }
+.nuova .leave { font-size: 14px; }
+.nuova .ways.apart { gap: 60px; }          /* 一个在法庭里，一个在底下那条照片上，中间让开撕口 */
+.nuova.low .brand { font-size: 22px; gap: 10px; top: 24px; }
+.nuova.low .brand .sign { width: 57px; height: 32px; }
+.nuova.low .brand .sign svg { width: 51px; }
+.nuova.low .ways { bottom: 16px; }
+.nuova.low .ways.apart { gap: 44px; }
+
+/* ---------- 文件：撕开的照片底下，法庭里一束光照着的一页纸 ---------- */
+
+.nuova .file { z-index: 5; visibility: hidden; }
+.nuova .photo { z-index: 6; width: 100%; height: 100%; visibility: hidden; }
+.nuova .hall { background: #0c0705 url(img/hall.webp) 0 50% / cover no-repeat; }
+.nuova .paper { position: absolute; }
+/* 光从左上来：左上角最亮，往右下暗下去 */
+.nuova .page { position: absolute; left: 0; right: 0; top: 0; pointer-events: auto; box-shadow: 0 0 60px 6px rgb(0 0 0 / .6), 0 18px 40px rgb(0 0 0 / .5); display: grid; grid-template-columns: max(31%, 322px) minmax(0, 1fr); color: var(--ink); background: linear-gradient(115deg, rgb(255 238 200 / .5) 0, rgb(255 238 200 / 0) 34%, rgb(74 48 26 / .05) 60%, rgb(74 48 26 / .22) 100%), var(--paper) url(img/paper.webp) 0 0 / 256px; }
+.nuova .who { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: calc(var(--inset) + 10px) 12px var(--foot) 40px; }
+.nuova .where { position: relative; flex: none; width: 252px; margin-left: -4px; }
+.nuova .print { padding: 10px 10px 24px; background: #fbf8f0; rotate: -2.4deg; box-shadow: 0 1px 2px rgb(60 42 26 / .4), 3px 7px 16px rgb(60 42 26 / .32); }
+.nuova .print img { display: block; width: 100%; aspect-ratio: 4 / 3; }
+.nuova .pinned { position: absolute; right: -16px; bottom: -14px; width: 104px; }
+.nuova .pinned .hex { display: block; width: 100%; aspect-ratio: 100 / 115.47; overflow: visible; filter: drop-shadow(2px 4px 4px rgb(40 26 16 / .5)); }
+.nuova .pinned .pin { position: absolute; left: 50%; top: -7px; width: 20px; height: 20px; margin-left: -10px; }
+.nuova .words { margin-top: 26px; }
+.nuova .file h2 { margin: 0; font: 700 28px/1.3 var(--song); white-space: nowrap; outline: none; }
+.nuova .real { margin-top: 2px; font: 600 15px/1.5 var(--song); color: var(--soft); white-space: nowrap; }
+.nuova .words p { margin: 8px 0 0; font-size: 15px; line-height: 1.7; text-wrap: pretty; }
+.nuova .seal { flex: none; width: 224px; height: 112px; margin: auto 0 0 -8px; overflow: visible; }
+.nuova .stamp { stroke: #98201f; fill: #98201f; opacity: .74; }
+.nuova .stamp text { font: 700 14px var(--song); text-anchor: middle; dominant-baseline: middle; stroke: none; }
+.nuova .signed { font: italic 38px "Snell Roundhand", "Apple Chancery", "Segoe Script", cursive; fill: #232a44; }
+.nuova .scroll { position: relative; min-width: 0; min-height: 0; margin: var(--inset) 34px var(--foot) 20px; }
+.nuova .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; display: grid; grid-template-columns: 22px minmax(76px, max-content) minmax(0, 1fr) auto 12px; align-content: start; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.nuova .list::-webkit-scrollbar { display: none; }
+.nuova .list[data-more-above] { --above: 40px; }
+.nuova .list[data-more-below] { --below: 56px; }
+.nuova .list ul, .nuova .list li, .nuova .list a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.nuova .list, .nuova .list ul, .nuova .list li, .nuova .list a { column-gap: 12px; }
+.nuova .list ul { list-style: none; margin: 0; padding: 0; }
+.nuova .list .beyond { margin-top: 24px; }
+.nuova .list li { position: relative; border-top: .5px solid rgb(96 72 44 / .55); }
+.nuova .list li:last-child { border-bottom: .5px solid rgb(96 72 44 / .55); }
+.nuova .list a { align-items: center; min-height: 32px; outline: 2px solid transparent; outline-offset: -2px; }
+.nuova .list .hex { width: 22px; height: 25.4px; overflow: visible; }
+.nuova .list .edge { stroke-width: 7; }
+.nuova .list b { font-weight: 400; white-space: nowrap; }
+.nuova .list .strong b { font-weight: 600; }
+.nuova .list span { line-height: 1.4; text-wrap: pretty; }
+.nuova .list i { font-size: 13px; color: var(--soft); white-space: nowrap; }
+.nuova .list .arrow { grid-column: 5; color: rgb(96 72 44 / .7); transition: translate .16s; }
+/* 指到的一行：分隔线变红，箭头挪一点 */
+.nuova .list li::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1.5px; background: #b01218; opacity: 0; }
+.nuova .list li:hover::after, .nuova .list li:focus-within::after { opacity: 1; }
+.nuova .list a:hover .arrow { color: #b01218; translate: 4px 0; }
+.nuova .list a:focus-visible { outline-color: var(--ink); }
+.nuova .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fffdf8; color: var(--ink); box-shadow: 0 3px 10px rgb(60 42 26 / .35); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.nuova .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.nuova .more.up { top: 0; }
+.nuova .more.down { bottom: 0; }
+.nuova .list[data-more-above] ~ .up, .nuova .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+.nuova.low .page { grid-template-columns: max(31%, 262px) minmax(0, 1fr); }          /* 接近方形的小窗口，头像不许压到右边的单子 */
+.nuova.low .who { padding: calc(var(--inset) + 4px) 8px calc(var(--foot) - 8px) 32px; }
+.nuova.low .where { width: 196px; }
+.nuova.low .print { padding: 8px 8px 18px; }
+.nuova.low .pinned { width: 88px; right: -14px; bottom: -12px; }
+.nuova.low .words { margin-top: 20px; }
+.nuova.low .file h2 { font-size: 26px; }
+.nuova.low .seal { width: 176px; height: 88px; }
+.nuova.low .scroll { margin: calc(var(--inset) - 4px) 28px calc(var(--foot) - 6px) 12px; }
+
+/* Safari 的 pretty 会把中文每一行都排短，退回普通折行（和 site/style.css 里同一条） */
+@supports (hanging-punctuation: first) { .nuova :is(.words p, .list span, .say span) { text-wrap: wrap; } }
+
+/* ---------- 竖窗 ---------- */
+
+.nuova[data-mode="tall"] .brand { left: 24px; top: 24px; font-size: 24px; }
+.nuova[data-mode="tall"] .ways { left: 24px; bottom: 16px; }
+.nuova[data-mode="tall"] .ways.apart { gap: 0; }          /* 竖窗的纸占满了宽，两个都放在底下那条照片上 */
+.nuova[data-mode="tall"] .hall { background-position: 8% 50%; }
+.nuova[data-mode="tall"] .page { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); }
+.nuova[data-mode="tall"] .who { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 44px; padding: calc(var(--inset) + 8px) 32px 0 36px; }
+.nuova[data-mode="tall"] .where { grid-row: 1 / 3; width: 236px; }
+.nuova[data-mode="tall"] .words { margin: 0; }
+.nuova[data-mode="tall"] .seal { width: 176px; height: 88px; margin: 12px 0 0 -6px; align-self: end; }
+.nuova[data-mode="tall"] .scroll { margin: 34px 32px var(--foot); }
+.nuova[data-mode="tall"] .list a { min-height: 40px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .nuova .say, .nuova .say.shown, .nuova .more, .nuova .list .arrow { transition: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nuova .leave { transition: opacity .18s; }
+  @starting-style { .nuova .leave { opacity: 0; } }
+}

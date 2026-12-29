@@ -1,0 +1,220 @@
+/* 泰拉。画面铺满整屏，字只有四种：回去的按钮、线的概括、远景角上的出处、读屏用的名字。 */
+
+:root {
+  --night: #070a0e;
+  --ink: #f6eedd;                 /* 和画里的人名、城名同一个米白 */
+  --line: #fff4de;
+  --line-glow: #f2b968;
+  /* 字压在画上，不垫框：贴身一圈暗影，外面再散开一层，亮雪地上也看得清 */
+  --ink-shade: 0 0 2px rgb(6 9 13 / .95), 0 1px 3px rgb(6 9 13 / .9), 0 0 10px rgb(6 9 13 / .8), 0 0 24px rgb(6 9 13 / .65);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  overflow: hidden;
+  background: var(--night);
+  color: var(--ink);
+  font: 700 16px/1.5 "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:lang(zh) {
+  text-autospace: normal;
+  text-spacing-trim: trim-start;
+  font-synthesis-style: none;
+}
+
+main {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  outline: none;                  /* 只在热点撤走、镜头还在飞的时候替它们接着焦点 */
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas { display: block; width: 100%; height: 100%; }
+
+/* ---------- 热点。容器整个缩放，里面都用图上像素 ---------- */
+
+.marks {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+
+.marks h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  text-wrap: balance;
+  outline: none;
+}
+
+.nation, .building, .person, .tie {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.marks[inert] { visibility: hidden; opacity: 0; transition: opacity .18s, visibility 0s .18s; }      /* 简单档案开着的时候，近景上的徽记和提示让开 */
+.marks svg { position: absolute; overflow: visible; pointer-events: none; }
+.marks path { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+
+/* 国家：点击区透明，国界在指到时亮起来；焦点框套在国名外面 */
+.nation { outline: calc(2px / var(--scale)) solid transparent; outline-offset: calc(6px / var(--scale)); }
+.nation:focus-visible { outline-color: var(--ink); }
+.nation .area { fill: transparent; pointer-events: fill; }
+.nation .outline { stroke: var(--line); stroke-width: 3; opacity: 0; transition: opacity .18s; }
+.nation.lit .outline { opacity: .6; }
+
+/* 能推进去的建筑：平时只有名字底下一枚徽记，指到时整块园区描一圈亮边，徽记也亮起来 */
+.building { top: 0; left: 0; outline: none; }
+.building svg { top: 0; left: 0; }
+.building .area { fill: transparent; pointer-events: fill; }
+.building .under { stroke: var(--line-glow); stroke-width: 16; opacity: 0; transition: opacity .18s; }
+.building .outline { stroke: var(--line); stroke-width: 4; opacity: 0; transition: opacity .18s; }
+.building .badge { opacity: .92; filter: drop-shadow(0 0 3px rgb(6 9 13 / .9)) drop-shadow(0 2px 8px rgb(6 9 13 / .7)); transform-box: fill-box; transform-origin: 50% 50%; transition: transform .18s ease-out, opacity .18s; }
+.building .name { fill: #f3e3c6; stroke: rgb(6 9 13 / .72); stroke-width: 7; paint-order: stroke; stroke-linejoin: round; font-size: 34px; font-weight: 900; letter-spacing: .12em; }      /* 图上没写名字的建筑，见 marks.js 的 writtenName() */
+.building.lit .under { opacity: .3; }
+.building.lit .outline { opacity: .95; }
+.building.lit .badge { opacity: 1; transform: scale(1.14); }
+
+/* 人：点得到的是头像连着人名；焦点框是贴着头像的六边形 */
+.person { z-index: 2; pointer-events: auto; outline: none; }
+.person svg { top: 0; left: 0; scale: 1.2; }                /* 比头像自己的边大一圈，两道线分得开 */
+.person path { vector-effect: non-scaling-stroke; opacity: 0; }
+.person .under { stroke: rgb(6 9 13 / .8); stroke-width: 7px; }
+.person .over { stroke: var(--ink); stroke-width: 3px; }
+.person:focus-visible path { opacity: 1; }
+
+/* 线：画里已经有，指到时在原处再描亮一道 */
+.tie { z-index: 1; top: 0; left: 0; outline: none; }
+.tie svg { top: 0; left: 0; }
+.tie .hit { stroke: transparent; stroke-width: calc(16px / var(--scale)); pointer-events: stroke; }
+.marks[data-place="terra"] .hit { stroke-width: calc(10px / var(--scale)); }      /* 远景的线密，别抢了底下的国家 */
+.tie path:not(.hit) { opacity: 0; transition: opacity .18s; }
+.tie .halo { stroke: var(--line-glow); stroke-width: 18; }
+.tie .glow { stroke: var(--line-glow); stroke-width: 9; }
+.tie .core { stroke: var(--line); stroke-width: 4.5; }
+.tie .full { stop-color: var(--line); }
+.tie .none { stop-color: var(--line); stop-opacity: 0; }
+.tie.lit .halo { opacity: .14; }
+.tie.lit .glow { opacity: .34; }
+.tie.lit .core { opacity: 1; }
+.tie:focus-visible .core { stroke-width: 7; }
+
+/* ---------- 建筑里面的界面 ---------- */
+
+.orgs { position: absolute; inset: 0; pointer-events: none; }
+.orgs:empty { display: none; }
+.orgs .org { position: absolute; inset: 0; pointer-events: auto; }
+.orgs .org[inert] { pointer-events: none; }
+
+/* ---------- 字 ---------- */
+
+.caption, .back {
+  position: absolute;
+  margin: 0;
+  color: var(--ink);
+  text-shadow: var(--ink-shade);
+  opacity: 0;
+  transition: opacity .18s;
+}
+
+.caption.shown, .back.shown, .back:focus-visible { opacity: 1; }
+.caption:not(.shown) { visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+
+.caption {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 16px;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: max-content;             /* 平时一行；窗口比这句话还窄时才折行 */
+  max-width: calc(100vw - 32px);
+  padding: 4px 8px;
+  text-wrap: pretty;
+}
+
+.caption span + span, .caption a { white-space: nowrap; }
+
+.caption a {
+  color: inherit;
+  text-underline-offset: .25em;
+  text-decoration-thickness: 1px;
+}
+
+/* 出处和“禁止商用”：只在远景的左下角，那里各种窗口都是空的暗地 */
+.credit {
+  position: absolute;
+  z-index: 3;
+  left: 20px;
+  bottom: 16px;
+  margin: 0;
+  color: rgb(246 238 221 / .76);
+  font-size: 12px;
+  line-height: 20px;
+  white-space: nowrap;
+  text-shadow: var(--ink-shade);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .18s, visibility 0s .18s;
+}
+
+.credit.shown { opacity: 1; visibility: visible; transition: opacity .18s; }
+
+@supports (hanging-punctuation: first) { :is(p, li, dd):lang(zh) { text-wrap: wrap; } }
+
+.back {
+  z-index: 4;
+}
+
+/* 退一层的按钮，全站同一副样子：无框无底、左箭头配文字；暗底或画上带文字暗影，浅纸底置 --leave-shade: none */
+.leave {
+  --leave-shade: var(--ink-shade);
+  --leave-arrow-shade: drop-shadow(0 0 3px rgb(6 9 13 / .9));
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 40px;
+  padding: 0 10px 0 4px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  line-height: 24px;
+  white-space: nowrap;
+  text-decoration: none;
+  text-shadow: var(--leave-shade);
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.leave[hidden] { display: none; }
+.leave:hover, .leave:active { text-decoration: underline; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+.leave:focus-visible { outline-color: var(--ink); }
+.leave svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; filter: var(--leave-arrow-shade); }
+@media (pointer: coarse) { .leave { min-height: 44px; } }
+
+.back[data-corner~="top"] { top: 16px; }
+.back[data-corner~="bottom"] { bottom: 16px; }
+.back[data-corner~="left"] { left: 20px; }
+.back[data-corner~="right"] { right: 20px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .caption, .back, .credit, .credit.shown, .marks path { transition: none; }
+}

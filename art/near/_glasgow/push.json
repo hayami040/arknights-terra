@@ -1,0 +1,15 @@
+{
+ "near": "victoria",
+ "city": "londinium",
+ "end": {
+  "at": [
+   573.93,
+   455.93,
+   8.31
+  ],
+  "h": 1.45
+ },
+ "smooth": [],
+ "last": 1.75,
+ "levels": 5
+}

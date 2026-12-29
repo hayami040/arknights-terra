@@ -1,0 +1,142 @@
+{
+ "id": "kazimierz",
+ "name": "卡西米尔",
+ "color": "#b3a95c",
+ "camera": {
+  "target": [
+   557.5,
+   262.5
+  ],
+  "dist": 208,
+  "fov": 34
+ },
+ "sun": {
+  "el": 17,
+  "energy": 3.8,
+  "color": [
+   0.82,
+   0.93,
+   0.68
+  ]
+ },
+ "hero": "kawalerielki",
+ "cities": {
+  "kawalerielki": {
+   "name": "大骑士领",
+   "at": [
+    571,
+    279
+   ],
+   "r": 17,
+   "sit": 92,
+   "block": "tower",
+   "pal": [
+    "#3a4246",
+    "#1b2324",
+    "#e052c8"
+   ]
+  },
+  "dzwonek": {
+   "name": "茨沃涅克",
+   "at": [
+    530,
+    305
+   ],
+   "r": 8,
+   "block": "castle",
+   "pal": [
+    "#3a4246",
+    "#1b2324",
+    "#b04a68"
+   ]
+  },
+  "dishui": {
+   "name": "滴水村",
+   "at": [
+    511,
+    221.5
+   ],
+   "r": 7,
+   "block": "spread",
+   "pal": [
+    "#8a5a3c",
+    "#1b2324",
+    "#e0b060"
+   ]
+  },
+  "village": {
+   "name": "城外村庄",
+   "at": [
+    518.5,
+    276.3
+   ],
+   "r": 8,
+   "label": false,
+   "block": "spread",
+   "pal": [
+    "#8a5a3c",
+    "#1b2324",
+    "#e0b060"
+   ]
+  }
+ },
+ "hamlets": {
+  "factory": {
+   "at": [
+    505.5,
+    291
+   ],
+   "r": 5.5,
+   "block": "grid",
+   "pal": [
+    "#1e2426",
+    "#14191a",
+    "#c2a35f"
+   ]
+  }
+ },
+ "gain": {
+  "kawalerielki": 3.0,
+  "dzwonek": 2.5,
+  "village": 1.8,
+  "dishui": 1.9,
+  "factory": 1.1
+ },
+ "glow": {},
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "sky": "#3f5550",
+ "sky_energy": 0.34,
+ "city_tint": [
+  1,
+  1,
+  1
+ ],
+ "curve": {},
+ "labels": {
+  "kawalerielki": [
+   -0.193,
+   0.14
+  ],
+  "dzwonek": [
+   0.026,
+   0.085
+  ],
+  "dishui": [
+   -0.015,
+   0.112
+  ]
+ },
+ "rim": false,
+ "grey_tint": 0.15,
+ "grey_haze": "#3f4447",
+ "hero_foot": "#141b1a",
+ "scale": 0.5139387024580698,
+ "note": "kawalerielki 推近用的副本，由 art/near/_push/new.py 从 art/near/kazimierz/ 复制。镜头在 view_1.json 起的几份里"
+}

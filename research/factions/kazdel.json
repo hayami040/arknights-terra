@@ -1,0 +1,9668 @@
+{
+ "nation": "卡兹戴尔",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "W",
+   "aka": [
+    "维什戴尔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 1,
+   "avatar": "头像_W.png",
+   "place": "疤痕商场，卡兹戴尔地下；战后在卡兹戴尔城里",
+   "place_quote": "从卡兹戴尔的疤痕商场到巴别塔的舰船，从切尔诺伯格的废墟到伦蒂尼姆的战场，她已见过足够多。",
+   "place_src": "story2/14-21 万千愿景__END.wiki",
+   "why": "特蕾西娅给她起名“维什戴尔”的佣兵头领，战后巴别塔的议长",
+   "note": "",
+   "nominated": 6,
+   "checked": true
+  },
+  {
+   "name": "伊内丝",
+   "aka": [
+    "女雇佣兵"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 1,
+   "avatar": "头像_伊内丝.png",
+   "place": "疤痕商场，卡兹戴尔地下；战后在卡兹戴尔城里",
+   "place_quote": "背叛与仇视在疤痕商场再常见不过，然而无论雇主如何更替，伊内丝似乎始终都忠诚地选择着她的搭档",
+   "place_src": "ops2/伊内丝.wiki",
+   "why": "磨角扮成萨卡兹的外族佣兵，赫德雷从白桦林里带出来的搭档",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "夜莺",
+   "aka": [
+    "丽兹",
+    "容器",
+    "那个试验品"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "使徒",
+   "tier": 1,
+   "avatar": "头像_夜莺.png",
+   "place": "没写哪座城，只说是赦罪师的实验室；后来随使徒四处行医",
+   "place_quote": "你带着我一路从最黑的房间里逃出去……陪伴着我四处求医……",
+   "place_src": "story2/14-12 使徒__END.wiki",
+   "why": "赦罪师为篡夺王冠造出的容器，闪灵带她逃走，成了使徒的医生",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "泥岩",
+   "aka": [
+    "土石之子",
+    "石翼魔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "泥岩小队",
+   "tier": 1,
+   "avatar": "头像_泥岩.png",
+   "place": "卡兹戴尔城外的聚居地；后来带人搬进城里",
+   "place_quote": "那么多人怀揣最后的希望来到卡兹戴尔，不可能让他们一直住在城外那片聚居地。",
+   "place_src": "story2/KR-ST3 披床单的怪物__NBT.wiki",
+   "why": "带各国感染者找家的石翼魔，从乌萨斯、莱塔尼亚一路回到卡兹戴尔",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "和国内其他代表没有画得出的线；牵向外国的有逻各斯（罗德岛）、亚叶（罗德岛）、弑君者（乌萨斯）、灰喉（罗德岛）"
+  },
+  {
+   "name": "赫德雷",
+   "aka": [
+    "曼弗雷德的副手",
+    "赫德雷“队长”",
+    "赫德雷老师",
+    "赫德雷队长"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 1,
+   "avatar": "头像_赫德雷.png",
+   "place": "疤痕商场，卡兹戴尔地下；战后在卡兹戴尔城里",
+   "place_quote": "你们领导佣兵小队活动了很久，疤痕商场的老萨卡兹对你的评价很高。",
+   "place_src": "story2/13-4 佣兵一日__BEG.wiki",
+   "why": "佣兵头领，潜进军事委员会时赔上一只眼，战后办识字班",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "闪灵",
+   "aka": [
+    "奎萨辛娜",
+    "白角的恶魔",
+    "萨卡兹医师"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "使徒；赦罪师（已离开）",
+   "tier": 1,
+   "avatar": "头像_闪灵.png",
+   "place": "赦罪师在伦蒂尼姆城外的地窟；后来四处行医",
+   "place_quote": "伦蒂尼姆城外，那么大的地窟，那么多处实验基地……哪一处不是由你负责？",
+   "place_src": "story2/14-11 所谓“英雄”__END.wiki",
+   "why": "赦罪师首领的女儿，亲手雕出夜莺的灵魂，又带她逃走行医",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "魔王",
+   "aka": [
+    "特蕾西娅"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 1,
+   "avatar": "头像_魔王.png",
+   "place": "卡兹戴尔",
+   "place_quote": "这里是我的故乡，卡兹戴尔。",
+   "place_src": "story2/14-21 万千愿景__END.wiki",
+   "why": "巴别塔的创立者，萨卡兹的君主特蕾西娅；遇刺后被复活，终又远去",
+   "note": "干员“魔王”是她留在王冠里的一段程序，不是本人；阿米娅和得到阿米娅允许的人才看得见。",
+   "nominated": 6,
+   "checked": true
+  },
+  {
+   "name": "奥达",
+   "aka": [
+    "迷糊的孩子"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔旧部",
+   "tier": 2,
+   "avatar": "头像_奥达.png",
+   "place": "卡兹戴尔城内",
+   "place_quote": "奥达，原巴别塔成员，现作为信使居住在卡兹戴尔城内，经常来罗德岛运送信件与包裹",
+   "place_src": "ops2/奥达.wiki",
+   "why": "给罗德岛当线人的信使，把留在卡兹戴尔的巴别塔旧部拢到一起",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "妮芙",
+   "aka": [
+    "妮妮",
+    "小笞心魔",
+    "笞心魔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "笞心魔",
+   "tier": 2,
+   "avatar": "头像_妮芙.png",
+   "place": "卡兹戴尔城里",
+   "place_quote": "卡兹戴尔市民妮芙，通过罗德岛驻卡兹戴尔办事处加入罗德岛外勤部门。",
+   "place_src": "ops2/妮芙.wiki",
+   "why": "战乱里独自留守卡兹戴尔的小笞心魔，街坊有难处都来找她",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "明椒",
+   "aka": [
+    "毛线球"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵小队",
+   "tier": 2,
+   "avatar": "头像_明椒.png",
+   "place": "卡兹戴尔城里，教孩子识字织画；老家是哥伦比亚的小镇",
+   "place_quote": "因为这里是卡兹戴尔，是我们生活的地方。",
+   "place_src": "ops2/明椒.wiki",
+   "why": "哥伦比亚长大的小佣兵，没杀过人，带小队脱离了军事委员会",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "渡桥",
+   "aka": [
+    "珀耳",
+    "顾问",
+    "顾问老大"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "贫民窟的“顾问”",
+   "tier": 2,
+   "avatar": "头像_渡桥.png",
+   "place": "卡兹戴尔的贫民窟（“底下”）",
+   "place_quote": "我来自“底下”，也就是人们常说的贫民窟。",
+   "place_src": "story2/KR-ST6 罐头里有什么__NBT.wiki",
+   "why": "替贫民窟调解纠纷的“顾问”，办出卡兹戴尔第一份报纸",
+   "note": "后来把“顾问”的名号传给女孩莉丝，跟着商队离开了卡兹戴尔。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "镜匠",
+   "aka": [
+    "卡莱朵"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_镜匠.png",
+   "place": "卡兹戴尔城里",
+   "place_quote": "我决定开一家新店铺，专门卖镜子，在卡兹戴尔。",
+   "place_src": "ops_new/镜匠.wiki",
+   "why": "武器铺的女儿，战后改做镜子，要在卡兹戴尔开镜子铺",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "隐德来希",
+   "aka": [
+    "小石榴的主人",
+    "玫瑰河畔的善后人",
+    "神秘的血魔",
+    "航船"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "玫瑰河畔",
+   "tier": 2,
+   "avatar": "头像_隐德来希.png",
+   "place": "没写哪座城；最早的安全屋在一处玫瑰盛放的河畔",
+   "place_quote": "让你这样孱弱的杀手埋伏在玫瑰盛放的河畔",
+   "place_src": "ops2/隐德来希.wiki",
+   "why": "玫瑰河畔的创始人之一，给特蕾西娅送情报，专替姐妹善后",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "Mon3tr",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "医疗部",
+   "tier": 2,
+   "avatar": "头像_Mon3tr.png",
+   "place": "罗德岛新基地，医疗部",
+   "place_quote": "Mon3tr出现在了医疗部重建后的第一次会议上",
+   "place_src": "ops2/Mon3tr.wiki",
+   "why": "伴了凯尔希一万年的怪物，凯尔希死后化成少女，接着守护博士",
+   "note": "15-20 之前是凯尔希身后的黑色怪物，之后才是会说话的少女。",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "PhonoR-0",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "女妖河谷",
+   "tier": 2,
+   "avatar": "头像_PhonoR-0.png",
+   "place": "罗德岛本舰",
+   "place_quote": "罗德岛首款且唯一一款搭载女妖咒言法器的智能作业平台",
+   "place_src": "ops2/PhonoR-0.wiki",
+   "why": "装着女妖法器的小车，用逻各斯母亲的声音，替女妖们陪着他",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "临光",
+   "aka": [
+    "干员临光",
+    "玛嘉烈",
+    "玛嘉烈·临光",
+    "耀骑士",
+    "耀骑士临光"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家；使徒",
+   "tier": 2,
+   "avatar": "头像_临光.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "留在卡西米尔处理后续事务。作为合作干员为罗德岛驻卡瓦莱利亚基办事处提供战术支援",
+   "place_src": "ops_new/耀骑士临光.wiki",
+   "why": "两夺特锦赛冠军的耀骑士，曾被当成感染者流放",
+   "note": "她没有感染，那个罪名是祖父为保护她安排的。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "亚叶",
+   "aka": [
+    "路易莎（推断）"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛医疗部",
+   "tier": 2,
+   "avatar": "头像_亚叶.png",
+   "place": "切尔诺伯格",
+   "place_quote": "在随着母亲的工作调动进入移动城市切尔诺伯格后",
+   "place_src": "ops2/亚叶.wiki",
+   "why": "母亲因乌萨斯而死，凯尔希救下她，后来收她做学生",
+   "note": "是不是莉莉娅的女儿路易莎，原文没点明，只能从母亲的死和凯尔希的照顾来猜。",
+   "nominated": 0,
+   "home": "乌萨斯",
+   "checked": true
+  },
+  {
+   "name": "休谟斯",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_休谟斯.png",
+   "place": "拓荒地的一处废弃物处理站，站名没写",
+   "place_quote": "休谟斯，哥伦比亚某拓荒地废弃物处理站的实际负责人。",
+   "place_src": "ops2/休谟斯.wiki",
+   "why": "酒吧打架被重判二十年，成了处理站的带头大哥",
+   "note": "",
+   "nominated": 0,
+   "home": "哥伦比亚",
+   "checked": true
+  },
+  {
+   "name": "凯尔希",
+   "aka": [
+    "AMa-10",
+    "Kal-tsit",
+    "凯尔希·思衡托",
+    "凯尔希修士",
+    "凯尔希勋爵",
+    "凯尔希医生",
+    "凯尔希女勋爵",
+    "凯尔希女士",
+    "凯尔希所长",
+    "勋爵",
+    "女勋爵",
+    "所长"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_凯尔希.png",
+   "place": "罗德岛本舰；后来在新基地",
+   "place_quote": "凯尔希，我的回答是，我希望这艘罗德岛能成为你的家。",
+   "place_src": "ops2/凯尔希.wiki",
+   "why": "罗德岛创立者之一，活了上万年，为护住博士和阿米娅而死，又复生",
+   "note": "15-17 死于普瑞赛斯之手；17-19 在乌萨斯泽尔格勒的石棺旁复生，从此会生病、会衰老。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "凯瑟琳",
+   "aka": [
+    "凯瑟琳·弗莱彻",
+    "凯瑟琳奶奶"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "海布里区工人代表",
+   "tier": 2,
+   "avatar": "头像_凯瑟琳.png",
+   "place": "伦蒂尼姆海布里区",
+   "place_quote": "她是一位出身于海布里区的产业工人",
+   "place_src": "ops2/凯瑟琳.wiki",
+   "why": "海布里区的工人代表，白铁的奶奶，带工人造出了爬行号",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "刺玫",
+   "aka": [
+    "园丁",
+    "玛格达尔",
+    "玛格达尔·肖"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "伦蒂尼姆市民自救军",
+   "tier": 2,
+   "avatar": "头像_刺玫.png",
+   "place": "布伦特伍德镇",
+   "place_quote": "玛格达尔·肖，布伦特伍德镇上血魔大君仪式的幸存者",
+   "place_src": "ops2/刺玫.wiki",
+   "why": "小镇花店店长，被洛洛和白铁救出，进了自救军，战后回镇重建",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "可露希尔",
+   "aka": [
+    "Closure",
+    "LeaderOne",
+    "卡兹戴尔百强青年"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "巴别塔，后来是罗德岛",
+   "tier": 2,
+   "avatar": "头像_可露希尔.png",
+   "place": "卡兹戴尔，自家的阁楼；后来在罗德岛本舰",
+   "place_quote": "你知道最早我在卡兹戴尔，他们来找我时的情形吗？",
+   "place_src": "story2/VI-ST6 我与最后的赌注__NBT.wiki",
+   "why": "被特蕾西娅从阁楼里请出来的血魔，罗德岛的总工程师",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "号角",
+   "aka": [
+    "丽塔·斯卡曼德罗斯",
+    "斯卡曼德罗斯中尉"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "第二风暴突击队；典范军",
+   "tier": 2,
+   "avatar": "头像_号角.png",
+   "place": "小丘郡；后来在伦蒂尼姆",
+   "place_quote": "我也不至于会眼睁睁看着自己的队员一个个地牺牲在小丘郡。",
+   "place_src": "story2/10-6 虽非同族__END.wiki",
+   "why": "风暴突击队队长，队员死在小丘郡，她逃出后死守伦蒂尼姆城墙",
+   "note": "父亲白狼伯爵多年住在卡拉顿。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "响石",
+   "aka": [
+    "费尔南",
+    "费尔南·伯恩"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_响石.png",
+   "place": "特伦多镇；常跑骸骨荒原",
+   "place_quote": "特伦多镇警局的琼斯警官——成立旅行社的那天，我把这个名字钉在了墙上。",
+   "place_src": "ops2/响石.wiki",
+   "why": "哪儿都敢带人去的导游，替迷路的老女妖找女儿娜斯提",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "塑心",
+   "aka": [
+    "阿尔图罗",
+    "阿尔图罗·吉亚洛"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_塑心.png",
+   "place": "拉特兰城；后来各国漫游，常在莱塔尼亚",
+   "place_quote": "阿尔图罗·吉亚洛，出身于拉特兰、活跃于泰拉大地的著名音乐家",
+   "place_src": "ops2/塑心.wiki",
+   "why": "琴声能放大人心的音乐家，被通缉多年，后来得教宗赦免",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "塔露拉",
+   "aka": [
+    "“不死的黑蛇”（被附身时）",
+    "塔露拉·雅特利亚斯",
+    "小塔",
+    "白发德拉克",
+    "白发的德拉克",
+    "科西切之女",
+    "龙女"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "整合运动（已离开）",
+   "tier": 2,
+   "avatar": "头像_塔露拉.png",
+   "place": "切尔诺伯格；后来在乌卡边境、圣骏堡",
+   "place_quote": "而整合运动由那个在切城堵截你们，杀死你们战友的名叫塔露拉的女人控制着。",
+   "place_src": "story_text/6-16 黑兔子，白兔子__BEG.wiki",
+   "why": "整合运动的创始人，带队打进圣骏堡推翻帝国后离队",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "夜刀",
+   "aka": [
+    "夜刀教官"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛行动组A4",
+   "tier": 2,
+   "avatar": "头像_夜刀.png",
+   "place": "东国深山里的鬼族村",
+   "place_quote": "在东国的深山中，有一个鬼族女孩。",
+   "place_src": "ops_new/麒麟R夜刀.wiki",
+   "why": "东国鬼族佣兵，和黑角逃出东国，守过巴别塔，今任A4组长",
+   "note": "",
+   "nominated": 2,
+   "home": "东",
+   "checked": true
+  },
+  {
+   "name": "娜斯提",
+   "aka": [
+    "娜斯提·鲁诺瑞伊"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 2,
+   "avatar": "头像_娜斯提.png",
+   "place": "特里蒙；后来在浮空园区“螺旋桨天堂”",
+   "place_quote": "娜斯提把这里建成了整个特里蒙最好的实验室。",
+   "place_src": "story2/CW-8 过去与现在的交会__BEG.wiki",
+   "why": "莱茵工程科主任，生在卡兹戴尔、长在河谷的女妖",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "帕拉斯",
+   "aka": [
+    "胜利女神"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "雅赛努斯，十二英雄神殿（已离开）",
+   "tier": 2,
+   "avatar": "头像_帕拉斯.png",
+   "place": "雅赛努斯；后来在边境的阿克罗蒂村",
+   "place_quote": "在离开雅赛努斯城邦去往阿克罗蒂村任职期间，带领当地民众进行了对萨尔贡周边部落长年侵扰的反抗",
+   "place_src": "ops2/帕拉斯.wiki",
+   "why": "带边境村民打退萨尔贡部落的感染者祭司，倡议重建第一神殿",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "弑君者",
+   "aka": [
+    "“倒霉蛋”",
+    "倒霉蛋",
+    "柳德米拉",
+    "柳德米拉·伊里尼奇娜",
+    "柳达"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "整合运动（已离开）",
+   "tier": 2,
+   "avatar": "头像_弑君者.png",
+   "place": "切尔诺伯格；后来在圣骏堡",
+   "place_quote": "自从索菲娜离世，柳达对切尔诺伯格的恨与日俱增，继续在这里生活，只会增加她的痛苦。",
+   "place_src": "ops2/弑君者.wiki",
+   "why": "石棺研究员的女儿，前整合运动干部，革命后清算旧贵族",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "戴菲恩",
+   "aka": [
+    "小戴菲",
+    "戴菲恩·温德米尔",
+    "温德米尔小姐"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "典范军；原属温德米尔家",
+   "tier": 2,
+   "avatar": "头像_戴菲恩.png",
+   "place": "丽茵卡登；战后住在伦蒂尼姆诺伯特区",
+   "place_quote": "丽茵卡登位于维多利亚的东北部边境，紧邻莱塔尼亚，是维多利亚的军事重镇，也是温德米尔公爵领地内最重要的移动城市",
+   "place_src": "ops2/戴菲恩.wiki",
+   "why": "温德米尔公爵之女，做过多年情报，母亲战死后不肯继承爵位",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "推进之王",
+   "aka": [
+    "亚历山德莉娜",
+    "亚历山德莉娜·维娜·维多利亚",
+    "亚历山德莉娜殿下",
+    "维娜",
+    "维娜·维多利亚",
+    "议长阁下"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "格拉斯哥帮；伦蒂尼姆议会",
+   "tier": 2,
+   "avatar": "头像_推进之王.png",
+   "place": "伦蒂尼姆诺伯特区；战后在伦蒂尼姆议会",
+   "place_quote": "我们还是诺伯特区的混混，知道怎么偷偷摸摸进去，悄无声息离开。",
+   "place_src": "story2/13-6 典范之名__BEG.wiki",
+   "why": "阿斯兰王储，格拉斯哥帮老大，战后当了议长",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "格拉尼",
+   "aka": [
+    "格拉尼警官"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "骑警队（已离开）",
+   "tier": 2,
+   "avatar": "头像_格拉尼.png",
+   "place": "卡拉顿，也在雷德尔城当过骑警",
+   "place_quote": "最后一次，以卡拉顿骑警的命令，夏栎你必须好好休息！",
+   "place_src": "story2/夏栎__干员密录__1.wiki",
+   "why": "什么小事都肯管的骑警，队伍被裁撤后仍替矿石病死者讨公道",
+   "note": "卡拉顿和雷德尔城两段骑警经历，先后原文没写。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "止颂",
+   "aka": [
+    "严肃的青年",
+    "莱辛",
+    "莱辛·梅耶尔"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "乌提卡领",
+   "tier": 2,
+   "avatar": "头像_止颂.png",
+   "place": "乌提卡领",
+   "place_quote": "他出身于乌提卡领的一个扈从家族",
+   "place_src": "ops2/止颂.wiki",
+   "why": "乌提卡扈从家的孩子，被巫妖收养长大，回来帮黑键重建领地",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "死芒",
+   "aka": [
+    "深池领袖",
+    "爱布拉娜",
+    "爱布拉娜·都柏林",
+    "神秘的女性",
+    "贪婪的红龙",
+    "那条德拉克"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "深池（已解散）",
+   "tier": 2,
+   "avatar": "头像_死芒.png",
+   "place": "塔拉首府纳斯尔纱",
+   "place_quote": "这里毕竟是纳斯尔纱，红龙的巢穴，塔拉的首府。",
+   "place_src": "story2/EA-5 溺火__END.wiki",
+   "why": "原深池领袖，设局让妹妹杀死自己、接手塔拉，死后来了罗德岛",
+   "note": "",
+   "nominated": 5,
+   "checked": true
+  },
+  {
+   "name": "洛洛",
+   "aka": [
+    "洛洛姐",
+    "罗谢尔",
+    "罗谢尔·洛克威尔"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "市民自救军",
+   "tier": 2,
+   "avatar": "头像_洛洛.png",
+   "place": "伦蒂尼姆萨迪恩区",
+   "place_quote": "洛洛是土生土长的萨迪恩区人，她是我们的元老成员之一",
+   "place_src": "story2/10-5 城市的呼吸__BEG.wiki",
+   "why": "锅炉工的女儿，父亲被萨卡兹打死，成了自救军元老、小队副队长",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "海蒂",
+   "aka": [
+    "信使女士",
+    "海蒂·汤姆森"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "凯尔希的信使；市民自救军",
+   "tier": 2,
+   "avatar": "头像_海蒂.png",
+   "place": "多伦郡；后来在伦蒂尼姆",
+   "place_quote": "将我最熟悉的故乡多伦郡，与伦蒂尼姆这骇人听闻的战争一并写进故事里",
+   "place_src": "story2/GO-5 废铁与铆钉__END.wiki",
+   "why": "用三流小说家的身份作掩护，替凯尔希传信，给自救军递情报",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "灰喉",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动队",
+   "tier": 2,
+   "avatar": "头像_灰喉.png",
+   "place": "罗德岛本舰",
+   "place_quote": "是罗德岛抚养我长大的，伊恩。",
+   "place_src": "story2/灰喉__干员密录__1.wiki",
+   "why": "母亲托给罗德岛养大的弩手，怕感染者怕到发抖，仍选择留下救他们",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "灵知",
+   "aka": [
+    "灵知哥",
+    "诺希斯",
+    "诺希斯·埃德怀斯"
+   ],
+   "op": true,
+   "nation": "谢拉格",
+   "branch": "喀兰贸易",
+   "tier": 2,
+   "avatar": "头像_灵知.png",
+   "place": "喀兰贸易总部",
+   "place_quote": "我会在喀兰贸易总部等候蔓珠院的传唤。",
+   "place_src": "story2/OS-6 绿翡翠__END.wiki",
+   "why": "和银灰一起创办喀兰贸易，假意决裂替他设局，后来接任总裁",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "炎客",
+   "aka": [
+    "佣兵刀术师",
+    "背叛的刀术师"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_炎客.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "杀过亲王和将军的佣兵刀术师，冲着博士才来罗德岛",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "玛恩纳",
+   "aka": [
+    "游侠",
+    "玛恩纳·临光"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 2,
+   "avatar": "头像_玛恩纳.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "十年来，在大骑士领，我怀有的全部希望并不比这更多。",
+   "place_src": "story2/AW-ST7 告别词__NBT.wiki",
+   "why": "临光姐妹的叔叔，当过游侠，坐了十年办公室",
+   "note": "后来离开大骑士领去找失踪的兄嫂，辞了公司的工作，和罗德岛合作。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "瑕光",
+   "aka": [
+    "小临光",
+    "玛莉娅",
+    "玛莉娅·临光"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 2,
+   "avatar": "头像_瑕光.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "你想过玛莉娅和佐菲娅也许不再能安稳地生活在大骑士领吗？",
+   "place_src": "story2/NL-9 叹息__END.wiki",
+   "why": "耀骑士的妹妹，为保住家族的贵族身份参赛，后来当工匠",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "电弧",
+   "aka": [
+    "Raidian",
+    "塞拉菲娜",
+    "塞拉菲娜·伊万诺夫娜·彼得罗娃"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛精英干员",
+   "tier": 2,
+   "avatar": "头像_电弧.png",
+   "place": "圣骏堡",
+   "place_quote": "而后进入圣骏堡大学攻读神经科学学位",
+   "place_src": "ops2/电弧.wiki",
+   "why": "前军方审讯员，包庇感染者后出逃，再回远北时护矿工逃生",
+   "note": "",
+   "nominated": 1,
+   "home": "乌萨斯",
+   "checked": true
+  },
+  {
+   "name": "白铁",
+   "aka": [
+    "费斯特"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "伦蒂尼姆市民自救军十一小队",
+   "tier": 2,
+   "avatar": "头像_白铁.png",
+   "place": "伦蒂尼姆，海布里区",
+   "place_quote": "白铁出生并成长于伦蒂尼姆海布里区。",
+   "place_src": "ops2/白铁.wiki",
+   "why": "海布里区长大的工匠，凯瑟琳的孙子，自救军小队长",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "真言",
+   "aka": [
+    "Mantra",
+    "扬克拉什",
+    "沉默的女士"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛精英干员",
+   "tier": 2,
+   "avatar": "头像_真言.png",
+   "place": "萨尔贡的边境行省，名字没写",
+   "place_quote": "从前有一位萨尔贡边境行省的帕夏，天生无法言语",
+   "place_src": "ops2/真言.wiki",
+   "why": "离开故乡的哑帕夏，在乌萨斯被凯尔希救下，后来当上精英干员",
+   "note": "她就是传说里的帕夏“扬克拉什”，是从档案四的批注和她的语音推出来的。",
+   "nominated": 1,
+   "home": "萨尔贡",
+   "checked": true
+  },
+  {
+   "name": "莫斯提马",
+   "aka": [
+    "堕天使",
+    "蓝发的萨科塔"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "万国信使（已离任）",
+   "tier": 2,
+   "avatar": "头像_莫斯提马.png",
+   "place": "拉特兰城；后来在外送信",
+   "place_quote": "队员莫斯提马因堕天离开拉特兰",
+   "place_src": "ops2/菲亚梅塔.wiki",
+   "why": "朝同族举铳而堕天的信使，奉教宗之命带着锁与匙",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "莱伊",
+   "aka": [
+    "劫车人",
+    "劫车的",
+    "沉默寡言的顾客",
+    "莱伊姐",
+    "莱叶菈"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_莱伊.png",
+   "place": "咧嘴谷一带的荒野",
+   "place_quote": "十几年前，我在咧嘴谷遇到了它。",
+   "place_src": "story2/TG-ST6 被踩住的影子__NBT.wiki",
+   "why": "独自下矿的探井人，为找小时候救过她的一束光劫了运载车",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "见行者",
+   "aka": [
+    "艾泽尔",
+    "艾泽尔·帕斯托莱"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 2,
+   "avatar": "头像_见行者.png",
+   "place": "拉特兰城；后来在卡兹戴尔",
+   "place_quote": "你甚至放弃了自己在公证所的工作，一路陪着我从拉特兰来到卡兹戴尔。",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "年轻的执行者，陪混血女孩塞茜莉亚去卡兹戴尔找父亲",
+   "note": "动身时公证所还保留他的执行者身份；后来塞茜莉亚说他放弃了公证所的工作。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "送葬人",
+   "aka": [
+    "费德里科",
+    "费德里科·吉亚洛",
+    "费迪"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 2,
+   "avatar": "头像_送葬人.png",
+   "place": "拉特兰城，米迦莱昂区公证所",
+   "place_quote": "以启示石塔右侧的街道为起点，经米迦莱昂区的公证所与大大小小的铳械工坊",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "公证所执行者，历任教宗之外首位圣徒，追捕堂姐七年",
+   "note": "",
+   "nominated": 4,
+   "checked": true
+  },
+  {
+   "name": "逻各斯",
+   "aka": [
+    "Logos",
+    "丧钟之主",
+    "哀梵",
+    "哀珐尼尔",
+    "小女妖",
+    "年轻的女妖"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "女妖王庭",
+   "tier": 2,
+   "avatar": "头像_逻各斯.png",
+   "place": "女妖河谷",
+   "place_quote": "我在女妖的河谷长大。",
+   "place_src": "story2/13-5 苦厄盘桓__BEG.wiki",
+   "why": "女妖王庭的主人，罗德岛精英干员，和阿米娅合唱挽歌击落血魔大君",
+   "note": "",
+   "nominated": 3,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "铃兰",
+   "aka": [
+    "丽萨",
+    "小丽萨"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族（已离开）",
+   "tier": 2,
+   "avatar": "头像_铃兰.png",
+   "place": "威尼斯家的宅子，在哪座城没写；生在东国",
+   "place_quote": "于是，铃兰暗中被母亲带往叙拉古",
+   "place_src": "ops2/铃兰.wiki",
+   "why": "叙拉古杀手和东国宫司的九尾女儿，被家族内斗牵连而感染",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "锡人",
+   "aka": [
+    "奇怪的路人",
+    "铁皮罐头",
+    "锡人侦探"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "梅兰德基金会",
+   "tier": 2,
+   "avatar": "头像_锡人.png",
+   "place": "特里蒙",
+   "place_quote": "锡人，哥伦比亚侦探，梅兰德基金会高级特工，曾在特里蒙与罗德岛有过数次接触。",
+   "place_src": "ops2/锡人.wiki",
+   "why": "活了几千年的死魂灵，哥伦比亚建国前就在，梅兰德基金会特工首领",
+   "note": "真身是卡兹戴尔的死魂灵，几百年前离开那里。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "阿斯卡纶",
+   "aka": [
+    "刺客",
+    "巴别塔的刺客",
+    "阿斯卡纶女士",
+    "风暴之子"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "巴别塔，后来是罗德岛S.W.E.E.P.",
+   "tier": 2,
+   "avatar": "头像_阿斯卡纶.png",
+   "place": "卡兹戴尔；后来在罗德岛本舰",
+   "place_quote": "来到卡兹戴尔后，老师……特雷西斯教了我很多",
+   "place_src": "ops2/阿斯卡纶.wiki",
+   "why": "特雷西斯教出的刺客，转投特蕾西娅，最后亲手刺穿老师的心脏",
+   "note": "",
+   "nominated": 3,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "阿米娅",
+   "aka": [
+    "奇美拉",
+    "小兔子"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_阿米娅.png",
+   "place": "罗德岛本舰；后来在布查特市附近的新基地",
+   "place_quote": "在那场变故里，我们失去了那艘船……普瑞赛斯用源石彻底封锁了那里。",
+   "place_src": "story2/15-20 得以重回__END.wiki",
+   "why": "罗德岛的公开领袖，特蕾西娅死后，由她接过了“魔王”的王冠",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "陨星",
+   "aka": [
+    "重矢",
+    "钝镝"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "“守林人”小队（已离开）",
+   "tier": 2,
+   "avatar": "头像_陨星.png",
+   "place": "卡兹戴尔的战场上长大，没写哪座城；后来去了卡西米尔",
+   "place_quote": "在那之后，她离开了卡兹戴尔。",
+   "place_src": "ops2/陨星.wiki",
+   "why": "战场上捡来的佣兵，给卡西米尔游击队打过仗，被疑引来了叛军",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "黑键",
+   "aka": [
+    "乌提卡伯爵",
+    "小伯爵",
+    "弗朗茨"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "乌提卡领",
+   "tier": 2,
+   "avatar": "头像_黑键.png",
+   "place": "乌提卡领",
+   "place_quote": "他生命中的绝大多数时间都在破败的小城乌提卡度过。",
+   "place_src": "ops2/黑键.wiki",
+   "why": "乌提卡伯爵，巫王最后的血脉，脑子里被人塞过一段尘世之音",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "W（前任）",
+   "aka": [
+    "旧的W"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔西部战区边缘",
+   "place_quote": "啊啊，这里是“W”死的地方",
+   "place_src": "story2/DM-6 远遁__BEG.wiki",
+   "why": "赫德雷小队的佣兵，断后战死，代号、刀和铳由现在的 W 接过",
+   "note": "只在旁人口中出现。",
+   "checked": true
+  },
+  {
+   "name": "“疤眼”",
+   "aka": [
+    "疤眼"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "疤痕商场",
+   "tier": 3,
+   "avatar": "",
+   "place": "疤痕商场，卡兹戴尔地区的地下",
+   "place_quote": "委托必须完成，这是我自己在疤痕商场定下的规矩",
+   "place_src": "story2/BB-ST-1 未完成的告别__NBT.wiki",
+   "why": "佣兵和奴隶市场的老板，独眼巨人，拿预言纠缠阿斯卡纶",
+   "note": "被阿斯卡纶丢下悬崖没死，随后被自己布下的伏兵杀掉。",
+   "checked": true
+  },
+  {
+   "name": "人事部负责人■■■",
+   "aka": [
+    "妮芙的姐姐"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "罗德岛人事部；原巴别塔",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在罗德岛本舰",
+   "place_quote": "她就被带去了人事部负责人的办公室，在那里，她见到了一位笞心魔",
+   "place_src": "ops2/妮芙.wiki",
+   "why": "妮芙的亲姐姐，罗德岛人事部负责人，笞心魔",
+   "note": "名字被咒术遮住，档案里一直写作■■■。",
+   "checked": true
+  },
+  {
+   "name": "以勒什",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔",
+   "place_quote": "在殿下之前，统治卡兹戴尔的魔王名为以勒什",
+   "place_src": "ops2/阿米娅.wiki",
+   "why": "特蕾西娅的前一任魔王，术师和工匠，说服死魂灵在城里建熔炉",
+   "note": "898 年冬死在卡兹戴尔毁灭之前。",
+   "checked": true
+  },
+  {
+   "name": "克伦妮",
+   "aka": [
+    "克伦妮·“雅仕”·曼提尔"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔，城市出口旁的仓库",
+   "place_quote": "从前的卡兹戴尔忘记了我，所以我回来了，用一个新身份回到了这里",
+   "place_src": "story2/KR-ST4 未完成的态度__NBT.wiki",
+   "why": "被赶出卡兹戴尔又回来的时装设计师，拿几个月饭钱买布料",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "加尔森",
+   "aka": [
+    "萨卡兹佣兵领袖"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "军事委员会，派往整合运动的佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；死在切尔诺伯格",
+   "place_quote": "你不该来切尔诺伯格，罗德岛的信息已经分发给了全队",
+   "place_src": "story2/DM-7 龟裂__BEG.wiki",
+   "why": "摄政王派到整合运动的佣兵头领，W 借 Scout 的手除掉他",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卡莱莎",
+   "aka": [
+    "北风女巫"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "食腐者王庭（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔，新修的生活区",
+   "place_quote": "前面就是卡莱莎女士的家了，要不顺便去拜访一下？",
+   "place_src": "story2/KR-ST5 女巫与下午茶__NBT.wiki",
+   "why": "人称北风女巫，离开战场的食腐者，拿自己的记忆帮退下来的同族",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "厄尔苏拉",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "军事委员会；原疤痕商场",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔的疤痕商场；后来驻在维多利亚",
+   "place_quote": "你不是疤痕商场钦点的下一代掌门人吗",
+   "place_src": "story2/TR-24 寻迹而行__BEG.wiki",
+   "why": "驾驶巨兽骸骨“生命脊椎”的军令长，赫德雷和伊内丝的旧友",
+   "note": "被赫德雷俘虏后逃回，战后又被关押。",
+   "checked": true
+  },
+  {
+   "name": "变形者",
+   "aka": [
+    "“茉莉”",
+    "变形者集群",
+    "考伯特",
+    "萨卡兹老人"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "变形者王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔移动城市；后来在伦蒂尼姆",
+   "place_quote": "他在卡兹戴尔扎根许久了，以截然不同的身份",
+   "place_src": "story2/BB-1 宏伟愿景__END.wiki",
+   "why": "最古老的王庭之主，分身无数，在伦蒂尼姆扮过许多人",
+   "note": "所有分身在伦蒂尼姆同时死去，世上多出两位初生的变形者。",
+   "checked": true
+  },
+  {
+   "name": "喀利喀",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "赦罪师",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；守着伦蒂尼姆西边荒山里的墓穴",
+   "place_quote": "我不过是这幽深墓穴的……守墓人",
+   "place_src": "story2/14-6 确认交战视界__BEG.wiki",
+   "why": "奎萨图什塔的旧仆，守着特蕾西娅复生之处，最后带走旧主",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "埃芒加德",
+   "aka": [
+    "埃米"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "巫妖王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；先前在莱塔尼亚",
+   "place_quote": "埃芒加德，你在卡兹戴尔的活儿得加紧做了",
+   "place_src": "story2/EG-6 慈悲遗愿__NBT.wiki",
+   "why": "弗莱蒙特的学生，巫妖的信使，在卡兹戴尔张罗熔炉和城里杂务",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塞茜莉亚的父亲",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔",
+   "place_quote": "在这里，在爸爸的家乡，艾泽尔哥哥会面临很多危险",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "没有名字的萨卡兹，塞茜莉亚离开拉特兰就是为了找他",
+   "note": "只在塞茜莉亚的回忆里，还没有找到。",
+   "checked": true
+  },
+  {
+   "name": "好运",
+   "aka": [
+    "易拉罐"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔移动城市",
+   "place_quote": "我……从卡兹戴尔来……我可以找人",
+   "place_src": "story2/BB-1 宏伟愿景__BEG.wiki",
+   "why": "奥达的父亲，被特雷西斯救下的奴隶，后来做了佣兵",
+   "note": "接了刺杀教书先生的单子，在自家附近被阿斯卡纶杀死。",
+   "checked": true
+  },
+  {
+   "name": "孽茨雷",
+   "aka": [
+    "宗长",
+    "食腐者之王"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "食腐者王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；后来在伦蒂尼姆",
+   "place_quote": "我们一起将维多利亚的甲胄和高卢的火炮在卡兹戴尔城墙下葬送",
+   "place_src": "story2/14-11 所谓“英雄”__BEG.wiki",
+   "why": "食腐者之王，双子的导师，把伦蒂尼姆当成自己最后一战",
+   "note": "死在圣王会西部大堂前的决战里。",
+   "checked": true
+  },
+  {
+   "name": "尤莉叶",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔；最后听命于特雷西斯",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔的疤痕商场；后来潜入伦蒂尼姆",
+   "place_quote": "这其实是我第一次离开卡兹戴尔",
+   "place_src": "story2/BB-8 终局倒计时__BEG.wiki",
+   "why": "从疤痕商场投奔特蕾西娅的佣兵，去伦蒂尼姆行刺特雷西斯",
+   "note": "被派去伏击蒸汽骑士，后来伊内丝在那里的遗骸上找到绣着她名字的衣服。",
+   "checked": true
+  },
+  {
+   "name": "弗莱蒙特",
+   "aka": [
+    "倔老头子",
+    "暴躁的老者"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "巫妖王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，路德维格大学；后来回到卡兹戴尔",
+   "place_quote": "告诉他们，知识圣殿的看守人，准备回家了",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "巫妖之主，在莱塔尼亚住了几百年，后来带巫妖回卡兹戴尔",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "拂哀菈",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "女妖河谷",
+   "tier": 3,
+   "avatar": "",
+   "place": "女妖河谷；后来死在哥伦比亚的“螺旋桨天堂”",
+   "place_quote": "那时拂哀菈才刚刚把这片河谷变成女妖的家。",
+   "place_src": "story2/UR-ST-1 倒映河水之中__NBT.wiki",
+   "why": "女妖河谷的“管家”，娜斯提的养母，临终前寻到哥伦比亚见她",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "施瓦布",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在伦蒂尼姆的萨迪恩区带队",
+   "place_quote": "队长，是施瓦布带的小队",
+   "place_src": "story2/10-9 他乡故知__BEG.wiki",
+   "why": "赫德雷的旧部，答应帮 W，被赫德雷当成叛徒交出去送了命",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "曼弗雷德",
+   "aka": [
+    "勇敢的孩子",
+    "曼弗雷德将军"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "卡兹戴尔军事委员会",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；后来在伦蒂尼姆",
+   "place_quote": "曼弗雷德，你出生在卡兹戴尔，你记忆中的那里，是什么样子？",
+   "place_src": "story2/13-22 灾厄积渐__NBT.wiki",
+   "why": "特雷西斯的学生，打伦蒂尼姆的将军，后来领着军事委员会",
+   "note": "战后一度被维什戴尔看押，后来是军事委员会的现任领袖。",
+   "checked": true
+  },
+  {
+   "name": "杰拉尔德",
+   "aka": [
+    "杰拉尔德老大",
+    "霍斯特·蒂芬达尔"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；后来在安布罗修修道院",
+   "place_quote": "我把愿意离开的人带出卡兹戴尔，就会对他们负起责任",
+   "place_src": "story2/HE-ST-2 在花园里__NBT.wiki",
+   "why": "隐居十年的萨卡兹雇佣兵，献出自己的头换族人生路",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "格林",
+   "aka": [
+    "老格林"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；死在伦蒂尼姆的萨迪恩区",
+   "place_quote": "老格林……呵，他把自己的命丢在了萨迪恩区",
+   "place_src": "story2/11-7 卷入洪流__END.wiki",
+   "why": "带明椒跑活的老队长，应召去伦蒂尼姆，盼萨卡兹过上好日子",
+   "note": "先前在哥伦比亚接活。",
+   "checked": true
+  },
+  {
+   "name": "死魂灵长者",
+   "aka": [
+    "死魂灵",
+    "船舱中的影子"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "死魂灵",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔的魂灵熔炉；后来在飞空艇上",
+   "place_quote": "我驻留过每一个卡兹戴尔的每一寸土地",
+   "place_src": "story2/14-18 在炽燃间咆哮__BEG.wiki",
+   "why": "把同族抓来投进熔炉供能，也点燃了自己，后来以飞空艇为身躯",
+   "note": "最后住进维什戴尔的武器里。",
+   "checked": true
+  },
+  {
+   "name": "添头",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在拉特兰的育婴圣堂待产",
+   "place_quote": "圣堂已经安排了专门的保育员负责全程照顾添头女士",
+   "place_src": "story2/MT-3 礼拜__BEG.wiki",
+   "why": "一直在荒野流浪的萨卡兹孕妇，在圣堂学会祈祷，孩子生来有光环",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "熔炉里的死魂灵",
+   "aka": [
+    "老祖宗"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "死魂灵",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔的魂灵熔炉",
+   "place_quote": "熔炉原来是靠燃烧死魂灵供能，现在马上就要换成新能源了",
+   "place_src": "story2/KR-ST1 如烟花般坠地__NBT.wiki",
+   "why": "在熔炉里烧了两百年，给卡兹戴尔供能的先祖",
+   "note": "是一群，不是一个人。",
+   "group": true,
+   "checked": true
+  },
+  {
+   "name": "爱琳",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；后来在安布罗修修道院",
+   "place_quote": "我们那时离开卡兹戴尔，已经背弃了特蕾西娅殿下",
+   "place_src": "story2/HE-ST-2 在花园里__NBT.wiki",
+   "why": "和杰拉尔德一起出走的萨卡兹，喜欢修道院的花和钟声，伤重去世",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "特雷西斯",
+   "aka": [
+    "摄政王"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "卡兹戴尔军事委员会",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔移动城市；后来在伦蒂尼姆",
+   "place_quote": "原来他就是特雷西斯将军，这座城市的缔造者之一，那场传奇战役中的英雄",
+   "place_src": "story2/BB-1 宏伟愿景__BEG.wiki",
+   "why": "摄政王，特蕾西娅的兄长，建军事委员会，占了伦蒂尼姆",
+   "note": "被阿斯卡纶刺穿心脏，留在伦蒂尼姆地下王座厅，要求不让萨卡兹知道结局。",
+   "checked": true
+  },
+  {
+   "name": "玛瑞拉",
+   "aka": [
+    "司机"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔",
+   "place_quote": "但愿……不会是在卡兹戴尔开我的破车吧",
+   "place_src": "story2/14-3 破解锤砧战术__BEG.wiki",
+   "why": "开货车的女佣兵，吞下血魔结晶后阿米娅不肯处死她，从此效忠",
+   "note": "地点只有她一句玩笑话为证：怕死前看到自己在卡兹戴尔开破车。",
+   "checked": true
+  },
+  {
+   "name": "玫瑰河畔的亲王",
+   "aka": [
+    "那位亲王"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "玫瑰河畔",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "带隐德来希进玫瑰河畔的血魔亲王，巴别塔倒塌前夕失踪",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莉丝",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "《卡兹戴尔日报》",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔城",
+   "place_quote": "你和我一样生下来就在卡兹戴尔，最远也就去过罗德岛总部",
+   "place_src": "story2/渡桥__干员密录__2.wiki",
+   "why": "跟渡桥认字的女孩，接下《卡兹戴尔日报》和“顾问”的担子",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莱蒙德",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在安布罗修修道院长大，后来住在荒野",
+   "place_quote": "他来到这儿时还太小，记不住太多事",
+   "place_src": "story2/HE-2 生命运河__END.wiki",
+   "why": "认杰拉尔德当老大的年轻萨卡兹，在他死后带族人另找出路",
+   "note": "杰拉尔德一处说他小时候才来，一处说他生在这里。",
+   "checked": true
+  },
+  {
+   "name": "菈玛莲",
+   "aka": [
+    "前任大女妖",
+    "母亲"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "女妖王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "女妖河谷",
+   "place_quote": "“六英雄”之一的大女妖菈玛莲选择舍弃女妖在卡兹戴尔的领地，带领残破的王庭向河谷迁徙",
+   "place_src": "ops2/逻各斯.wiki",
+   "why": "前任大女妖，六英雄之一，逻各斯的母亲",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "萨卡兹护卫",
+   "aka": [
+    "萨卡兹佣兵"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在米诺斯的阿克罗蒂村受雇",
+   "place_quote": "你在这里做了三个月的雇佣兵了，清楚这里是怎么回事",
+   "place_src": "story2/PL-ST2 烁烁星火__NBT.wiki",
+   "why": "替米诺斯人打仗的佣兵，先联系罗德岛，让帕拉斯治上了病",
+   "note": "始终没说名字。和密录里的“萨卡兹佣兵”是同一人，靠经历对上，原文没有直说。",
+   "checked": true
+  },
+  {
+   "name": "萨卡兹教师",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "走遍卡兹戴尔各地",
+   "place_quote": "这些年我走遍卡兹戴尔，收集各地语料，一直想要完成它。",
+   "place_src": "story2/陨星__干员密录__1.wiki",
+   "why": "战乱里教少女陨星认字，把没编完的萨卡兹语词典留给她",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "萨卡兹锅炉工",
+   "aka": [
+    "歌利亚"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "罗德岛；原巴别塔",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在罗德岛本舰的能源动力层",
+   "place_quote": "让他们不用担心，能源动力层交给我就好了",
+   "place_src": "story2/15-5 喧哗争端__BEG.wiki",
+   "why": "守着罗德岛锅炉的歌利亚人，特蕾西娅在时就在船上",
+   "note": "名字没写。",
+   "checked": true
+  },
+  {
+   "name": "萨卢斯",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "赦罪师",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；实验室在伦蒂尼姆",
+   "place_quote": "您最近不是待在西部大堂，就是待在碎片大厦，都很少来我的实验室了",
+   "place_src": "story2/11-10 异路相对__NBT.wiki",
+   "why": "闪灵的族人，替首领做实验，最后用自己的血唤来“阿喃那”",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "血魔大君",
+   "aka": [
+    "大君",
+    "杜卡雷",
+    "老红眼病"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "鲜血王庭；军事委员会",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；后来在伦蒂尼姆",
+   "place_quote": "本以为当我抵达卡兹戴尔的时候，我会亲耳听见以勒什的悲鸣",
+   "place_src": "story2/BB-1 宏伟愿景__END.wiki",
+   "why": "鲜血王庭的主人杜卡雷，亲手杀了当魔王的兄长",
+   "note": "败给阿米娅和逻各斯后，只写“坠落于未知之地”，没写死活。",
+   "checked": true
+  },
+  {
+   "name": "覆血王子",
+   "aka": [
+    "血魔大君的兄长"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "鲜血王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "主张停战、重建卡兹戴尔的前代魔王，被弟弟血魔大君亲手杀死",
+   "note": "和特蕾西娅之间至少还隔着三任魔王。",
+   "checked": true
+  },
+  {
+   "name": "赦罪师首领",
+   "aka": [
+    "奎萨图什塔",
+    "白角的魔王",
+    "赦罪师"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "赦罪师",
+   "tier": 3,
+   "avatar": "",
+   "place": "古时他建的那座卡兹戴尔；后来在伦蒂尼姆",
+   "place_quote": "那个活在传说中的白角魔王，击败无数强敌，在晨昏倒影下建起一座不灭的卡兹戴尔的英雄",
+   "place_src": "story2/14-12 使徒__BEG.wiki",
+   "why": "几千年前的白角魔王，占着后代的身体活到今天",
+   "note": "闪灵的父亲和弟弟都被他占据。仪式失败后被喀利喀带走，去向没写。",
+   "checked": true
+  },
+  {
+   "name": "赫曼",
+   "aka": [
+    "扭曲的怪物"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；住在安布罗修修道院",
+   "place_quote": "妮娜大婶和赫曼一起，用从拉特兰带来的配方，加上萨卡兹栽培的香草，做出了大家都喜欢的、独属于修道院的甜点",
+   "place_src": "story2/HE-ST-2 在花园里__NBT.wiki",
+   "why": "瞒着众人收养两个弃儿的萨卡兹女子，后来变成了怪物",
+   "note": "跟深海主教奥卢斯走了。",
+   "checked": true
+  },
+  {
+   "name": "锁与匙里的存在",
+   "aka": [
+    "它",
+    "杖里的老家伙"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔附近，后来跟着莫斯提马",
+   "place_quote": "它在来到我手上之前，一直在卡兹戴尔附近。",
+   "place_src": "story2/莫斯提马__干员密录__1.wiki",
+   "why": "住在莫斯提马法杖里的古老存在，她为守住它开铳堕天",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "锹子",
+   "aka": [
+    "王庭军尉官"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "王庭军",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；驻在维多利亚的布伦特伍德镇",
+   "place_quote": "布伦特伍德入口西边两百米左右的水泥工事有一处缺口",
+   "place_src": "story2/13-12 破碎温室__BEG.wiki",
+   "why": "驻守小镇的王庭军尉官，暗中护着刺玫和她的温室",
+   "note": "拦着刺玫不让报信，倒在她的温室里。",
+   "checked": true
+  },
+  {
+   "name": "长弩",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "萨卡兹雇佣兵",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔的疤痕商场；后来在伦蒂尼姆",
+   "place_quote": "佣兵出身，来自卡兹戴尔一个叫“疤痕商场”的地方",
+   "place_src": "story2/GO-1 仇怨残余__END.wiki",
+   "why": "帮本地萨卡兹出城的佣兵，被维娜放过一次，后来被议会吊死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "飞空艇的“幽灵”",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；从前在巴别塔",
+   "place_quote": "你们来自巴别塔？！",
+   "place_src": "story2/14-16 抢占舷侧区域__END.wiki",
+   "why": "没护住特蕾西娅的巴别塔旧部，抹去姓名守她的飞空艇，战死",
+   "note": "是一群人，不是一个。",
+   "checked": true
+  },
+  {
+   "name": "Guard",
+   "aka": [
+    "罗德岛近卫干员",
+    "罗德岛近卫干员？"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "整合运动",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷姆必拓的矿工家庭（没写城名）；后来在切尔诺伯格",
+   "place_quote": "在雷姆必拓，几乎每个大家庭都以矿脉为生，我们开采，我们加工，我们用尽一切方式防止自己被感染。",
+   "place_src": "story2/13-2 眼前的伤__END.wiki",
+   "why": "前罗德岛近卫干员，改投整合运动，为救人死在维多利亚",
+   "note": "本名没写。他为救非感染者梅斯和一捧草药，被埋在着火的私酒厂里（13-16）。",
+   "checked": true
+  },
+  {
+   "name": "Scout",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "精英干员",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰；战死在切尔诺伯格",
+   "place_quote": "在切尔诺伯格事件中我曾站在你们的对立面，并亲手杀死了Scout",
+   "place_src": "ops2/赫德雷.wiki",
+   "why": "侦察小队队长，救博士那一战里击杀了敌军领袖，和全队战死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "克莱芒",
+   "aka": [
+    "克莱芒·杜波瓦",
+    "花匠"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "修道院居民克莱芒·杜波瓦已得到妥善安葬。",
+   "place_src": "ops_new/圣约送葬人.wiki",
+   "why": "修道院的花匠，纵火烧了圣堂，吞下深海血肉后死在圣像前",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "博士",
+   "aka": [
+    "Dr.",
+    "义人",
+    "兜帽人",
+    "学者",
+    "巴别塔的恶灵",
+    "恶灵",
+    "罗德岛的博士",
+    "预言家"
+   ],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰",
+   "place_quote": "他可是罗德岛的指挥官与创始人之一，我见过的每个干员都很尊敬他",
+   "place_src": "story2/BW-ST5 一次重逢__NBT.wiki",
+   "why": "罗德岛的指挥官，从切尔诺伯格的石棺里救出来时失去了记忆",
+   "note": "失忆前是巴别塔的指挥官，被叫作“巴别塔的恶灵”；前文明时代叫“预言家”。",
+   "checked": true
+  },
+  {
+   "name": "塞弗林·霍索恩",
+   "aka": [
+    "塞弗林"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "沃伦姆德",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃伦姆德",
+   "place_quote": "贵族并没有刁难已经重症难愈的塞弗林·霍索恩，却明显对此事心生芥蒂，离开了沃伦姆德",
+   "place_src": "ops2/泥岩.wiki",
+   "why": "沃伦姆德的治安长官，想用自己的死平息暴乱，被罗德岛拦下",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塞茜莉亚",
+   "aka": [
+    "塞茜莉亚·拉珀尔塔"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城；后来到了卡兹戴尔",
+   "place_quote": "你甚至放弃了自己在公证所的工作，一路陪着我从拉特兰来到卡兹戴尔。",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "萨科塔和萨卡兹的混血女孩，头上却有光环，去卡兹戴尔寻父",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "大鲍勃",
+   "aka": [
+    "鲍勃"
+   ],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "整合运动（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "一处偏僻的庄园，没写在哪",
+   "place_quote": "我正在哥伦比亚的一处偏僻的庄园里，给你写下这封信。",
+   "place_src": "story2/GT-6 黄金三角__END.wiki",
+   "why": "泥岩的老友，带着感染者弟兄离开整合运动，去哥伦比亚种地",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "奥卢斯",
+   "aka": [
+    "奥卢斯主教",
+    "导师",
+    "温和的教士"
+   ],
+   "op": false,
+   "nation": "阿戈尔",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写在阿戈尔哪里；后来在雷亚-伊比利亚",
+   "place_quote": "他在百年以前就来到了伊比利亚，还参与过雷亚-伊比利亚的设计。",
+   "place_src": "story2/YW-5 三岔路口__END.wiki",
+   "why": "棘刺的老师，百年前到伊比利亚的炼金术师，后来成了深海主教",
+   "note": "自称阿戈尔人。最后受了不会愈合的伤，被克莱门莎放走，要他回深海教会牵制海嗣。",
+   "checked": true
+  },
+  {
+   "name": "威灵顿公爵",
+   "aka": [
+    "帝国丧钟",
+    "老威灵顿",
+    "铁公爵",
+    "黑雾"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "大公爵；后来倒向塔拉",
+   "tier": 3,
+   "avatar": "",
+   "place": "橡林郡一带的威灵顿公爵领",
+   "place_quote": "靠近橡林郡的地区，应该是威灵顿公爵直属的领地，他不会容许针对塔拉人的暴行。",
+   "place_src": "story2/FC-ST-2 自灰烬之中__NBT.wiki",
+   "why": "维多利亚头号大公爵，有塔拉血统，战场上换旗，站到爱布拉娜一边",
+   "note": "封锁纳斯尔纱、故事里吞人的“黑雾”就是他的军队，死芒后来点破。",
+   "checked": true
+  },
+  {
+   "name": "巫王",
+   "aka": [
+    "奥托·迪特马尔·古斯塔夫·冯·乌提卡",
+    "赫尔昏佐伦"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "乌提卡家",
+   "tier": 3,
+   "avatar": "",
+   "place": "乌提卡领；后来在崔林特尔梅（旧名维杜尼亚）的巫王塔",
+   "place_quote": "乌提卡的伯爵塔过于矮小，所以我在维杜尼亚建起始源之塔",
+   "place_src": "story2/ZT-9 幻想曲“赠答”__BEG.wiki",
+   "why": "莱塔尼亚的前代君王，二十三年前被两位女皇推翻，黑键的远亲",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "帕尤卡卡",
+   "aka": [
+    "独立探险家？",
+    "神秘的男人"
+   ],
+   "op": false,
+   "nation": "玻利瓦尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "黑流树海",
+   "place_quote": "是的。也是回家，朋友，回玻利瓦尔。",
+   "place_src": "story2/SE-ST6 未明启示__NBT.wiki",
+   "why": "玻利瓦尔探险家，谬因父亲的旧识，被梅兰德请进黑流树海",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "戈尔丁",
+   "aka": [
+    "戈尔丁女士"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "自救军",
+   "tier": 3,
+   "avatar": "",
+   "place": "伦蒂尼姆奥克特里格区，圣马尔索学校",
+   "place_quote": "而我只知道每年依然有许多可怜的孩子被送到我们的学校里。",
+   "place_src": "story2/11-2 一丝光亮__BEG.wiki",
+   "why": "圣马尔索学校的教师，替自救军传信；情报从她这里泄露，自尽",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "教宗",
+   "aka": [
+    "伊万杰利斯塔十一世",
+    "教宗阁下",
+    "杰奥",
+    "老家伙",
+    "萨科塔信使"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "教皇厅",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，大教堂",
+   "place_quote": "所以，我决定把大教堂的地下结构改为公共空间，支持全体公民前来参观娱乐。",
+   "place_src": "story2/MT-ST-3 重逢__NBT.wiki",
+   "why": "现任教宗，建起万国信使，召集万国峰会提出“拉特兰主张”",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "斯特凡诺",
+   "aka": [
+    "主教阁下",
+    "修道院主教",
+    "斯特凡诺·托雷格罗萨"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "我是这里的主教斯特凡诺·托雷格罗萨，兼任这座修道院的院长。",
+   "place_src": "story2/HE-1 我有一个荣美家乡__END.wiki",
+   "why": "守修道院六十年，收留萨卡兹，险些投向深海教会",
+   "note": "最后答应让修道院回拉特兰，自己独自上路赎罪",
+   "checked": true
+  },
+  {
+   "name": "普瑞赛斯",
+   "aka": [
+    "语言学家",
+    "造主"
+   ],
+   "op": false,
+   "nation": "没写",
+   "branch": "前文明",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛旧舰里被源石封住的 Abyss",
+   "place_quote": "她走进了已经封存在源石之中的Abyss更深处。",
+   "place_src": "story2/15-21 大地与一隅的归宿__NBT.wiki",
+   "why": "前文明的语言学家，和博士一同造出源石，曾夺去凯尔希的性命",
+   "note": "后来能借源石在别处现身，如拉特兰。",
+   "checked": true
+  },
+  {
+   "name": "格哈德",
+   "aka": [
+    "哀伤的青年",
+    "格哈德·霍夫曼"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "巫王残党",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，路德维格大学",
+   "place_quote": "学者意识到，自己又站在了路德维格大学最高的地方。",
+   "place_src": "story2/ZT-5 奏鸣曲“秋日”__END.wiki",
+   "why": "路德维格大学的老师，当年反叛巫王，后来悔恨，想借黑键唤回他",
+   "note": "死在奏鸣塔顶。“哀伤的青年”也是他，凭他对黑键说的“我们不久前刚见过面”认出。",
+   "checked": true
+  },
+  {
+   "name": "梅希亚",
+   "aka": [
+    "小梅",
+    "梅希亚·塞勒涅"
+   ],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "梅兰德基金会",
+   "tier": 3,
+   "avatar": "",
+   "place": "“螺旋桨天堂”",
+   "place_quote": "我来到“螺旋桨天堂”的任务，不论是监视高登长官和各个科技公司",
+   "place_src": "story2/UR-7 停机坪__END.wiki",
+   "why": "扮成高登秘书的梅兰德特工，最后拖住锡人帮园区的人脱身",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "棍子",
+   "aka": [
+    "受伤的感染者"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "泥岩的同伴",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔城东边的棚屋",
+   "place_quote": "这里是我家，你没资格问我是谁",
+   "place_src": "story2/KR-ST3 披床单的怪物__NBT.wiki",
+   "why": "跟着泥岩进卡兹戴尔城干活的外族感染者，抢活时被打断了胳膊",
+   "note": "归莱塔尼亚是推断：只有珀耳说听他口音是莱塔尼亚来的，他没有承认。",
+   "checked": true
+  },
+  {
+   "name": "歧法",
+   "aka": [
+    "牧首"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "育婴圣堂",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，育婴圣堂",
+   "place_quote": "女士，我叫歧法，拉特兰育婴圣堂的牧首，唔，也就是负责人。",
+   "place_src": "story2/MT-2 祈祷__BEG.wiki",
+   "why": "拉特兰最初的圣徒，灾异中重现，要给所有人戴上光环",
+   "note": "本人早已去世，灾异里出现的是律法程序中的一段代码",
+   "checked": true
+  },
+  {
+   "name": "温德米尔公爵",
+   "aka": [
+    "安费莉丝·温德米尔"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "大公爵",
+   "tier": 3,
+   "avatar": "",
+   "place": "丽茵卡登，她领地里最重要的城市",
+   "place_quote": "也是温德米尔公爵领地内最重要的移动城市",
+   "place_src": "ops2/戴菲恩.wiki",
+   "why": "镇守东北边境的大公爵，戴菲恩的母亲，血魔大君攻上军舰时战死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "爱国者",
+   "aka": [
+    "博卓卡斯替",
+    "大尉",
+    "大爹",
+    "感染者之盾",
+    "温迪戈"
+   ],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "北原游击队，整合运动",
+   "tier": 3,
+   "avatar": "",
+   "place": "西北冻原；后来战死在切尔诺伯格",
+   "place_quote": "从此以后，西北冻原上多了一支让虐待感染者的乌萨斯人闻风丧胆的游击队。",
+   "place_src": "story_text/6-13 没有火，没有光__NBT.wiki",
+   "why": "本名博卓卡斯替，前帝国大尉，北原游击队的领袖",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "碎骨",
+   "aka": [
+    "亚历克斯",
+    "亚历克斯（谢尔盖之子）"
+   ],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "整合运动",
+   "tier": 3,
+   "avatar": "",
+   "place": "切尔诺伯格",
+   "place_quote": "柳德米拉和亚历克斯。他们似乎在切尔诺伯格附近活动，对那座城市的事情很熟悉。",
+   "place_src": "story2/END8-1 尾声，抑或开始__NBT.wiki",
+   "why": "本名亚历克斯，整合运动干部，米莎的弟弟",
+   "note": "死在龙门。父亲是切尔诺伯格的科学家谢尔盖。",
+   "checked": true
+  },
+  {
+   "name": "福尔图娜",
+   "aka": [
+    "小福"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院；后来住进萨卡兹的新定居点",
+   "place_quote": "福尔图娜那家伙，竟然真的跟着那帮萨卡兹展开新生活了",
+   "place_src": "ops2/空构.wiki",
+   "why": "修道院的萨科塔女孩，铳走火害死好友而堕天，跟萨卡兹走了",
+   "note": "空构定期去探望，也算监视她",
+   "checked": true
+  },
+  {
+   "name": "米莎",
+   "aka": [],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "切尔诺伯格；后来死在龙门",
+   "place_quote": "我们调查了米莎相关的情报，有一条情报指出，她的父亲是切尔诺伯格的要人之一。",
+   "place_src": "story2/3-1 会合__BEG.wiki",
+   "why": "碎骨的姐姐，戴上弟弟的面具替整合运动断后而死",
+   "note": "父亲是谢尔盖。",
+   "checked": true
+  },
+  {
+   "name": "艾伦戴尔和艾丝塔拉",
+   "aka": [
+    "双胞胎",
+    "萨拉"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "被偷偷领到这间破破烂烂的小屋",
+   "place_src": "story2/HE-5 主在圣殿中__END.wiki",
+   "why": "流落荒野的黎博利双胞胎，被萨卡兹赫曼偷偷收养",
+   "note": "国别没写，按修道院最后回拉特兰推断",
+   "group": true,
+   "checked": true
+  },
+  {
+   "name": "茉莉",
+   "aka": [],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "伦蒂尼姆奥克特里格区，圣马尔索学校",
+   "place_quote": "感谢学校，要不是学校收留了我，我也早就得病死啦。",
+   "place_src": "story2/11-2 一丝光亮__BEG.wiki",
+   "why": "在学校长大、留校教书；被变形者顶替过，战后接着守护学生",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莫妮克",
+   "aka": [
+    "唐娜·泰勒",
+    "青金莫妮克"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "无胄盟（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领；原是维多利亚军人",
+   "place_quote": "因为没有贵族身份，当不上军官，最后在联合军演上被商业联合会挖来了。",
+   "place_src": "story2/NL-9 叹息__BEG.wiki",
+   "why": "无胄盟青金，追杀过野鬃和白金，后来和罗伊换脸脱身",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莱托",
+   "aka": [
+    "勒内·莱托",
+    "莱托中校"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "伦蒂尼姆城防军",
+   "tier": 3,
+   "avatar": "",
+   "place": "伦蒂尼姆，城防军指挥塔",
+   "place_quote": "这是我的指挥塔。",
+   "place_src": "story2/11-14 一场相见__BEG.wiki",
+   "why": "城防军指挥官，为重建高卢投靠萨卡兹，最后在血魔大君面前自刎",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "蔓德拉",
+   "aka": [],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "深池",
+   "tier": 3,
+   "avatar": "",
+   "place": "小丘郡；后来在伦蒂尼姆",
+   "place_quote": "小丘郡的蔓德拉……她不可能离开这座厂房了。",
+   "place_src": "story2/10-12 仇怨的尽头__END.wiki",
+   "why": "深池的死忠干将，关押过号角，被曼弗雷德杀死在伦蒂尼姆",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "贝林厄姆",
+   "aka": [
+    "“灰礼帽”",
+    "灰礼帽",
+    "约翰·史密斯",
+    "诗人"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "开斯特公爵麾下，灰礼帽",
+   "tier": 3,
+   "avatar": "",
+   "place": "伦蒂尼姆；后来派去谢拉格",
+   "place_quote": "从前你至少还能在伦蒂尼姆的浑水中搅搅水花，可惜了，谢拉格没给你多少施展的余地。",
+   "place_src": "story2/RS-ST-3 终点站__NBT.wiki",
+   "why": "开斯特公爵的密探，奉命夺国剑，最后抗命把剑掷回给维娜",
+   "note": "“灰礼帽”是一群密探的统称，他的代号是“诗人”，封号萨福克爵士；《银心湖列车》里化名约翰·史密斯的也是他。",
+   "checked": true
+  },
+  {
+   "name": "费莉亚",
+   "aka": [
+    "病重的母亲",
+    "费莉亚·拉珀尔塔"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，司提望区瑟法斯街7-265号",
+   "place_quote": "司提望区瑟法斯街7-265号户主费莉亚·拉珀尔塔，今天上午病逝于家中，遗体已收容至安魂教堂。",
+   "place_src": "story2/GA-3 混血儿__BEG.wiki",
+   "why": "塞茜莉亚的母亲，和萨卡兹相爱，把女儿藏在家中八年",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "赫琳玛特",
+   "aka": [
+    "希尔德加德",
+    "无情权威"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "双子女皇",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，双子女皇塔",
+   "place_quote": "我来到崔林特尔梅觐见女皇。伊维格娜德不喜欢我的演奏、我的谨慎，或者说我所代表的鲁珀坎……是赫琳玛特救了我",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "黑色的女皇，“无情权威”，独自留在荒域挡住邪魔，没有回来",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿勒黛",
+   "aka": [
+    "坎伯兰女士",
+    "坎伯兰小姐",
+    "铣痕",
+    "阿勒黛·坎伯兰"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "坎伯兰公爵府；自救军（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "伦蒂尼姆奥克特里格区，坎伯兰公爵府",
+   "place_quote": "伦蒂尼姆市民自救军在奥克特里格区——也就是大家所说的中央区的负责人。",
+   "place_src": "story2/10-18 理想的倒影__NBT.wiki",
+   "why": "坎伯兰公爵之女；为维娜断后，死里逃生，化名“铣痕”混迹地下",
+   "note": "以“铣痕”之名遭议会通缉，仍在暗中帮维娜，救走了黛安",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "临光",
+   "b": "闪灵",
+   "kind": "同伴",
+   "strength": 1,
+   "summary": "闪灵陪她回卡西米尔，她陪闪灵斗赦罪师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "闪灵",
+     "q": "我和临光？是啊，她是我旅途的伙伴，也是值得托付生命的人。",
+     "src": "ops2/闪灵__语音记录.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "伦蒂尼姆，我们亲自去。一如你回到这里。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "闪灵，我也会为你而战。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "夜莺",
+   "kind": "同伴",
+   "strength": 1,
+   "summary": "街头牵她跳舞，发誓以后还在她身边",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛嘉烈",
+     "q": "也许有一天，你能够真正起舞的，丽兹。",
+     "src": "story2/NL-5 人言可畏__BEG.wiki"
+    },
+    {
+     "who": "夜莺",
+     "q": "……那一天来临的时候，你还会在我们身边吗？",
+     "src": "story2/NL-5 人言可畏__BEG.wiki"
+    },
+    {
+     "who": "夜莺",
+     "q": "临光好几次试着教我跳舞，拉着我转呀转",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-18"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "塔露拉",
+   "kind": "佣兵和雇主",
+   "strength": 1,
+   "summary": "W设伏炸她没成，清醒的她把停城钥匙抛来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "那我也没什么办法，在你杀我之前，我必须先杀了你。",
+     "src": "story_text/7-1 32_00_00__NBT.wiki"
+    },
+    {
+     "who": "塔露拉",
+     "q": "W，你的诡计已经败露，现在的你是整个整合运动的敌人。",
+     "src": "story_text/7-1 32_00_00__NBT.wiki"
+    },
+    {
+     "who": "W",
+     "q": "真正的你……还挺直爽的，我开始有点喜欢你了。",
+     "src": "story_text/JT8-3 昂首，足践烈焰__END.wiki"
+    }
+   ],
+   "note": "W行刺时塔露拉被黑蛇科西切附身；后来她在指挥塔上夺回了自己。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-35"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "阿米娅",
+   "kind": "嘴硬的同伴",
+   "strength": 1,
+   "summary": "求她信一回停下核心城，后来并肩登塔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "我知道了。W，这一次我相信你。",
+     "src": "story_text/JT8-3 昂首，足践烈焰__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "我也不信你。但我相信特蕾西娅的继承人不至于在这时候犯傻！",
+     "src": "story_text/JT8-3 昂首，足践烈焰__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "不知道从什么时候开始，W发现自己一直在相信阿米娅，相信阿米娅一定能做到。",
+     "src": "story2/14-21 万千愿景__END.wiki"
+    }
+   ],
+   "note": "起初是敌人：切尔诺伯格撤退时 W 拦路，拿阵亡的侦察小队刺激阿米娅。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-31"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "凯尔希",
+   "kind": "互相利用、质问",
+   "strength": 1,
+   "summary": "W替她办事，也追着她要特蕾西娅的真相",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "问我去了哪里？不能说诶，凯尔希绕过了你直接给我下达了命令……",
+     "src": "ops2/W__语音记录.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "这次你又想让我解释什么，W？",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    },
+    {
+     "who": "W",
+     "q": "当时走进议长室、又知道特蕾西娅身在何处的，就只有这一个人。凯尔希，你难道不知道这是什么意思吗？",
+     "src": "story_text/7-19 11_15_38__NBT.wiki"
+    }
+   ],
+   "note": "起先见面就骂；后来凯尔希重伤醒来，身边是W，还向她道了谢，两人又一起登上飞空艇。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "魔王",
+   "kind": "养育和继承",
+   "strength": 1,
+   "summary": "特蕾西娅遇刺时把王冠传给她，重逢又留下力量",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "在特蕾西娅将议长室中的最后一名刺客抹除的同时，那顶黑色的王冠终于安稳地传递到了阿米娅的手中。",
+     "src": "story2/BB-10 再见，再见__BEG.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "阿米娅，这是我能留给你的最后的东西。",
+     "src": "story2/14-21 万千愿景__END.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "我唯一遗憾的……是你，阿米娅。从过去到现在，我都不想……离开你。",
+     "src": "story2/14-21 万千愿景__END.wiki"
+    }
+   ],
+   "note": "特蕾西娅复生后曾站在特雷西斯一边；战后陪着阿米娅的是王冠里的一段程序，不是她本人。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-17"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "凯尔希",
+   "kind": "挚友",
+   "strength": 1,
+   "summary": "保证会陪在她身边，塔顶送她最后一程",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "亲爱的凯尔希，既然我们都清楚各自的结局，又何必再悲伤呢？",
+     "src": "story2/14-22 在哀愁绽放的时刻__END.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "……我保证，那时我会在你身边。",
+     "src": "story2/14-16 抢占舷侧区域__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她第一次，必须与第一位能与她平等交流的挚友告别。",
+     "src": "story2/BB-ST-1 未完成的告别__NBT.wiki"
+    }
+   ],
+   "note": "巴别塔时期是挚友；特蕾西娅被复活后两人立场对立，塔顶才告别。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "闪灵",
+   "b": "夜莺",
+   "kind": "造她又救她的人",
+   "strength": 1,
+   "summary": "造出她又背她逃出去，最后把真记忆还给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "闪灵",
+     "q": "因为我探索灵魂的执念……我没有抹除雕刻你时留下的那些——不必要的痕迹。",
+     "src": "story2/14-12 使徒__END.wiki"
+    },
+    {
+     "who": "夜莺",
+     "q": "你带着我一路从最黑的房间里逃出去……陪伴着我四处求医……",
+     "src": "story2/14-12 使徒__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "闪灵从那里救出了夜莺小姐，但我觉得，夜莺小姐还没能真正从那里离开",
+     "src": "ops2/夜莺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泥岩",
+   "b": "大鲍勃",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "泥岩写信向他买酒，他赶在安魂节拉来一车",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大鲍勃",
+     "q": "当然来了。泥岩小队要喝啤酒，我还能不帮帮场子？",
+     "src": "story2/泥岩__干员密录__1.wiki"
+    },
+    {
+     "who": "大鲍勃",
+     "q": "反正你之前也找我要过啤酒花的标本，不如我亲自给你送一车啤酒来。",
+     "src": "story2/泥岩__干员密录__1.wiki"
+    },
+    {
+     "who": "泥岩",
+     "q": "……鲍勃？！真的是你——你真的来了！",
+     "src": "story2/泥岩__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-47"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "娜斯提",
+   "b": "拂哀菈",
+   "kind": "养母和女儿",
+   "strength": 1,
+   "summary": "养母循她走过的路找来，在她面前离世",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "自她察觉到自己开始遗忘，自她逃离栖脚树下的木屋，一路辗转，寻着娜斯提的踪迹来到哥伦比亚，已经超过半年。",
+     "src": "story2/UR-8 栖脚地__END.wiki"
+    },
+    {
+     "who": "娜斯提",
+     "q": "我走过的路，你全都走了一遍，只是走得更艰难、更痛苦。",
+     "src": "story2/UR-8 栖脚地__BEG.wiki"
+    },
+    {
+     "who": "拂哀菈",
+     "q": "二十多年前，我带你找到了一个家。现在，你也为我找到了一个家。",
+     "src": "story2/UR-8 栖脚地__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-14"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "拂哀菈",
+   "b": "菈玛莲",
+   "kind": "共建河谷的人",
+   "strength": 1,
+   "summary": "一起迁进河谷，两百年瞒着族人谷外死讯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拂哀菈",
+     "q": "我和菈玛莲带着剩下的族人迁进河谷，在雾湖边架起码头，在密林间筑起庭院。",
+     "src": "story2/UR-8 栖脚地__BEG.wiki"
+    },
+    {
+     "who": "拂哀菈",
+     "q": "我做了决定，我说服了菈玛莲。",
+     "src": "story2/UR-8 栖脚地__BEG.wiki"
+    },
+    {
+     "who": "菈玛莲",
+     "q": "拂哀菈为我们、为河谷，也为萨卡兹付出了太多。",
+     "src": "story2/UR-ST-1 倒映河水之中__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "逻各斯",
+   "b": "菈玛莲",
+   "kind": "母子",
+   "strength": 1,
+   "summary": "他离谷远行，她把咒言藏进装置救他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Logos",
+     "q": "母亲……她的确将我从死亡中捞回。",
+     "src": "story2/14-22 在哀愁绽放的时刻__END.wiki"
+    },
+    {
+     "who": "菈玛莲",
+     "q": "哀珐尼尔是我的奇迹，也注定成为女妖们的奇迹。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    },
+    {
+     "who": "菈玛莲",
+     "q": "女妖王庭以你杰出的天赋与坚定的信念为荣，嗯，即使你不认同王庭传统，你也是我的骄傲。",
+     "src": "story2/14-13 自原点中降临__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-50"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "W",
+   "kind": "恩人与追随者",
+   "strength": 1,
+   "summary": "临别给她取名，托她代看卡兹戴尔的命运",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "殿下，您对我而言是最特殊的人。您让一个流浪的雇佣兵看到了一些很不一样的风景。",
+     "src": "story2/14-21 万千愿景__BEG.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "“W”属于已经逝去的萨卡兹，是本应该被结束的轮回……",
+     "src": "story2/14-22 在哀愁绽放的时刻__END.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "嗯。卡兹戴尔的命运，可以请你代我去看看吗？",
+     "src": "story2/14-22 在哀愁绽放的时刻__END.wiki"
+    }
+   ],
+   "note": "W 追随她；她遇刺后被复活，两人站到对立面，最后在塔顶道别。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "W",
+   "kind": "旧搭档",
+   "strength": 1,
+   "summary": "他收她入队叫她W，后来逼她想清自己是领袖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "放轻松……你以前可是我的头儿，赫德雷。",
+     "src": "story2/DM-8 离散__END.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "你现在是那些萨卡兹的领袖，你必须要想清楚，你该怎么处置他们的希望。",
+     "src": "story2/13-17 谁来倾诉__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "W，特蕾西娅对于你到底意味着什么？",
+     "src": "story2/13-17 谁来倾诉__BEG.wiki"
+    }
+   ],
+   "note": "在伦蒂尼姆两人真刀真枪打过一场，他还骗她伊内丝死了；后来又并肩作战。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "伊内丝",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "她假死时弄瞎他一只眼，他许诺挣钱给她开店",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "想看看我空空的眼眶吗？拜这位卡普里尼女士所赐。",
+     "src": "story2/13-8 不虞之会__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "伊内丝死了，你为此瞎了一只眼睛。你会获得军事委员会的嘉奖。",
+     "src": "story2/13-4 佣兵一日__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "我在识字班挣的第一笔学费，做你的本钱怎么样？",
+     "src": "story2/13-17 谁来倾诉__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "曼弗雷德",
+   "kind": "将军和副官",
+   "strength": 1,
+   "summary": "曼弗雷德拿他当朋友，反目后一剑刺伤了他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "曼弗雷德",
+     "q": "我……希望你明白。自从那一天起，我就从未怀疑我们之间的友谊。",
+     "src": "story2/10-4 鸣铳示警__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "曼弗雷德，你已经得到了我的效忠。",
+     "src": "story2/10-4 鸣铳示警__BEG.wiki"
+    },
+    {
+     "who": "W",
+     "q": "赫德雷挨了曼弗雷德一剑，但是还能喘气。",
+     "src": "story2/14-13 自原点中降临__NBT.wiki"
+    }
+   ],
+   "note": "赫德雷先做他的副官，后来带雇佣兵反出军事委员会，在巨兽骸骨里和他对上。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "特雷西斯",
+   "kind": "师徒反目",
+   "strength": 1,
+   "summary": "他带她回家教她用刀，她最后刺穿他的心脏",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特雷西斯",
+     "q": "你和曼弗雷德都是我最得意的学生，你们都有自己致命的缺点。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    },
+    {
+     "who": "阿斯卡纶",
+     "q": "……而且我更加不认同你，老师。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "特雷西斯艰难地低头，看到了那柄穿透自己心脏的袖刃，还有眼神坚定却又泛着泪光的阿斯卡纶。",
+     "src": "story2/15-2 执此剑者__END.wiki"
+    }
+   ],
+   "note": "原是师徒，她去保护特蕾西娅后决裂；被刺穿后他说“你找到了你的信念”。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-25"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "魔王",
+   "kind": "兄妹、内战对手",
+   "strength": 1,
+   "summary": "内战里派人杀了妹妹，又和复活的她联手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "是他派刺客杀了特蕾西娅，自诩为王，把所有人拖进今天这步田地。",
+     "src": "story2/13-17 谁来倾诉__BEG.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "摄政王，死而复归的“魔王”，你们是一对有趣的兄妹。",
+     "src": "story2/13-20 血潮翻涌__END.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "那我会与你一起，确保我们的理想能够实现。",
+     "src": "story2/10-1 被追逐者__NBT.wiki"
+    }
+   ],
+   "note": "内战时为敌；她被复活后两人又站在一起，合谋夺取最初的源石。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "闪灵",
+   "b": "赦罪师首领",
+   "kind": "父女、姐弟",
+   "strength": 1,
+   "summary": "逃出家门的女儿回来杀他，打断了仪式",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "闪灵",
+     "q": "奎萨图什塔，真正的你，早就死了数千年。",
+     "src": "story2/14-12 使徒__BEG.wiki"
+    },
+    {
+     "who": "赦罪师",
+     "q": "从你杀死那些可怜人，带着那个试验品逃走的那天开始，这个位置就一直空缺着。",
+     "src": "story2/11-10 异路相对__NBT.wiki"
+    },
+    {
+     "who": "奎萨图什塔",
+     "q": "奎萨辛娜，我们不会轻易分离。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "他靠血脉转生：先是她父亲，死后又活在她弟弟身上，所以她叫他父亲，他叫她姐姐。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "号角",
+   "b": "曼弗雷德",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "号角带残兵在城墙上拖住他，墙塌了也没倒下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "曼弗雷德",
+     "q": "不，等等，白狼，你也只是想拖住我！",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    },
+    {
+     "who": "号角",
+     "q": "萨卡兹……只要你们占着我们的城市一天，我就始终有战斗的理由。",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "维多利亚的白狼，你是个可敬的对手。",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-49"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "伊内丝",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "起初互不信任，后来W赶来接住坠空的她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "最后说一句，我根本没信任过你。",
+     "src": "story2/DM-2 偶然__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "喂，伊内丝，还活着吗？",
+     "src": "story2/12-20 诚挚邀请__BEG.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "行了，W。行动之前做好心理建设。再多炸药也解决不了你的心事。",
+     "src": "story2/14-1 从回忆中坠落__NBT.wiki"
+    }
+   ],
+   "note": "从互相防备的佣兵同伴，变成能托命的搭档。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "博士",
+   "kind": "仇人、同行者",
+   "strength": 1,
+   "summary": "确认他是凶手，却提不起劲杀他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "我不是傻子，害死特蕾西娅的凶手，怎么着都数不出第二个人。",
+     "src": "story2/14-18 在炽燃间咆哮__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "当年的事总得有一个说法，但杀一个什么都不记得的人……",
+     "src": "story2/14-18 在炽燃间咆哮__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "就在刚刚，我决定让你在我的待炸名单上排第二了。",
+     "src": "story2/10-10 旧日之影__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-28"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "曼弗雷德",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "收他做学生和卫官，临终把他送出险地",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特雷西斯",
+     "q": "你和曼弗雷德都是我最得意的学生，你们都有自己致命的缺点。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "但我是将军的卫官，刺客。",
+     "src": "story2/BB-8 终局倒计时__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "曼弗雷德的声音彻底消失在地下王座厅中，特雷西斯已经将他送回了安全的地方。",
+     "src": "story2/15-2 执此剑者__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "曼弗雷德",
+   "b": "蔓德拉",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "先拿她的人试炮，厂房一战把她刺到垂死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蔓德拉",
+     "q": "……逼着我们从这里逃跑是吧？曼弗雷德，你今天这么戏耍我，我早晚都……",
+     "src": "story2/10-4 鸣铳示警__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "你已经没有余力了，蔓德拉。",
+     "src": "story2/10-13 交叉路口__NBT.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "……你的大脑神经长在心脏上，刚才被我一起刺穿了吗？",
+     "src": "story2/10-13 交叉路口__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-02"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "赦罪师首领",
+   "kind": "摄政王和谋臣",
+   "strength": 1,
+   "summary": "赦罪师提出带回死去的特蕾西娅，差点被他杀掉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赦罪师",
+     "q": "我也记得，当我第一次提议将“她”带回来的时候，你差点杀死了我。",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    },
+    {
+     "who": "赦罪师",
+     "q": "你的理想也恰好是我的理想……我会的，摄政王。",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    },
+    {
+     "who": "萨卢斯",
+     "q": "可这些年您几乎跟在摄政王身旁寸步不离，许多外面的人都快误会赦罪师是摄政王的亲卫了。",
+     "src": "story2/11-10 异路相对__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赦罪师首领",
+   "b": "魔王",
+   "kind": "唤回死者的人",
+   "strength": 1,
+   "summary": "提议带回死去的她，借她研究魔王之力",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赦罪师",
+     "q": "多亏了“她”，我的确颇有进展。假使接下来我们也能得到那个卡特斯……",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "软弱的萨卡兹会称呼你为摄政王，赦罪师们簇拥在你的身边，还为你带回了特蕾西娅。",
+     "src": "story2/13-20 血潮翻涌__END.wiki"
+    },
+    {
+     "who": "赦罪师",
+     "q": "久疏问候，特蕾西娅殿下。",
+     "src": "story2/BB-5 激变烽烟__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "逻各斯",
+   "b": "血魔大君",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "吹响挽歌，和阿米娅一起把他击落",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血魔大君",
+     "q": "两位挽歌歌者同时为我献上悼亡曲——",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "你还在玩弄这些可悲的文辞，虚假的咒言，女妖。",
+     "src": "story2/13-20 血潮翻涌__END.wiki"
+    },
+    {
+     "who": "杜卡雷",
+     "q": "我将赐福于你，亲爱的哀珐尼尔，杀死我之人。",
+     "src": "story2/14-11 所谓“英雄”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-09"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "伊内丝",
+   "b": "明椒",
+   "kind": "救命恩人",
+   "strength": 1,
+   "summary": "明椒带队出走遇袭，她和W把人救下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "明椒",
+     "q": "我听说在这有可能会遇到那个W？真的假的，虽然她和伊内丝当时救了我，我是很感谢啦",
+     "src": "ops2/明椒__语音记录.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "原来你就是明椒，我在报告里看到过你的名字",
+     "src": "story2/12-19 飞跃，烟火__END.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "卡兹戴尔可不是你的家，明椒，你想清楚了？",
+     "src": "story2/SE-ST5 腐败终息__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "戴菲恩",
+   "b": "血魔大君",
+   "kind": "杀母仇人",
+   "strength": 1,
+   "summary": "他向她伸手，她母亲分神露出破绽而死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "戴菲恩",
+     "q": "血魔向我伸出了手，而无论这是不是一个显而易见的陷阱，妈妈她……都因此受了伤。",
+     "src": "story2/13-5 苦厄盘桓__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "血魔的手将要拂过我的后颈。为什么？他不是在和妈妈缠斗吗？",
+     "src": "story2/13-3 不得暂歇__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-47"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "温德米尔公爵",
+   "b": "血魔大君",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "突袭她的旗舰，趁她分神下了杀手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "戴菲恩",
+     "q": "血魔向我伸出了手，而无论这是不是一个显而易见的陷阱，妈妈她……都因此受了伤。",
+     "src": "story2/13-5 苦厄盘桓__END.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "她已经没救了。就让这位强大的战士独自品味生命的凋零吧。",
+     "src": "story2/13-3 不得暂歇__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-02"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "血魔大君",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "否决他的王庭，和逻各斯合力击落他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "……我否决你，血魔大君。",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "你，一个异族，否决我？",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "异族的魔王处决了我？",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-10"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "赫德雷",
+   "b": "厄尔苏拉",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "俘虏了这位老友却不肯杀，反被她逃去报信",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "厄尔苏拉",
+     "q": "你们大可把我留在舱室外，赫德雷，我宁愿和我的部下们死在一起。",
+     "src": "story2/13-21 殷红君主__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "在卡兹戴尔的时候，你救过我们三次。我一次，伊内丝两次。",
+     "src": "story2/14-5 探查岩洞区域__BEG.wiki"
+    },
+    {
+     "who": "厄尔苏拉",
+     "q": "我说过，赫德雷，你会为你的选择后悔的。",
+     "src": "story2/14-5 探查岩洞区域__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "夜莺",
+   "b": "赦罪师首领",
+   "kind": "囚徒与囚禁者",
+   "strength": 1,
+   "summary": "被造来骗“魔王”的容器，反把他困住",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夜莺",
+     "q": "奎萨图什塔，我阻止你……是因为你说的每一句话，我都不同意。",
+     "src": "story2/14-12 使徒__END.wiki"
+    },
+    {
+     "who": "赦罪师",
+     "q": "首领研究了那么久，不就是为了把一个纯白的意识做成囚笼，好骗过“魔王”嘛。",
+     "src": "story2/14-12 使徒__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "巨大的囚笼显现，反过来将奎萨图什塔的身躯捕捉。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "萨卢斯",
+   "b": "阿米娅",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "绑走她想抽出王冠，后来两次被她刺穿",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卢斯",
+     "q": "不过在把你交给首领之前，我得保证你比现在更乖一些，小兔子。",
+     "src": "story2/13-3 不得暂歇__END.wiki"
+    },
+    {
+     "who": "萨卢斯",
+     "q": "我们难道不都是……被寄托了希望的奇美拉？",
+     "src": "story2/14-9 应对饱和打击__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "黑色线条再次贯穿萨卢斯的身躯，同时刺穿了祭坛的中心。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-07"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "明椒",
+   "b": "曼弗雷德",
+   "kind": "上司与学徒",
+   "strength": 1,
+   "summary": "放过没杀人的她，带在身边教战争",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "曼弗雷德",
+     "q": "我会让她看清楚这场战争对萨卡兹的意义。她会在我身边看清楚的。",
+     "src": "story2/11-21 不可避免__NBT.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "明椒，我已经给了你选择的机会，还有足够的耐心。",
+     "src": "story2/14-13 自原点中降临__NBT.wiki"
+    },
+    {
+     "who": "明椒",
+     "q": "曼弗雷德那个混蛋，竟然真的动手！而且下手真狠啊，我还以为我死定了",
+     "src": "ops2/明椒__语音记录.wiki"
+    }
+   ],
+   "note": "后来翻脸：他命她处死俘虏，她不肯；他下了狠手，她说“梁子结定了”。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "刺玫",
+   "b": "锹子",
+   "kind": "护着她的敌军",
+   "strength": 1,
+   "summary": "暗中指给她逃路，屠镇那天死在她剪刀下",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "王庭军尉官",
+     "q": "我在救你的命，“园丁”。",
+     "src": "story2/13-12 破碎温室__BEG.wiki"
+    },
+    {
+     "who": "王庭军尉官",
+     "q": "……除非你能越过我，玛格达尔。",
+     "src": "story2/13-14 猩红烟火__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "那个倒在散落花瓣中的萨卡兹尉官。",
+     "src": "story2/13-14 猩红烟火__END.wiki"
+    }
+   ],
+   "note": "没有正面写她刺死他：他把她的手按到剪刀上，下一场她衣上带血，后来又想起他倒在花瓣里。",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-42"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "莱托",
+   "b": "血魔大君",
+   "kind": "主从、仇敌",
+   "strength": 1,
+   "summary": "行刺没成就自刎，把血溅到他脸上",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血魔大君",
+     "q": "——你真的以为你能杀我，莱托？",
+     "src": "story2/13-18 挺起胸膛__END.wiki"
+    },
+    {
+     "who": "莱托中校",
+     "q": "因为卑鄙的勒内·莱托污染了它！",
+     "src": "story2/13-18 挺起胸膛__END.wiki"
+    },
+    {
+     "who": "莱托中校",
+     "q": "……感谢您的仁慈，大君。",
+     "src": "story2/11-10 异路相对__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-05"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "逻各斯",
+   "kind": "君主和门徒",
+   "strength": 1,
+   "summary": "受她启迪进巴别塔，最后唱挽歌送她走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "菈玛莲",
+     "q": "请带上哀珐尼尔。请照顾好他。请替我保护他。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "好在，他见到了特蕾西娅，在巴别塔，年轻的女妖成为逻各斯，找到了另一幅关于卡兹戴尔未来的图景。",
+     "src": "ops2/逻各斯.wiki"
+    },
+    {
+     "who": "Logos",
+     "q": "此刻……请容我为您送行，为众魂送行。",
+     "src": "story2/14-22 在哀愁绽放的时刻__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-04"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "阿斯卡纶",
+   "kind": "恩人与守护者",
+   "strength": 1,
+   "summary": "离开老师去守殿下，殿下遇刺后四处追杀叛徒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "没事了，我已经为你清理了创口，接下来你可要小心照料它。",
+     "src": "story2/BB-2 命途何在__END.wiki"
+    },
+    {
+     "who": "阿斯卡纶",
+     "q": "我没有想通……但从明天起，我会去殿下身边，守护好她。",
+     "src": "story2/阿斯卡纶__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她几乎靠一人之力清洗了所有直接参与刺杀特蕾西娅行动的巴别塔叛徒",
+     "src": "ops2/阿斯卡纶.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-33"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "可露希尔",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "把她从阁楼拉出来，请她当总工程师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "可露希尔",
+     "q": "特蕾西娅把我从阁楼里拉了出来。",
+     "src": "story2/11-17 回答我__END.wiki"
+    },
+    {
+     "who": "可露希尔",
+     "q": "她身边还缺一个至关重要的总工程师。",
+     "src": "story2/VI-ST6 我与最后的赌注__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "直到她……直到特蕾西娅把我拉出家门。她让我看到了另一种可能性。",
+     "src": "story2/14-4 通讯静默解除__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "博士",
+   "kind": "挚友、凶手",
+   "strength": 1,
+   "summary": "他放刺客进来害死她，她死前抹掉他的记忆",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "博士",
+     "q": "特蕾西娅。我没办法放弃亿万生命和万年时间才换来的机会。",
+     "src": "story2/BB-10 再见，再见__BEG.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "可你本可以待在别处，静待我的死亡到来。",
+     "src": "story2/BB-9 尘埃落定__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "特蕾西娅头也不回地继续深入，继续将每一寸组成博士灵魂的记忆都拆解为一团团苍白混乱的断线。",
+     "src": "story2/BB-10 再见，再见__BEG.wiki"
+    }
+   ],
+   "note": "博士失忆后，两人在源石里又见过一面，她说并不恨他，叫他“未曾谋面的挚友”。",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "死魂灵长者",
+   "kind": "君臣",
+   "strength": 1,
+   "summary": "许给他一个未来，又救回他将散的意识",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "特蕾西娅，你向我许下了那个无可置疑的未来……",
+     "src": "story2/14-18 在炽燃间咆哮__END.wiki"
+    },
+    {
+     "who": "死魂灵的阴影",
+     "q": "特蕾西娅……拯救了我，将本该消失的残魂挽留了下来。",
+     "src": "story2/14-21 万千愿景__BEG.wiki"
+    },
+    {
+     "who": "死魂灵长者",
+     "q": "特蕾西娅殿下恢复了我的理智，赐予我清醒的意志。",
+     "src": "story2/KR-ST1 如烟花般坠地__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-48"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "飞空艇的“幽灵”",
+   "kind": "君主和卫兵",
+   "strength": 1,
+   "summary": "遇刺时没护住她，抹去姓名守她到战死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "飞空艇的“幽灵”",
+     "q": "至少他们忠于自己的使命，为守护殿下而死。",
+     "src": "story2/14-17 核心舱攻防战__BEG.wiki"
+    },
+    {
+     "who": "飞空艇的“幽灵”",
+     "q": "我们甘愿抛弃一切，唯有如此我们才能心安理得地继续站在殿下的身前。",
+     "src": "story2/14-17 核心舱攻防战__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "懦夫不会食言，特蕾西娅殿下……",
+     "src": "story2/14-17 核心舱攻防战__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "菈玛莲",
+   "kind": "老友",
+   "strength": 1,
+   "summary": "支持她百余年，把儿子托付给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "菈玛莲",
+     "q": "请带上哀珐尼尔。请照顾好他。请替我保护他。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "我会的，菈玛莲。我的朋友。",
+     "src": "story2/BB-3 无声破裂__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "死魂灵长者",
+   "kind": "对手变同伴",
+   "strength": 1,
+   "summary": "拆了他的引擎，又把他装进武器带走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "哈，我现在有点喜欢你了，老东西。",
+     "src": "story2/14-18 在炽燃间咆哮__BEG.wiki"
+    },
+    {
+     "who": "维什戴尔",
+     "q": "老东西，没想到最后你还是落到了我的手上。",
+     "src": "story2/14-22 在哀愁绽放的时刻__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "寄宿在其中的是一位死魂灵，而且就是曾经以出现在伦蒂尼姆的飞空艇为身躯的那一位。",
+     "src": "ops_new/维什戴尔.wiki"
+    }
+   ],
+   "note": "飞空艇上是敌人；众魂离去后他寄在她的武器里，跟着她回了卡兹戴尔。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "曼弗雷德",
+   "kind": "同门、死敌",
+   "strength": 1,
+   "summary": "刀到颈边没下手，后来一同坠进乱流",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "再一眨眼，曼弗雷德便感受到自己颈侧划过一丝凉意。",
+     "src": "story2/BB-7 阴影显现__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "阿斯卡纶，我不止一次问过你。你如今相信的究竟是什么？",
+     "src": "story2/14-13 自原点中降临__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "在曼弗雷德犹豫的一刹那，阿斯卡纶用尽最后一丝力气扑向了他。",
+     "src": "story2/14-13 自原点中降临__NBT.wiki"
+    }
+   ],
+   "note": "后来停手：特雷西斯把两人一起推出战场，临死托阿斯卡纶去找他。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-46"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "逻各斯",
+   "b": "孽茨雷",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "斩下他右臂，被他打落山崖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Logos",
+     "q": "孽茨雷阁下，从这一刻起，你不再是战场唯一的主宰。",
+     "src": "story2/14-11 所谓“英雄”__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "斩下了食腐者之王的右臂。",
+     "src": "story2/14-11 所谓“英雄”__END.wiki"
+    },
+    {
+     "who": "孽茨雷",
+     "q": "哀珐尼尔的诅咒，令腐朽的归于腐朽。我暂时，无法恢复。",
+     "src": "story2/14-11 所谓“英雄”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "逻各斯",
+   "b": "变形者",
+   "kind": "对手、送别者",
+   "strength": 1,
+   "summary": "陪他重走旧日幻境，劝他一死，吹哨送行",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "变形者集群",
+     "q": "自豪吧，女妖，你说服我们了",
+     "src": "story2/12-20 诚挚邀请__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "我在此担当一位萨卡兹的见证者，变形者，他的集群。",
+     "src": "story2/12-20 诚挚邀请__END.wiki"
+    },
+    {
+     "who": "Logos",
+     "q": "那位可称最古老的王庭之主的变形者阁下，只是在寻找他生活的意义。",
+     "src": "story2/12-15 千疮百孔__BEG.wiki"
+    }
+   ],
+   "note": "起初是追杀，后来成了送行；他死后分成两个新生的变形者，其中一个又回来和逻各斯对阵。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-21"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "萨卢斯",
+   "b": "赦罪师首领",
+   "kind": "把他当父亲",
+   "strength": 1,
+   "summary": "被抛下后，用自己的血做完他的仪式",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "你如此敬爱奎萨图什塔，可他这么轻易地抛下了你。",
+     "src": "story2/14-12 使徒__END.wiki"
+    },
+    {
+     "who": "萨卢斯",
+     "q": "没能替首领捕获魔王，我犯的错够大了。",
+     "src": "story2/14-9 应对饱和打击__BEG.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "萨卢斯用自己的血完成了赦罪师的仪式。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弗莱蒙特",
+   "b": "埃芒加德",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "学生瞒着他补办没办成的仪式，被他当场训",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃芒加德",
+     "q": "我要将老师没能完成的安抚仪式，漂漂亮亮地给办成了。你们干还是不干？",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "弗莱蒙特",
+     "q": "等回到知识圣殿我可以揪着你的命结慢慢听你狡辩，埃芒加德。",
+     "src": "story2/RO4-END-1__NBT.wiki"
+    },
+    {
+     "who": "弗莱蒙特",
+     "q": "埃芒加德，你在卡兹戴尔的活儿得加紧做了。",
+     "src": "story2/EG-6 慈悲遗愿__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "特雷西斯",
+   "b": "博士",
+   "kind": "同谋，后来为敌",
+   "strength": 1,
+   "summary": "当年合谋毁掉巴别塔，后来在王座前对决",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "博士",
+     "q": "……摧毁巴别塔，驱散她的追随者，让特蕾西娅加入你的计划。",
+     "src": "story2/BB-7 阴影显现__BEG.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "如果你担心无人来制裁高高在上的恶灵，无人来审判你的罪，我来。",
+     "src": "story2/BB-7 阴影显现__BEG.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "如此讽刺，你我亲手缔造了那个结果",
+     "src": "story2/15-2 执此剑者__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-20"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "普瑞赛斯",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "闯进源石内部，向造物主挥出最后一剑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "普瑞赛斯",
+     "q": "你急于对抗毫无认知的现实，特雷西斯。",
+     "src": "story2/15-16 永恒与此刻的误差__NBT.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "你和这枚源石的联系正在减弱，你在消散。",
+     "src": "story2/15-16 永恒与此刻的误差__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "在信息的洪流彻底吞噬特雷西斯前，萨卡兹向造物主挥出了他的最后一剑。",
+     "src": "story2/15-16 永恒与此刻的误差__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-22"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "没写"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "凯尔希",
+   "kind": "旧盟友、死敌",
+   "strength": 1,
+   "summary": "在伦蒂尼姆一剑重伤她，说要再杀她一次",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特雷西斯",
+     "q": "我会再杀死你一次，凯尔希。",
+     "src": "story2/11-17 回答我__BEG.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "……你选择了再一次与萨卡兹为敌。",
+     "src": "story2/11-17 回答我__BEG.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "还记得凯尔希与我们共同规划这座城市的蓝图时，我提出的那个想法吗？",
+     "src": "story2/BB-1 宏伟愿景__BEG.wiki"
+    }
+   ],
+   "note": "两人曾和特蕾西娅一起规划卡兹戴尔新城。",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-42"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "隐德来希",
+   "b": "阿斯卡纶",
+   "kind": "巴别塔时的旧识",
+   "strength": 1,
+   "summary": "引她进城去见特雷西斯，临别抹血祝她平安",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "神秘的血魔",
+     "q": "这一抹血，是祝福，也是馈赠。少些疼痛，少些疤痕，一路顺风，阿斯卡纶。",
+     "src": "story2/GO-8 战火重铸之剑__BEG.wiki"
+    },
+    {
+     "who": "隐德来希",
+     "q": "阿斯卡纶那边，我打算帮她一点小忙，让她进城的路容易些。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    },
+    {
+     "who": "阿斯卡纶",
+     "q": "有隐德来希的帮助，恢复得不错。",
+     "src": "story2/15-2 执此剑者__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-43"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "妮芙",
+   "b": "渡桥",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "一起满城找碎片，后来荐他进罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "珀耳",
+     "q": "也不知道你今天的运气该算是好还是不好。妮芙，跟着我，我们去把这个麻烦事解决掉吧。",
+     "src": "story2/KR-ST2 归来时的街道__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "珀耳，曾作为“顾问”活跃于卡兹戴尔，参与街区秩序管理，后经干员妮芙推荐加入罗德岛",
+     "src": "ops2/渡桥.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "一言为定。那么，三年后见，珀耳！",
+     "src": "story2/渡桥__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "妮芙",
+   "b": "埃芒加德",
+   "kind": "好友",
+   "strength": 1,
+   "summary": "埃芒加德托她满城找碎片，事后带她进熔炉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃芒加德",
+     "q": "妮芙，寻找死魂灵碎片的事就拜托你了。",
+     "src": "story2/KR-ST2 归来时的街道__NBT.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "突然这么客气干什么？谁都会有忙不过来的时候，朋友不就是要在这种时候互相帮助的吗？",
+     "src": "story2/KR-ST2 归来时的街道__NBT.wiki"
+    },
+    {
+     "who": "埃芒加德",
+     "q": "妮妮，这次的报酬我会挑时间给你送过去，另外，答应你的神秘惊喜也该揭晓了",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "锡人",
+   "b": "熔炉里的死魂灵",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "几百年后回来看恨他的老友，带走愿走的三个",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "锡人",
+     "q": "就当是看看老朋友吧。在哥伦比亚待久了，已经习惯了每天睁眼看见一堆新鲜的玩意儿。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "因为我恨你。我们恨你。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "锡人",
+     "q": "如果你们中真的有人愿意挣脱出这混沌，我想我也该在这里多等一会。",
+     "src": "story2/RO4-END-1__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-17"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "死魂灵长者",
+   "b": "熔炉里的死魂灵",
+   "kind": "旧恨",
+   "strength": 1,
+   "summary": "当年抓他们进熔炉当燃料，回来接却打起来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "维什戴尔",
+     "q": "可说到底，当初还不是你把他们抓起来塞到那个炉子里去的",
+     "src": "story2/KR-ST1 如烟花般坠地__NBT.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "是你将我们投入炼狱！又独自离去！",
+     "src": "story2/KR-ST1 如烟花般坠地__NBT.wiki"
+    },
+    {
+     "who": "埃芒加德",
+     "q": "老祖宗们乱发脾气，飞空艇上的死魂灵和熔炉里的死魂灵居然打起来了。",
+     "src": "story2/KR-ST1 如烟花般坠地__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "Scout",
+   "kind": "旧战友",
+   "strength": 1,
+   "summary": "他拿命替她除掉上司，换她放过救援队",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "就像当时你和W说好的一样。",
+     "src": "story2/DM-7 龟裂__BEG.wiki"
+    },
+    {
+     "who": "W",
+     "q": "我确实和他口头约定好，让他干掉我的上司，方便我去做事呢。",
+     "src": "story2/SW-ST2 破局者__NBT.wiki"
+    },
+    {
+     "who": "W",
+     "q": "我答应他，会给罗德岛的救援队提供帮助——这和我杀死他这件事，也没什么矛盾吧？",
+     "src": "story2/SW-ST2 破局者__NBT.wiki"
+    }
+   ],
+   "note": "W说交易时没点名；伊内丝当面对Scout说“就像当时你和W说好的一样”，被除掉的上司也对得上。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-19"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "赫德雷",
+   "b": "Scout",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "按约定亲手杀了这位巴别塔的老朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "……抱歉。睡吧，老朋友。",
+     "src": "story2/DM-7 龟裂__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "是我杀了Scout，用剑刺穿了他的心脏。",
+     "src": "ops2/赫德雷__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在切尔诺伯格事件中我曾站在你们的对立面，并亲手杀死了Scout。",
+     "src": "ops2/赫德雷.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-21"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "奥达",
+   "b": "阿斯卡纶",
+   "kind": "杀父仇人",
+   "strength": 1,
+   "summary": "她杀了他父亲，后来当面问他想不想报仇",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "死亡终于追上了好运已尽的人。",
+     "src": "story2/BB-3 无声破裂__BEG.wiki"
+    },
+    {
+     "who": "阿斯卡纶",
+     "q": "你的父亲死在当年的城内乱局对吧……你想过替他报仇吗？",
+     "src": "story2/BB-5 激变烽烟__END.wiki"
+    },
+    {
+     "who": "奥达",
+     "q": "阿斯卡纶小姐，你会为杀死一位威胁巴别塔的佣兵而后悔吗？",
+     "src": "story2/BB-5 激变烽烟__END.wiki"
+    }
+   ],
+   "note": "旁白写好运在街角倒下、烟雾掠过尸体，阿斯卡纶随即说“又一个”，没有点名是她动的手。",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-25"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "奥达",
+   "b": "好运",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "等父亲回家等了多年，等来的是遗物",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "好运",
+     "q": "奥达，等爸爸回来，就教你用妈妈的武器打坏人。",
+     "src": "story2/BB-2 命途何在__END.wiki"
+    },
+    {
+     "who": "奥达",
+     "q": "……我终于不用一直等着了，不用……一直等他。",
+     "src": "story2/BB-3 无声破裂__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "“疤眼”",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "拿预言纠缠她，被她勒住脖子扔下悬崖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“疤眼”",
+     "q": "我是来见你的，阿斯卡纶。这可是两码事。",
+     "src": "story2/BB-8 终局倒计时__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "薄暮般的雾气已经绕紧巨人的脖颈，将他的身躯高悬于危崖之外。",
+     "src": "story2/BB-ST-1 未完成的告别__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "逻各斯",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "她守桥死战那天，他出手救下她的小队",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "当精英干员Logos在卡兹戴尔遭遇泥岩小队时，她身边的萨卡兹战士已经十不存一",
+     "src": "ops2/泥岩.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "确认了对方“对感染者赶尽杀绝”的明确意图后，Logos选择了出手相助。",
+     "src": "ops2/泥岩.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-39"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "亚叶",
+   "kind": "对手变战友",
+   "strength": 1,
+   "summary": "沃伦姆德打过一场，如今同守罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泥岩",
+     "q": "你在为安托医生感到愤怒，可那又如何？",
+     "src": "story2/TW-8 月光沉沦__END.wiki"
+    },
+    {
+     "who": "亚叶",
+     "q": "正因为我们不那么熟，甚至可以说……正因为我们曾经立场不同，我想，现在才是最好的机会。",
+     "src": "story2/亚叶__干员密录__1.wiki"
+    },
+    {
+     "who": "亚叶",
+     "q": "我要和你们并肩作战，守住这个家。",
+     "src": "story2/亚叶__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-39"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "明椒",
+   "b": "凯瑟琳",
+   "kind": "看守和老工人",
+   "strength": 1,
+   "summary": "奉命处决这位老工人，下不了手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹雇佣兵队长",
+     "q": "今天，要么你杀了这个老东西，要么，放下武器，但我会了结你。",
+     "src": "story2/11-9 以命换命__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "凯瑟琳从烟盒里掏出了一件小东西，抛给明椒。",
+     "src": "story2/11-9 以命换命__BEG.wiki"
+    },
+    {
+     "who": "凯瑟琳",
+     "q": "孩子，你知道你正在为了什么东西而挥动手中的凶器吗？",
+     "src": "story2/11-9 以命换命__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-43"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "明椒",
+   "b": "格林",
+   "kind": "老佣兵和晚辈",
+   "strength": 1,
+   "summary": "教她当佣兵又舍不得，劝她别去伦蒂尼姆",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格林",
+     "q": "别去伦蒂尼姆了，你不合适。",
+     "src": "story2/明椒__干员密录__1.wiki"
+    },
+    {
+     "who": "萨卡兹雇佣兵队长",
+     "q": "……我早就说过，格林太护着你了。",
+     "src": "story2/11-9 以命换命__END.wiki"
+    },
+    {
+     "who": "凯瑟琳",
+     "q": "……是你给那个上了年纪的雇佣兵织的吧？",
+     "src": "story2/11-9 以命换命__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-46"
+   ],
+   "checked": true
+  },
+  {
+   "a": "妮芙",
+   "b": "人事部负责人■■■",
+   "kind": "亲姐妹",
+   "strength": 1,
+   "summary": "从没见过的亲姐姐，早替她铺好了路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "这是妮芙第一次见到自己的亲姐姐，在此之前，她对这位亲属唯一的印象，来自父母留下的合照",
+     "src": "ops2/妮芙.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "可能在她登上罗德岛之前，这位亲切的姐姐就已经帮她安排好了一切，而且并不容许她拒绝",
+     "src": "ops2/妮芙.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "那份报告我写了很久。姐姐，我还以为我离开了卡兹戴尔，就能暂时放下那些强加给自己的责任。",
+     "src": "story2/妮芙__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐德来希",
+   "b": "玫瑰河畔的亲王",
+   "kind": "引路人",
+   "strength": 1,
+   "summary": "教会她为告别伤心，自己却不辞而别",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "我希望你学会为告别而伤心，隐德来希。满心仇恨地活着很容易，承受爱之苦却很难。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "隐德来希，那位亲王在巴别塔倒塌的前夕突然失踪，本就已经充满了疑点。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    },
+    {
+     "who": "隐德来希",
+     "q": "告诉她，我一定会找到那个人，让她给所有姐妹一个答复。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "杰拉尔德",
+   "kind": "托付",
+   "strength": 1,
+   "summary": "识破他的身份，他献头求放过族人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "杰拉尔德，你的身份已经不是秘密。",
+     "src": "story2/HE-6 夜半歌声__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "在你能得出结论，说服你自己之前，别动手。",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    },
+    {
+     "who": "克莱芒",
+     "q": "他请求你，求你带走通缉犯霍斯特的头颅和武器",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-31"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "斯特凡诺",
+   "b": "杰拉尔德",
+   "kind": "旧友、收留",
+   "strength": 1,
+   "summary": "主教收留他的族人十多年，他临死托人道谢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "修道院主教",
+     "q": "在十余年前，杰拉尔德带着一小群萨卡兹来到修道院附近，他们那时候已经弹尽粮绝，在荒野上迷失了方向。",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "斯特凡诺，我说过，我们可以接受那个条件。",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "替我向斯特凡诺说一句——谢谢，我很抱歉。",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-27"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "杰拉尔德",
+   "b": "克莱芒",
+   "kind": "兄弟",
+   "strength": 1,
+   "summary": "救过克莱芒，死前托他献上自己的头颅",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克莱芒",
+     "q": "当初如果不是你和爱琳救了我，我早就被那群强盗丢进峡谷了。",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "以后要多保重，兄弟。",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    },
+    {
+     "who": "克莱芒",
+     "q": "费德里科先生，他、杰拉尔德他在临走前要我对你说",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-18"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "杰拉尔德",
+   "b": "莱蒙德",
+   "kind": "头领和后辈",
+   "strength": 1,
+   "summary": "杰拉尔德替族人去死，他立誓接着找出路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰拉尔德",
+     "q": "莱蒙德还年轻，恐怕他会有点冲动。到时候……就拜托你多劝劝。",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    },
+    {
+     "who": "莱蒙德",
+     "q": "他告诉我杰拉尔德老大他、他为了我们，为了我和福尔图娜……",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    },
+    {
+     "who": "莱蒙德",
+     "q": "你等着……我会像杰拉尔德老大一样，带着我们的人找到一条新的出路。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "福尔图娜",
+   "b": "莱蒙德",
+   "kind": "发小",
+   "strength": 1,
+   "summary": "她堕天被看管，他溜来带走，最后一同离开",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱蒙德",
+     "q": "你别害怕，跟我走就好，我们都会帮你",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    },
+    {
+     "who": "莱蒙德",
+     "q": "不，福尔图娜，我只是想说，你在我心里的样子从来都没有变过。",
+     "src": "story2/HE-7 以爱相连__BEG.wiki"
+    },
+    {
+     "who": "莱蒙德",
+     "q": "福尔图娜，到时候你躲好，我来交易。",
+     "src": "story2/空构__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-33"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "赫曼",
+   "b": "艾伦戴尔和艾丝塔拉",
+   "kind": "养母",
+   "strength": 1,
+   "summary": "省口粮养他们，变成怪物还回来盖毯子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰拉尔德",
+     "q": "赫曼收养了他们。每天从自己那份口粮里省一部分",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    },
+    {
+     "who": "艾伦戴尔",
+     "q": "哇！这是妈妈给我们的新毯子吗？但是破破的",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    },
+    {
+     "who": "赫曼",
+     "q": "那些拉特兰人，他们会善待那两个孩子吗",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "止颂",
+   "b": "弗莱蒙特",
+   "kind": "养大他的老爷子",
+   "strength": 1,
+   "summary": "老巫妖从宪兵手里救回他，骂骂咧咧养大",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "暴躁的老者",
+     "q": "笨蛋羊，以后出去别说你是我养大的！",
+     "src": "story2/ZT-3 练习曲“奇遇”__BEG.wiki"
+    },
+    {
+     "who": "埃芒加德",
+     "q": "我还记得好多年前，当老师把你从宪兵队手中救出来的时候，我们都以为你很快就会死掉的。",
+     "src": "story2/ZT-9 幻想曲“赠答”__END.wiki"
+    },
+    {
+     "who": "止颂",
+     "q": "老爷子那边有很多事要我帮忙，只有我受得了他的脾气。",
+     "src": "ops2/止颂__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-03"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "弗莱蒙特",
+   "b": "巫王",
+   "kind": "挚友",
+   "strength": 1,
+   "summary": "把命结借给他，最后亲手送他消散",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弗莱蒙特",
+     "q": "我可以把命结借给你。",
+     "src": "story2/ZT-9 幻想曲“赠答”__BEG.wiki"
+    },
+    {
+     "who": "巫王",
+     "q": "我的成功得益于你，我的失败依然由你造就。",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    },
+    {
+     "who": "巫王",
+     "q": "你只是来道别吗？弗莱蒙特啊，我的挚友。",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    }
+   ],
+   "note": "巫王变暴君后，他拿出了塑造双子的术式；最后送走的是巫王留在荒域里的残影",
+   "src_parts": [
+    "recheck",
+    "leithanien-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "黑键",
+   "b": "弗莱蒙特",
+   "kind": "取走旋律的巫妖",
+   "strength": 1,
+   "summary": "巫妖取走折磨他的旋律，又撑住荒域让他逃",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弗莱蒙特",
+     "q": "我从你的脑袋里取走了“尘世之音”。",
+     "src": "story2/ZT-ST-2 间奏“未竟赋格”__NBT.wiki"
+    },
+    {
+     "who": "黑键",
+     "q": "您在用命弦支撑崩塌的空间？",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    },
+    {
+     "who": "弗莱蒙特",
+     "q": "这里马上就待不了活人了。不想被死亡追上的话，赶紧离开这座坟墓。",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    }
+   ],
+   "note": "起初黑键被他绑去做实验，骂他是巫王的附庸。",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-05"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "格哈德",
+   "b": "弗莱蒙特",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "老师救过他的命，他从老师手里劫走黑键",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格哈德",
+     "q": "弗莱蒙特老师费心费力地治好了我。",
+     "src": "story2/ZT-4 狂想曲“望想”__END.wiki"
+    },
+    {
+     "who": "暴躁的老者",
+     "q": "空间防御术式——该死，这还是我教你的！",
+     "src": "story2/ZT-3 练习曲“奇遇”__END.wiki"
+    },
+    {
+     "who": "弗莱蒙特",
+     "q": "当年你也是劝我动手阻止赫尔昏佐伦的人，今天却跟那帮不入流的模仿秀演员混在一起！",
+     "src": "story2/ZT-5 奏鸣曲“秋日”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-02"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "赫琳玛特",
+   "b": "弗莱蒙特",
+   "kind": "合谋",
+   "strength": 1,
+   "summary": "他参与造出她，又帮她找巫王的遗产",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫琳玛特",
+     "q": "再帮我一次，弗莱蒙特。",
+     "src": "story2/ZT-2 序曲“哨兵”__END.wiki"
+    },
+    {
+     "who": "巫王",
+     "q": "利奥波德和弗莱蒙特创造的那对双子，正试图以蛮力突入我的帕维永。",
+     "src": "story2/ZT-10 弥撒“君王”__BEG.wiki"
+    },
+    {
+     "who": "赫琳玛特",
+     "q": "当“始源之角”脱离我和弗莱蒙特阁下的计划，在崔林特尔梅的中心降临的时候，我就只能这么选了。",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-04"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "莱伊",
+   "b": "魔王",
+   "kind": "不知名的恩人",
+   "strength": 1,
+   "summary": "小时候在沙暴里被她救下，以为是巨兽",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "莱伊",
+     "q": "当时我正跟着一支猎人的队伍。风沙很大，天很黑，我们迷路了很久。",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "在沙尘里……工程队与雷姆必拓当地的一队猎人擦肩而过……",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "我看见……她向受困的陌生猎人们，伸出了援手……",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    }
+   ],
+   "note": "原文没点名：阿米娅透过别人的眼睛看见运送罗德岛的“她”救了猎人，紧接着是特蕾西娅口吻的一段话。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-16"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "戈尔丁",
+   "b": "变形者",
+   "kind": "被骗者与冒充者",
+   "strength": 1,
+   "summary": "扮成茉莉借她毁了自救军，又送她最后一程",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "戈尔丁",
+     "q": "你……你们借助我毁了自救军，我对你们已经没有利用价值了。",
+     "src": "story2/12-4 团结就是奢望__END.wiki"
+    },
+    {
+     "who": "戈尔丁",
+     "q": "感谢你，变形者，你答应了我的恳求。",
+     "src": "story2/12-18 晚安__BEG.wiki"
+    },
+    {
+     "who": "变形者集群",
+     "q": "别这么自责，戈尔丁，这没什么大不了的",
+     "src": "story2/12-4 团结就是奢望__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-18"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "莱托",
+   "kind": "各取所需",
+   "strength": 1,
+   "summary": "他带高卢遗民投靠，想换回几座高卢旧城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱托中校",
+     "q": "如您所见，高卢遗民会全力支持卡兹戴尔军事委员会在伦蒂尼姆的一切行动。",
+     "src": "story2/11-14 一场相见__BEG.wiki"
+    },
+    {
+     "who": "莱托中校",
+     "q": "而我们所希望的，只是在之后维多利亚的乱局中，让那几座原本属于高卢的城市回到高卢。",
+     "src": "story2/11-14 一场相见__BEG.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "当你走到我面前，声称自己要与萨卡兹谈判时，你凭什么自称“高卢人”？",
+     "src": "story2/11-14 一场相见__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-47"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "电弧",
+   "b": "魔王",
+   "kind": "追随",
+   "strength": 2,
+   "summary": "在卡兹戴尔受她影响，进巴别塔做通讯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "干员电弧于卡兹戴尔受到特蕾西娅的影响加入巴别塔，成为通讯支援人员",
+     "src": "ops2/电弧.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-36"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "弑君者",
+   "kind": "整合运动旧人",
+   "strength": 2,
+   "summary": "奉命观察她，却跟她冲进厨房办披萨会",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "我们已委托泥岩干员观察弑君者的情况，她们曾经拥有相同的身份",
+     "src": "ops2/弑君者.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "泥岩在弑君者旁边一个劲地点头！我怀疑那家伙反过来收买了泥岩！",
+     "src": "ops2/弑君者.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-34"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "帕尤卡卡",
+   "b": "W",
+   "kind": "报信",
+   "strength": 2,
+   "summary": "故意被抓来报信，说有舰队朝萨卡兹开来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "维什戴尔",
+     "q": "别再在我面前撒谎了，我知道你是故意被抓住的。",
+     "src": "story2/SE-ST6 未明启示__NBT.wiki"
+    },
+    {
+     "who": "帕尤卡卡",
+     "q": "有舰队朝你们过来。没法确定来自哪个国家，他们关闭了所有信号识别。",
+     "src": "story2/SE-ST6 未明启示__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-09"
+   ],
+   "checked": true,
+   "cross": [
+    "玻利瓦尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "玛恩纳",
+   "b": "闪灵",
+   "kind": "临时联手",
+   "strength": 2,
+   "summary": "约她到街边，一起逼得罗伊收队走人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "闪灵",
+     "q": "感谢您出手相助……无胄盟，是个强敌。",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "……如果您想知道玛嘉烈这几年所遭遇的，我愿意把我知道的都告诉您。",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-26"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "瑕光",
+   "b": "闪灵",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "决赛场上刺客行刺，闪灵用剑柄打退",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛莉娅",
+     "q": "谢、谢谢，闪灵姐姐……",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "呵呵……真是个可爱的小骑士，和她真像。",
+     "src": "story2/MN-8 商业联合__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-30"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "闪灵",
+   "b": "莫妮克",
+   "kind": "赌约",
+   "strength": 2,
+   "summary": "闪灵接下她三箭，她守约放过罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫妮克",
+     "q": "这个距离，正面接下我三箭，我就放弃对罗德岛的计划，怎么样？",
+     "src": "story2/NL-9 叹息__BEG.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "只是接下你三箭而已，无胄盟。",
+     "src": "story2/NL-9 叹息__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-47"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "拂哀菈",
+   "kind": "老友",
+   "strength": 2,
+   "summary": "回河谷送她最后一程，木屋却空了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "锡人",
+     "q": "拂哀菈，我的老友，她已经搬进栖脚树下的木屋了吗？",
+     "src": "story2/UR-ST-1 倒映河水之中__NBT.wiki"
+    },
+    {
+     "who": "锡人",
+     "q": "为一位已经遗忘了我的老友送别……没想到这次回来会遇到这么严峻的考验。",
+     "src": "story2/UR-ST-1 倒映河水之中__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-18"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "梅希亚",
+   "b": "拂哀菈",
+   "kind": "照看她的特工",
+   "strength": 2,
+   "summary": "瞒着上司照看她，违令放她去找女儿",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "梅希亚",
+     "q": "拂哀菈女士，抱歉，我只能为您争取三十分钟。",
+     "src": "story2/UR-6 交叉航线__END.wiki"
+    },
+    {
+     "who": "梅希亚",
+     "q": "但如果您无论如何都还是放心不下娜斯提主任，我会想想办法……",
+     "src": "story2/UR-6 交叉航线__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-16"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "响石",
+   "b": "拂哀菈",
+   "kind": "向导和客人",
+   "strength": 2,
+   "summary": "荒原上救起迷路的她，陪她去找想见的人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "娜斯提",
+     "q": "谢谢你照顾我的母亲，费尔南小姐。",
+     "src": "story2/UR-5 注目礼__END.wiki"
+    },
+    {
+     "who": "娜斯提",
+     "q": "费尔南和我说了她刚找到你时，你是什么模样。术式留下的印记、铳弹留下的灼痕、风沙留下的伤口……",
+     "src": "story2/UR-8 栖脚地__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-12"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "拂哀菈",
+   "b": "魔王",
+   "kind": "旧日同志",
+   "strength": 2,
+   "summary": "一起描摹过同一个梦，在河上听见她长逝",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拂哀菈",
+     "q": "那时的我们，也都是这样相信的。我、菈玛莲，还有刚刚被那顶冠冕选中的殿下。",
+     "src": "story2/UR-8 栖脚地__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她听见一声哀叹，曾与她共同描摹一个梦想的那位殿下，已在她看不见的远方长逝。",
+     "src": "story2/UR-8 栖脚地__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菈玛莲",
+   "b": "锡人",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "陪他进河谷看拂哀菈，托他给些安慰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "菈玛莲",
+     "q": "总之，用你的方式，给她些安慰吧。",
+     "src": "story2/UR-ST-1 倒映河水之中__NBT.wiki"
+    },
+    {
+     "who": "菈玛莲",
+     "q": "你们的告别，需要我在场吗？",
+     "src": "story2/UR-ST-1 倒映河水之中__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-20"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "妮芙",
+   "kind": "前辈",
+   "strength": 2,
+   "summary": "被她当附身盔甲绑走，又替她搭桥给先祖讲故事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奇怪的路人",
+     "q": "这位笞心魔小姑娘，能先把我的手解开吗？我保证不跑——至少让我先抽支烟？",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当锡人搭建起与死魂灵沟通的通道，将萨卡兹们的意识带入死魂灵的幻境后",
+     "src": "ops2/妮芙.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-09"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "休谟斯",
+   "b": "渡桥",
+   "kind": "合伙人",
+   "strength": 2,
+   "summary": "被拉去造车，卖专利的钱全归他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "渡桥将所有收益都让给了休谟斯，他说，大部分工作都是由休谟斯完成的，自己只提供了创意。",
+     "src": "ops2/渡桥.wiki"
+    },
+    {
+     "who": "休谟斯",
+     "q": "给我听得热血沸腾，就答应帮他的忙。等我意识到不对劲，已经太晚了。",
+     "src": "ops2/渡桥.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-26"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "夜刀",
+   "b": "魔王",
+   "kind": "请她守门的人",
+   "strength": 2,
+   "summary": "被她请求守住这里，当了巴别塔的门卫",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "那个被称作魔王的女性称赞了她的武艺，并请求她，不是去杀光敌人，而是守住这里。",
+     "src": "ops_new/麒麟R夜刀.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "于是，巴别塔多了一位沉默的门卫。",
+     "src": "ops_new/麒麟R夜刀.wiki"
+    }
+   ],
+   "note": "原文只写“被称作魔王的女性”，那时在巴别塔，据此认作特蕾西娅。",
+   "src_parts": [
+    "recheck",
+    "higashi-2-16"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "洛洛",
+   "b": "魔王",
+   "kind": "认定的杀父仇人",
+   "strength": 2,
+   "summary": "父亲被处死那天，她看见这位“殿下”在场",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "洛洛",
+     "q": "爸爸被处死的那天，我远远地看见了一个人……那些刽子手叫她殿下。",
+     "src": "story2/10-6 虽非同族__END.wiki"
+    },
+    {
+     "who": "洛洛",
+     "q": "是她带领着那些萨卡兹杀死了我爸爸，也杀死了无数维多利亚人……她是魔王！",
+     "src": "story2/10-6 虽非同族__END.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "博士……洛洛小姐说的，原来真的是她。",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    }
+   ],
+   "note": "洛洛只说白发的“殿下”；10-18里阿米娅亲眼见到特蕾西娅后确认是同一人。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-08"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "阿斯卡纶",
+   "kind": "旧上司",
+   "strength": 2,
+   "summary": "阿斯卡纶当过她上司，在她快死时掷匕首救下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "……亲爱的阿斯卡纶小姐，你已经不是我的上司了。",
+     "src": "story2/VI-ST3 我不知是否值得__NBT.wiki"
+    },
+    {
+     "who": "W",
+     "q": "……等等，你是来救我的，我没有理解错吧？",
+     "src": "story2/10-10 旧日之影__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-40"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "赫德雷",
+   "b": "阿斯卡纶",
+   "kind": "旧上司",
+   "strength": 2,
+   "summary": "她从他剑下救走W，又杀了来处决他的卫兵",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "好久不见，阿斯卡纶。",
+     "src": "story2/10-10 旧日之影__END.wiki"
+    },
+    {
+     "who": "阿斯卡纶",
+     "q": "你们快走吧。想活命的话，尽快回到日光下。",
+     "src": "story2/10-16 血刃高悬__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-16"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "赫德雷",
+   "kind": "对手变合作方",
+   "strength": 2,
+   "summary": "先在城墙下拦她，后来当面和她定下合作",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "但是，雇佣兵先生，如果此刻你一定要挡在我们身前，我动手的时候绝不会犹豫。",
+     "src": "story2/10-15 逃离炮火__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "这是我们第一次正式合作，与“罗德岛”。",
+     "src": "story2/13-15 短暂齐聚__END.wiki"
+    }
+   ],
+   "note": "先是对手；他离开军事委员会后，两边在布伦特伍德第一次正式合作。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-12"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "洛洛",
+   "b": "赫德雷",
+   "kind": "敌人",
+   "strength": 2,
+   "summary": "赫德雷抓走比尔，洛洛在厂房断后拦他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "把他带回去，和其他反抗军关在一起。",
+     "src": "story2/10-7 痛觉相连__BEG.wiki"
+    },
+    {
+     "who": "洛洛",
+     "q": "我会保护我的家人，你……你们别想再伤害他们，我不会让你得逞……",
+     "src": "story2/10-10 旧日之影__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-07"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "白铁",
+   "b": "赫德雷",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "赫德雷杀他两个队友，他引赫德雷劈开城墙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "他们临死前，呼唤的最后一个人，都是队长。",
+     "src": "story2/10-10 旧日之影__BEG.wiki"
+    },
+    {
+     "who": "可露希尔",
+     "q": "阿米娅，结构层被赫德雷劈开了一条缝！",
+     "src": "story2/10-15 逃离炮火__BEG.wiki"
+    },
+    {
+     "who": "费斯特",
+     "q": "你砍向我的每一刀，都是通往你们失败的道路！",
+     "src": "story2/10-15 逃离炮火__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-12"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "海蒂",
+   "b": "W",
+   "kind": "奉命接人",
+   "strength": 2,
+   "summary": "W受凯尔希之托接她出工厂，折了大半人手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "？？？",
+     "q": "要不是那个老女人……唔，就是你最喜欢的那一个，她要我来找你，我也不想来啊。",
+     "src": "story2/10-9 他乡故知__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "你以为把你捞出来很容易？信使小姐，我这几个月勤勤恳恳在伦蒂尼姆拉拢的人手，大半都折在这破工厂里了。",
+     "src": "story2/10-10 旧日之影__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-37"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "特雷西斯",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "认定他派人杀了殿下，写了十几页炸他的方案",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "大概是那混蛋特雷西斯弄的什么障眼法，他杀了殿下，他还亵渎了她。",
+     "src": "story2/13-4 佣兵一日__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "预期炸毁整个大厦，彻底埋了特雷西斯。",
+     "src": "ops_new/维什戴尔.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "施瓦布",
+   "kind": "老部下",
+   "strength": 2,
+   "summary": "施瓦布暗中答应W，赫德雷把重伤的他交出去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "他叫施瓦布。我们以前有些交情。但他背叛了我，导致我们的计划出了一些差错。",
+     "src": "story2/10-9 他乡故知__END.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "从他答应W的那一刻起，他就做好了准备。",
+     "src": "story2/10-16 血刃高悬__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "特雷西斯",
+   "kind": "摄政王和部下",
+   "strength": 2,
+   "summary": "替他压服伦蒂尼姆，反水后仍劝W先别杀他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "我参与了多场对于伦蒂尼姆议会的肃清行动，帮助特雷西斯掌控了局势，迫使伦蒂尼姆向他臣服。",
+     "src": "ops2/赫德雷.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "我们不能杀特雷西斯，起码不能在此时此刻，由萨卡兹处决他。",
+     "src": "story2/13-17 谁来倾诉__BEG.wiki"
+    }
+   ],
+   "note": "先在他的军事委员会任职，后来和W、伊内丝一起站到他对面。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "曼弗雷德",
+   "b": "魔王",
+   "kind": "旧日君臣",
+   "strength": 2,
+   "summary": "她说他从前会直视她的眼睛，如今太拘谨",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "过去……在卡兹戴尔，你和我说话的时候，还不像这样拘谨。",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "曼弗雷德，注意自己的脚步。阿斯卡纶，别总是打他的头呀。",
+     "src": "story2/BB-3 无声破裂__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿米娅",
+   "b": "曼弗雷德",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "城墙上交手，他说她不懂萨卡兹的痛苦",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "曼弗雷德",
+     "q": "是的，卡特斯。我只当你是——危险的敌人。",
+     "src": "story2/10-17 坚城高墙__BEG.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "仅仅是在一旁看着，你凭什么认为自己真的能理解我们的痛苦与愤恨？！",
+     "src": "story2/10-17 坚城高墙__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-05"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "特雷西斯",
+   "kind": "敌对",
+   "strength": 2,
+   "summary": "他一剑要杀坠塔的她，凯尔希挡了下来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "从踏入这片战场的那一刻起，他就只有一个目标，杀死落入你怀中的“魔王”。",
+     "src": "story2/11-17 回答我__BEG.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "卡特斯，你……很像她。",
+     "src": "story2/15-2 执此剑者__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-11"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "赦罪师首领",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "她潜到他身边没动手，他等着看她见到殿下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赦罪师",
+     "q": "你想动手的话，刚才为什么不动手呢？你对阴影的控制已经娴熟到了连我都无法第一时间发现的地步。",
+     "src": "story2/10-5 城市的呼吸__END.wiki"
+    },
+    {
+     "who": "赦罪师",
+     "q": "真期待你那时候的表情啊，阿斯卡纶。",
+     "src": "story2/10-5 城市的呼吸__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-14"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "孽茨雷",
+   "kind": "旧识、对峙",
+   "strength": 2,
+   "summary": "他登门问谁杀了爱国者，收下回答，没动罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "样貌奇特的老者",
+     "q": "……凯尔希女勋爵，好久不见。",
+     "src": "story2/10-5 城市的呼吸__END.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "再说一次。食腐者之王，我拒绝与你在此动武。",
+     "src": "story2/10-5 城市的呼吸__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-41"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "孽茨雷",
+   "b": "爱国者",
+   "kind": "视如己出的学徒",
+   "strength": 2,
+   "summary": "最欣赏的学徒死了，他上门讨说法",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "孽茨雷",
+     "q": "还记得……博卓卡斯替吗？",
+     "src": "story2/14-11 所谓“英雄”__END.wiki"
+    },
+    {
+     "who": "样貌奇特的老者",
+     "q": "杀死了最后一只纯血温迪戈的，是什么？",
+     "src": "story2/10-5 城市的呼吸__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "闪灵",
+   "b": "凯尔希",
+   "kind": "同行医生",
+   "strength": 2,
+   "summary": "带夜莺来求医，争执后凯尔希同意让她当干员",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "凯尔希医生与干员闪灵在这件事上发生了争执。争执之后，凯尔希医生改变了看法。",
+     "src": "ops2/夜莺.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "面对这一切，闪灵默默地回答着凯尔希医生提出的所有问题",
+     "src": "ops2/夜莺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-42"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "血魔大君",
+   "b": "推进之王",
+   "kind": "猎人和猎物",
+   "strength": 2,
+   "summary": "在地道里追猎她，闻到一股截然不同的气味",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "推进之王",
+     "q": "你把我们……当成猎物？",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "就算她是那个逃跑的小狮子，她的血液味道也不会和其他菲林有任何差别。",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-50"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "血魔大君",
+   "b": "阿斯卡纶",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "地道里拦他追维娜，指挥塔上又拦他追阿米娅",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "？？？",
+     "q": "我记得你是谁。你是那个……特雷西斯身边的小学徒。",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "他已经没有资格再当我的老师。",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "罗德岛的卡特斯也被救走了。血魔大君正在追击女妖和阿斯卡纶。",
+     "src": "story2/11-17 回答我__END.wiki"
+    }
+   ],
+   "note": "10-17没写两人名字，靠“特雷西斯身边的小学徒”和她回的“没资格再当我的老师”认出。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-13"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "血魔大君",
+   "b": "曼弗雷德",
+   "kind": "看不起的同僚",
+   "strength": 2,
+   "summary": "血魔嫌他朝自己头顶开炮，骂他心慈手软",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血魔大君",
+     "q": "还有曼弗雷德……他竟敢在我头顶启动那些城墙上的小玩具。",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "呵，那家伙果然失败了。我早就跟特雷西斯说过，他就是个心慈手软的废物。",
+     "src": "story2/10-18 理想的倒影__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "变形者",
+   "b": "阿米娅",
+   "kind": "试探",
+   "strength": 2,
+   "summary": "好奇不是萨卡兹的魔王，登门邀战，又扮成她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "变形者集群",
+     "q": "可我们依然对你充满了期待，一位不是萨卡兹的魔王……",
+     "src": "story2/12-20 诚挚邀请__BEG.wiki"
+    },
+    {
+     "who": "变形者集群",
+     "q": "我们刚才试图扮演你，但是失败了。",
+     "src": "story2/13-3 不得暂歇__END.wiki"
+    }
+   ],
+   "note": "前后是两个变形者：旧的邀战后消散，新生的又扮成她的样子接近博士。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-46"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "变形者",
+   "b": "洛洛",
+   "kind": "冒充家人",
+   "strength": 2,
+   "summary": "扮成死去的比尔骗她，临走捎来他的遗言",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "洛洛",
+     "q": "比尔他不会像你这样说话，他从来不会逼迫我们。",
+     "src": "story2/10-14 瞄准__END.wiki"
+    },
+    {
+     "who": "战士比尔？",
+     "q": "老比尔希望你们都能活下去。这是他想说的最后一句话。",
+     "src": "story2/10-14 瞄准__END.wiki"
+    }
+   ],
+   "note": "假比尔没自报身份；随后变形者集群向曼弗雷德交差，提到找到反抗军窝点、不再用逝者的脸。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-44"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "变形者",
+   "b": "白铁",
+   "kind": "冒充战友",
+   "strength": 2,
+   "summary": "扮成老比尔，被他用一只机械磐蟹识破",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "战士比尔",
+     "q": "费斯特，你不觉得你的判断太草率了吗？我们可是最好的兄弟。",
+     "src": "story2/10-14 瞄准__END.wiki"
+    },
+    {
+     "who": "费斯特",
+     "q": "洛洛，我把准备送给老比尔的磐蟹带来了。",
+     "src": "story2/10-14 瞄准__END.wiki"
+    }
+   ],
+   "note": "假比尔没自报身份；随后变形者集群向曼弗雷德交差，提到找到反抗军窝点、不再用逝者的脸。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-45"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "变形者",
+   "b": "曼弗雷德",
+   "kind": "帮忙、讨人情",
+   "strength": 2,
+   "summary": "两次扮成死人替他引路探底，却不归他管",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "曼弗雷德",
+     "q": "今天早上，你帮我把深池的人引到了约好的位置，我会记得这份人情。",
+     "src": "story2/10-6 虽非同族__END.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "更何况，曼弗雷德，你别忘了，我们不归你管。",
+     "src": "story2/10-15 逃离炮火__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-43"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "血魔大君",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "嫌他啰嗦要炸他，后来参与围攻把他打下骸骨",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "？？？",
+     "q": "这啰里啰嗦的老头子真的惹恼了我。我要用一百颗炸弹给他开一个欢送晚会，你们没意见吧？",
+     "src": "story2/10-17 坚城高墙__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "爆炸的热浪和剑的重量第一次让大君感到力不从心。",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    }
+   ],
+   "note": "地道里说话的人没写名字，口气和炸弹对得上W；骸骨上那场围攻，原文写明W在场。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "戴菲恩",
+   "b": "赫德雷",
+   "kind": "旧怨，勉强合作",
+   "strength": 2,
+   "summary": "认出他是敌军副官，后来仍放他过封锁",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "戴菲恩，她一眼就认出了赫德雷的身份。",
+     "src": "story2/13-15 短暂齐聚__END.wiki"
+    },
+    {
+     "who": "戴菲恩",
+     "q": "这不是为了帮你们，萨卡兹。过去吧，去结束这场战争。",
+     "src": "story2/SE-ST5 腐败终息__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-48"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "推进之王",
+   "b": "赫德雷",
+   "kind": "盟友",
+   "strength": 2,
+   "summary": "明知不会顺利仍联手，她引开驻军他抢巨兽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "推进之王",
+     "q": "这是一场死局，赫德雷先生。我们的合作不会那么顺利。",
+     "src": "story2/13-15 短暂齐聚__END.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "推进之王和她的“典范军”将负责外围的牵制",
+     "src": "story2/13-17 谁来倾诉__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-49"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "明椒",
+   "b": "阿米娅",
+   "kind": "从敌人到同伴",
+   "strength": 2,
+   "summary": "拦在她面前护队员，她答应不伤害他们",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "明椒",
+     "q": "他们是将军交到我手上的队员，无论发生什么，我会保护他们的安全，阿米娅小姐。",
+     "src": "story2/13-15 短暂齐聚__END.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "W小姐，我答应过明椒小姐不会伤害他们。",
+     "src": "story2/13-15 短暂齐聚__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-01"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "明椒",
+   "b": "逻各斯",
+   "kind": "征用",
+   "strength": 2,
+   "summary": "亮王庭身份征用她的车队，被她看出破绽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Logos",
+     "q": "你们的运输队被我征用了。我们正在执行极其特殊的任务",
+     "src": "story2/13-5 苦厄盘桓__BEG.wiki"
+    },
+    {
+     "who": "明椒",
+     "q": "我能感觉到，那位女妖的地位并不普通，这做不得假。但他为你们效力？",
+     "src": "story2/13-15 短暂齐聚__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-50"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "明椒",
+   "kind": "救命恩人",
+   "strength": 2,
+   "summary": "救过她，又哄她多织点东西好拿来装炸弹",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "明椒",
+     "q": "虽然她和伊内丝当时救了我，我是很感谢啦，但那家伙有时候真的很讨厌欸",
+     "src": "ops2/明椒__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "你送的东西挺不错的，适合拿来装炸弹骗人，下回再多做几个呗",
+     "src": "ops2/明椒.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "戴菲恩",
+   "b": "变形者",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "识破他假扮血魔，他又变成她刚倒下的母亲",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "变形者集群",
+     "q": "你是那个识破了我们的人。",
+     "src": "story2/13-3 不得暂歇__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "他用妈妈的脸对我笑了。",
+     "src": "story2/13-3 不得暂歇__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-45"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "伊内丝",
+   "b": "厄尔苏拉",
+   "kind": "旧友",
+   "strength": 2,
+   "summary": "当年替她缝过伤口，重逢时却动了手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "嗯，我还记得是伊内丝帮你缝的伤口，不然你很可能挺不过那时候。",
+     "src": "story2/14-5 探查岩洞区域__END.wiki"
+    },
+    {
+     "who": "厄尔苏拉",
+     "q": "你还是避开了我的源石技艺，伊内丝，你本该被洞穿心脏。",
+     "src": "story2/13-8 不虞之会__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "埃芒加德",
+   "kind": "盟友",
+   "strength": 2,
+   "summary": "炸停她的座驾，谈完她答应替他传话给巫妖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃芒加德",
+     "q": "赫德雷嘛……我注意到过你的书，有些手抄本甚至流传到了莱塔尼亚的萨卡兹之中。",
+     "src": "story2/13-4 佣兵一日__END.wiki"
+    },
+    {
+     "who": "埃芒加德",
+     "q": "……和你接触确实是正确的。我会把你的打算，以……巴别塔残部的态度，告知巫妖们。",
+     "src": "story2/13-4 佣兵一日__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-46"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "萨卢斯",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "割开她的脖子，血又流了回去，没杀成",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "阿斯卡纶甚至没有看倒下的蓝发赦罪师一眼。她只是缓步向你走来。",
+     "src": "story2/13-3 不得暂歇__END.wiki"
+    },
+    {
+     "who": "萨卢斯",
+     "q": "那个叫阿斯卡纶的女人真讨厌，她对所有人都那么纠缠不休？",
+     "src": "story2/13-3 不得暂歇__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-06"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "刺玫",
+   "b": "血魔大君",
+   "kind": "毁家仇人",
+   "strength": 2,
+   "summary": "他拿全镇人开祭，她是幸存者",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "玛格达尔·肖，布伦特伍德镇上血魔大君仪式的幸存者，小镇近乎大半被夷为废墟",
+     "src": "ops2/刺玫.wiki"
+    },
+    {
+     "who": "王庭军尉官",
+     "q": "这里的人都会是开启仪式的钥匙。",
+     "src": "story2/13-14 猩红烟火__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "血魔大君",
+   "b": "特雷西斯",
+   "kind": "互相利用",
+   "strength": 2,
+   "summary": "看不起他的官职，仍替他完成仪式",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血魔大君",
+     "q": "我会为你完成仪式的最后一部分，高傲的摄政王。",
+     "src": "story2/13-20 血潮翻涌__END.wiki"
+    },
+    {
+     "who": "杜卡雷",
+     "q": "不。很好，特雷西斯。在军事委员会中为鲜血王庭预留一个席位吧。",
+     "src": "story2/BB-1 宏伟愿景__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "血魔大君",
+   "b": "覆血王子",
+   "kind": "兄弟",
+   "strength": 2,
+   "summary": "嫌当魔王的哥哥软弱，亲手杀了他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血魔大君",
+     "q": "我的兄长，亦曾是魔王。",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    },
+    {
+     "who": "血魔大君",
+     "q": "我仍记得那个场面，我的手贯穿了他的胸膛。",
+     "src": "story2/13-21 殷红君主__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "厄尔苏拉",
+   "b": "血魔大君",
+   "kind": "上下级",
+   "strength": 2,
+   "summary": "她和部下割腕放血，替他驱动巨兽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血魔大君",
+     "q": "“厄尔苏拉”居然挽起了这具骸骨的缰绳，小小的风趣。",
+     "src": "story2/13-20 血潮翻涌__END.wiki"
+    },
+    {
+     "who": "厄尔苏拉",
+     "q": "“而我们的血，将为您架起，奔腾的车舆。”",
+     "src": "story2/13-21 殷红君主__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-43"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "孽茨雷",
+   "kind": "师生",
+   "strength": 2,
+   "summary": "教过她打仗，两次见证她的死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "您曾是战争议会的领袖，也曾是我与特雷西斯的导师。",
+     "src": "story2/BB-1 宏伟愿景__END.wiki"
+    },
+    {
+     "who": "孽茨雷",
+     "q": "我见证了她的死。她值得所有萨卡兹的尊重。",
+     "src": "story2/14-11 所谓“英雄”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "喀利喀",
+   "kind": "守墓人与闯入者",
+   "strength": 2,
+   "summary": "炸了他守的墓，听到殿下残响，抢走装备",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "喀利喀",
+     "q": "特蕾西娅殿下已经远去，她最后的残响由你拾起。",
+     "src": "story2/14-6 确认交战视界__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "我炸了你的老巢，你竟然还这么心平气和？",
+     "src": "story2/14-6 确认交战视界__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "飞空艇的“幽灵”",
+   "kind": "旧日同僚",
+   "strength": 2,
+   "summary": "丢给他手雷骂他懦夫，他后来用它战死",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "W",
+     "q": "拿着这个手雷，继续保护殿下吧。",
+     "src": "story2/14-16 抢占舷侧区域__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "那个疯女人扔给我，让我保护殿下。",
+     "src": "story2/14-17 核心舱攻防战__BEG.wiki"
+    }
+   ],
+   "note": "14-16 里挨骂的巴别塔成员，靠 14-17 最后一个“幽灵”的回忆认出是同一人。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "Mon3tr",
+   "kind": "临时搭档",
+   "strength": 2,
+   "summary": "互相嫌弃，却一起护着博士闯进核心",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "我在考虑一件很重要的事，Mon3tr，现在别惹我。",
+     "src": "story2/14-16 抢占舷侧区域__BEG.wiki"
+    },
+    {
+     "who": "W",
+     "q": "小怪物，要是你护不住他，老女人可一定会找你麻烦。",
+     "src": "story2/14-16 抢占舷侧区域__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-24"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "赦罪师首领",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "和两位同伴迎战他，掷枪击落他的荆棘冠冕",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "玛嘉烈掷出了剑枪，枪尖正中奎萨图什塔手中旋转的荆棘冠冕。",
+     "src": "story2/14-12 使徒__END.wiki"
+    },
+    {
+     "who": "奎萨图什塔",
+     "q": "小马驹，像你这样的天马……我过去杀死过不知多少。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-13"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "闪灵",
+   "b": "萨卢斯",
+   "kind": "同族、对头",
+   "strength": 2,
+   "summary": "设家宴留她回去，闪灵说他们不是家人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卢斯",
+     "q": "闪灵……闪灵，我们真是好久没有像过去那样，坐在餐桌旁好好聊天了。",
+     "src": "story2/11-10 异路相对__NBT.wiki"
+    },
+    {
+     "who": "萨卢斯",
+     "q": "闪灵呀……你真的打算这么一走了之？",
+     "src": "story2/11-10 异路相对__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "喀利喀",
+   "b": "赦罪师首领",
+   "kind": "旧仆与旧主",
+   "strength": 2,
+   "summary": "失败的容器自我流放，危急时来接他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "喀利喀",
+     "q": "我侍奉的殿下……奎萨图什塔，超越历史的雄主，在时间的长河中，他如同巨人。",
+     "src": "story2/14-6 确认交战视界__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "喀利喀和奎萨图什塔的身影没入祭坛的残骸中。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿米娅",
+   "b": "死魂灵长者",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "他骂她虚伪，她看完他的一生落泪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "船舱中的影子",
+     "q": "异族的魔王，我不会再为你而多费口舌！",
+     "src": "story2/14-16 抢占舷侧区域__END.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "死魂灵，我没有一刻移开目光。",
+     "src": "story2/12-16 天边的火烧云__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-47"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "玛瑞拉",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "拒绝处死她，问了她的名字",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "不是的，玛瑞拉。我拒绝让你死在这里，死在我手上。",
+     "src": "story2/14-3 破解锤砧战术__BEG.wiki"
+    },
+    {
+     "who": "“司机”",
+     "q": "……您得到了一个……是三个萨卡兹永远的忠诚。",
+     "src": "story2/14-12 使徒__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-49"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "孽茨雷",
+   "b": "威灵顿公爵",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "威灵顿率旗舰攻他的王座，没分出胜负",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "威灵顿公爵",
+     "q": "孽茨雷，我会战胜你。",
+     "src": "story2/14-8 抵近支援作战__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "威灵顿是个值得一战的对手，可衰老很快就会将他带走。",
+     "src": "story2/14-9 应对饱和打击__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-39"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "孽茨雷",
+   "b": "菈玛莲",
+   "kind": "旧日战友",
+   "strength": 2,
+   "summary": "一起守过卡兹戴尔，后来和她儿子打",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "孽茨雷",
+     "q": "我曾与菈玛莲并肩作战数十年，战场横跨城市与荒原。",
+     "src": "story2/14-11 所谓“英雄”__BEG.wiki"
+    },
+    {
+     "who": "孽茨雷",
+     "q": "论咒言的天赋，你确实胜过我认识的所有女妖，包括菈玛莲。",
+     "src": "story2/14-11 所谓“英雄”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "孽茨雷",
+   "b": "特雷西斯",
+   "kind": "师生、君臣",
+   "strength": 2,
+   "summary": "教过他打仗，替他守到最后",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特雷西斯",
+     "q": "看来孽茨雷履行了与我的约定……",
+     "src": "story2/15-2 执此剑者__END.wiki"
+    },
+    {
+     "who": "孽茨雷",
+     "q": "食腐者也必须践行对摄政王的承诺。",
+     "src": "story2/14-9 应对饱和打击__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "普瑞赛斯",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "她定下计划，由哥哥夺走普瑞赛斯的权限",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特雷西斯",
+     "q": "斩断他们对“阿喃那”的掌控，夺下了它的权限——",
+     "src": "story2/15-16 永恒与此刻的误差__NBT.wiki"
+    },
+    {
+     "who": "普瑞赛斯",
+     "q": "……你们的确在我的项目里非法搭建了后门，还屏蔽了我的部分权限。",
+     "src": "story2/15-16 永恒与此刻的误差__NBT.wiki"
+    },
+    {
+     "who": "普瑞赛斯",
+     "q": "你所说的两个人，我的确在源石内部见过他们。",
+     "src": "story2/15-17 “她”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-23"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "没写"
+   ]
+  },
+  {
+   "a": "逻各斯",
+   "b": "萨卡兹锅炉工",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "锅炉停不下来，他用咒言减慢引擎的燃料",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹锅炉工",
+     "q": "哀珐尼尔，我的确需要你的协助——",
+     "src": "story2/15-13 成为你的眼睛__END.wiki"
+    },
+    {
+     "who": "Logos",
+     "q": "能源动力层的核心设备分布之广，哪怕是您也无暇顾及所有。",
+     "src": "story2/15-13 成为你的眼睛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-27"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "萨卡兹锅炉工",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "锅炉工看出她消沉，约她喝酒讲特雷西斯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹锅炉工",
+     "q": "阿斯卡纶，你从维多利亚回来之后，变得比过往消沉了。",
+     "src": "story2/15-5 喧哗争端__BEG.wiki"
+    },
+    {
+     "who": "萨卡兹锅炉工",
+     "q": "况且，我也想从你这听听特雷西斯的事。",
+     "src": "story2/15-5 喧哗争端__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-28"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "妮芙",
+   "b": "泥岩",
+   "kind": "相识，争论过",
+   "strength": 2,
+   "summary": "合力制住巨像，争论外族人能不能进城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "妮芙",
+     "q": "当务之急是将那块碎片取出来，泥岩，帮帮我吧。你创造了这个巨像，应该也能控制它。",
+     "src": "story2/KR-ST3 披床单的怪物__NBT.wiki"
+    },
+    {
+     "who": "泥岩",
+     "q": "妮芙，以前，不久以前……这座城里，也不只有萨卡兹。",
+     "src": "story2/KR-ST3 披床单的怪物__NBT.wiki"
+    }
+   ],
+   "note": "妮芙起先劝她带外族同伴出城，后来自己也写下“外族人也不必再挤在城外”的愿望。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泥岩",
+   "b": "棍子",
+   "kind": "老大和队员",
+   "strength": 2,
+   "summary": "他被人打断胳膊，她抢光那人的活替他出气",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泥岩",
+     "q": "那是他在工地上和别人抢活干，被人家用钢筋打断的。",
+     "src": "story2/KR-ST3 披床单的怪物__NBT.wiki"
+    },
+    {
+     "who": "泥岩",
+     "q": "我怎么没替你出头？我把那人的活全干了，他晒了一天，连一粒玉米都没领到。",
+     "src": "story2/KR-ST3 披床单的怪物__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-39"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "死魂灵长者",
+   "kind": "没跟他走",
+   "strength": 2,
+   "summary": "当年也被他找上，锡人没跟他走，没进熔炉",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "锡人",
+     "q": "我？其实，他当时也找到了我，但我没和他一起走。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "锡人",
+     "q": "虽然你们被天上那家伙一个个抓来丢进了这里，但熔炉里的生活马上要成为一段往事了。",
+     "src": "story2/RO4-END-1__NBT.wiki"
+    }
+   ],
+   "note": "“他”没点名；旁白写明，熔炉里的死魂灵是被死魂灵长者掷进去的，锡人两次说的是同一个人。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-12"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "埃芒加德",
+   "kind": "搭救",
+   "strength": 2,
+   "summary": "埃芒加德差点迷失在死魂灵里，他喊她退出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃芒加德",
+     "q": "刚才，我将碎片还给大熔炉，却差点迷失在死魂灵的意识中，是锡人先生救了我。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "锡人",
+     "q": "年轻人有冲劲是好事，可你潜得太深了，最好还是有我这种老家伙站在岸上看着",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-05"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "弗莱蒙特",
+   "kind": "老相识",
+   "strength": 2,
+   "summary": "回乡想瞒着他，还是在熔炉被他拦下问归期",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "锡人",
+     "q": "你的老师不会是那个倔老头子吧？那还是别告诉他了，否则我这假期就算是彻底报废了。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "但当锡人路过他身边时，弗莱蒙特伸手拦住了去路。",
+     "src": "story2/RO4-END-1__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-10"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "弗莱蒙特",
+   "kind": "拌嘴的同僚",
+   "strength": 2,
+   "summary": "仪式上互相拆台，事后又吵了好几天",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弗莱蒙特",
+     "q": "唉，维什戴尔，到底谁让你上来的？我不是吩咐了埃芒加德，不准让其他人围观仪式吗？",
+     "src": "story2/KR-ST1 如烟花般坠地__NBT.wiki"
+    },
+    {
+     "who": "埃芒加德",
+     "q": "你知道吗，这几天老师他和维什戴尔吵了不少架，他俩听起来比熔炉里的老祖宗还要疯！",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-48"
+   ],
+   "checked": true
+  },
+  {
+   "a": "克伦妮",
+   "b": "魔王",
+   "kind": "隔空的引路人",
+   "strength": 2,
+   "summary": "得到疑似她的礼服手稿，从此学起制衣",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "克伦妮",
+     "q": "除了写了一半的“为了AM”和这件礼服的框架，其他的什么都没有。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "让一个捡起冠冕的织衣匠，无数萨卡兹魔王中的一位，成为巴别塔的特蕾西娅。",
+     "src": "story2/14-21 万千愿景__END.wiki"
+    }
+   ],
+   "note": "没点名。设计师是卡兹戴尔的萨卡兹，手稿写“为了AM”，据说在魂灵熔炉蓝图上签过名；特蕾西娅自称织衣匠。",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-50"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莫斯提马",
+   "b": "克伦妮",
+   "kind": "老主顾",
+   "strength": 2,
+   "summary": "冒险到卡兹戴尔城外，给她送三匹布料",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "你订购的货物——三匹大炎特等柔光绸，送到了，验一下货吧。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    },
+    {
+     "who": "克伦妮",
+     "q": "多谢，莫斯提马，一路过来辛苦了。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-14"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "妮芙",
+   "kind": "萍水相逢",
+   "strength": 2,
+   "summary": "城外相遇，拿糖果换了她的烤面团",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "你好啊，小笞心魔，今天天气不错呢。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "毕竟你没用铳对着我扫射，也没有把我的角掰下来挂在腰间当战利品。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-15"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "妮芙",
+   "b": "克伦妮",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "追她出城，被她接住，替她试礼服",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "妮芙",
+     "q": "要不是您刚刚飞过来拉了我一把，我真要直接摔地上了。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "妮芙看清了克伦妮工作台上的衣服，那似乎是件礼服，但却并不是克伦妮的尺寸。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-49"
+   ],
+   "checked": true
+  },
+  {
+   "a": "妮芙",
+   "b": "卡莱莎",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "误戴她的花冠掉进她的记忆，又掀翻她的屋子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "妮芙",
+     "q": "梦里我一会儿变成你在战场上飞来飞去，一会儿又和你在雪地里泡冰泉",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    },
+    {
+     "who": "卡莱莎",
+     "q": "她招惹了老祖宗，毁掉了我的屋子。现在当然要帮我修好之后才能走了。",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "卡莱莎",
+   "b": "孽茨雷",
+   "kind": "分道扬镳",
+   "strength": 2,
+   "summary": "拒了军衔，不跟他打那场他期待已久的战争",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "食腐者之王",
+     "q": "卡莱莎，你拒绝了军事委员会颁给你的军衔。",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    },
+    {
+     "who": "“北风女巫”",
+     "q": "宗长，不，孽茨雷，他一定要这么做。而你……",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    }
+   ],
+   "note": "两句都出自卡莱莎用自己回忆做的梦境，孽茨雷此时已经战死。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "妮芙",
+   "b": "孽茨雷",
+   "kind": "萍水相逢",
+   "strength": 2,
+   "summary": "在卡莱莎的回忆里撞见他，陪他聊起烤红薯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "妮芙",
+     "q": "我没认错的话……您应该是课本上的……孽茨雷阁下？",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    },
+    {
+     "who": "食腐者之王",
+     "q": "笞心魔，在你来时，伦蒂尼姆的战争是否已经结束？",
+     "src": "story2/KR-ST5 女巫与下午茶__NBT.wiki"
+    }
+   ],
+   "note": "这段发生在卡莱莎用回忆做的梦境里，不是孽茨雷本人在场。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "妮芙",
+   "b": "阿米娅",
+   "kind": "初识",
+   "strength": 2,
+   "summary": "拉她吃饭聊天，她由此开始了解罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "卡特斯似乎很高兴，拉着妮芙家长里短地聊了许久，被其他人拉去工作前，还帮妮芙准备了一顿便餐",
+     "src": "ops2/妮芙.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "于是妮芙开开心心地登上舰船准备去和阿米娅聊聊天",
+     "src": "ops2/妮芙.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-33"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "赫德雷",
+   "kind": "恩义",
+   "strength": 2,
+   "summary": "她记得他的名字和家族，他为此替W冒险",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "特蕾西娅殿下她……记得我的名字。还有我的家族。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "赫德雷，他是个优秀的指挥官，只是，他似乎比表面上还要厌恶战争。",
+     "src": "story2/VI-ST4 我所思不止于此__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "W（前任）",
+   "kind": "继承",
+   "strength": 2,
+   "summary": "捡起他留下的刀和铳，接过他的代号",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "她冒险捡起了W的刀，还有那把铳，然后正大光明地站在我们的面前。",
+     "src": "story2/DM-1 埋藏__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "“W，旧的那个，已经结算。新的这个，麻烦，十颗，视情况加价。”",
+     "src": "story2/DM-1 埋藏__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊内丝",
+   "b": "Scout",
+   "kind": "旧战友",
+   "strength": 2,
+   "summary": "追杀他时盼他逃掉，他劝她用眼睛看清真相",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "但愿你能就这么逃掉……",
+     "src": "story2/DM-7 龟裂__BEG.wiki"
+    },
+    {
+     "who": "Scout",
+     "q": "用你的眼睛看清真相，在那之前不要白白死去。",
+     "src": "story2/DM-7 龟裂__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-20"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "加尔森",
+   "kind": "上下级",
+   "strength": 2,
+   "summary": "他下令要杀她，她借刀除掉他、接管佣兵",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "你要知道，加尔森一直在怀疑你，他下过命令，让我杀了你。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "你把加尔森杀了，还重组了雇佣兵，这件事必须有人汇报给摄政王。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊内丝",
+   "b": "塔露拉",
+   "kind": "看破",
+   "strength": 2,
+   "summary": "看出她有两个影子，赶去报信时遭整合运动伏击",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "她只说过，塔露拉似乎有“两个影子”。从她的反应来看，这并不是普通法术干扰的结果。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    },
+    {
+     "who": "整合运动士兵",
+     "q": "刚才发生的袭击波及了这里，萨卡兹雇佣兵小队长之一的伊内丝，死亡。",
+     "src": "story2/DM-7 龟裂__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-25"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "赫德雷",
+   "b": "爱国者",
+   "kind": "受教",
+   "strength": 2,
+   "summary": "受他影响，不再想逃，回伦蒂尼姆述职",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "离开卡兹戴尔，再离开这里，又能怎么样？爱国者已经教给我够多了。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    },
+    {
+     "who": "W",
+     "q": "这么短的时间里，你被他影响很多。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-28"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "爱国者",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "他离乡时误会了她，后来向佣兵打听她的事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "爱国者",
+     "q": "那时我，年轻气盛，现在看，全是一时冲动。我误会了，殿下的意思。",
+     "src": "story_text/7-18 爱国者之死__BEG.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "只是，在很久以前，我见过，特蕾西娅。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-29"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "炎客",
+   "kind": "佣兵旧识",
+   "strength": 2,
+   "summary": "拉拢不成没杀他，还点出仇人可能在哪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "尊敬的刀术师队长，策划了那次的阴谋，让你变成现在这样子的人，说不定就在你要去的地方哦？",
+     "src": "story2/SW-ST2 破局者__NBT.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "……如果是以前，你会毫不犹豫地杀了炎客，用他的性命蒙蔽整合运动。",
+     "src": "story2/DM-8 离散__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-10"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "赫德雷",
+   "b": "赦罪师首领",
+   "kind": "软禁",
+   "strength": 2,
+   "summary": "听完他的汇报，把他扣在伦蒂尼姆不放走",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "赦罪师",
+     "q": "你暂时先不用回去了。漫长的路程会耽误太多时间，而那里发生的一切正在加速。",
+     "src": "story2/DM-8 离散__END.wiki"
+    },
+    {
+     "who": "萨卡兹信使",
+     "q": "这意思是……我们都被软禁了？",
+     "src": "story2/DM-8 离散__END.wiki"
+    }
+   ],
+   "note": "原文只写“赦罪师”，没说是首领；他自称“殿下与我自有判断”，后来被卫兵叫首领的也是这个称呼。",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "奥达",
+   "b": "曼弗雷德",
+   "kind": "旧缘",
+   "strength": 2,
+   "summary": "儿时牵他出城找爹，后来送来他爹的遗物",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "勇敢的孩子",
+     "q": "那走吧，我带你一起去找爸爸妈妈。不过，出去的话，会有很多坏人，你怕吗？",
+     "src": "story2/BB-2 命途何在__BEG.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "收好吧。城里最近有些骚乱，你的父亲……很不幸。",
+     "src": "story2/BB-3 无声破裂__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "真言",
+   "b": "魔王",
+   "kind": "议长与部下",
+   "strength": 2,
+   "summary": "听她汇报完任务，盼她把巴别塔当成家",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "但我希望，有一天你们能将巴别塔真正当作自己的家。",
+     "src": "story2/真言__干员密录__1.wiki"
+    },
+    {
+     "who": "Mantra",
+     "q": "也许你听到的确实是萨卡兹的传说，议长只是在为我澄清。",
+     "src": "story2/16-6 痛觉明灭__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-31"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "赫德雷",
+   "kind": "雇主与佣兵",
+   "strength": 2,
+   "summary": "放他离开巴别塔，又给了他活干",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "你们决定离开，继续以自由佣兵的身份浪迹大地，我没有理由阻止。",
+     "src": "story2/DM-5 旗帜__END.wiki"
+    },
+    {
+     "who": "赫德雷",
+     "q": "幸好凯尔希医生为我们提供了一些特别合约，至少还有工作，日子还能过。",
+     "src": "story2/DM-5 旗帜__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-27"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "伊内丝",
+   "kind": "雇主与佣兵",
+   "strength": 2,
+   "summary": "凯尔希暗示她别用法术，她看出对方有人情味",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "……不是没用，是不敢，凯尔希医生暗示过我。",
+     "src": "story2/DM-5 旗帜__END.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "凯尔希医生很古怪，她有着近乎机械的部分，但是这台机械意外地充满人情味。",
+     "src": "story2/DM-5 旗帜__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-24"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "“疤眼”",
+   "kind": "交易与决裂",
+   "strength": 2,
+   "summary": "先要他派佣兵进城，六十年后被他拦在门外",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“疤眼”",
+     "q": "说到这儿，我有一事不解，殿下。虽然我答应帮助您……",
+     "src": "story2/BB-1 宏伟愿景__BEG.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "“疤眼”，你何时有资格来干预卡兹戴尔的决议了？",
+     "src": "story2/BB-5 激变烽烟__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "尤莉叶",
+   "kind": "追随",
+   "strength": 2,
+   "summary": "离开佣兵群随她走，接了回不来的任务",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "一起走吧，尤莉叶，接下来我们还有得忙呢。",
+     "src": "story2/BB-5 激变烽烟__BEG.wiki"
+    },
+    {
+     "who": "刺杀者",
+     "q": "是特蕾西娅殿下亲自刺绣的，而它此刻正微微发烫，我知道……这意味着什么。",
+     "src": "story2/BB-ST-1 未完成的告别__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿斯卡纶",
+   "b": "尤莉叶",
+   "kind": "战友",
+   "strength": 2,
+   "summary": "送她去赴死，骗殿下说人已经出发",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿斯卡纶",
+     "q": "抱歉，尤莉叶。也许你是想见殿下一面的。",
+     "src": "story2/BB-8 终局倒计时__BEG.wiki"
+    },
+    {
+     "who": "尤莉叶",
+     "q": "大家都是差不多的路数，我还没赢过你几次就要走了，心里过不去。",
+     "src": "story2/BB-8 终局倒计时__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-27"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "特雷西斯",
+   "b": "尤莉叶",
+   "kind": "刺客与目标",
+   "strength": 2,
+   "summary": "来杀他，殿下死后改向他效忠",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "刺杀者",
+     "q": "……我们，向你效忠，摄政王。",
+     "src": "story2/BB-ST-1 未完成的告别__NBT.wiki"
+    },
+    {
+     "who": "尤莉叶",
+     "q": "我会把对你的憎恨，带进坟墓。",
+     "src": "story2/BB-ST-1 未完成的告别__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "以勒什",
+   "kind": "前任与后任",
+   "strength": 2,
+   "summary": "年轻时问他萨卡兹的未来，被他赶了出去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "终于有一天，王庭欣赏我的手艺，我得以面见以勒什。",
+     "src": "story2/BB-8 终局倒计时__END.wiki"
+    },
+    {
+     "who": "特蕾西娅",
+     "q": "他没有回答，只是将我赶了出去。",
+     "src": "story2/BB-8 终局倒计时__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "魔王",
+   "b": "教宗",
+   "kind": "河边偶遇",
+   "strength": 2,
+   "summary": "河边遇见当信使的他，谈起和平与仇恨",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "……他在河边取水，我和他搭话。我们聊了许多事情，关于历史，关于和平，关于仇恨。",
+     "src": "story2/BB-1 宏伟愿景__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "于河畔偶遇的年轻信使，教堂窗前的平和老者……她记得他，岁月亦无法干扰她的判断。",
+     "src": "story2/EG-6 慈悲遗愿__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-37"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "隐德来希",
+   "kind": "君主和探子",
+   "strength": 2,
+   "summary": "没能救下她，又来打听她是否真的走了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "隐德来希",
+     "q": "我没有能力救特蕾西娅，也没有能力救任何一艘航船。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    },
+    {
+     "who": "隐德来希",
+     "q": "所以……特蕾西娅殿下，是不是又一次离开了我们？",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "曼弗雷德",
+   "kind": "看守和囚徒",
+   "strength": 2,
+   "summary": "先设伏要他的命，撤军路上又看守他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "哦，这好像是我们第一次正式见面吧，自我介绍一下，我是巴别塔的成员，也是来收走你的烂命的人，你可以叫我W。",
+     "src": "story2/14-13 自原点中降临__NBT.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "你确定让W看守曼弗雷德是个好主意？",
+     "src": "story2/SE-ST6 未明启示__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊内丝",
+   "b": "戴菲恩",
+   "kind": "救命换合作",
+   "strength": 2,
+   "summary": "用影子救下她，换她母亲出面牵制开斯特",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "戴菲恩",
+     "q": "我很坦诚，伊内丝女士，你的这些源石技艺……确实救了我一命。",
+     "src": "story2/12-13 逆光阴影__END.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "我相信，你可以说服你的母亲帮这个忙。",
+     "src": "story2/12-13 逆光阴影__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-14"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "赫德雷",
+   "b": "渡桥",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "渡桥来骗他刻蜡纸，他反把积蓄借给渡桥",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫德雷",
+     "q": "这些钱借给你，不着急还，慢慢来就好。",
+     "src": "story2/渡桥__干员密录__1.wiki"
+    },
+    {
+     "who": "珀耳",
+     "q": "我怎么还能要您的钱！说句实话，就算把欠那些帮派的钱还了，我也用不上这么多。",
+     "src": "story2/渡桥__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫德雷",
+   "b": "妮芙",
+   "kind": "互相帮衬",
+   "strength": 2,
+   "summary": "订了五十份她推销的报纸，还送来铅活字",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "妮芙",
+     "q": "等明天一早，我就把您订阅的五十份报纸带过来！",
+     "src": "story2/渡桥__干员密录__2.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "还有赫德雷先生送来的铅活字",
+     "src": "story2/渡桥__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "夜莺",
+   "b": "阿米娅",
+   "kind": "牵挂",
+   "strength": 2,
+   "summary": "阿米娅觉得自己有责任，要帮她走出牢笼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "我会和闪灵，和临光，以及博士一起，尽我所能。我不希望自己仅仅是成为夜莺小姐的朋友而已。",
+     "src": "ops2/夜莺.wiki"
+    },
+    {
+     "who": "夜莺",
+     "q": "阿米娅小姐……每次看到她，我都会产生一种怀念的感觉……我曾在哪里，见过她？",
+     "src": "ops2/夜莺__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-30"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "塞弗林·霍索恩",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "他求死换她撤兵；她撤了，还叫人给他递火",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泥岩",
+     "q": "塞弗林·霍索恩，你死后，我会撤离这里。",
+     "src": "story2/TW-8 月光沉沦__END.wiki"
+    },
+    {
+     "who": "泥岩",
+     "q": "给那边的塞弗林长官，递个火。",
+     "src": "story2/TW-8 月光沉沦__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-33"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "灰喉",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "拿箭指过她，临别劝她换条路走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "灰喉",
+     "q": "把武器放下，这次不会放水了，泥岩。",
+     "src": "story2/TW-8 月光沉沦__END.wiki"
+    },
+    {
+     "who": "灰喉",
+     "q": "你有另一个选择，泥岩。",
+     "src": "story2/TW-S-2 一束哀悼__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-40"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "见行者",
+   "kind": "求助",
+   "strength": 2,
+   "summary": "他提出扮成她的俘虏进卡兹戴尔，她说可行",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泥岩",
+     "q": "你说的这个计划，是合理的，可以尝试。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "泥岩小姐……这件事，可以拜托你吗？",
+     "src": "story2/见行者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-08"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "铃兰",
+   "b": "泥岩",
+   "kind": "对手变同伴",
+   "strength": 2,
+   "summary": "战场上拖慢过她的法术，后来劝她留下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹战士",
+     "q": "减缓了泥岩的法术生效时间……真是奇异的技巧。",
+     "src": "story2/TW-8 月光沉沦__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "干员亚叶和干员铃兰的劝说，也促使泥岩最终选择留在了罗德岛",
+     "src": "ops2/泥岩.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-30"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "陨星",
+   "b": "萨卡兹教师",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "教她认字算数，把没写完的词典留给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹教师",
+     "q": "那个词我还没有收录进去，如果未来某一天有人让你理解了它，就代我把它写上去吧。",
+     "src": "story2/陨星__干员密录__1.wiki"
+    },
+    {
+     "who": "钝镝",
+     "q": "这些天，我一直很想找个机会谢谢你，你教给我的很多东西，都令我受益匪浅。",
+     "src": "story2/陨星__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-16"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "镜匠",
+   "b": "奥达",
+   "kind": "寻人的和线索",
+   "strength": 2,
+   "summary": "打听童年见过的卡普里尼，疑是他母亲",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥达",
+     "q": "我没办法确定她想找的那名卡普里尼就是……我母亲。",
+     "src": "ops_new/镜匠.wiki"
+    },
+    {
+     "who": "奥达",
+     "q": "但卡莱朵却能清晰地讲出她记得的那名卡普里尼的容貌，甚至还有类似于角弯了几个圈的细节。",
+     "src": "ops_new/镜匠.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "镜匠",
+   "b": "可露希尔",
+   "kind": "教她做生意",
+   "strength": 2,
+   "summary": "教她别卖太便宜，她转头就送大家小玻璃兽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "当听到卡莱朵报出不高不低的定价后，可露希尔才满意地宣布这次授课圆满结束。",
+     "src": "ops_new/镜匠.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "“哎……白教了！这样不是又亏了嘛。”可露希尔嘟囔了一句。",
+     "src": "ops_new/镜匠.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-29"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "奥达",
+   "b": "可露希尔",
+   "kind": "替他改武器",
+   "strength": 2,
+   "summary": "把重锤和父母留下的巨剑并成一件武器",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "来到巴别塔后，可露希尔重组了重锤与巨剑，令其能够在战场上发挥更大作用",
+     "src": "ops2/奥达.wiki"
+    },
+    {
+     "who": "奥达",
+     "q": "可露希尔小姐，我按你说的拿了更多的材料过来，好沉！",
+     "src": "story2/BB-ST-2 在疲惫中苏醒__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-27"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "奥达",
+   "b": "渡桥",
+   "kind": "同乡",
+   "strength": 2,
+   "summary": "让船上的孩子去缠他，说他也是孩子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "他们从帮忙送信的奥达干员那里听说，罗德岛上来了一位卡兹戴尔的“大人物”",
+     "src": "ops2/渡桥.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "渡桥便问他为什么要让那群孩子来找自己。奥达干员自称是这样回答的——“因为你也还是个孩子呀。”",
+     "src": "ops2/渡桥.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "渡桥",
+   "b": "莉丝",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "教她认字，把“顾问”的名号传给她后离城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "渡桥",
+     "q": "莉丝是个好孩子，光是念报纸已经不够她发挥了，也是时候让她放开手脚去做一点“顾问的工作”了。",
+     "src": "story2/渡桥__干员密录__2.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "从今天起，你就是新的顾问老大了。遇上麻烦的人会来找你",
+     "src": "story2/渡桥__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐德来希",
+   "b": "凯尔希",
+   "kind": "巴别塔旧识",
+   "strength": 2,
+   "summary": "帮她毁掉伦蒂尼姆的血魔法阵，换一条线索",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "……隐德来希，我已经如约将那位亲王的线索同步给了你留给我的频段。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "我仅能以我个人的身份感谢你破坏了杜卡雷留下的法阵，使伦蒂尼姆免于另一场灭顶之灾。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-07"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "隐德来希",
+   "b": "阿米娅",
+   "kind": "讲故事的人",
+   "strength": 2,
+   "summary": "把自己入伙的旧事当睡前故事讲给她听",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "隐德来希",
+     "q": "愿意听睡前故事吗，阿米娅？",
+     "src": "ops2/隐德来希.wiki"
+    },
+    {
+     "who": "隐德来希",
+     "q": "阿米娅，你的脑袋里也有同样的悲伤在叮当作响，对吗？",
+     "src": "ops2/隐德来希.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-38"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "塞茜莉亚",
+   "b": "塞茜莉亚的父亲",
+   "kind": "父女",
+   "strength": 2,
+   "summary": "从前夜里在城外树林见面，如今她去找他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞茜莉亚",
+     "q": "我回头，就会看到爸爸站在高高的树下面，一直看着我们，走了很远很远，他还站在那里……",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "我答应了塞茜莉亚，会带她去卡兹戴尔找她的父亲。我不能食言。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "费莉亚",
+   "b": "塞茜莉亚的父亲",
+   "kind": "恋人",
+   "strength": 2,
+   "summary": "夜里带着女儿出城，到树林里和他见面",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞茜莉亚",
+     "q": "每次要见爸爸的时候，妈妈就会准备很久，带着我在晚上出门，走很远很远……走到树林里。",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "病重的母亲",
+     "q": "等你见到爸爸，替妈妈告诉他，妈妈也很想他。",
+     "src": "story2/GA-ST-1 风云际会__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-07"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "送葬人",
+   "b": "莱蒙德",
+   "kind": "约定",
+   "strength": 2,
+   "summary": "替他保管杰拉尔德的匕首，等他来取",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱蒙德",
+     "q": "等到那时候，我才有资格接下它。我会再回来找你。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "在那之前，我会替你保管。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-38"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "杰拉尔德",
+   "b": "爱琳",
+   "kind": "同袍、心上人",
+   "strength": 2,
+   "summary": "一起离开卡兹戴尔到修道院，她先他而去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "爱琳",
+     "q": "你也别再想之前的事了。我们那时离开卡兹戴尔，已经背弃了特蕾西娅殿下……杰拉尔德，我们回不了头了。",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "爱琳是真的喜欢这里的钟声。一直到她走的那天，还坚持等到钟声响起，才合眼。",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "杰拉尔德",
+   "b": "赫曼",
+   "kind": "头领和部下",
+   "strength": 2,
+   "summary": "挡在费德里科铳口前，不让他杀变异的赫曼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰拉尔德",
+     "q": "但我不能让你对赫曼动手。",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "我会留下。活要见人死要见尸，我会找到赫曼。",
+     "src": "story2/HE-3 岂可空手回天府？__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "杰拉尔德",
+   "b": "魔王",
+   "kind": "追随又离开",
+   "strength": 2,
+   "summary": "看不见她描绘的未来，带人离开了卡兹戴尔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰拉尔德",
+     "q": "我曾追随殿下，但不知道什么时候起，我不再能看见殿下描绘的图景……",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    },
+    {
+     "who": "爱琳",
+     "q": "我们那时离开卡兹戴尔，已经背弃了特蕾西娅殿下……杰拉尔德，我们回不了头了。",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "赫曼",
+   "b": "奥卢斯",
+   "kind": "引她入教的主教",
+   "strength": 2,
+   "summary": "她身体变异后，奥卢斯带她离开修道院",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫曼",
+     "q": "只是，您说错了一点，奥卢斯……主教阁下。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    },
+    {
+     "who": "奥卢斯",
+     "q": "再次……欢迎你的加入，赫曼。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "歧法",
+   "b": "添头",
+   "kind": "牧首和孕妇",
+   "strength": 2,
+   "summary": "劝怀孕的添头留下，又陪她学会了祷告",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "添头",
+     "q": "是，你们这有床有饭，你们的头头……那个“牧首”，也说了不会把我怎么样。",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "牧首在她背后，微微俯身，轻柔地陪她一同祷告。",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    }
+   ],
+   "note": "相处在梦里；现实中添头生产时还在祷告，孩子头戴光环。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-28"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "锁与匙里的存在",
+   "kind": "持有者与寄居者",
+   "strength": 2,
+   "summary": "背着它四处走，问过它想不想出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "对了，还有句话要带给你。锁与匙里的那家伙让我告诉你——",
+     "src": "story2/GA-5 葬礼__END.wiki"
+    },
+    {
+     "who": "莫斯提马",
+     "q": "其实我也问过它，有没有想过出来。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-14"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "止颂",
+   "b": "埃芒加德",
+   "kind": "没有血缘的姐弟",
+   "strength": 2,
+   "summary": "看着他被捡回来养大，危急时赶来和他并肩",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃芒加德",
+     "q": "莱辛，我另类的弟弟……我会在风中留意你的声音。",
+     "src": "story2/ZT-9 幻想曲“赠答”__END.wiki"
+    },
+    {
+     "who": "埃芒加德",
+     "q": "我还记得好多年前，当老师把你从宪兵队手中救出来的时候，我们都以为你很快就会死掉的。",
+     "src": "story2/ZT-9 幻想曲“赠答”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-1-34"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "弗莱蒙特",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "他要放逐她，她攀着丝线闯进荒域",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弗莱蒙特",
+     "q": "阿尔图罗，你不愿意放弃，那就死在这里。",
+     "src": "story2/ZT-7 协奏曲“复活”__BEG.wiki"
+    },
+    {
+     "who": "弗莱蒙特",
+     "q": "呵呵，倒是你，竟然敢攀着巫妖的丝线主动被“放逐”……真是给了我不少惊喜。",
+     "src": "story2/ZT-7 协奏曲“复活”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-24"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "帕拉斯",
+   "b": "萨卡兹护卫",
+   "kind": "护卫",
+   "strength": 2,
+   "summary": "替她联系罗德岛治病，她执意上阵，他气走了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "是她的萨卡兹护卫先联系了罗德岛，希望我们给出对矿石病人完整的治疗方案。",
+     "src": "ops2/帕拉斯.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "于是，始终没有透露过自己名字的萨卡兹护卫先生气呼呼地离开了。",
+     "src": "ops2/帕拉斯.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-26"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "PhonoR-0",
+   "b": "菈玛莲",
+   "kind": "声音的主人",
+   "strength": 2,
+   "summary": "菈玛莲把声音给了她，又借她的眼看大地",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "PhonoR-0",
+     "q": "虽然使用了菈玛莲的声音，但我并非她本人。",
+     "src": "ops2/PhonoR-0__语音记录.wiki"
+    },
+    {
+     "who": "菈玛莲",
+     "q": "我只是被允许借用了PhonoR-0的眼睛。",
+     "src": "story2/PhonoR-0__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-23"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "碎骨",
+   "kind": "利用",
+   "strength": 2,
+   "summary": "撺掇他伏击博士送了命，还应下照顾米莎",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "没错哦。杀死敌方指挥官，很简单吧。",
+     "src": "story2/3-3 回旋__END.wiki"
+    },
+    {
+     "who": "碎骨",
+     "q": "所以，你必须保护米莎。",
+     "src": "story2/3-3 回旋__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-02"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "米莎",
+   "kind": "绑架",
+   "strength": 2,
+   "summary": "劫走她又拿话逼她，后来承认是自己害了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "米莎，因为你，会有那么多人死去……",
+     "src": "story2/3-6 决定__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "米莎原本是不用死的。我一开始为了让切城动不起来，就那么害了她",
+     "src": "story_text/JT8-3 昂首，足践烈焰__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-03"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "爱国者",
+   "kind": "她敬重的老兵",
+   "strength": 2,
+   "summary": "老爷子死后，她按他的临终心愿停下核心城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "W",
+     "q": "在这整个整合运动里，唯一能让我多看一两眼的，也就只有那个老头了。",
+     "src": "story_text/7-19 11_15_38__NBT.wiki"
+    },
+    {
+     "who": "W",
+     "q": "老爷子，你的临终心愿我也知道，就让我他妈把这座城给你停……",
+     "src": "story_text/JT8-3 昂首，足践烈焰__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "W",
+   "b": "Guard",
+   "kind": "放过他的仇人",
+   "strength": 2,
+   "summary": "杀了Scout却放跑他，重逢时他让了路",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "W",
+     "q": "我认得出你也记得你，是我放跑了你，你想一想，我完全不用把你让给老爷子的。",
+     "src": "story_text/M8-7 恶言，报应不爽__BEG.wiki"
+    },
+    {
+     "who": "罗德岛近卫干员？",
+     "q": "够了，够了！迷迭香，让她走吧！",
+     "src": "story_text/M8-7 恶言，报应不爽__BEG.wiki"
+    }
+   ],
+   "note": "对话里他只叫“罗德岛近卫干员”；同行的迷迭香、阿米娅在前后几关都叫他 Guard。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-43"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "变形者",
+   "b": "茉莉",
+   "kind": "冒充者",
+   "strength": 2,
+   "summary": "把她关起来，顶着她的脸在学校当老师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“茉莉”",
+     "q": "把这位茉莉小姐带回去吧，中校先生。看好她。我们会留在戈尔丁女士身边，为接下来的战争取得更多情报。",
+     "src": "story2/11-6 演绎文明__BEG.wiki"
+    },
+    {
+     "who": "戈尔丁",
+     "q": "够了，别再用茉莉的语气和我说话！别再顶着那张脸！你这怪物！",
+     "src": "story2/12-4 团结就是奢望__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-44"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "死芒",
+   "b": "变形者",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "烧得他满身是火，还笑他活得可悲",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "变形者集群",
+     "q": "那条德拉克……我们不喜欢她的那些火，烧在身上难灭得很。",
+     "src": "story2/12-20 诚挚邀请__BEG.wiki"
+    },
+    {
+     "who": "爱布拉娜",
+     "q": "但这些你所自豪的财富并没有让你的生命有任何的变化。那你又是何等的可悲呢？",
+     "src": "story2/12-17 被弃之人__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-20"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "伊内丝",
+   "b": "贝林厄姆",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "嘴上互讽，却默契地一起骗过校官",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "很默契，“灰礼帽”先生。",
+     "src": "story2/12-14 捂住耳朵__END.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "你确实是个蹩脚的诗人，“灰礼帽”先生。",
+     "src": "story2/12-13 逆光阴影__END.wiki"
+    }
+   ],
+   "note": "第十二章里他只被叫作“灰礼帽”，没报名字；第十三章同一位“灰礼帽”被叫作贝林厄姆，按同一个人算。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-17"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "伊内丝",
+   "b": "曼弗雷德",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "看穿他要把公爵们引进天灾落点",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "一个绝妙的……碎片大厦的靶场。",
+     "src": "story2/12-19 飞跃，烟火__END.wiki"
+    },
+    {
+     "who": "曼弗雷德",
+     "q": "很出色，伊内丝。",
+     "src": "story2/12-20 诚挚邀请__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "明椒",
+   "b": "变形者",
+   "kind": "施舍者与伪装者",
+   "strength": 2,
+   "summary": "偷送口粮给老人考伯特，不知是他扮的",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "考伯特",
+     "q": "是的，是一个自称明椒的姑娘，我猜，她做这些应该也很不容易。",
+     "src": "story2/12-12 脱帽致敬__BEG.wiki"
+    },
+    {
+     "who": "考伯特",
+     "q": "不，考伯特只是个普通的自认是个维多利亚人的萨卡兹清洁员罢了。",
+     "src": "story2/12-16 天边的火烧云__BEG.wiki"
+    }
+   ],
+   "note": "老人先不报名；12-12 他说送东西的是明椒，12-16 他当场变回变形者。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "闪灵",
+   "b": "W",
+   "kind": "欠着人情",
+   "strength": 2,
+   "summary": "帮她先把夜莺送到落脚点，让她多欠一次",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "W",
+     "q": "不过，搬轮椅要另外收费，你多欠我一次。",
+     "src": "story2/12-10 广播热线正繁忙__END.wiki"
+    },
+    {
+     "who": "W",
+     "q": "说起来，你和那女的什么关系？把残疾人拖进伦蒂尼姆可不是个好主意。",
+     "src": "story2/12-10 广播热线正繁忙__END.wiki"
+    }
+   ],
+   "note": "原文没报夜莺的名字，靠“轮椅”“残疾人”和闪灵答的“我是她的罪恶”认出。",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "推进之王",
+   "b": "W",
+   "kind": "盟友，有心结",
+   "strength": 2,
+   "summary": "维娜决战时信她的情报，战后看她带萨卡兹走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "维娜",
+     "q": "既然罗德岛相信维什戴尔他们，我也相信。",
+     "src": "story2/GO-8 战火重铸之剑__BEG.wiki"
+    },
+    {
+     "who": "维娜",
+     "q": "就像你们坚持协助维什戴尔领着剩下的萨卡兹撤离，我们中的很多人都并不接受。",
+     "src": "story2/GO-2 痼疾缠身__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-40"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "推进之王",
+   "b": "长弩",
+   "kind": "放过他又判了他",
+   "strength": 2,
+   "summary": "维娜撤军时放过他，两个月后议会吊死他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹凶手",
+     "q": "你还记得我？也是，毕竟在他们大撤军的时候，是你放了我。",
+     "src": "story2/GO-1 仇怨残余__BEG.wiki"
+    },
+    {
+     "who": "不耐烦的佣兵",
+     "q": "老大，那个魔族佬被议会吊死了，但是他委托的货抢回来了。",
+     "src": "story2/GO-1 仇怨残余__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-41"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "隐德来希",
+   "b": "阿勒黛",
+   "kind": "救命与还礼",
+   "strength": 2,
+   "summary": "从娜汀手下救出她，借耳坠引她去毁祭坛",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "神秘的血魔",
+     "q": "如果你还想帮上那人的忙，就该抓紧时间了，这附近的祭坛可不止这一处。",
+     "src": "story2/GO-3 议会公决__BEG.wiki"
+    },
+    {
+     "who": "“铣痕”",
+     "q": "谢谢你之前救了我。后会无期。",
+     "src": "story2/GO-8 战火重铸之剑__BEG.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "有一支名为“铣痕”的势力，我想你要找到他们并不困难。",
+     "src": "story2/SE-ST4 河畔航船__NBT.wiki"
+    }
+   ],
+   "note": "救她的只写“神秘的血魔”，SE-ST4里凯尔希点名是隐德来希；“铣痕”是阿勒黛，GO-3里克洛维希娅叫破。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-42"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "伊内丝",
+   "b": "阿斯卡纶",
+   "kind": "旧日战友",
+   "strength": 2,
+   "summary": "她假死后露面，由阿斯卡纶担保和罗德岛签约",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "最后在阿斯卡纶的担保下与罗德岛签订了战略合作条款",
+     "src": "ops2/伊内丝.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "阿斯卡纶让我不得不接下这份“护卫”工作。",
+     "src": "ops2/伊内丝__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-01"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "闪灵",
+   "b": "灵知",
+   "kind": "旧日合作",
+   "strength": 3,
+   "summary": "灵知说两人合作过，后来她忽然消失",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "灵知",
+     "q": "她是个优秀的学者，我们曾经有过一些合作，但她在某一天忽然消失无踪，仅此而已。",
+     "src": "ops2/灵知__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kjerag-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "谢拉格"
+   ]
+  },
+  {
+   "a": "格拉尼",
+   "b": "泥岩",
+   "kind": "旧识",
+   "strength": 3,
+   "summary": "把大鲍勃和宝藏的故事讲给泥岩，让她高兴",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "格拉尼小姐与泥岩分享了一个关于赏金猎人，宝藏和误会的小故事后，泥岩难得地流露出了欣喜的情绪。",
+     "src": "ops2/泥岩.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "对了。我通过一个叫格拉尼的孩子，听说了一点你的事情。",
+     "src": "story2/FA-ST4 回首__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-38"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "娜斯提",
+   "b": "弗莱蒙特",
+   "kind": "求教",
+   "strength": 3,
+   "summary": "泡在巫妖的图书馆找答案，被他赶了出去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拂哀菈",
+     "q": "我看到你不眠不休地埋头在巫妖的大图书馆里寻找答案……把眼睛都看坏了，但弗莱蒙特那个暴脾气最后还是把你赶了出去。",
+     "src": "story2/UR-8 栖脚地__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-13"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "弗莱蒙特",
+   "kind": "老朋友",
+   "strength": 3,
+   "summary": "骂她冥顽不灵，仍命弟子保住卡兹戴尔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弗莱蒙特",
+     "q": "该说我们的殿下什么好呢？冥顽不灵，还是天赋异禀？",
+     "src": "story2/EG-6 慈悲遗愿__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-2-45"
+   ],
+   "checked": true
+  },
+  {
+   "a": "萨卡兹锅炉工",
+   "b": "魔王",
+   "kind": "旧部",
+   "strength": 3,
+   "summary": "只向她讨了看锅炉这一份工作",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "萨卡兹锅炉工",
+     "q": "但我只需要守着我的这些锅炉就好，我也只向殿下讨了这一份工作。",
+     "src": "story2/15-13 成为你的眼睛__END.wiki"
+    },
+    {
+     "who": "萨卡兹锅炉工",
+     "q": "殿下为我们留下了这个家，我们没有理由离开。",
+     "src": "story2/VI-ST3 我不知是否值得__NBT.wiki"
+    }
+   ],
+   "note": "他只说“殿下”；说她给罗德岛的人留下家、已经走了，对得上特蕾西娅。",
+   "src_parts": [
+    "recheck",
+    "kazdel-5-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泥岩",
+   "b": "阿米娅",
+   "kind": "信任",
+   "strength": 3,
+   "summary": "说自己信阿米娅，就像同伴们信自己一样",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泥岩",
+     "q": "没关系，他们相信我。就像我相信阿米娅那样。",
+     "src": "story2/KR-ST3 披床单的怪物__NBT.wiki"
+    },
+    {
+     "who": "泥岩",
+     "q": "你可以跟我一起去见见阿米娅，也不远。过了那条街就是。",
+     "src": "story2/KR-ST3 披床单的怪物__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-15"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "渡桥",
+   "kind": "打过交道",
+   "strength": 3,
+   "summary": "说他心机深；后来从哥伦比亚寄来国际新闻辑录",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "锡人",
+     "q": "那个心机很深的小家伙，对，就是你。帮我个忙，从我上衣内侧的口袋里把那个笔记本拿出来",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "还有赫德雷先生送来的铅活字、锡人先生从哥伦比亚寄来的国际新闻辑录",
+     "src": "story2/渡桥__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-16"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "锡人",
+   "b": "泥岩",
+   "kind": "点评",
+   "strength": 3,
+   "summary": "读了她烧给先祖的构想，说注定难以实现",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "锡人",
+     "q": "能看到。嘶……你的构想相当大胆，石翼魔，但这构想也许注定无法实现。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    },
+    {
+     "who": "泥岩",
+     "q": "这样的话在很多年前就有很多人讲过，很多很多年前，对另一位石翼魔。",
+     "src": "story2/KR-ST6 罐头里有什么__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-14"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "伊内丝",
+   "kind": "敬畏",
+   "strength": 3,
+   "summary": "无意间用影子试探她，看到的是悲伤和温和",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊内丝",
+     "q": "但我无意间试探过殿下，我的法术并不能直接窥探到人的内心",
+     "src": "story2/DM-5 旗帜__END.wiki"
+    },
+    {
+     "who": "伊内丝",
+     "q": "殿下她……太过悲伤了。却又无比伟岸，温和。",
+     "src": "story2/DM-5 旗帜__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "特雷西斯",
+   "b": "弗莱蒙特",
+   "kind": "来信",
+   "strength": 3,
+   "summary": "从莱塔尼亚来信，劝他别把希望押在一处",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "菈玛莲",
+     "q": "对了，这里还有另一封弗莱蒙特交给将军的私人信件。",
+     "src": "story2/BB-1 宏伟愿景__END.wiki"
+    },
+    {
+     "who": "特雷西斯",
+     "q": "不要将未来的全部希望押注在一处。",
+     "src": "story2/BB-1 宏伟愿景__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-1-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "炎客",
+   "b": "闪灵",
+   "kind": "可惜的对手",
+   "strength": 3,
+   "summary": "可惜她不再信任自己的剑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "炎客",
+     "q": "闪灵吗，可惜，她原本可以是个很强的敌手，只是在“赦罪师”们卷入那种事情以后，就连她也觉得自己的剑刃沾满了污秽吧。",
+     "src": "ops2/炎客__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-35"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "镜匠",
+   "b": "W",
+   "kind": "做镜子的主顾",
+   "strength": 3,
+   "summary": "给议长做红框镜子，她盯着看了很久",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "镜匠",
+     "q": "对，红框的是新做的，议长想把它放在自己的屋子里。刷油漆的时候，她过来盯着看了很久。",
+     "src": "ops_new/镜匠__语音记录.wiki"
+    }
+   ],
+   "note": "语音只说“议长”；战后的议长是维什戴尔，她对手下说过“以后叫议长”。",
+   "src_parts": [
+    "recheck",
+    "kazdel-3-24"
+   ],
+   "checked": true
+  }
+ ]
+}

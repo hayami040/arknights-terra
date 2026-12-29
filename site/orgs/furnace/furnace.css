@@ -1,0 +1,169 @@
+/* 卡兹戴尔城：近火的铁是暖的，外圈是冷的；火色只给炉心、关系线和选中的人。长度里的 --u 是缩放，横窗 1440×900 时是 1 */
+
+.furnace {
+  --ground: #0d0b0a;
+  --bone: #e9dfd6;
+  --sand: #c0ad9f;
+  --ash: #abb4b5;
+  --iron-lit: #c37532;
+  --ember: #d9651e;
+  --flame: #f0922f;
+  --spark: #fff0c0;
+  --sheet: #d9cfc0;
+  --char: #231b1a;
+  --soot: #5f5147;
+  --line: #a4978a;
+  --song: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  overflow: hidden;
+  background: var(--ground);
+  color: var(--bone);
+  font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  user-select: none;
+}
+.furnace:lang(zh) { text-autospace: normal; }
+.furnace a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.furnace :is(i, em) { font-style: normal; }
+.furnace [hidden] { display: none !important; }
+.furnace .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* ---------- 炉口 ---------- */
+
+.furnace .pit { position: absolute; pointer-events: none; transform-origin: 50% 50%; will-change: transform; }
+.furnace .pit img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.furnace .pit .low { opacity: 0; will-change: opacity; }
+.furnace .fire { position: absolute; }
+.furnace .blaze { position: absolute; z-index: 9; border-radius: 50%; overflow: hidden; visibility: hidden; pointer-events: none; background: #f7c36a; will-change: transform, opacity; }
+.furnace .blaze canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.furnace .blaze .flat { position: absolute; inset: 0; background: #f7c36a; }
+
+/* 打开档案时，标题和按钮底下的空铁座沉进暗里 */
+.furnace .gloom { position: absolute; inset: 0; pointer-events: none; opacity: 0; will-change: opacity; background: radial-gradient(ellipse 46% 40% at 0 0, rgb(9 8 8 / .94) 30%, transparent), radial-gradient(ellipse 34% 44% at 0 100%, rgb(9 8 8 / .94) 26%, transparent), linear-gradient(to right, transparent 26%, rgb(9 9 10 / .46) 62%); }
+.furnace[data-mode="tall"] .gloom { background: linear-gradient(to bottom, transparent 24%, rgb(9 9 10 / .5) 52%); }
+
+/* ---------- 围着炉子的人 ---------- */
+
+.furnace .world { position: absolute; inset: 0; z-index: 1; pointer-events: none; transform-origin: 50% 50%; }
+.furnace :is(.seats, .bonds, .groups) { position: absolute; inset: 0; pointer-events: none; }
+.furnace .bonds { z-index: 2; }
+.furnace .seats { display: contents; }
+.furnace .groups span { position: absolute; transform: translate(-50%, -50%); font-family: var(--song); font-weight: 900; line-height: 1.2; letter-spacing: .04em; white-space: nowrap; color: var(--sand); text-shadow: 0 0 6px var(--ground), 0 0 3px var(--ground); }
+
+.furnace .seat { position: absolute; z-index: 3; width: 0; height: 0; outline: none; pointer-events: auto; --heat: 0; }
+.furnace .seat .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
+.furnace .hex .back { fill: #2b2f3b; }
+.furnace .hex .edge { fill: none; stroke: var(--edge, #e9dccb); stroke-width: 8; }
+.furnace .hex .unknown { fill: #b3a698; }
+.furnace .hex .focus { fill: none; stroke: var(--spark); stroke-width: 5; opacity: 0; }
+.furnace .seat:focus-visible .focus { opacity: 1; }
+.furnace .seat .hex.plate { --edge: #96571f; }
+.furnace .seat.away .hex, .furnace .seat.away .hex.plate { --edge: #5f6c70; }
+.furnace .seat.dead .hex, .furnace .seat.dead .hex.plate { --edge: #4b4e4f; }
+.furnace .seat.dead image { filter: grayscale(.9) brightness(.72); }
+.furnace .seat.dead .plate image { filter: none; }
+.furnace .seat .edge { stroke: color-mix(in srgb, var(--spark) calc(var(--heat) * 100%), var(--edge, #e9dccb)); }
+.furnace .seat:hover .edge { stroke: color-mix(in srgb, var(--spark) 70%, var(--edge, #e9dccb)); }
+
+.furnace .label { position: absolute; left: 0; display: grid; justify-items: center; white-space: nowrap; text-shadow: 0 0 2px var(--ground), 0 0 3px var(--ground), 0 0 6px var(--ground), 0 0 10px var(--ground); }
+.furnace .label b { font-family: var(--song); font-weight: 900; font-size: var(--type); line-height: 1.2; }
+.furnace .label i { font-size: 12px; line-height: 15px; color: var(--ash); }
+.furnace .dead .label b { color: #bdb9b4; }
+.furnace .label em { position: absolute; top: calc(var(--type) * 1.2); display: flex; align-items: center; gap: 4px; padding-top: 1px; font-size: 12px; line-height: 18px; color: var(--spark); opacity: 0; }
+.furnace .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.furnace .label .arrow { width: 5px; height: 8px; }
+
+/* ---------- 关系线：一根烧红的芯，上面大大小小的火星，外面描一道黑，走到火上也断得开 ---------- */
+
+.furnace .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; cursor: default; --k: max(1, var(--u)); --lift: 1; }
+.furnace .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.furnace .bond path { fill: none; stroke-linecap: round; }
+.furnace .bond .under { stroke: rgb(10 5 4 / .72); stroke-width: calc(8px * var(--k) * var(--lift)); }
+.furnace .bond .core { stroke: #f2801f; stroke-width: calc(3.4px * var(--k) * var(--lift)); }
+.furnace .bond .beads { stroke: #ffc869; stroke-width: calc(4.4px * var(--k) * var(--lift)); stroke-dasharray: 0 calc(7px * var(--k)) 0 calc(5px * var(--k)) 0 calc(11px * var(--k)) 0 calc(6px * var(--k)) 0 calc(9px * var(--k)); }
+.furnace .bond .more { stroke: var(--spark); stroke-width: calc(5.8px * var(--k) * var(--lift)); stroke-dasharray: 0 calc(31px * var(--k)) 0 calc(12px * var(--k)) 0 calc(53px * var(--k)) 0 calc(19px * var(--k)); }
+.furnace .bond.s2 .under { stroke-width: calc(4.4px * var(--k) * var(--lift)); }
+.furnace .bond.s2 .core { stroke: var(--ember); stroke-width: calc(1.5px * var(--k) * var(--lift)); }
+.furnace .bond.s2 .beads { stroke: #f7a84a; stroke-width: calc(2.4px * var(--k) * var(--lift)); stroke-dasharray: 0 calc(13px * var(--k)) 0 calc(8px * var(--k)) 0 calc(19px * var(--k)); }
+.furnace .bond.s2 .more { stroke: #ffd98a; stroke-width: calc(3.2px * var(--k) * var(--lift)); }
+.furnace .bond .hit { stroke: transparent; stroke-width: 18px; stroke-linecap: butt; pointer-events: stroke; }
+.furnace .bond .head { fill: #fffbe8; }
+
+.furnace .say { position: absolute; z-index: 6; left: 0; top: 0; margin: 0; padding: 4px 12px; max-width: calc(100vw - 32px); font-size: max(14px, calc(var(--u) * 15px)); line-height: 24px; white-space: nowrap; background: rgb(13 11 10 / .93); pointer-events: none; opacity: 0; visibility: hidden; transition: opacity .16s, visibility 0s .16s; }
+.furnace .say.shown { opacity: 1; visibility: inherit; transition: opacity .16s; }
+.furnace .say b { font-weight: 600; margin-right: 12px; color: #ffc65c; }
+
+/* ---------- 标题和退回按钮 ---------- */
+
+.furnace .brand { position: absolute; z-index: 7; margin: 0; text-wrap: balance; outline: 2px solid transparent; outline-offset: 6px; pointer-events: none; }
+.furnace .brand img { display: block; height: 100%; width: auto; }
+.furnace .brand .soft { position: absolute; left: 0; top: 0; opacity: 0; }
+.furnace .brand:focus-visible { outline-color: var(--spark); }
+.furnace .ways { position: absolute; z-index: 7; left: calc(var(--u) * 36px); bottom: calc(var(--u) * 28px); display: grid; justify-items: start; gap: 8px; }
+.furnace .leave { --ink: var(--spark); font-size: max(14px, calc(var(--u) * 15px)); }
+
+/* ---------- 那页纸 ---------- */
+
+.furnace .paper { position: absolute; inset: 0; z-index: 4; width: 100%; height: 100%; visibility: hidden; pointer-events: none; }
+.furnace .file { position: absolute; z-index: 5; visibility: hidden; display: grid; grid-template: minmax(0, 1fr) / calc(var(--u) * 24px + 136px) minmax(0, 1fr); column-gap: calc(var(--u) * 24px); width: max-content; min-width: calc(var(--u) * 560px); padding: calc(var(--u) * 32px) calc(var(--u) * 36px); color: var(--char); user-select: text; }
+.furnace .draft { left: 0; top: 0; pointer-events: none; }
+.furnace .file.bare { background: var(--sheet); clip-path: polygon(0 1%, 9% 0, 31% .5%, 58% 0, 83% .6%, 99.2% 0, 100% 22%, 99.5% 47%, 100% 81%, 98.6% 97%, 96% 100%, 71% 99.3%, 44% 100%, 18% 99.4%, 1.4% 100%, .3% 88%, .9% 70%, 0 52%, .8% 33%, .2% 17%); }
+.furnace .who { align-self: start; min-width: 0; }
+.furnace .hex.large { display: block; width: calc(var(--u) * 24px + 80px); height: auto; overflow: visible; --edge: #6f5f52; }
+.furnace .hex.large .edge { stroke-width: 5; }
+.furnace .file h2 { margin: calc(var(--u) * 14px) 0 0; font-family: var(--song); font-weight: 900; font-size: max(22px, calc(var(--u) * 26px)); line-height: 1.3; text-wrap: balance; outline: 2px solid transparent; outline-offset: 2px; }
+.furnace .file h2:focus-visible { outline-color: var(--ember); }
+.furnace .who > b { display: block; margin-top: 2px; font-family: var(--song); font-weight: 900; font-size: 15px; line-height: 1.5; }
+.furnace .who > i { display: block; margin-top: 2px; font-size: 14px; line-height: 1.6; color: var(--soot); }
+.furnace .who p { margin: 6px 0 0; font-size: max(14px, calc(var(--u) * 14px)); line-height: 1.65; text-wrap: pretty; }
+.furnace .scroll { position: relative; display: grid; min-width: 0; min-height: 0; }
+.furnace .list { min-height: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); display: grid; grid-template-columns: calc(var(--u) * 4px + 20px) max-content minmax(max-content, 1fr) max-content 12px; align-content: start; }
+.furnace .list::-webkit-scrollbar { display: none; }
+.furnace .list[data-more-above] { --above: 40px; }
+.furnace .list[data-more-below] { --below: 56px; }
+/* 几列对着整张单子排，名字长短不一也不错位 */
+.furnace .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.furnace .list, .furnace .list :is(ul, li, a) { column-gap: calc(var(--u) * 4px + 6px); }
+.furnace .list ul { list-style: none; margin: 0; padding: 0; }
+.furnace .list .beyond { margin-top: 16px; }
+.furnace .list li { border-bottom: .5px solid var(--line); text-wrap: pretty; }
+.furnace .list a { align-items: center; min-height: calc(var(--u) * 12px + 20px); outline: 2px solid transparent; outline-offset: -2px; }
+.furnace .list .hex { width: calc(var(--u) * 4px + 17px); height: auto; margin-left: 2px; --edge: #6f5f52; }
+.furnace .list .edge { stroke-width: 7; }
+.furnace .list b { font-weight: 400; font-size: max(14px, calc(var(--u) * 14px)); white-space: nowrap; }
+.furnace .list .strong b { font-weight: 600; }
+.furnace .list span { font-size: max(14px, calc(var(--u) * 14px)); line-height: 1.4; padding-right: 8px; }
+.furnace .list i { font-size: max(13px, calc(var(--u) * 13px)); color: var(--soot); text-align: right; white-space: nowrap; }
+.furnace .list .arrow { grid-column: 5; width: 6px; height: 9px; justify-self: end; margin-right: 2px; color: var(--soot); }
+.furnace .list a[href]:hover { background: rgb(255 250 240 / .5); }
+.furnace .list a[href]:hover .arrow { color: #a3450f; }
+.furnace .list a:focus-visible { outline-color: #a3450f; }
+
+.furnace button.more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #e6ddcf; color: var(--char); box-shadow: 0 3px 10px rgb(35 27 26 / .28); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.furnace button.more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.furnace button.more.up { top: 0; }
+.furnace button.more.down { bottom: 0; }
+.furnace .list[data-more-above] ~ .up, .furnace .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+.furnace .draft * { visibility: hidden !important; }
+
+@supports (hanging-punctuation: first) { .furnace :is(.who p, .list li):lang(zh) { text-wrap: wrap; } }
+
+/* ---------- 竖窄窗 ---------- */
+
+.furnace[data-mode="tall"] .ways { left: 20px; bottom: 10px; grid-auto-flow: column; }
+.furnace[data-mode="tall"] .file { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); row-gap: 16px; min-width: 0; padding: 24px 24px 28px; }
+.furnace[data-mode="tall"] .who { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 18px; align-content: center; justify-self: stretch; }
+.furnace[data-mode="tall"] .portrait { grid-row: 1 / 5; align-self: center; }
+.furnace[data-mode="tall"] .hex.large { width: 84px; }
+.furnace[data-mode="tall"] .file h2 { margin: 0; }
+.furnace[data-mode="tall"] .who p { margin-top: 2px; }
+.furnace[data-mode="tall"] .list { grid-template-columns: 26px max-content minmax(0, 1fr) max-content 12px; }
+.furnace[data-mode="tall"] .list a { min-height: 34px; }
+
+@media (pointer: coarse) { .furnace .list a { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .furnace :is(.say, .say.shown, .more) { transition: none; } }
+/* “收起这一页”随档案出现时淡入，不猛地冒出一个框 */
+@media (prefers-reduced-motion: no-preference) {
+  .furnace .leave { transition: opacity .18s; }
+  @starting-style { .furnace .leave { opacity: 0; } }
+}
+/* 选人时二十几个人一起变淡，各自成层，只换透明度不重画 */
+.furnace .seat > svg, .furnace .label { will-change: opacity; }

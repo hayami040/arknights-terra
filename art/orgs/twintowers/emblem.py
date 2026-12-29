@@ -1,0 +1,25 @@
+"""没有头像的人用的双塔徽：从双塔正面图（plate.npz）做成一枚浮雕章。构图照官方蚀刻章“莱塔尼亚之秋”：左白塔、右黑塔、背后一颗放射的星；不描飘带。
+用法：art/r.sh art/orgs/twintowers/emblem.py        产物 site/orgs/twintowers/img/emblem.webp（100×115.47 的六边形放大 5 倍）"""
+import pathlib
+import cv2, numpy as np
+from PIL import Image
+ROOT = pathlib.Path(__file__).resolve().parents[3]; D = np.load(ROOT / 'out/orgs/twintowers/plate.npz'); names = {v.split(':')[1]: int(v.split(':')[0]) for v in D['names']}; X0, X1, Z0, Z1, half = D['frame']; px = float(D['px']); hexc = lambda q: np.array([int(q[i:i + 2], 16) for i in (1, 3, 5)], np.float32) / 255; lum = lambda a: a @ np.array([.2126, .7152, .0722], np.float32); smooth = lambda x, a, b: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1)).astype(np.float32); lerp = lambda a, b, t: a + (b - a) * t
+K = 5; SS = 2; W, H = 100 * K * SS, round(115.47 * K * SS); U = 14.6                                                  # U：塔身宽合六边形里几个单位
+al = np.clip(D['alpha'], 0, 1).astype(np.float32); idx = np.round(D['index']).astype(int); is_ = lambda *n: np.isin(idx, [names[i] for i in n if i in names]); h, w = al.shape; Y, X = np.mgrid[:h, :w].astype(np.float32); wx = X / px + X0
+irr = lum(D['sun'] * .70 + D['sky'] * .42) / np.maximum(lum(D['albedo']), .02); irr = np.clip(cv2.GaussianBlur((irr / np.percentile(irr[is_('ivory', 'ivoryp')], 72)).astype(np.float32), (0, 0), 1.2), 0, 1.15); void = is_('slatec', 'slit', 'ivoryd'); red = is_('cloth'); dark = is_('slate', 'plate', 'bone', 'glass', 'louver') | (is_('slatec') & (wx > -.30))
+r = 3; step = lambda a: np.maximum.reduce([np.abs(a - np.roll(a, s, x)) for s in (r, -r) for x in (0, 1)]); z = np.where(al > .5, D['depth'], 60).astype(np.float32); n = D['normal']; edge = np.clip(cv2.GaussianBlur(np.maximum(smooth(step(z), .06, .3), .55 * smooth(np.sqrt(sum(step(n[..., i]) ** 2 for i in range(3))), .5, 1.3)), (0, 0), 1.6) * 1.5, 0, 1)
+t = irr[..., None]; ivory = np.where(t < .55, lerp(hexc('#5d4d45'), hexc('#c9b697'), t / .55), lerp(hexc('#c9b697'), hexc('#fffaf0'), (t - .55) / .45)); night = np.where(t < .5, lerp(hexc('#07060a'), hexc('#17141c'), t / .5), lerp(hexc('#17141c'), hexc('#454050'), (t - .5) / .5)); blood = lerp(hexc('#3c0f10'), hexc('#c0493a'), np.clip(t * 1.1, 0, 1))
+col = np.where(dark[..., None], night, np.where(red[..., None], blood, ivory)); col = np.where((void & ~dark)[..., None], col * .30, col); col = lerp(col, np.where(dark[..., None], hexc('#d8b577'), hexc('#4a3a33')), (edge * np.where(dark, .80, .34))[..., None]); col = np.where(is_('bone')[..., None], lerp(col, hexc('#e0c48e') * (.35 + .75 * t), .75), col)
+rgba = np.concatenate([np.clip(col, 0, 1), al[..., None]], -1).astype(np.float32)
+def place(mask, at, foot):
+    """把一座塔挪到六边形里：at 是塔中心的横坐标，foot 是塔尖以下从哪开始"""
+    s = U * K * SS / px; M = np.float32([[s, 0, 0], [0, s, foot]]); cx = {'white': -half, 'black': half}[mask]; M[0, 2] = at * K * SS - (cx - X0) * px * s; keep = (wx < .10) if mask == 'white' else (wx > .10); a = rgba.copy(); a[..., 3] *= keep; a[..., :3] *= a[..., 3:]; small = cv2.GaussianBlur(a, (0, 0), .5 / s * .55); return cv2.warpAffine(small, M, (W, H), flags=cv2.INTER_LINEAR)
+yy, xx = np.mgrid[:H, :W].astype(np.float32); x, y = xx / (K * SS), yy / (K * SS); bg = lerp(hexc('#6b6080'), hexc('#17141c'), smooth(np.hypot((x - 58) * 1.15, y - 50), 6, 62)[..., None])          # 塔后面透一点暮紫，黑塔才看得出轮廓
+# 背后的星：八道长芒，中间一小团亮；星在白塔左上，照章上的位置
+sx, sy = 23., 33.; dx, dy = x - sx, y - sy; d = np.hypot(dx, dy) + 1e-3; ray = np.zeros_like(x)
+for a, L, q in ((0., 84, .62), (np.pi, 40, .62), (np.pi / 2, 60, .85), (-np.pi / 2, 40, .85), (.42, 96, .42), (-.62, 74, .42), (np.pi - .5, 40, .4), (np.pi + .62, 40, .4), (1.05, 70, .34), (2.0, 50, .34), (-1.2, 46, .34)): u, v = dx * np.cos(a) + dy * np.sin(a), -dx * np.sin(a) + dy * np.cos(a); ray = np.maximum(ray, np.where(u > 0, np.clip(1 - np.abs(v) / np.maximum(q * (1 - u / L) * 1.8, 1e-3), 0, 1) * np.clip(1 - u / L, 0, 1) ** .6, 0))
+bg = lerp(bg, hexc('#c9a869'), (np.clip(ray, 0, 1) * .74)[..., None]); bg = bg + (np.exp(-d / 4.2) * .75)[..., None] * hexc('#ffe9bd')
+rose = np.hypot(x - 82, y - 66); ang = np.arctan2(y - 66, x - 82); pat = (np.exp(-((rose - 20) / .5) ** 2) + np.exp(-((rose - 27) / .4) ** 2) + np.exp(-((np.abs(((ang * 12 / np.pi) % 2) - 1) * rose * .26) / .32) ** 2) * (rose > 7) * (rose < 27)); bg = bg + np.clip(pat, 0, 1)[..., None] * hexc('#5a5262') * .20                    # 右边暗处一点玫瑰窗的纹
+out = bg.astype(np.float32); base = 12. - (Z1 - 9.35) * U
+for m, at in (('black', 67.), ('white', 34.)): q = place(m, at, base * K * SS); sh = cv2.GaussianBlur(q[..., 3], (0, 0), 14); out = out * (1 - .45 * sh[..., None]) if m == 'white' else out; out = out * (1 - q[..., 3:]) + q[..., :3]
+low = smooth(y, 84, 114)[..., None]; out = lerp(out, hexc('#17131a'), low * .72); im = Image.fromarray((np.clip(out, 0, 1) * 255 + .5).astype(np.uint8)).resize((100 * K, round(115.47 * K)), Image.LANCZOS); im.save(ROOT / 'site/orgs/twintowers/img/emblem.webp', quality=90, method=6); im.save(ROOT / 'out/orgs/twintowers/look_emblem.png'); print('好 emblem', im.size)

@@ -1,0 +1,28 @@
+{
+  "id": "rhine",
+  "name": "莱茵生命",
+  "place": "columbia",
+  "city": "莱茵生命总部",
+  "colour": [0.922, 0.918, 0.902],
+  "badge": { "file": "orgs/rhine/badge.svg", "at": [1113, 594], "width": 86 },
+  "building": "rhine",
+  "note": "这份是手写的：关系文件里没有科室和全名。科室依据：十位主任照《大地巡旅》6_007 的“莱茵十杰”；赫默是总辖构件科执行顾问（ops_new/淬羽赫默.wiki）；星源是能量科研究员、梅尔是工程科科员（各自干员档案）；麦哲伦是科考专员，老师是科考科主任；斯凯是工程科主任的助手。没写科室的四位（伊芙利特、白面鸮、戴拉蕾德、卡罗琳）没有明写，不填。全名照 6_007 逐字抄。",
+  "sections": {
+    "cmpt": { "name": "总辖构件科", "head": "克丽斯腾", "kind": "center" },
+    "def": { "name": "防卫科", "head": "塞雷娅", "kind": "service" },
+    "bsn": { "name": "商务科", "head": "小贾斯汀", "kind": "service" },
+    "hri": { "name": "人力资源考察科", "head": "雅拉", "kind": "service" },
+    "eng": { "name": "工程科", "head": "娜斯提", "kind": "service" },
+    "stru": { "name": "结构科", "head": "帕尔维斯", "kind": "research" },
+    "eco": { "name": "生态科", "head": "缪尔赛思", "kind": "research" },
+    "nrg": { "name": "能量科", "head": "斐尔迪南", "kind": "research" },
+    "orig": { "name": "源石技艺应用科", "head": "多萝西", "kind": "research" },
+    "scien": { "name": "科学考察科", "head": "马里亚姆", "kind": "research" }
+  },
+  "members": { "赫默": "cmpt", "伊芙利特": null, "白面鸮": null, "星源": "nrg", "麦哲伦": "scien", "梅尔": "eng", "斯凯": "eng", "戴拉蕾德": null, "卡罗琳": null },
+  "fullNames": {
+    "克丽斯腾": "克丽斯腾·莱特", "小贾斯汀": "小贾斯汀·菲茨罗伊", "雅拉": "雅拉·B. 威尔森", "娜斯提": "娜斯提·鲁诺瑞伊",
+    "帕尔维斯": "阿伦茨·帕尔维斯", "斐尔迪南": "斐尔迪南·克鲁尼", "多萝西": "多萝西·弗兰克斯", "马里亚姆": "安德涅特·马里亚姆"
+  },
+  "guestOrder": ["赫默", "伊芙利特", "白面鸮", "星源", "麦哲伦", "梅尔", "斯凯", "戴拉蕾德", "卡罗琳"]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "sargon",
+ "name": "萨尔贡",
+ "color": "#a9608c",
+ "camera": {
+  "target": [
+   390,
+   590
+  ],
+  "dist": 330,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 40,
+  "energy": 5.6,
+  "color": [
+   1,
+   0.94,
+   0.84
+  ]
+ },
+ "hero": "menat",
+ "cities": {
+  "menat": {
+   "name": "米纳特哈玛仪",
+   "at": [
+    347,
+    559
+   ],
+   "r": 36,
+   "sit": 50,
+   "block": "grid",
+   "pal": [
+    "#d4b9a7",
+    "#7b5a43",
+    "#fff0c8"
+   ]
+  },
+  "shaer": {
+   "name": "沙尔-阿加德",
+   "at": [
+    322,
+    598
+   ],
+   "r": 8.5,
+   "block": "spread",
+   "pal": [
+    "#d8b277",
+    "#7b5a43",
+    "#ffd48a"
+   ]
+  },
+  "chijiao": {
+   "name": "赤角小镇",
+   "at": [
+    261,
+    538
+   ],
+   "r": 20.5,
+   "block": "round",
+   "pal": [
+    "#cdb08a",
+    "#7b5a43",
+    "#c06a4a"
+   ]
+  },
+  "qinjiao": {
+   "name": "沁礁镇",
+   "at": [
+    287,
+    571
+   ],
+   "r": 18.5,
+   "block": "spread",
+   "pal": [
+    "#c9b08c",
+    "#6d4a3a",
+    "#ffb060"
+   ]
+  },
+  "aersa": {
+   "name": "舒巴特-阿尔萨兰",
+   "at": [
+    317,
+    647
+   ],
+   "r": 16,
+   "block": "spread",
+   "pal": [
+    "#efe6d8",
+    "#6d4a3a",
+    "#6fd0c8"
+   ]
+  },
+  "akahula": {
+   "name": "阿卡胡拉",
+   "at": [
+    484,
+    599
+   ],
+   "r": 24,
+   "block": "castle",
+   "pal": [
+    "#8f9a6c",
+    "#25351f",
+    "#e8e0c0"
+   ]
+  }
+ },
+ "hamlets": {
+  "cun": {
+   "at": [
+    421,
+    577
+   ],
+   "r": 5.2,
+   "rot": 8
+  },
+  "cun2": {
+   "at": [
+    303,
+    624
+   ],
+   "r": 4.4,
+   "rot": -24
+  },
+  "cun3": {
+   "at": [
+    404,
+    606
+   ],
+   "r": 4.0,
+   "rot": 30
+  }
+ },
+ "gain": {
+  "menat": 2.45,
+  "chijiao": 2.2,
+  "qinjiao": 2.2,
+  "aersa": 2.4,
+  "akahula": 2.5,
+  "shaer": 2.0
+ },
+ "glow": {},
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "line_shadow": "#47302a",
+ "curve": {},
+ "labels": {
+  "menat": [
+   0.012,
+   0.146
+  ],
+  "shaer": [
+   0.111,
+   0.153
+  ],
+  "chijiao": [
+   -0.17,
+   0.1
+  ],
+  "qinjiao": [
+   0.151,
+   -0.02
+  ],
+  "aersa": [
+   0.002,
+   0.12
+  ],
+  "akahula": [
+   0.235,
+   0.05
+  ]
+ },
+ "sky": "#8a7464",
+ "sky_energy": 0.42,
+ "rim": false,
+ "out_len": 100,
+ "outside_ok": [
+  [
+   340,
+   540,
+   470,
+   665
+  ]
+ ],
+ "city_tint": [
+  1.0,
+  0.985,
+  0.965
+ ],
+ "hero_foot": "#463f29",
+ "scale": 1.1458333333333333,
+ "note": "menat 推近用的副本，由 art/near/_push/new.py 从 art/near/sargon/ 复制。镜头在 view_1.json 起的几份里"
+}

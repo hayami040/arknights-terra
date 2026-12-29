@@ -1,0 +1,1185 @@
+{
+ "nation": "萨米",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "凛视",
+   "aka": [
+    "艾尔启"
+   ],
+   "op": true,
+   "nation": "萨米",
+   "branch": "独眼巨人",
+   "tier": 1,
+   "avatar": "头像_凛视.png",
+   "place": "冬牙群山",
+   "place_quote": "隐居于萨米北部冬牙群山的独眼巨人族群的一员",
+   "place_src": "ops2/凛视.wiki",
+   "why": "能预见厄运的独眼巨人，救下提丰抚养大，四处找人一起对付邪魔",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "寒檀",
+   "aka": [
+    "西蒙娜"
+   ],
+   "op": true,
+   "nation": "萨米",
+   "branch": "亡寒部族（已离开）",
+   "tier": 1,
+   "avatar": "头像_寒檀.png",
+   "place": "萨米和乌萨斯边界的林地；后来在罗德岛",
+   "place_quote": "寒檀的部族被称为“亡寒”，曾经存在于萨米和乌萨斯边界、接近冰原入口的林地。",
+   "place_src": "ops2/寒檀.wiki",
+   "why": "亡寒部族的萨满，留守的族人遭乌萨斯屠戮，她成了边境上的“女巫”",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "提丰",
+   "aka": [],
+   "op": true,
+   "nation": "萨米",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_提丰.png",
+   "place": "冬牙群山，独眼巨人的洞窟",
+   "place_quote": "以前我一直待在艾尔启的洞窟里，那个时候，没有人认识我和我的武器。",
+   "place_src": "story2/FD-ST5 归乡__NBT.wiki",
+   "why": "被独眼巨人救下养大的萨卡兹猎人，在萨米专门追猎邪魔",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "柏喙",
+   "aka": [],
+   "op": true,
+   "nation": "萨米",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_柏喙.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "设计师之女，街头暴动里被人用源石砸伤感染，爱给同事做衣服",
+   "note": "出身地写萨米；家可能在哥伦比亚：她请假回家，是在罗德岛驶过哥伦比亚时下的船。",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "和国内其他代表没有画得出的线；牵向外国的有梓兰（罗德岛）、慕斯（维多利亚）、山（哥伦比亚）"
+  },
+  {
+   "name": "远山",
+   "aka": [
+    "拉格娜"
+   ],
+   "op": true,
+   "nation": "萨米",
+   "branch": "霜槭部族（已离开）",
+   "tier": 1,
+   "avatar": "头像_远山.png",
+   "place": "萨米南部的泽地",
+   "place_quote": "这就是我们泽地部族的习俗。",
+   "place_src": "story2/FD-ST5 归乡__NBT.wiki",
+   "why": "霜槭部族的占卜师，七年前带部分族人南迁泽地，和北上的兄长决裂",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "雪绒",
+   "aka": [],
+   "op": true,
+   "nation": "萨米",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_雪绒.png",
+   "place": "萨米沼泽边的部落（名字没写）",
+   "place_quote": "雪绒的部落位于沼泽附近",
+   "place_src": "ops2/雪绒.wiki",
+   "why": "沼泽边部落的搜救队员，为给母亲治病走出萨米",
+   "note": "",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "和国内其他代表没有画得出的线；牵向外国的有麦哲伦（哥伦比亚）"
+  },
+  {
+   "name": "Miss.Christine",
+   "aka": [
+    "克里斯汀",
+    "女士",
+    "黑猫"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "猩红剧团（跟着傀影）",
+   "tier": 2,
+   "avatar": "头像_Miss.Christine.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "一只疑似兽主的黑猫，爱尝人的情绪，在小镇咖啡店结识傀影",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "伯塔尼",
+   "aka": [
+    "书呆子",
+    "季申娜",
+    "季申娜·维克托罗夫娜·别利亚耶娃"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "学生联合大会",
+   "tier": 2,
+   "avatar": "头像_伯塔尼.png",
+   "place": "圣骏堡，帝国理工大学",
+   "place_quote": "曾就读于圣骏堡的帝国理工大学，肄业",
+   "place_src": "ops2/伯塔尼.wiki",
+   "why": "女大公资助的寒门学生，后来用广播唤全城起来反抗",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "安洁莉娜",
+   "aka": [
+    "予愿安洁莉娜",
+    "信使安洁莉娜",
+    "安心院安洁莉娜",
+    "安洁"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛信使",
+   "tier": 2,
+   "avatar": "头像_安洁莉娜.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "感染后悄悄离家的高中生信使，靠罗德岛帮忙才回家见了父母",
+   "note": "",
+   "nominated": 0,
+   "home": "叙拉古",
+   "checked": true
+  },
+  {
+   "name": "山",
+   "aka": [
+    "安东尼",
+    "安东尼·西蒙"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "曼斯菲尔德越狱者",
+   "tier": 2,
+   "avatar": "头像_山.png",
+   "place": "堡垒山城；后来在曼斯菲尔德监狱",
+   "place_quote": "他没有被移送回堡垒山城，并在审判之后，他按照本州法律，被关进了这座州立曼斯菲尔德监狱。",
+   "place_src": "story2/MB-5 危险交易__END.wiki",
+   "why": "建筑业大户西蒙家的独子，全家遭陷害，坐牢六年后越狱",
+   "note": "报仇后自首，又被关回曼斯菲尔德。",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "慕斯",
+   "aka": [
+    "小点心"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_慕斯.png",
+   "place": "伦蒂尼姆",
+   "place_quote": "干员慕斯出生在维多利亚王国伦蒂尼姆市一个富裕且不缺乏子女的家庭中",
+   "place_src": "ops2/慕斯.wiki",
+   "why": "伦蒂尼姆富家女儿，蛋糕店学徒，感染后被家里送上罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "梓兰",
+   "aka": [
+    "梓兰姐",
+    "梓兰小姐",
+    "焰狐龙梓兰"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A6",
+   "tier": 2,
+   "avatar": "头像_梓兰.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "前时尚杂志编辑，带着四个怪人队员的A6队长，办了舰上杂志",
+   "note": "",
+   "nominated": 0,
+   "home": "哥伦比亚",
+   "checked": true
+  },
+  {
+   "name": "麦哲伦",
+   "aka": [
+    "薇恩塔·麦哲伦",
+    "麦麦"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 2,
+   "avatar": "头像_麦哲伦.png",
+   "place": "特里蒙，莱茵生命科考科；常年在北方冰原",
+   "place_quote": "哥伦比亚特里蒙市，莱茵生命总部，科学考察科",
+   "place_src": "story2/FD-ST1 沉于冰寒__NBT.wiki",
+   "why": "莱茵科考专员，常年独自跑萨米和北方冰原",
+   "note": "老家那座城的名字没写。",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "伯塔尼的姐姐",
+   "aka": [],
+   "op": false,
+   "nation": "萨米",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写在萨米哪里",
+   "place_quote": "",
+   "place_src": "",
+   "why": "搬家离开萨米那天，把妹妹和母亲送了一程，自己走回雪地",
+   "note": "名字没写，伯塔尼已经想不起来。",
+   "checked": true
+  },
+  {
+   "name": "埃克提尔尼尔",
+   "aka": [],
+   "op": false,
+   "nation": "萨米",
+   "branch": "树痕部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨米北边的冰原",
+   "place_quote": "早在我成为雪祀……不，在我降生于这片冰原，成长为一名萨米战士起，我就知晓了自己的结局。",
+   "place_src": "story2/EG-6 慈悲遗愿__NBT.wiki",
+   "why": "树痕部族的雪祀，劝各部族别再南逃，带人北上迎战邪魔",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "埃拉斯",
+   "aka": [],
+   "op": false,
+   "nation": "萨米",
+   "branch": "亡寒部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨米和乌萨斯边界的林地；后来带族人南迁",
+   "place_quote": "寒檀的部族被称为“亡寒”，曾经存在于萨米和乌萨斯边界、接近冰原入口的林地。",
+   "place_src": "ops2/寒檀.wiki",
+   "why": "亡寒部族的雪祀，养大寒檀，把萨满传承都教给了她",
+   "note": "已故。档案只写“部族的雪祀”，寒檀祭祖时拜的是“埃拉斯雪祀阁下”，应是同一人（推断）。",
+   "checked": true
+  },
+  {
+   "name": "拉瑟",
+   "aka": [],
+   "op": false,
+   "nation": "萨米",
+   "branch": "霜槭部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "北地阵线；部族后来搬到南边的泽地",
+   "place_quote": "哥哥决定听从埃克提尔尼尔的口信，带一部分人前往北地阵线，为剩下的人停下雪灾，使他们不必搬迁。",
+   "place_src": "story2/FD-ST5 归乡__NBT.wiki",
+   "why": "远山的兄长，霜槭的萨满巫医，带人去守北地阵线，死在北方",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "萨米雪祀",
+   "aka": [
+    "说萨米语的女人"
+   ],
+   "op": false,
+   "nation": "萨米",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写在萨米哪里",
+   "place_quote": "",
+   "place_src": "",
+   "why": "和远北女大公做交易，替她把圣愚唤到人间，做完就走",
+   "note": "剧情没报名字；国度的档案说有位雪祀“唤来纳斯塔霞”，应是同一人（推断）。",
+   "checked": true
+  },
+  {
+   "name": "阿尔玛",
+   "aka": [],
+   "op": false,
+   "nation": "萨米",
+   "branch": "亡寒部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨米和乌萨斯边界的林地；后来带族人南迁",
+   "place_quote": "寒檀的部族被称为“亡寒”，曾经存在于萨米和乌萨斯边界、接近冰原入口的林地。",
+   "place_src": "ops2/寒檀.wiki",
+   "why": "埃拉斯的孙女，哥哥北上后代理族长，当面没认出寒檀",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "雪绒的母亲",
+   "aka": [],
+   "op": false,
+   "nation": "萨米",
+   "branch": "部落的救援队",
+   "tier": 3,
+   "avatar": "",
+   "place": "沼泽附近的部落",
+   "place_quote": "雪绒的部落位于沼泽附近",
+   "place_src": "ops2/雪绒.wiki",
+   "why": "感应到雪绒遇险，带救援队赶去，把他从雪里拽出来",
+   "note": "名字没写。",
+   "checked": true
+  },
+  {
+   "name": "乌萨斯边防军",
+   "aka": [],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "边防军",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨乌边境，枯树哨所",
+   "place_quote": "再向前走一段路，就能到边防军边境哨所，继续往前走，就是萨米",
+   "place_src": "story2/FD-ST1 沉于冰寒__NBT.wiki",
+   "why": "占了寒檀部族守着老树的营地改作哨所，杀光留守的人",
+   "note": "",
+   "group": true,
+   "checked": true
+  },
+  {
+   "name": "伊万",
+   "aka": [],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "乌萨斯和萨米边境，枯树哨所",
+   "place_quote": "我们到枯树哨所了，女巫没来找我们麻烦。",
+   "place_src": "story2/FD-ST1 沉于冰寒__NBT.wiki",
+   "why": "乌萨斯信使，边护送边监视麦哲伦，暴风雪里失踪",
+   "note": "寒檀后来学他的声音套取情报，他多半已落到寒檀手里。",
+   "checked": true
+  },
+  {
+   "name": "叶莉萨维塔",
+   "aka": [
+    "叶莉莎",
+    "叶莉莎女大公",
+    "叶莉萨维塔·康斯坦丁诺夫娜",
+    "叶莉萨维塔女大公",
+    "女大公"
+   ],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "皇室",
+   "tier": 3,
+   "avatar": "",
+   "place": "远北的布列斯克；后来占了圣骏堡",
+   "place_quote": "我欢迎每一位到访布列斯克的客人",
+   "place_src": "story2/16-4 友人成众__BEG.wiki",
+   "why": "冻河的姑母，远北女大公，默许屠杀矿工，又拥立皇女夺下圣骏堡",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "马里亚姆",
+   "aka": [
+    "玛丽老师",
+    "科学顾问"
+   ],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 3,
+   "avatar": "",
+   "place": "特里蒙；常年在因非冰原",
+   "place_quote": "装蹄花了点时间，从特区徒步到特里蒙，正好用来磨合。抱歉，我太久没回哥伦比亚了。",
+   "place_src": "story2/UR-ST-3 复航__NBT.wiki",
+   "why": "莱茵科考科主任，麦哲伦的老师，在冰原失踪后又回到莱茵",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "黑印",
+   "aka": [
+    "“黑印”"
+   ],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "皇帝内卫",
+   "tier": 3,
+   "avatar": "",
+   "place": "流落萨米",
+   "place_quote": "他的国度已经坍塌，邪魔已经完全夺走了他……哈，他在永久地污染你们的土地！",
+   "place_src": "story2/FD-ST7 未见之景__NBT.wiki",
+   "why": "国度坍塌、被邪魔夺走的内卫，在萨米到处污染",
+   "note": "不是干员国度。",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "麦哲伦",
+   "b": "提丰",
+   "kind": "旅伴",
+   "strength": 1,
+   "summary": "提丰用法术叫醒她，一路护她穿过萨米",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "提丰",
+     "q": "总之，我刚刚用法术叫醒了你，但你应该还能听到那些声音，是不是？",
+     "src": "story2/FD-ST2 冰原的女儿__NBT.wiki"
+    },
+    {
+     "who": "提丰",
+     "q": "那我跟你们一起走。失踪的人肯定是遇到了什么危险，我帮你一起保护这个南方来的家伙。",
+     "src": "story2/FD-ST2 冰原的女儿__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "现应干员麦哲伦邀请与罗德岛进行合作，协助罗德岛在萨米及无尽冰原地区的事务。",
+     "src": "ops2/提丰.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-24"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "萨米"
+   ]
+  },
+  {
+   "a": "寒檀",
+   "b": "麦哲伦",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "冒暴风雪到观测站接她，还替她去修供暖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "西蒙娜",
+     "q": "罗德岛干员，代号“寒檀”。我是来接你的。当然，你可以继续叫我西蒙娜。",
+     "src": "story2/SW-ST6 北极星__NBT.wiki"
+    },
+    {
+     "who": "西蒙娜",
+     "q": "告诉我修理的方法，干员麦哲伦。外面的事情请交给我。",
+     "src": "story2/SW-ST6 北极星__NBT.wiki"
+    },
+    {
+     "who": "麦哲伦",
+     "q": "西蒙娜姐就是这样的，要不是她愿意帮忙，我早在雪地里冻死三四次了。",
+     "src": "story2/FD-ST4 自然的启示__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-20"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "寒檀",
+   "b": "乌萨斯边防军",
+   "kind": "血仇",
+   "strength": 1,
+   "summary": "族人被杀，她召暴风雪埋了来围捕的边防军",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "乌萨斯屠戮她的族人，她则以自然屠戮乌萨斯",
+     "src": "ops2/寒檀.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当乌萨斯边防军试图设陷围捕她时，她召来了暴风雪，将一切掩于其中。",
+     "src": "ops2/寒檀.wiki"
+    },
+    {
+     "who": "伊万",
+     "q": "她杀死了这座哨所里所有的乌萨斯士兵，而后一直在萨乌边境上游荡。",
+     "src": "story2/FD-ST1 沉于冰寒__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-13"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "凛视",
+   "b": "提丰",
+   "kind": "养育",
+   "strength": 1,
+   "summary": "从邪魔手下救回重伤的她，带回洞窟照料",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凛视",
+     "q": "提丰的生命无关一切预言，救下她只是我那一瞬间的冲动。",
+     "src": "ops2/凛视__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "提丰的诸多习惯显然是受了抚养人凛视的影响。",
+     "src": "ops2/提丰.wiki"
+    },
+    {
+     "who": "提丰",
+     "q": "我带着你走就行了，以前艾尔启就是这么带着我的。",
+     "src": "ops2/提丰__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "寒檀",
+   "b": "提丰",
+   "kind": "同伴",
+   "strength": 1,
+   "summary": "提丰放箭、她封冰，联手挡沼泽里的邪魔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "提丰",
+     "q": "对，做得好，西蒙娜！追着我的箭使用法术！",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "独眼巨人的悲惨预言，可不该落在你这样的孩子身上。",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "大家的安危就靠你了，提丰。",
+     "src": "story2/寒檀__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "远山",
+   "b": "拉瑟",
+   "kind": "兄妹",
+   "strength": 1,
+   "summary": "一个北上，一个南迁，再见已是送葬",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "悲愁的萨满学徒",
+     "q": "哥哥决定听从埃克提尔尼尔的口信，带一部分人前往北地阵线，为剩下的人停下雪灾，使他们不必搬迁。",
+     "src": "story2/FD-ST5 归乡__NBT.wiki"
+    },
+    {
+     "who": "远山",
+     "q": "我们的确做了截然相反的决定，的确曾为此拔出武器指向对方，但我并不是因为记恨你而不肯归乡。",
+     "src": "story2/FD-ST5 归乡__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "那么，第五次占卜，我向……拉瑟，发问。",
+     "src": "story2/FD-ST5 归乡__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "雪绒",
+   "b": "雪绒的母亲",
+   "kind": "母子",
+   "strength": 1,
+   "summary": "循着晶石的感应赶来，把他从雪里拽出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "雪绒母亲",
+     "q": "我给我儿子的那颗晶石“张开了眼”！",
+     "src": "story2/雪绒__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "母亲从雪地中拽出雪绒，拽出他的法杖。",
+     "src": "story2/雪绒__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "再后来，母亲患病使他坚定了走出萨米的信念。",
+     "src": "ops2/雪绒.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "麦哲伦",
+   "b": "雪绒",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "知道他的遭遇后，帮他联系上罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "雪绒",
+     "q": "我也很感谢麦哲伦姐姐，我们只在搜救行动中见过几次面，但她知道我的遭遇后，想办法帮我联系到了罗德岛。",
+     "src": "ops2/雪绒__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-11"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "萨米"
+   ]
+  },
+  {
+   "a": "梓兰",
+   "b": "柏喙",
+   "kind": "一起做衣服的朋友",
+   "strength": 2,
+   "summary": "本想带队撤走，见她不肯退就留下帮她打",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "梓兰",
+     "q": "柏喙，你要真的想这么做，我来帮你。",
+     "src": "story2/柏喙__干员密录__1.wiki"
+    },
+    {
+     "who": "柏喙",
+     "q": "梓兰姐，谢谢你今天陪我。",
+     "src": "story2/柏喙__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-04"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨米"
+   ]
+  },
+  {
+   "a": "远山",
+   "b": "麦哲伦",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "麦哲伦陪她送葬，崩溃时握住她的手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "麦哲伦",
+     "q": "而且，我也想陪一陪远山姐嘛。",
+     "src": "story2/FD-ST5 归乡__NBT.wiki"
+    },
+    {
+     "who": "麦哲伦",
+     "q": "远山姐……这样有感觉好一点吗？",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-25"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "远山",
+   "b": "提丰",
+   "kind": "同路人",
+   "strength": 2,
+   "summary": "提丰追问占卜里的沉默，撑船让她再占一次",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "提丰",
+     "q": "或者说，你占卜到的“沉默”，究竟是怎么回事？",
+     "src": "story2/FD-ST5 归乡__NBT.wiki"
+    },
+    {
+     "who": "提丰",
+     "q": "我不知道远山想质问自己的问题是什么，但回避灾厄的预兆是绝对没有用的。",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "远山",
+   "b": "寒檀",
+   "kind": "开解",
+   "strength": 2,
+   "summary": "寒檀劝崩溃的她别怪兄长，也别怪自己",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "寒檀",
+     "q": "也不要把你的兄长当成一切的罪魁祸首，当然你自己就更不是了。",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "就像这样，远山，听我说。",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "寒檀",
+   "b": "埃克提尔尼尔",
+   "kind": "理念相左",
+   "strength": 2,
+   "summary": "他当面问她，灾异当前还要四处寻仇吗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃克提尔尼尔",
+     "q": "即使如此，你仍然会游荡在冰原上，漫无目的地四处寻仇吗？",
+     "src": "story2/FD-ST6 终有一日__NBT.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "（埃克提尔尼尔，你撕裂萨米的部族，将萨米人与未来赌在一场无望的远征上，可曾想过失败的后果？）",
+     "src": "story2/寒檀__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "凛视",
+   "b": "埃克提尔尼尔",
+   "kind": "同道",
+   "strength": 2,
+   "summary": "她说他的未来全是悲剧，他仍决意远征",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾尔启",
+     "q": "即便，我见到的关于你的所有未来……皆是悲剧？",
+     "src": "story2/EG-6 慈悲遗愿__NBT.wiki"
+    },
+    {
+     "who": "埃克提尔尼尔",
+     "q": "你来寻我，将远见的结果告知，我很感激。",
+     "src": "story2/EG-6 慈悲遗愿__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "凛视",
+   "b": "马里亚姆",
+   "kind": "引路",
+   "strength": 2,
+   "summary": "她给他的科考队带路，只剩两人活下来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "提丰",
+     "q": "遭遇邪魔之后，只有她和这个匣子的主人活了下来。",
+     "src": "story2/FD-ST7 未见之景__NBT.wiki"
+    },
+    {
+     "who": "麦哲伦",
+     "q": "既然马里亚姆主任和艾尔启都知道这朵花这么危险，为什么他们还要把它带回来？",
+     "src": "story2/FD-ST7 未见之景__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-16"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "寒檀",
+   "b": "埃拉斯",
+   "kind": "养育",
+   "strength": 2,
+   "summary": "她父母死后，他抚养她长大，教她当萨满",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "当她的父母死于狩猎后，部族的雪祀亲自将她抚育成人，并将部族的萨满传承、源石技艺都教授给了她。",
+     "src": "ops2/寒檀.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "父亲、母亲、埃拉斯雪祀阁下、诸位先祖们。",
+     "src": "story2/寒檀__干员密录__1.wiki"
+    }
+   ],
+   "note": "档案只写“部族的雪祀”养大她。她祭祖时称“埃拉斯雪祀阁下”，埃拉斯的孙女也猜她是爷爷的学生。",
+   "src_parts": [
+    "recheck",
+    "sami-1-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "寒檀",
+   "b": "阿尔玛",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "代族长没认出她，托她回故地祭祖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "亡寒萨满",
+     "q": "真的很抱歉，寒檀木之女，即使您这样热忱地帮助我们，我却连您的身份都不清楚。",
+     "src": "story2/寒檀__干员密录__1.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "这已经不重要了，阿尔玛，过去的就让它过去，好吗？",
+     "src": "story2/寒檀__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "柏喙",
+   "b": "慕斯",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "替她母亲补好裙子，换来一份布丁挞",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柏喙",
+     "q": "谢谢你，慕斯！对了，瑟丽斯夫人的裙子我已经补好了，上身完全没有问题。",
+     "src": "story2/慕斯__干员密录__1.wiki"
+    },
+    {
+     "who": "慕斯",
+     "q": "柏喙，我也为你做了一份布丁挞，我记得你最爱吃这道甜点了。",
+     "src": "story2/慕斯__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-03"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "柏喙",
+   "b": "山",
+   "kind": "裁缝和客人",
+   "strength": 2,
+   "summary": "给他缝了一套能打架的白礼服",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柏喙",
+     "q": "啊，原来是山先生想要一套可以战斗用的礼服吗！",
+     "src": "story2/山__干员密录__1.wiki"
+    },
+    {
+     "who": "山",
+     "q": "是我喜欢的样式，并且面料也非常结实。",
+     "src": "story2/山__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-02"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "远山",
+   "b": "安洁莉娜",
+   "kind": "占卜师和信使",
+   "strength": 2,
+   "summary": "为答谢送信替她占卜，看见她身处战争",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "之前我帮远山小姐送了一封对她而言很重要的信，于是她帮我占卜了一次……很认真的占卜，对她的消耗也很大。",
+     "src": "ops_new/予愿安洁莉娜.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "哪怕远山小姐后来又看见了一些不同的景象，那片模糊不清的战场仍然会出现在我的梦中",
+     "src": "ops_new/予愿安洁莉娜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-10"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "寒檀",
+   "b": "伊万",
+   "kind": "猎人和猎物",
+   "strength": 2,
+   "summary": "他在风雪里没了音信，她学他说话套情报",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "寒檀",
+     "q": "我在你说的位置找了一圈，没能找到你提到的信使。",
+     "src": "story2/FD-ST1 沉于冰寒__NBT.wiki"
+    },
+    {
+     "who": "寒檀",
+     "q": "（模仿乌萨斯信使的声音）我已按照计划进入萨米。请告知“列巴羽”和“黑印”位置，完毕。",
+     "src": "story2/FD-ST3 树影幢幢__NBT.wiki"
+    }
+   ],
+   "note": "原文没写她杀了伊万。依据：她去风雪里找他，他再没出现；她肩上多了乌萨斯通讯器；她又冒充乌萨斯信使通话。",
+   "src_parts": [
+    "recheck",
+    "sami-1-14"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "寒檀",
+   "b": "黑印",
+   "kind": "追查的对象",
+   "strength": 2,
+   "summary": "逼问密探查他来历，动手时他凭空消失",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "寒檀",
+     "q": "“黑印”是什么东西，你们出于什么目的潜入。回答。",
+     "src": "story2/FD-ST7 未见之景__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "然而，下一步，它跨越了空间，凭空消失在了寒檀面前。",
+     "src": "story2/寒檀__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "萨米",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "叶莉萨维塔",
+   "b": "萨米雪祀",
+   "kind": "交易",
+   "strength": 2,
+   "summary": "行仪式替她召来圣愚，走前催她兑现许诺",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "“皇帝的利刃”",
+     "q": "叶莉萨维塔，你为了掌控圣愚，竟不惜与萨米人勾结——",
+     "src": "story2/17-10 爱的尺度__END.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "在你被那些庸俗且愚蠢的欲念反噬之前，别忘了完成对我的许诺。",
+     "src": "story2/17-19 面向旷野呼号__NBT.wiki"
+    }
+   ],
+   "note": "剧情里她没报名字，女大公只说她有“萨满的眼睛”；国度的档案称她为“那个唤来纳斯塔霞的雪祀”。",
+   "src_parts": [
+    "recheck",
+    "sami-1-12"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "萨米"
+   ]
+  },
+  {
+   "a": "伯塔尼",
+   "b": "伯塔尼的姐姐",
+   "kind": "姐妹",
+   "strength": 2,
+   "summary": "姐姐教她用对讲机，搬离萨米时不肯同行",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "那次被落在密林里之后，姐姐给了我一个对讲机，是她自己做的。",
+     "src": "ops2/伯塔尼.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "我想要和她一起走，可她不愿意，她说我已经有了乌萨斯语的名字，就不能再和她一起回去。",
+     "src": "ops2/伯塔尼.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-08"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "萨米"
+   ]
+  },
+  {
+   "a": "Miss.Christine",
+   "b": "柏喙",
+   "kind": "主顾和裁缝",
+   "strength": 3,
+   "summary": "天天挠柏喙的门，戴上她做的领结才停",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "她把终于做好的领结戴在Miss.Christine的脖子上，看着女士很是满意地对着镜子转了几圈",
+     "src": "ops2/Miss.Christine.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "从这天开始，柏喙再也没有发现新增的抓痕。",
+     "src": "ops2/Miss.Christine.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sami-1-07"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "萨米"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+"""把单座城的渲染和官方图放在一起看：上面官方图，下面左边放大的、右边成品里的真实大小。用法：art/r.sh art/near/city_look.py 渲染.npz 官方图 输出.jpg 这一框在成品里多宽"""
+import sys, numpy as np, cv2
+sys.path.insert(0, 'art'); from thick import srgb
+z = np.load(sys.argv[1]); c = np.maximum(z['Combined'][..., 2::-1], 0); c = c * 2.0; im = (np.clip(srgb(c / (1 + c * .55)), 0, 1) * 255).astype(np.uint8); b = cv2.imread(sys.argv[2]); W = 1100; f = lambda a, w: cv2.resize(a, (w, round(a.shape[0] * w / a.shape[1])), interpolation=cv2.INTER_AREA); real = f(im, int(sys.argv[4])); a = f(im, W); b = f(b, W); h = max(a.shape[0], real.shape[0]); pad = lambda q, h, w: np.pad(q, ((0, h - q.shape[0]), (0, w - q.shape[1]), (0, 0)), constant_values=24); w = W + 16 + real.shape[1]; cv2.imwrite(sys.argv[3], np.vstack([pad(b, b.shape[0], w), np.hstack([pad(a, h, W + 16), pad(real, h, real.shape[1])])]), [cv2.IMWRITE_JPEG_QUALITY, 92])

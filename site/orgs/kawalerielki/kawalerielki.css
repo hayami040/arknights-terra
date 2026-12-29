@@ -1,0 +1,149 @@
+/* 大骑士领：一座正在比赛的竞技场。赛馆是显卡画的（arena.js），这里只管人、线和字。尺寸都跟着 --u（设计稿 1 像素），由 layout.js 算 */
+.org.kawalerielki { --ground: #101214; --ink: #f2f1ee; --yellow: #ffee1c; --rim: #c9b754; overflow: hidden; background: var(--ground); color: var(--ink); font: 400 var(--font)/1.5 "PingFang SC", "Noto Sans SC", sans-serif; }
+.org.kawalerielki:lang(zh) { text-autospace: normal; font-synthesis-style: none; }
+.kawalerielki :is(h1, h2, h3, p, ul) { margin: 0; padding: 0; font-weight: 600; }
+.kawalerielki ul { list-style: none; }
+.kawalerielki :is(i, em) { font-style: normal; }
+.kawalerielki b { font-weight: 600; }
+.kawalerielki a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.kawalerielki [hidden] { display: none; }
+.kawalerielki :is(.hall, .veil, .faces, .bonds) { position: absolute; inset: 0; pointer-events: none; transform-origin: 0 0; }
+.kawalerielki .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* 赛馆 */
+.kawalerielki .hall { width: 100%; height: 100%; }
+.kawalerielki .still { position: absolute; max-width: none; pointer-events: none; }
+.kawalerielki .veil { background: #06080b; }
+/* 城名写在吊屏的画面里；这个标题盖在同一处，给键盘和读屏用 */
+.kawalerielki .brand { position: absolute; overflow: hidden; color: transparent; font-size: 14px; outline: none; pointer-events: none; text-wrap: balance; }
+.kawalerielki .brand:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
+.kawalerielki .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); font-size: 14px; }
+.kawalerielki .board:not(.face) { position: absolute; line-height: 1.4; letter-spacing: .06em; white-space: nowrap; transform: translate(-50%, -50%); pointer-events: none; text-shadow: 0 0 14px rgb(170 212 255 / .8), 0 1px 2px rgb(0 0 0 / .7); }
+.kawalerielki .look { position: absolute; }
+
+/* 人：看台上立着的灯牌，头像嵌在钢壳里 */
+.kawalerielki .face { position: absolute; top: 0; left: 0; width: 0; height: 0; outline: none; }
+.kawalerielki .face > * { position: absolute; }
+.kawalerielki .sign { top: 0; left: 0; }
+.kawalerielki .sign > * { position: absolute; }
+/* 钢壳那张图 112×150，六边形中心在 (56, 50)，半径 39 */
+.kawalerielki .sign img { left: calc(var(--r) * -1.4359); top: calc(var(--r) * -1.2821); width: calc(var(--r) * 2.8718); max-width: none; pointer-events: none; -webkit-mask-image: linear-gradient(#000 69%, transparent 84%); mask-image: linear-gradient(#000 69%, transparent 84%); }
+.kawalerielki .face.board .sign img { -webkit-mask-image: linear-gradient(#000 77%, transparent 77%); mask-image: linear-gradient(#000 77%, transparent 77%); }
+.kawalerielki .face .hex { left: calc(var(--r) * -.8660); top: calc(var(--r) * -1); width: calc(var(--r) * 1.7321); height: calc(var(--r) * 2); pointer-events: none; }
+/* 只有六边形里面点得到，四个角让给底下的线 */
+.kawalerielki .faces:not([inert]) .face .hex :is(path, image) { pointer-events: auto; }
+.kawalerielki .shade { left: calc(var(--r) * -1.6); top: calc(var(--r) * .5); width: calc(var(--r) * 3.2); height: calc(var(--r) * 1.7); background: radial-gradient(closest-side, rgb(4 6 9 / .84), rgb(4 6 9 / .58) 48%, transparent); pointer-events: none; }
+.kawalerielki .hex { display: block; overflow: visible; }
+.kawalerielki .hex .edge { fill: none; stroke: var(--rim); stroke-width: 6; }
+.kawalerielki .hex .plate { fill: #0b0c0e; }
+.kawalerielki .hex .blank { fill: #2b2f33; }
+.kawalerielki .hex .mark { fill: var(--ink); }
+.kawalerielki .face:is(:hover, :focus-visible) .edge { stroke: #fff; }
+.kawalerielki .face.chosen .edge { stroke: var(--yellow); stroke-width: 8; }
+.kawalerielki .face > span { top: 0; left: 0; padding: 0 3px; line-height: calc(var(--font) + 6px); white-space: nowrap; pointer-events: auto; text-shadow: 0 0 2px #000, 0 1px 3px rgb(0 0 0 / .95), 0 0 9px rgb(0 0 0 / .9); }
+.kawalerielki .faces[inert] .face > span { pointer-events: none; }
+.kawalerielki .face.chosen > span { padding: 1px 8px 2px; background: var(--yellow); color: #14150a; text-shadow: none; }
+.kawalerielki .face:focus-visible > span { outline: 2px solid #fff; }
+
+/* 线：一道黄光从场地上空过 */
+.kawalerielki .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.kawalerielki .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.kawalerielki .bond path { fill: none; stroke: var(--yellow); stroke-linecap: round; }
+.kawalerielki .bond .core { stroke-width: max(1.6px, calc(var(--u) * 1.8)); }
+.kawalerielki .bond.s1 .core { stroke-width: max(3.4px, calc(var(--u) * 4)); }
+.kawalerielki .bond .halo { stroke-width: calc(var(--u) * 5.5); opacity: .16; }
+.kawalerielki .bond .haze { stroke-width: calc(var(--u) * 14); opacity: .055; }
+.kawalerielki .bond.s1 .halo { stroke-width: calc(var(--u) * 9); opacity: .22; }
+.kawalerielki .bond.s1 .haze { stroke-width: calc(var(--u) * 22); opacity: .07; }
+.kawalerielki .bond .hit { stroke: transparent; stroke-width: 18; pointer-events: stroke; cursor: pointer; }
+.kawalerielki .bonds :is(.core, .halo, .haze) { transition: opacity .16s; }
+.kawalerielki .bonds.aimed .bond:not(.hot) .core { opacity: .5; }
+.kawalerielki .bonds.aimed .bond:not(.hot) :is(.halo, .haze) { opacity: .03; }
+.kawalerielki .bond.hot .core { stroke-width: max(5px, calc(var(--u) * 6)); }
+.kawalerielki .bond.hot:not(.s1) .core { stroke-width: max(3px, calc(var(--u) * 3.4)); }
+
+/* 概括：固定在台沿上，照快讯条，白底黑字 */
+.kawalerielki .say { position: absolute; bottom: calc(var(--u) * 28); left: 0; display: flex; align-items: center; gap: .8em; box-sizing: border-box; width: max-content; height: max(34px, calc(var(--u) * 46)); padding: 0 1.1em; background: #f7f6f3; color: #141618; font-size: max(14px, calc(var(--u) * 20)); font-weight: 400; white-space: nowrap; opacity: 0; visibility: hidden; transform: translateX(-24px); transition: opacity .16s, visibility 0s .16s; pointer-events: none; }
+.kawalerielki .say.shown { opacity: 1; visibility: visible; transform: none; transition: opacity .2s, transform .2s cubic-bezier(.2, .8, .3, 1); }
+.kawalerielki.tall .say { bottom: calc(var(--u) * 20); font-size: max(14px, calc(var(--u) * 17)); }
+
+/* 退回 */
+.kawalerielki .ways { position: absolute; left: calc(max(.8px, var(--u)) * 40); bottom: calc(var(--u) * 30); display: flex; gap: 12px; }
+.kawalerielki.tall .ways { left: calc(max(.8px, var(--u)) * 24); bottom: calc(var(--u) * 22); }
+.kawalerielki .ways .leave { font-size: 14px; }
+
+/* 吊屏上的字。屏是显卡画的，字是网页的字，跟着镜头一起放大 */
+.kawalerielki .file { position: absolute; transform-origin: 0 0; }
+.kawalerielki .window, .kawalerielki .inner { position: absolute; inset: 0; }
+.kawalerielki .window { overflow: hidden; }
+.kawalerielki.plain .file { background: #0c0d0c; outline: calc(var(--u) * 14) solid #0c0d0c; }
+.kawalerielki .side { position: absolute; left: 0; top: 0; width: calc(var(--u) * 234); bottom: 0; }
+.kawalerielki .pane { position: absolute; inset: 0; overflow: hidden; }
+.kawalerielki .heads { position: absolute; left: calc(var(--u) * 262); right: 0; top: 0; height: calc(var(--u) * 44); color: var(--yellow); font-size: max(13px, calc(var(--u) * 17)); line-height: calc(var(--u) * 44); white-space: nowrap; }
+.kawalerielki .heads b { position: absolute; left: 0; }
+.kawalerielki .main { position: absolute; left: calc(var(--u) * 262); right: 0; top: calc(var(--u) * 48); bottom: 0; }
+
+.kawalerielki .who { position: absolute; inset: 0; padding: calc(var(--u) * 10) 4px 0 calc(var(--u) * 8); }
+.kawalerielki .who .hex { width: calc(var(--u) * 176); }
+.kawalerielki .who .edge { stroke: var(--yellow); stroke-width: 5; }
+.kawalerielki .team { margin-top: calc(var(--u) * 24); color: #c9ccce; font-size: max(13px, calc(var(--u) * 16)); line-height: 1.5; }
+.kawalerielki h2 { font-size: calc(var(--u) * 38); line-height: 1.3; outline: none; text-wrap: balance; }
+.kawalerielki .full { margin-top: calc(var(--u) * 2); color: #c9ccce; font-size: max(13px, calc(var(--u) * 17)); line-height: 1.5; white-space: nowrap; }
+.kawalerielki .who p { margin-top: calc(var(--u) * 14); font-size: max(13px, calc(var(--u) * 16)); font-weight: 400; line-height: 1.7; text-wrap: pretty; }
+@supports (hanging-punctuation: first) { .kawalerielki .who p:lang(zh) { text-wrap: wrap; } }
+
+.kawalerielki .list { position: absolute; inset: 0; display: flex; align-items: flex-start; gap: calc(var(--u) * 26); box-sizing: border-box; padding: 0 2px 2px 0; overflow: hidden auto; outline: none; font-size: var(--text); scrollbar-width: none; }
+.kawalerielki .list::-webkit-scrollbar { display: none; }
+.kawalerielki .column { flex: 1; min-width: 0; }
+.kawalerielki .column:first-child:not(:last-child) { flex: 0 0 var(--column); }
+.kawalerielki h3 { display: none; font-size: max(13px, calc(var(--u) * 16)); color: var(--yellow); }
+.kawalerielki .row { position: relative; display: flex; align-items: center; gap: .6em; height: var(--row); box-sizing: border-box; border-top: .5px solid rgb(255 255 255 / .2); line-height: 1.4; outline: none; }
+.kawalerielki .row .hex { flex: none; width: calc(var(--row) * .72); max-width: 2.2em; }
+.kawalerielki .row b { flex: none; min-width: 4.6em; font-weight: 400; white-space: nowrap; }
+.kawalerielki .beyond .row b { min-width: 0; }
+.kawalerielki .row span { flex: 1; min-width: 0; font-weight: 400; line-height: 1.22; text-wrap: balance; }
+.kawalerielki .row.strong :is(b, span) { font-weight: 600; }
+.kawalerielki .row i { flex: none; color: #b9bdc0; font-size: max(12px, .9em); }
+.kawalerielki .row .arrow { color: #8b8f93; }
+.kawalerielki a.row:hover { background: rgb(255 238 28 / .08); }
+.kawalerielki a.row:hover .arrow { color: var(--yellow); }
+.kawalerielki a.row:focus-visible { outline: 2px solid var(--yellow); outline-offset: -2px; }
+/* 行少的时候：名字在上，概括在下，字大 */
+.kawalerielki :is(.huge, .large) .row { display: grid; grid-template: auto auto / auto minmax(0, 1fr) auto auto; align-content: center; column-gap: calc(var(--u) * 14); }
+.kawalerielki :is(.huge, .large) .row > * { grid-row: span 2; }
+.kawalerielki :is(.huge, .large) .row b { grid-area: 1 / 2; min-width: 0; font-size: max(14px, calc(var(--u) * 18)); font-weight: 600; }
+.kawalerielki :is(.huge, .large) .row span { grid-area: 2 / 2; font-size: max(12px, calc(var(--u) * 16)); line-height: 1.4; text-wrap: balance; }
+.kawalerielki :is(.huge, .large) .row .hex { grid-area: 1 / 1 / span 2; width: calc(var(--u) * 58); max-width: none; }
+.kawalerielki :is(.huge, .large) .row i { grid-area: 1 / 3 / span 2; font-size: max(12px, calc(var(--u) * 14)); }
+.kawalerielki :is(.huge, .large) .row .arrow { grid-area: 1 / 4 / span 2; }
+.kawalerielki .huge .row .hex { width: calc(var(--u) * 92); }
+.kawalerielki .huge .row b { font-size: max(17px, calc(var(--u) * 26)); }
+.kawalerielki .huge .row span { font-size: max(14px, calc(var(--u) * 21)); }
+
+/* 还有内容的那一头淡出去，放一个小箭头 */
+.kawalerielki .list[data-above] { mask-image: linear-gradient(transparent 6px, #000 40px); }
+.kawalerielki .list[data-below] { mask-image: linear-gradient(0deg, transparent 6px, #000 56px); }
+.kawalerielki .list[data-above][data-below] { mask-image: linear-gradient(transparent 6px, #000 40px, #000 calc(100% - 56px), transparent calc(100% - 6px)); }
+.kawalerielki .more { position: absolute; left: 44%; z-index: 2; display: grid; place-items: center; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; background: #1c2023; color: var(--ink); box-shadow: 0 3px 10px rgb(0 0 0 / .45); opacity: 0; visibility: hidden; cursor: pointer; transition: opacity .16s, visibility .16s; }
+.kawalerielki .more.up { top: 8px; }
+.kawalerielki .more.up .arrow { transform: rotate(-90deg); }
+.kawalerielki .more.down { bottom: 8px; }
+.kawalerielki .more.down .arrow { transform: rotate(90deg); }
+.kawalerielki .main[data-above] .up, .kawalerielki .main[data-below] .down { opacity: 1; visibility: visible; }
+
+/* 按钮自己写了 visible，不会跟着吊屏一起藏，要单独关掉 */
+.kawalerielki .file[inert] .more { opacity: 0; visibility: hidden; }
+
+/* 竖窗：上面是人，下面一列单子 */
+.kawalerielki.tall .side { width: auto; right: 0; bottom: auto; height: calc(var(--u) * 176); }
+.kawalerielki.tall .heads, .kawalerielki.narrow .heads { display: none; }
+.kawalerielki.narrow .main { top: 0; }
+.kawalerielki.tall .who { display: grid; grid-template: auto auto auto auto / auto minmax(0, 1fr); align-content: center; column-gap: calc(var(--u) * 26); padding: 0 calc(var(--u) * 6); }
+.kawalerielki.tall .who .hex { grid-row: span 4; width: calc(var(--u) * 134); }
+.kawalerielki.tall .team { align-self: end; margin: 0; }
+.kawalerielki.tall .who p { margin-top: calc(var(--u) * 4); }
+.kawalerielki.tall .main { left: 0; top: calc(var(--u) * 194); }
+.kawalerielki.tall .list, .kawalerielki.narrow .list { display: block; }
+.kawalerielki.tall h3, .kawalerielki.narrow h3 { display: block; padding: calc(var(--u) * 8) 0; }
+.kawalerielki.tall .beyond, .kawalerielki.narrow .beyond { margin-top: calc(var(--u) * 12); }
+.kawalerielki.tall .more { left: 50%; }

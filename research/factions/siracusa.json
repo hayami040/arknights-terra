@@ -1,0 +1,6626 @@
+{
+ "nation": "叙拉古",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "伺夜",
+   "aka": [
+    "市长先生",
+    "莱昂",
+    "莱昂图索",
+    "莱昂图索·贝洛内"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "新沃尔西尼市政厅；贝洛内家族（已离开）",
+   "tier": 1,
+   "avatar": "头像_伺夜.png",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "他会在全城的巡游队伍面前宣布正式就任新沃尔西尼的市长",
+   "place_src": "story2/PV-1 失途__END.wiki",
+   "why": "放下家族的贝洛内少主，去建没有家族的新沃尔西尼，当了市长",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "子月",
+   "aka": [
+    "拿猎弓的女孩",
+    "阿涅塞的獠牙"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "阿涅塞的獠牙",
+   "tier": 1,
+   "avatar": "头像_子月.png",
+   "place": "叙拉古荒野",
+   "place_quote": "子月，游荡在叙拉古荒野上的猎人",
+   "place_src": "ops2/子月.wiki",
+   "why": "狼之主阿涅塞在荒野上养大的猎手，领着一群牙兽过活",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "忍冬",
+   "aka": [
+    "英格丽",
+    "英格丽·威尼斯"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族（已离开）",
+   "tier": 1,
+   "avatar": "头像_忍冬.png",
+   "place": "特尔尼城；后来在新沃尔西尼",
+   "place_quote": "六年前，在特尔尼城，我们和唐克雷蒂家族打得不可开交的那天，是你把我从死人堆里拖了出来。",
+   "place_src": "story2/PV-4 体面来宾__BEG.wiki",
+   "why": "威尼斯家族的前杀手，铃兰的母亲，回国为女儿感染一案报了仇",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "拉普兰德",
+   "aka": [
+    "出租车司机",
+    "拉普兰德·萨卢佐",
+    "荒芜拉普兰德"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "萨卢佐家族（已离开）；狼之主们的头狼",
+   "tier": 1,
+   "avatar": "头像_拉普兰德.png",
+   "place": "沃尔西尼；后来在新沃尔西尼开出租车",
+   "place_quote": "现在简直让我想起了我们的老家，沃尔西尼的夜和雨",
+   "place_src": "story2/PV-7 揭幕时刻__END.wiki",
+   "why": "萨卢佐家主的独女，被赶出家族，如今是狼之主们认下的头狼",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "斥罪",
+   "aka": [
+    "大法官",
+    "拉维妮娅",
+    "拉维妮娅·法尔科内",
+    "拉维妮娅法官"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "新沃尔西尼法院",
+   "tier": 1,
+   "avatar": "头像_斥罪.png",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "而你是新沃尔西尼的大法官，这已经满足紧急审判程序的基本条件了",
+   "place_src": "story2/PV-9 狼群与群狼__END.wiki",
+   "why": "新沃尔西尼大法官；靠贝洛内家当上法官，却照判贝洛内家的人",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "红",
+   "aka": [
+    "小红帽",
+    "恺撒的獠牙",
+    "狼崽子",
+    "猎狼人",
+    "红色的家伙",
+    "红色的狼",
+    "那个红色的家伙"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "恺撒的獠牙（已离开）；罗德岛S.W.E.E.P.",
+   "tier": 1,
+   "avatar": "头像_红.png",
+   "place": "叙拉古荒野；后来在罗德岛",
+   "place_quote": "她只是被杳无人迹的荒芜气息包围着，回忆起了叙拉古的荒野。",
+   "place_src": "ops2/红.wiki",
+   "why": "被狼之主恺撒骗着养大的猎狼人，后来由凯尔希收留",
+   "note": "档案里出身地写未公开，归叙拉古是因为她在那里的荒野长大。",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "贝洛内",
+   "aka": [
+    "德米特",
+    "德米特里",
+    "德米特里·切塔尔多",
+    "德米特里·贝洛内",
+    "调酒的"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "贝洛内家族",
+   "tier": 1,
+   "avatar": "头像_贝洛内.png",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "即使是现在，在新沃尔西尼的私人酒吧里为自己调酒时",
+   "place_src": "ops2/贝洛内.wiki",
+   "why": "莱昂图索从小的军师，家族散了后接手当家主，靠酒业进了新城",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "铃兰",
+   "aka": [
+    "丽萨",
+    "小丽萨"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族（已离开）",
+   "tier": 1,
+   "avatar": "头像_铃兰.png",
+   "place": "威尼斯家的宅子，在哪座城没写；生在东国",
+   "place_quote": "于是，铃兰暗中被母亲带往叙拉古",
+   "place_src": "ops2/铃兰.wiki",
+   "why": "叙拉古杀手和东国宫司的九尾女儿，被家族内斗牵连而感染",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "复奏",
+   "aka": [
+    "莉泽尔",
+    "莉泽尔·梅明格"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "黑绒幕乐团",
+   "tier": 2,
+   "avatar": "头像_复奏.png",
+   "place": "新沃尔西尼",
+   "place_quote": "复奏，新沃尔西尼知名乐团的经理人",
+   "place_src": "ops2/复奏.wiki",
+   "why": "流亡乐师们的小指挥，养母被莱塔尼亚派来的人毒杀后接手乐团",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "奥斯塔",
+   "aka": [],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "贾维团伙",
+   "tier": 2,
+   "avatar": "头像_奥斯塔.png",
+   "place": "怀特城",
+   "place_quote": "怀特已经没有我们的立足之地了",
+   "place_src": "story2/BH-ST2 荒野路漫漫__NBT.wiki",
+   "why": "家族派来收拾贾维，反成了他的军师；小时候想当公务员",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "布洛卡",
+   "aka": [],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "贾维团伙",
+   "tier": 2,
+   "avatar": "头像_布洛卡.png",
+   "place": "怀特城",
+   "place_quote": "奥斯塔，布洛卡，我们这下可要在怀特城扬名立万了",
+   "place_src": "story2/贾维__干员密录__1.wiki",
+   "why": "被原来的家族出卖，贾维和奥斯塔救下他，三人一起逃出怀特城",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "普罗旺斯",
+   "aka": [
+    "大尾巴"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_普罗旺斯.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "不归任何城邦管的天灾信使，专给没人通知的小村庄报灾",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "红云",
+   "aka": [
+    "小红云"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "Vermeil聚落（已覆灭）",
+   "tier": 2,
+   "avatar": "头像_红云.png",
+   "place": "叙拉古的荒野，少天灾的地带",
+   "place_quote": "仅知其长期于叙拉古控制范围内的少天灾地带活动",
+   "place_src": "ops2/红云.wiki",
+   "why": "聚落几乎被乌萨斯佣兵杀光的猎人，义肢是一位拉特兰老人装的",
+   "note": "披风出自Vermeil聚落，她回家乡按父母教的手艺又织了一顶，据此认作她的聚落。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "裁度",
+   "aka": [
+    "卢奇诺",
+    "卢奇诺·德蒙塔诺",
+    "小裁缝"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "德蒙塔诺裁缝店",
+   "tier": 2,
+   "avatar": "头像_裁度.png",
+   "place": "新沃尔西尼，店是从蒙特卢佩搬来的",
+   "place_quote": "我想追随爷爷最后的选择，靠自己的裁缝技术在新沃尔西尼立足。",
+   "place_src": "story2/裁度__干员密录__1.wiki",
+   "why": "老裁缝翁贝托的孙子，撞破威尼斯家偷运武器；祖父死后独自守店",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "贾维",
+   "aka": [
+    "“飞天者”贾维"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "贾维团伙",
+   "tier": 2,
+   "avatar": "头像_贾维.png",
+   "place": "怀特城",
+   "place_quote": "因为贾维确实是怀特城里技术最好的修车工。",
+   "place_src": "story2/贾维__干员密录__1.wiki",
+   "why": "修车工出身的三人团伙老大，被首领林顿出卖后带人反了出城",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "阿罗玛",
+   "aka": [
+    "阿罗玛·里纳迪"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "里纳迪家的香氛作坊",
+   "tier": 2,
+   "avatar": "头像_阿罗玛.png",
+   "place": "没写哪座城；后来全家搬去哥伦比亚",
+   "place_quote": "也正是因为这段经历，让他们一家人下定决心搬离叙拉古，去往哥伦比亚重新立业。",
+   "place_src": "ops2/阿罗玛.wiki",
+   "why": "祖母是替各家族清理现场的“收尾人”，她撞见凶案后全家搬走",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "Castle-3",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "工程部",
+   "tier": 2,
+   "avatar": "头像_Castle-3.png",
+   "place": "罗德岛工程部",
+   "place_quote": "Castle-3，你加入工程部门也有三年多了吧？",
+   "place_src": "story2/Castle-3__干员密录__1.wiki",
+   "why": "一身刻痕的作战小车，第一道是牺牲的干员猎弓刻下的",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "Miss.Christine",
+   "aka": [
+    "克里斯汀",
+    "女士",
+    "黑猫"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "猩红剧团（跟着傀影）",
+   "tier": 2,
+   "avatar": "头像_Miss.Christine.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "一只疑似兽主的黑猫，爱尝人的情绪，在小镇咖啡店结识傀影",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "Mon3tr",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "医疗部",
+   "tier": 2,
+   "avatar": "头像_Mon3tr.png",
+   "place": "罗德岛新基地，医疗部",
+   "place_quote": "Mon3tr出现在了医疗部重建后的第一次会议上",
+   "place_src": "ops2/Mon3tr.wiki",
+   "why": "伴了凯尔希一万年的怪物，凯尔希死后化成少女，接着守护博士",
+   "note": "15-20 之前是凯尔希身后的黑色怪物，之后才是会说话的少女。",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "亚叶",
+   "aka": [
+    "路易莎（推断）"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛医疗部",
+   "tier": 2,
+   "avatar": "头像_亚叶.png",
+   "place": "切尔诺伯格",
+   "place_quote": "在随着母亲的工作调动进入移动城市切尔诺伯格后",
+   "place_src": "ops2/亚叶.wiki",
+   "why": "母亲因乌萨斯而死，凯尔希救下她，后来收她做学生",
+   "note": "是不是莉莉娅的女儿路易莎，原文没点明，只能从母亲的死和凯尔希的照顾来猜。",
+   "nominated": 0,
+   "home": "乌萨斯",
+   "checked": true
+  },
+  {
+   "name": "凯尔希",
+   "aka": [
+    "AMa-10",
+    "Kal-tsit",
+    "凯尔希·思衡托",
+    "凯尔希修士",
+    "凯尔希勋爵",
+    "凯尔希医生",
+    "凯尔希女勋爵",
+    "凯尔希女士",
+    "凯尔希所长",
+    "勋爵",
+    "女勋爵",
+    "所长"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_凯尔希.png",
+   "place": "罗德岛本舰；后来在新基地",
+   "place_quote": "凯尔希，我的回答是，我希望这艘罗德岛能成为你的家。",
+   "place_src": "ops2/凯尔希.wiki",
+   "why": "罗德岛创立者之一，活了上万年，为护住博士和阿米娅而死，又复生",
+   "note": "15-17 死于普瑞赛斯之手；17-19 在乌萨斯泽尔格勒的石棺旁复生，从此会生病、会衰老。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "刻俄柏",
+   "aka": [
+    "佩洛小姐",
+    "小刻"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_刻俄柏.png",
+   "place": "玻利瓦尔，哪座城没写；后来四处流浪",
+   "place_quote": "根据莱塔尼亚分会收集到的资料，她从玻利瓦尔出发，一路走到东方三国交界处",
+   "place_src": "story2/SA-ST4 流浪者的归宿__NBT.wiki",
+   "why": "背着斧头找米诺斯的流浪儿，火神替她读出了斧头上的名字",
+   "note": "",
+   "nominated": 0,
+   "home": "玻利瓦尔",
+   "checked": true
+  },
+  {
+   "name": "地灵",
+   "aka": [
+    "格拉西艾尔",
+    "格拉西艾尔·魏格妮"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "天灾信使",
+   "tier": 2,
+   "avatar": "头像_地灵.png",
+   "place": "移动城市外的小镇（没写名字）",
+   "place_quote": "我的家在移动城市外，只是在一个贫穷又落后的小镇。",
+   "place_src": "story2/地灵__干员密录__2.wiki",
+   "why": "地质学家兼天灾信使，想攒钱让家人搬进移动城市",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "埃拉托",
+   "aka": [
+    "吟游诗人"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "抗萨尔贡游击队（已离开）",
+   "tier": 2,
+   "avatar": "头像_埃拉托.png",
+   "place": "米诺斯南部的村庄，名字没写",
+   "place_quote": "埃拉托，出身于米诺斯南部某村庄。精于弓术与琴艺",
+   "place_src": "ops2/埃拉托.wiki",
+   "why": "打退过萨尔贡人的弓手诗人，一路找到罗德岛来见“胜利女神”",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "天火",
+   "aka": [
+    "艾塞尔芙蕾",
+    "艾塞尔芙蕾·尤利叶·蒙贝兰",
+    "蒙贝兰小姐"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "卡拉顿城镇议会；王者之杖",
+   "tier": 2,
+   "avatar": "头像_天火.png",
+   "place": "卡拉顿",
+   "place_quote": "蒙贝兰家的那个大小姐已经回到维多利亚了，就在卡拉顿。",
+   "place_src": "story2/天火__干员密录__1.wiki",
+   "why": "蒙贝兰家大小姐，天才术师，在卡拉顿议会替感染者说话",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "安洁莉娜",
+   "aka": [
+    "予愿安洁莉娜",
+    "信使安洁莉娜",
+    "安心院安洁莉娜",
+    "安洁"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛信使",
+   "tier": 2,
+   "avatar": "头像_安洁莉娜.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "感染后悄悄离家的高中生信使，靠罗德岛帮忙才回家见了父母",
+   "note": "",
+   "nominated": 0,
+   "home": "叙拉古",
+   "checked": true
+  },
+  {
+   "name": "幽灵鲨",
+   "aka": [
+    "劳伦缇娜",
+    "归溟幽灵鲨",
+    "鲨鱼"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_幽灵鲨.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "我暂驻弥利亚留姆的那会儿，她给我准备的是一根熏香蜡烛。",
+   "place_src": "ops2/克莱门莎.wiki",
+   "why": "深海猎人，流落陆地后被深海教会拿去做实验，在愚人号上恢复记忆",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "弑君者",
+   "aka": [
+    "“倒霉蛋”",
+    "倒霉蛋",
+    "柳德米拉",
+    "柳德米拉·伊里尼奇娜",
+    "柳达"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "整合运动（已离开）",
+   "tier": 2,
+   "avatar": "头像_弑君者.png",
+   "place": "切尔诺伯格；后来在圣骏堡",
+   "place_quote": "自从索菲娜离世，柳达对切尔诺伯格的恨与日俱增，继续在这里生活，只会增加她的痛苦。",
+   "place_src": "ops2/弑君者.wiki",
+   "why": "石棺研究员的女儿，前整合运动干部，革命后清算旧贵族",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "德克萨斯",
+   "aka": [
+    "切利尼娜",
+    "切利尼娜·德克萨斯",
+    "最后的德克萨斯",
+    "缄默德克萨斯"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 2,
+   "avatar": "头像_德克萨斯.png",
+   "place": "龙门，企鹅物流",
+   "place_quote": "在事情结束后，她立刻与其他企鹅物流的员工一起返回了龙门",
+   "place_src": "ops_new/缄默德克萨斯.wiki",
+   "why": "“最后的德克萨斯”，离开叙拉古后和大帝办起企鹅物流",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "月禾",
+   "aka": [
+    "东国的御子",
+    "灾巡"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "天灾信使",
+   "tier": 2,
+   "avatar": "头像_月禾.png",
+   "place": "东国一座山顶的神社，名字官方有意不写",
+   "place_quote": "我和家族住在山上，离神社不远。",
+   "place_src": "ops2/月禾__语音记录.wiki",
+   "why": "大社出身的御子，不肯跳神乐，改当天灾信使",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "梓兰",
+   "aka": [
+    "梓兰姐",
+    "梓兰小姐",
+    "焰狐龙梓兰"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A6",
+   "tier": 2,
+   "avatar": "头像_梓兰.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "前时尚杂志编辑，带着四个怪人队员的A6队长，办了舰上杂志",
+   "note": "",
+   "nominated": 0,
+   "home": "哥伦比亚",
+   "checked": true
+  },
+  {
+   "name": "泡普卡",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A6",
+   "tier": 2,
+   "avatar": "头像_泡普卡.png",
+   "place": "没写哪座城；只记得矿场和一座钢铁城市",
+   "place_quote": "矿场里哐哧哐哧的声音，比罗德岛大好多的钢铁城市，还有许多人围着的塔。",
+   "place_src": "story2/泡普卡__干员密录__1.wiki",
+   "why": "凯尔希带回来的孩子，力气大得吓人，不记得父母，把A6小队当家",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "泥岩",
+   "aka": [
+    "土石之子",
+    "石翼魔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "泥岩小队",
+   "tier": 2,
+   "avatar": "头像_泥岩.png",
+   "place": "卡兹戴尔城外的聚居地；后来带人搬进城里",
+   "place_quote": "那么多人怀揣最后的希望来到卡兹戴尔，不可能让他们一直住在城外那片聚居地。",
+   "place_src": "story2/KR-ST3 披床单的怪物__NBT.wiki",
+   "why": "带各国感染者找家的石翼魔，从乌萨斯、莱塔尼亚一路回到卡兹戴尔",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "清道夫",
+   "aka": [
+    "哈莫琳"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "S.W.E.E.P.",
+   "tier": 2,
+   "avatar": "头像_清道夫.png",
+   "place": "罗德岛本舰",
+   "place_quote": "放弃不稳定的佣兵事业成为罗德岛的干员",
+   "place_src": "ops2/清道夫.wiki",
+   "why": "染病后被族群放逐的佣兵，靠心上人留下的一枚银币撑着活下来",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "燧石",
+   "aka": [
+    "克玛尔",
+    "小个子"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "燧石部族",
+   "tier": 2,
+   "avatar": "头像_燧石.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "真不能交换？我还有不少好东西，要是能换我就带你去我住的地方拿，那里是我们阿卡胡拉最热闹的地方了！",
+   "place_src": "story2/燧石__干员密录__1.wiki",
+   "why": "雨林黎博利部族里最高最壮的战士，认准了煌，跟她出来",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "空",
+   "aka": [
+    "Sora"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 2,
+   "avatar": "头像_空.png",
+   "place": "龙门，企鹅物流；常去叙拉古巡演",
+   "place_quote": "在龙门小有名气的偶像少女。",
+   "place_src": "ops2/空.wiki",
+   "why": "想逃离公司安排的龙门偶像，被德克萨斯带回企鹅物流",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "罗比菈塔",
+   "aka": [
+    "罗比菈塔·贝克"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "罗德岛工程部",
+   "tier": 2,
+   "avatar": "头像_罗比菈塔.png",
+   "place": "蓝卡坞；后来在罗德岛",
+   "place_quote": "在蓝卡坞摸爬滚打多年，她从来没有忘记自己过去的老朋友。",
+   "place_src": "ops2/罗比菈塔.wiki",
+   "why": "叙拉古裔的知名电影化妆师，放下蓝卡坞的名气来了罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "能天使",
+   "aka": [
+    "蕾缪乐",
+    "阿能"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "企鹅物流",
+   "tier": 2,
+   "avatar": "头像_能天使.png",
+   "place": "拉特兰城；后来在龙门",
+   "place_quote": "能天使出生在拉特兰一个普通家庭。",
+   "place_src": "ops_new/新约能天使.wiki",
+   "why": "蕾缪安的妹妹，为查姐姐重伤的真相，追莫斯提马到龙门",
+   "note": "近况：开了教皇厅扶持的“苹果派物流”，算企鹅物流的子公司。",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "芙蓉",
+   "aka": [
+    "濯尘芙蓉"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛医疗部；原行动预备组A1",
+   "tier": 2,
+   "avatar": "头像_芙蓉.png",
+   "place": "伦蒂尼姆",
+   "place_quote": "生于维多利亚的伦蒂尼姆，干员炎熔的孪生姐姐。",
+   "place_src": "ops2/芙蓉.wiki",
+   "why": "炎熔的双胞胎姐姐，罗德岛医生，在维谢海姆救治过夕照区感染者",
+   "note": "",
+   "nominated": 0,
+   "home": "维多利亚",
+   "checked": true
+  },
+  {
+   "name": "调香师",
+   "aka": [
+    "莱娜",
+    "莱娜·阿苏普欧洛"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "罗德岛雅赛努斯办事处",
+   "tier": 2,
+   "avatar": "头像_调香师.png",
+   "place": "雅赛努斯",
+   "place_quote": "担任新建立的雅赛努斯办事处的负责人，为当地建立感染者医疗体系",
+   "place_src": "ops_new/撷英调香师.wiki",
+   "why": "雅赛努斯名门的女儿，感染后离家，多年后回乡给感染者建医疗",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "贝娜",
+   "aka": [],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "梦城堡",
+   "tier": 2,
+   "avatar": "头像_贝娜.png",
+   "place": "梦城堡",
+   "place_quote": "我是被奶奶捡到城堡的，从小在城堡长大",
+   "place_src": "ops2/贝娜__语音记录.wiki",
+   "why": "被奶奶捡回梦城堡的保管员，身边带着自己亲手造的人偶安妮",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "车尔尼",
+   "aka": [
+    "威廉·菲赫特·车尔尼"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "夕照区",
+   "tier": 2,
+   "avatar": "头像_车尔尼.png",
+   "place": "维谢海姆，夕照区",
+   "place_quote": "威廉·车尔尼出生在夕照区的一个音乐世家",
+   "place_src": "ops2/车尔尼.wiki",
+   "why": "唯一享誉莱塔尼亚的感染者音乐家，生在夕照区，现在教孩子弹琴",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "送葬人",
+   "aka": [
+    "费德里科",
+    "费德里科·吉亚洛",
+    "费迪"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 2,
+   "avatar": "头像_送葬人.png",
+   "place": "拉特兰城，米迦莱昂区公证所",
+   "place_quote": "以启示石塔右侧的街道为起点，经米迦莱昂区的公证所与大大小小的铳械工坊",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "公证所执行者，历任教宗之外首位圣徒，追捕堂姐七年",
+   "note": "",
+   "nominated": 4,
+   "checked": true
+  },
+  {
+   "name": "锡兰",
+   "aka": [
+    "主任",
+    "小姐",
+    "锡兰·道尔科斯"
+   ],
+   "op": true,
+   "nation": "汐斯塔",
+   "branch": "市长家；罗德岛汐斯塔办事处",
+   "tier": 2,
+   "avatar": "头像_锡兰.png",
+   "place": "新汐斯塔，罗德岛办事处",
+   "place_quote": "我这次回来，就是想用自己的知识为汐斯塔做点什么。在这里建立罗德岛办事处，都是靠我自己的努力",
+   "place_src": "story2/SL-6 林中小木屋__BEG.wiki",
+   "why": "市长的女儿，回乡办起罗德岛办事处，要给感染者建治疗中心",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "阿米娅",
+   "aka": [
+    "奇美拉",
+    "小兔子"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_阿米娅.png",
+   "place": "罗德岛本舰；后来在布查特市附近的新基地",
+   "place_quote": "在那场变故里，我们失去了那艘船……普瑞赛斯用源石彻底封锁了那里。",
+   "place_src": "story2/15-20 得以重回__END.wiki",
+   "why": "罗德岛的公开领袖，特蕾西娅死后，由她接过了“魔王”的王冠",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "隐现",
+   "aka": [
+    "里凯莱",
+    "里凯莱·科伦波"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 2,
+   "avatar": "头像_隐现.png",
+   "place": "拉特兰城，米迦莱昂区提奥铎斯街",
+   "place_quote": "住址：米迦莱昂区提奥铎斯街3-209号",
+   "place_src": "ops2/隐现.wiki",
+   "why": "叙拉古街头长大的资深执行者，替修道院的萨卡兹找活干",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "霜叶",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_霜叶.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "前哥伦比亚少年兵，部队覆灭后当佣兵，到罗德岛才学识字",
+   "note": "",
+   "nominated": 0,
+   "home": "哥伦比亚",
+   "checked": true
+  },
+  {
+   "name": "丹布朗",
+   "aka": [
+    "洗车工"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "萨卢佐家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼，丹布朗洗车店",
+   "place_quote": "我平时在一家洗车店工作，叫“丹布朗洗车店”。",
+   "place_src": "story2/IS-ST-3 剜刺__NBT.wiki",
+   "why": "开了五年洗车店的萨卢佐杀手，当众斥责家族首领后被杀",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "乔万娜",
+   "aka": [
+    "乔万娜·罗塞蒂"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "罗塞蒂家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "我要来造访沃尔西尼了。",
+   "place_src": "story2/IS-2 荣誉之人__END.wiki",
+   "why": "罗塞蒂家族的首领，德克萨斯的旧友，写了《德克萨斯之死》",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "伊雷妮",
+   "aka": [
+    "伊雷妮·拉瓦萨",
+    "运输保障署署长"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "卡车互助会、运输保障署",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼；在西西里城长大",
+   "place_quote": "伊雷妮·拉瓦萨，原籍西西里城，现在是卡车工会的成员，住在都灵区亚力托大街的卡车营地。",
+   "place_src": "story2/PV-7 揭幕时刻__END.wiki",
+   "why": "带司机和家族周旋的卡车工会主席，后来的运输保障署署长",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "博尔托洛蒂",
+   "aka": [
+    "冷静的杀手"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "索伦托；后来在沃尔西尼",
+   "place_quote": "索伦托市的博尔托洛蒂法官发表了异常精彩的演讲。",
+   "place_src": "story2/IS-3 万箭所指__BEG.wiki",
+   "why": "索伦托的前法官，家破人亡后当了杀手，死在斥罪面前",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卡尔（威尼斯家族）",
+   "aka": [
+    "紧张的家族成员"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "蒙特卢佩；后来在新沃尔西尼",
+   "place_quote": "你跟着老家主的时间比我久，蒙特卢佩半数的载具维修工厂都是你负责。",
+   "place_src": "story2/PV-1 失途__BEG.wiki",
+   "why": "跟了老威尼斯十几年的手下，奉密令开铳打死安东尼奥",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卡彭",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "里奇家族（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼；早先在龙门住了多年",
+   "place_quote": "别忘了我们来新沃尔西尼投奔威尼斯载具公司的原因是啥！",
+   "place_src": "story2/PV-3 恶客盈门__BEG.wiki",
+   "why": "从龙门回来的西西里人，把老板安东尼奥领到忍冬面前",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卡拉奇",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "沃尔西尼政府",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼",
+   "place_quote": "卡拉奇，沃尔西尼的建设部部长。",
+   "place_src": "story2/IS-1 雨落无声__END.wiki",
+   "why": "沃尔西尼的建设部长，被贝纳尔多的人炸死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卢娜",
+   "aka": [
+    "卢比奥之女"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼，斥罪家",
+   "place_quote": "新城市教育资源的调配还需要一些时间。",
+   "place_src": "story2/斥罪__干员密录__1.wiki",
+   "why": "卢比奥的女儿，由斥罪收留；向仇家射箭，射中了来拦的斥罪",
+   "note": "“新城市”就是新沃尔西尼，同一段故事后面喊出了城名。",
+   "checked": true
+  },
+  {
+   "name": "卢比奥",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "沃尔西尼政府",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼",
+   "place_quote": "前沃尔西尼食品安全部部长，卢比奥，在接任建设部部长的就职演讲中身亡。",
+   "place_src": "story2/IS-ST-3 剜刺__NBT.wiki",
+   "why": "卡拉奇的老友，在广播里揭发两大家族后开铳自尽",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "叙拉古边境教堂的老修士",
+   "aka": [
+    "小镇教堂的老修士",
+    "教堂的老头",
+    "边境教堂的老修士"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "叙拉古边境的小镇，没写名字",
+   "place_quote": "有一座凋零破败的小教堂，那里仅有一位萨科塔老修士坐镇",
+   "place_src": "ops2/隐现.wiki",
+   "why": "守着破败小教堂的萨科塔，给隐现和街头孩子一处落脚",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "埃里奥",
+   "aka": [
+    "埃里奥·法布里"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "萨卢佐酒业",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼",
+   "place_quote": "仅仅只是出于我作为一个新沃尔西尼人、一个叙拉古人的良知与忧虑。",
+   "place_src": "story2/CG-ST6 新秩序__NBT.wiki",
+   "why": "伺夜小时候常去的水果摊主，后来为抗议破坏了对手酒庄",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "安东尼奥",
+   "aka": [
+    "安东",
+    "安东尼奥·威尼斯",
+    "小威尼斯"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼；玻利瓦尔出身",
+   "place_quote": "虽然我不怎么插手你在新沃尔西尼的工作，但不代表我对家里的事一无所知。",
+   "place_src": "story2/PV-ST-2 《复仇禁制令》__NBT.wiki",
+   "why": "老威尼斯的女婿，管新沃尔西尼的生意，害铃兰感染的主谋",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "巫恋",
+   "aka": [
+    "小莫提的主人"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "头像_巫恋.png",
+   "place": "西部环湖城镇的湖心岛",
+   "place_quote": "曾一度在叙拉古西部的某个环湖而建的城镇中传唱",
+   "place_src": "ops2/巫恋.wiki",
+   "why": "湖心岛上被当成诅咒源头的女孩，借玩偶“小莫提”说话",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "弑君者的老师",
+   "aka": [
+    "瘸腿的真狼",
+    "真狼"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "狼之主的獠牙",
+   "tier": 3,
+   "avatar": "",
+   "place": "叙拉古的一座小城，没写名字",
+   "place_quote": "势力不算大，但在这座叙拉古小城，足以让她生活无忧。",
+   "place_src": "story2/PV-5 “致新生活”__BEG.wiki",
+   "why": "瘸腿的獠牙，教弑君者用刀，后来被红杀死",
+   "note": "没有名字。她当时在弑君者舅舅家看门房，摘录说的就是舅舅家所在的城；后来死在哪里没写。",
+   "checked": true
+  },
+  {
+   "name": "恺撒",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "狼之主",
+   "tier": 3,
+   "avatar": "",
+   "place": "荒野",
+   "place_quote": "外婆把走出荒野的方法教给了她，然后直接把她扔进荒野的正中央。",
+   "place_src": "ops2/红.wiki",
+   "why": "红喊“外婆”的狼之主，捡来她养成獠牙，赢了就丢下",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "扎罗",
+   "aka": [
+    "狼之主"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "狼之主",
+   "tier": 3,
+   "avatar": "",
+   "place": "荒野",
+   "place_quote": "作为被拔去獠牙的失败者，你应该回到荒野，静待下一轮游戏开始。",
+   "place_src": "story2/PV-3 恶客盈门__BEG.wiki",
+   "why": "选中贝纳尔多的狼之主，獠牙自尽后与拉普兰德同行",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "文",
+   "aka": [
+    "文索内希俄斯"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼",
+   "place_quote": "文索内希俄斯，你可以在《沃尔西尼艺术周刊》的一些评论区看到我的名字。",
+   "place_src": "story2/IS-ST-2 切开__NBT.wiki",
+   "why": "西西里夫人的老友，爱评戏，替洗车工丹布朗料理了后事",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "林顿",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "西西里联盟",
+   "tier": 3,
+   "avatar": "",
+   "place": "怀特城",
+   "place_quote": "让他成了怀特城的大发明家",
+   "place_src": "story2/贾维__干员密录__1.wiki",
+   "why": "怀特城的家族老大，因为矿石病把贾维三人当弃子扔掉",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "瓦古",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "狼之主",
+   "tier": 3,
+   "avatar": "",
+   "place": "荒野",
+   "place_quote": "我是这片荒野的主人，幼崽，你的爷爷是我的獠牙。",
+   "place_src": "story2/PV-10 铳响__BEG.wiki",
+   "why": "选中翁贝托的狼之主，等他养大儿子又养大孙子",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "甘比诺",
+   "aka": [
+    "甘比诺·里奇"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "里奇家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼；早先逃到过龙门",
+   "place_quote": "别忘了我们来新沃尔西尼投奔威尼斯载具公司的原因是啥！",
+   "place_src": "story2/PV-3 恶客盈门__BEG.wiki",
+   "why": "里奇家族的首领，处处要人承认西西里人，后来想开出租车公司",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "索默尔",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "卡车互助会",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼；早先在西西里城开超市",
+   "place_quote": "当初在西西里城，是你给了我活路，小古莉也是我的妹妹。",
+   "place_src": "story2/PV-1 失途__END.wiki",
+   "why": "收留过伊雷妮的卡车司机，替威尼斯家族运货后被灭口",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "罗索",
+   "aka": [
+    "老法官"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "沃尔西尼法院",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼",
+   "place_quote": "在沃尔西尼这么多的法官里，还愿意采取庭审的老罗索已经算是很有胆量的了。",
+   "place_src": "story2/伺夜__干员密录__2.wiki",
+   "why": "斥罪的老师，暗中替受害者处决家族成员的老法官",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "翁贝托",
+   "aka": [
+    "“剪裁师”",
+    "剪裁师",
+    "翁贝托·德蒙塔诺",
+    "老翁贝托"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "德蒙塔诺裁缝店；威尼斯家族（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼；早先在蒙特卢佩",
+   "place_quote": "自他从蒙特卢佩搬走后，我还是第一次来他的店。现在，应该是你的店了。",
+   "place_src": "story2/裁度__干员密录__1.wiki",
+   "why": "裁度的爷爷，早年替威尼斯家族杀人的裁缝“剪裁师”",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "老威尼斯",
+   "aka": [
+    "法布里齐奥·威尼斯",
+    "老家主"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "蒙特卢佩",
+   "place_quote": "若是你想要回蒙特卢佩故地重游，一定别忘了还有我这么个老家伙。",
+   "place_src": "story2/PV-4 体面来宾__END.wiki",
+   "why": "威尼斯家主，养大忍冬，又派人处决了女婿安东尼奥",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "西西里夫人",
+   "aka": [
+    "和蔼的老妇人",
+    "西西里"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "灰厅",
+   "tier": 3,
+   "avatar": "",
+   "place": "蒙特卢佩",
+   "place_quote": "我陪您一起返回蒙特卢佩吧，有些事情，或许我应该亲自向西西里夫人说明。",
+   "place_src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki",
+   "why": "叙拉古的统治者，答应把一座新城借给伺夜他们试验",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "贝纳尔多",
+   "aka": [
+    "剧院总监",
+    "老贝纳尔多",
+    "贝纳尔多·贝洛内"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "贝洛内家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼",
+   "place_quote": "在沃尔西尼，有贝洛内家族坐镇，又有你这样一位纪律严明的法官在",
+   "place_src": "story2/IS-1 雨落无声__END.wiki",
+   "why": "贝洛内家主，伺夜的父亲，拿自家作饵想终结所有家族",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿尔贝托",
+   "aka": [
+    "阿尔贝托·萨卢佐"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "萨卢佐家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "将萨卢佐家在新沃尔西尼的所有产业",
+   "place_src": "story2/PV-7 揭幕时刻__BEG.wiki",
+   "why": "萨卢佐家主，拉普兰德的父亲；入狱后酒业归贝洛内经营",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿格尼尔",
+   "aka": [
+    "剧院里的老萨科塔",
+    "神父"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "蒙特卢佩",
+   "place_quote": "我陪您一起返回蒙特卢佩吧，有些事情，或许我应该亲自向西西里夫人说明。",
+   "place_src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki",
+   "why": "跟西西里夫人离开拉特兰的神父，在叙拉古住了近七十年",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿涅塞",
+   "aka": [],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "狼之主",
+   "tier": 3,
+   "avatar": "",
+   "place": "荒野",
+   "place_quote": "从记事起，她就已经在外面和兽群生活在一起了，她的朋友阿涅塞教会了她如何炮制食物填饱肚子",
+   "place_src": "ops2/子月.wiki",
+   "why": "养大子月的狼之主，教她打猎，也教她怎么和人相处",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "露彼娜",
+   "aka": [
+    "露帕",
+    "露彼娜·维尔蒂"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "维尔蒂酒庄（已卖掉）",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼",
+   "place_quote": "对我来说，死得体面总比狼狈地在新沃尔西尼苟延残喘好。",
+   "place_src": "story2/CG-ST3 见证__NBT.wiki",
+   "why": "维尔蒂酒庄的主人，撑不下去把祖产卖给了卡西米尔公司",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "大帝",
+   "aka": [],
+   "op": false,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门，“大地的尽头”酒吧",
+   "place_quote": "这个名字的由来已经不可考了，现在算是老板的私人财产，也是据点之一",
+   "place_src": "story2/CB-ST1 晚风轻拂__NBT.wiki",
+   "why": "企鹅物流的老板，说唱歌手，被鼠王刺死当晚又照样开派对",
+   "note": "自称活了三千年，狼之主扎罗叫他“同胞”。酒吧后来卖给了欧厄尔，他还当酒保。",
+   "checked": true
+  },
+  {
+   "name": "宫司",
+   "aka": [
+    "东国的宫司",
+    "宫司大人",
+    "沉稳的神职",
+    "铃兰的父亲"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "结缘的神社",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，结缘的神社",
+   "place_quote": "不必消沉。这里本来就是结缘的神社",
+   "place_src": "story2/AT-3 夜逃通告__END.wiki",
+   "why": "御机结缘神社的宫司，铃兰的父亲、忍冬的丈夫，会用狐火",
+   "note": "剧情里只叫“沉稳的神职”，凭他说起女儿丽萨和英格丽认出是铃兰的父亲。",
+   "checked": true
+  },
+  {
+   "name": "林舸瑞",
+   "aka": [
+    "林先生",
+    "林叔",
+    "灰色的林",
+    "鼠王"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "贫民区（鼠王）",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门贫民窟",
+   "place_quote": "鼠王是贫民窟的话事人，他的爪牙自然无处不在。",
+   "place_src": "story2/CB-10 1_11A.M.__BEG.wiki",
+   "why": "龙门贫民窟的鼠王，魏彦吾的老友，后来把位子交给女儿",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "沙雷",
+   "aka": [
+    "拉多斯瓦夫·沙雷"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "黄金平原酒业",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼（叙拉古）",
+   "place_quote": "在新沃尔西尼，在这里，我几乎不用担心某个家族突然插手",
+   "place_src": "story2/CG-ST1 红酒谋杀案__NBT.wiki",
+   "why": "卡西米尔酒商，背靠商业联合会，想吃下叙拉古的红酒生意",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "瓦拉赫",
+   "aka": [],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "罗塞蒂家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "哥伦比亚，没写哪座城；后来在沃尔西尼",
+   "place_quote": "你知不知道，我们如何向西西里夫人卑躬屈膝，最终选择向叙拉古回流，从哥伦比亚千里迢迢返回叙拉古？",
+   "place_src": "story2/IS-5 恒久法则__BEG.wiki",
+   "why": "罗塞蒂家族在沃尔西尼的代理领袖，刺伤首领乔万娜夺位",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "萨尔瓦多雷·德克萨斯",
+   "aka": [
+    "老萨尔瓦多雷"
+   ],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "德克萨斯家族（已覆灭）",
+   "tier": 3,
+   "avatar": "",
+   "place": "哥伦比亚，没写哪座城",
+   "place_quote": "在哥伦比亚历史的影子中，到处都有着叙拉古人的身影，而萨尔瓦多雷，也正是在这股时代浪潮中凝聚起了自己的家族。",
+   "place_src": "story2/IS-1 雨落无声__BEG.wiki",
+   "why": "德克萨斯的爷爷，在哥伦比亚打下家业，被亲儿子杀死",
+   "note": "他始终认为自己是叙拉古人。",
+   "checked": true
+  },
+  {
+   "name": "葆拉",
+   "aka": [
+    "葆拉·梅明格"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "黑绒幕乐团",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼",
+   "place_quote": "新沃尔西尼刑事法庭，公诉德米特里·贝洛内涉嫌谋杀葆拉女士一案",
+   "place_src": "story2/CG-ST6 新秩序__NBT.wiki",
+   "why": "流亡叙拉古的莱塔尼亚指挥家，复奏的养母，被故国来人毒死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "迪伦马特",
+   "aka": [
+    "老猎人"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "叙拉古的森林（离开拉特兰之后）",
+   "place_quote": "在叙拉古的森林之中，我遇到了一位独臂的沃尔珀少女。",
+   "place_src": "story2/SW-ST4 存续公正__NBT.wiki",
+   "why": "逃避公证所多年的拉特兰机械师，救下红云，把遗产都留给她",
+   "note": "",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "弑君者",
+   "b": "红",
+   "kind": "仇人",
+   "strength": 1,
+   "summary": "红杀了她老师，她收刀没杀，把红带回罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柳德米拉",
+     "q": "我不管你是谁……你杀了我最后的亲人，我一定要你付出代价。",
+     "src": "story2/PV-5 “致新生活”__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "柳德米拉压制住她，刀抵在对方的心脏处，只要轻轻一送，便能为老师报仇",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她突然出现在罗德岛的航道上，身边是被她挟持的红干员",
+     "src": "ops2/弑君者.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-30"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "忍冬",
+   "b": "铃兰",
+   "kind": "母女",
+   "strength": 1,
+   "summary": "送受伤的女儿去罗德岛，六年后回来找真凶",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "忍冬",
+     "q": "最开始联系你们，是因为丽萨的手臂受了伤，而罗德岛是最适合求治的地方。",
+     "src": "ops2/忍冬__语音记录.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "自从手臂受伤之后，妈妈就很少让我出门了。其实我不怪妈妈，我更担心妈妈怎么对付那些坏人。",
+     "src": "ops2/铃兰__语音记录.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "有一头狼请我完成一个约定，我为了女儿的事情再次回到了这个国家。",
+     "src": "story2/PV-4 体面来宾__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德克萨斯",
+   "b": "拉普兰德",
+   "kind": "对头，也是朋友",
+   "strength": 1,
+   "summary": "拉普兰德七年前惨败，这次赢了却收手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "正如七年前的那场对决，拉普兰德也不是因为弱于德克萨斯而惨败。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "拉普兰德向德克萨斯伸出了手。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "德克萨斯，我是你的朋友，还是你的敌人？",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "狂欢节上拉普兰德说“你带给我的乐趣就到此为止了”；后来两人在罗德岛平静地喝过一杯。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-03"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "德克萨斯",
+   "b": "伺夜",
+   "kind": "护卫变同伴",
+   "strength": 1,
+   "summary": "被塞来当护卫，最后自愿留下帮他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "一个人突然被父亲强塞了一个比自己强大许多的“保镖”的感觉，也不会太好受。",
+     "src": "story2/IS-ST-1 沉疴__NBT.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "我会留下来，帮助拉维妮娅和莱昂图索。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "我留在这里，负责莱昂的安全……暂时应该也没有比我更合适的人了吧？",
+     "src": "story2/PV-1 失途__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-28"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "红",
+   "kind": "监护人",
+   "strength": 1,
+   "summary": "凯尔希收留并担保红，红答应她只杀狼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "红，身份不明，履历缺失，由凯尔希医生接收、监护并担保。",
+     "src": "ops2/红.wiki"
+    },
+    {
+     "who": "红",
+     "q": "红答应过凯尔希，只杀狼，你不是狼。",
+     "src": "story2/IS-ST-4 缝合__NBT.wiki"
+    },
+    {
+     "who": "红",
+     "q": "那收到命令之前，红可以就待在凯尔希身边吗？",
+     "src": "story2/15-3 所谓奇迹__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-14"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "伺夜",
+   "kind": "一起长大的兄弟",
+   "strength": 1,
+   "summary": "少主离开家族，他接下家业，后来又握手合作",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "我们共同长大，共同经历了那么多的事情。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "是未来的家主与辅佐他的军师，而现在，我们成了合作伙伴，平起平坐的朋友",
+     "src": "ops2/贝洛内.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "在离开时，德米特里向莱昂图索伸出了手。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "原是少主和军师；伺夜离开家族时决裂，后来各管一边、谈成合作。",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "斥罪",
+   "kind": "姐弟般的同伴",
+   "strength": 1,
+   "summary": "他离开家族站到她那边，一起管起新城市",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "莱昂图索深吸了一口气，最终，走向了拉维妮娅那一边。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "我想请你逮捕我，拉维妮娅。",
+     "src": "story2/伺夜__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "伺夜在斥罪加入罗德岛后，毫不避讳地将她向其他干员介绍为如同姐姐一般的存在",
+     "src": "ops2/伺夜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝洛内",
+   "b": "复奏",
+   "kind": "知情不报的人",
+   "strength": 1,
+   "summary": "早知有人要杀她养母，却放任不管",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "从莱塔尼亚境内，有人被派来此地，专门负责处理掉流亡的异见者葆拉·梅明格。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "德米特里",
+     "q": "我并未推波助澜，只是放任它发生而已。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "莉泽尔",
+     "q": "那不是贝洛内，不是一个鲁珀，绝不是……到底怎么回事？！",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "复奏",
+   "b": "葆拉",
+   "kind": "养母和养女",
+   "strength": 1,
+   "summary": "养母被毒死在台上，她接过指挥棒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莉泽尔",
+     "q": "我得找到凶手……我必须要知道，究竟是谁害死了葆拉妈妈！",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    },
+    {
+     "who": "莉泽尔",
+     "q": "而演出的指挥，是我，葆拉·梅明格的女儿。我不会逊于我优秀的母亲",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "因葆拉而聚到一起的人们，如今在她养女的带领下",
+     "src": "ops2/复奏.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-1-04"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "斥罪",
+   "b": "伊雷妮",
+   "kind": "请她出山的法官",
+   "strength": 1,
+   "summary": "伊雷妮带车围住法院逼签判决，斥罪没签",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "伊雷妮，姑且不论你是不是卡车工会负责人的最佳人选，我都相信你是一个善良的人。",
+     "src": "story2/PV-2 择路__BEG.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "但这份判决书，给再多的时间考虑，我也不能签署。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "伊雷妮",
+     "q": "而这些事情暴露后，我却想要要挟拉维妮娅法官……",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "铃兰",
+   "b": "宫司",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "父亲不愿她困在神社，和母亲一起送她出东国",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "他虽然坚信自己的所作所为能为民众带来宽慰，但他也自私地希望女儿能够有一个更天高地广的未来。",
+     "src": "ops2/铃兰.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "爸爸变出的火焰很漂亮，明明是火，却像是水晶一样。来到罗德岛之后，我才意识到那是爸爸用来保护他人的力量",
+     "src": "ops2/铃兰__语音记录.wiki"
+    },
+    {
+     "who": "沉稳的神职",
+     "q": "我？凶丽萨？你在想什么？",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "东"
+   ]
+  },
+  {
+   "a": "忍冬",
+   "b": "宫司",
+   "kind": "夫妻",
+   "strength": 1,
+   "summary": "叙拉古杀手一路砍上山，赴他一壶茶",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "懒散的兽主",
+     "q": "每次看你为了见他一面，一路从外面杀进来，我还挺开心的",
+     "src": "story2/PV-3 恶客盈门__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "你因为一趟旅行就和那个我们直到现在连面都还没见过的东国佬结了婚",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "雪早已化完，但那人仍煮着一壶茶。年轻的宫司请她坐下，她却摇摇头。",
+     "src": "ops2/忍冬.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-10"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "东"
+   ]
+  },
+  {
+   "a": "隐现",
+   "b": "叙拉古边境教堂的老修士",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "老修士给他容身处，托人带他回拉特兰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "那里仅有一位萨科塔老修士坐镇，平日里无人问津，但也正因有这样的一处避风港，隐现与其他一些浪迹街头的孩子才有机会顺利长大",
+     "src": "ops2/隐现.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "教堂的负责人和我们介绍过你，他拜托我们归程时顺道把你带上",
+     "src": "ops2/隐现.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-06"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "阿格尼尔",
+   "b": "西西里夫人",
+   "kind": "几十年的同伴",
+   "strength": 1,
+   "summary": "她旅居拉特兰时的向导，后来跟她走了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿格尼尔",
+     "q": "当年，西西里旅居拉特兰时，我负责了她的向导。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "阿格尼尔",
+     "q": "若是要说了解，确实或许没有人比我更了解西西里。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "西西里夫人",
+     "q": "不然你当年也不会随我来到叙拉古。",
+     "src": "story2/MT-ST-1 “堕天”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红云",
+   "b": "送葬人",
+   "kind": "遗嘱执行人",
+   "strength": 1,
+   "summary": "按遗嘱闯进陷阱林，带她去罗德岛治病",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "送葬人",
+     "q": "“红云”，你是被委托的对象。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "红云",
+     "q": "子弹……？不，你的意思是要陪着我回到荒漠！？",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "将红云引领至罗德岛的正是拉特兰中庭公证所的某位公民",
+     "src": "ops2/红云.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-39"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "德克萨斯",
+   "b": "斥罪",
+   "kind": "同道的朋友",
+   "strength": 1,
+   "summary": "当诱饵认下命案，又陪她闯萨卢佐家",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "没出什么大事，德克萨斯帮了我。",
+     "src": "story2/IS-3 万箭所指__END.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "拉维妮娅法官，我已经供认了一切。",
+     "src": "story2/IS-4 苦夜惊雷__END.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "贝纳尔多，那位法官和那个德克萨斯，看来，很想见你啊。",
+     "src": "story2/IS-5 恒久法则__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-04"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "红",
+   "b": "子月",
+   "kind": "猎手和猎物",
+   "strength": 1,
+   "summary": "红把子月当真狼追猎，最后一刀避开了要害",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红",
+     "q": "外婆还在等红……红必须先狩猎你……然后再去狩猎最后一个。",
+     "src": "story2/PV-3 恶客盈门__BEG.wiki"
+    },
+    {
+     "who": "红",
+     "q": "只剩下你了，你是最后的真狼。",
+     "src": "story2/PV-10 铳响__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "我查看了她的伤口，你最后那一刀避开了要害，她没死，我救下了她。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "贝纳尔多",
+   "kind": "亦父亦兄的恩人",
+   "strength": 1,
+   "summary": "他许她一个公平的未来，又瞒着她死去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "贝纳尔多对我的许诺，是我能够在叙拉古坚持担任法官的唯一理由。",
+     "src": "story2/IS-5 恒久法则__END.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "游戏结束了，拉维妮娅。",
+     "src": "story2/IS-5 恒久法则__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "“我不会一直保护你，拉维妮娅。”贝纳尔多这么说着，将手套拿了出来，递给她",
+     "src": "ops2/斥罪.wiki"
+    }
+   ],
+   "note": "她先以为被骗，他死后才明白，他要的是没有家族的叙拉古。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "贝纳尔多",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "父亲拿全家作饵，被他说服，放手让他去做",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "他从一开始，就把贝洛内家族也当成了筹码。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "却没想到，由你给我上了一课。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "……那就按你的想法去做吧，莱昂。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝洛内",
+   "b": "贝纳尔多",
+   "kind": "养大他的首领",
+   "strength": 1,
+   "summary": "替首领布局搅乱全城，最后发现被骗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "这就是你的父亲，一手将贝洛内打造成十二家族中最为强盛的家族之人——贝纳尔多·贝洛内想要做的事。",
+     "src": "story2/IS-4 苦夜惊雷__END.wiki"
+    },
+    {
+     "who": "德米特里",
+     "q": "（低声）你果然，背叛了我们。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "家族和贝纳尔多老爷养育了将成为军师的我",
+     "src": "ops2/贝洛内.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "阿尔贝托",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "被他逐出家门，回来当面和他道别",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔贝托",
+     "q": "拉普兰德，我在七年前把你逐出家门，你不再拥有萨卢佐这个姓氏，你知道这意味着什么吗？",
+     "src": "story2/IS-2 荣誉之人__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "拉普兰德向着自己的父亲深深地行了一个告别礼。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "下次见面，我会杀了你的，我的女儿，我的骄傲，我的叛徒。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    }
+   ],
+   "note": "狂欢节后他被关押，她到牢里送了一套礼服，让他当囚服。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德克萨斯",
+   "b": "乔万娜",
+   "kind": "童年好友",
+   "strength": 1,
+   "summary": "拒绝和她联手，听说她出事仍赶去救",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔万娜",
+     "q": "我们可以一起重新开始，切利尼娜。",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    },
+    {
+     "who": "乔万娜",
+     "q": "你只要走出这扇门，就会成为我，成为罗塞蒂的敌人。",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    },
+    {
+     "who": "空",
+     "q": "德克萨斯，我们应该去帮乔万娜小姐！",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    }
+   ],
+   "note": "当面决裂后，乔万娜伤愈后来到新沃尔西尼，两人重新来往。",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-20"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "瓦拉赫",
+   "b": "乔万娜",
+   "kind": "部下和首领",
+   "strength": 1,
+   "summary": "嫌她念旧，在小巷里亲手刺倒了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "瓦拉赫",
+     "q": "乔万娜，如果你愿意回心转意，你依然是我们的首领。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    },
+    {
+     "who": "乔万娜",
+     "q": "好了，从现在起，你就是罗塞蒂的首领了。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "西西里夫人",
+     "q": "瓦拉赫刺杀了乔万娜，还几次三番想要置你于死地。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "阿尔贝托",
+   "kind": "合伙后接管",
+   "strength": 1,
+   "summary": "借萨卢佐进城，趁他入狱接管了酒业",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "我选择在萨卢佐酒业任职，绝不代表贝洛内家族对萨卢佐家族的服从。",
+     "src": "story2/PV-7 揭幕时刻__BEG.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "贝洛内家的怎么敢在这个时候……还是说，他从一开始就在打这个主意……",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在德米特里·贝洛内与阿尔贝托交易后不久，阿尔贝托入狱，贝洛内则取得了萨卢佐酒业的经营权。",
+     "src": "ops2/贝洛内.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "卢比奥",
+   "kind": "把遗志交给她的人",
+   "strength": 1,
+   "summary": "剧院里救下她，托她照看女儿，选她接班",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卢比奥",
+     "q": "你不需要帮我做什么，但或许，你可以替我照顾一下我的妻子和女儿。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "而拉维妮娅法官无疑是一个理想的接班人。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "卢比奥",
+     "q": "难道你不应该先感谢我为你解围吗？",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "丹布朗",
+   "kind": "法官和洗车工",
+   "strength": 1,
+   "summary": "丹布朗敬她公正，却在剧院里险些杀了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "洗车工",
+     "q": "但在我心里，你就是公正的化身。",
+     "src": "story2/IS-2 荣誉之人__BEG.wiki"
+    },
+    {
+     "who": "洗车工",
+     "q": "对我来说，你的理想因为太过美好，甚至成了能让我安然入睡的秘方。",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    },
+    {
+     "who": "洗车工",
+     "q": "拉维妮娅小姐，不要逼我……杀了你。",
+     "src": "story2/IS-7 何以忘却__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "卢比奥",
+   "b": "卡拉奇",
+   "kind": "同期的老同事",
+   "strength": 1,
+   "summary": "老友死后捡起他的遗志，借就职演讲揭发家族",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "收音机",
+     "q": "我与卡拉奇是同期进入市场监管局的。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "卡拉奇曾与我开玩笑说，我的位置令他安心，因为这样他至少知道，自己哪怕死了，也会有我捡起他的遗志。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "唉，卡拉奇老友，就让我借你的死一用吧。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "卢比奥",
+   "b": "贝纳尔多",
+   "kind": "互相利用",
+   "strength": 1,
+   "summary": "向他讨来部长位子，转头揭穿他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝纳尔多",
+     "q": "卢比奥，如你所说，你确实是替代卡拉奇的最好人选。",
+     "src": "story2/IS-7 何以忘却__END.wiki"
+    },
+    {
+     "who": "收音机",
+     "q": "所以，我接近了贝洛内家族，向他们自荐，获得了这个位置。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "只可惜，我早就知道，你和卡拉奇是同路人。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "卢比奥",
+   "b": "丹布朗",
+   "kind": "被派来杀他的人",
+   "strength": 1,
+   "summary": "丹布朗奉命来杀他，听他说完，看他自尽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卢比奥",
+     "q": "难道不是因为——我妨碍了你背后的人获取权力？",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "卢比奥",
+     "q": "但愿有一天，你能在叙拉古的土地上，只作为一名洗车工存在，而不必拿起武器。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "文",
+     "q": "你与卢比奥一起，戳破了名为家族变迁的谎言。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "丹布朗",
+   "b": "阿尔贝托",
+   "kind": "杀手和老主人",
+   "strength": 1,
+   "summary": "丹布朗当众把武器指向他，转眼就被他杀了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔贝托",
+     "q": "丹布朗，我恐怕你搞错了武器指向的对象。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "看来，是我对你太宽容了，丹布朗。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "只是眨了一下眼睛，阿尔贝托就出现在了丹布朗的背后。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "丹布朗",
+   "kind": "骂醒他的人",
+   "strength": 1,
+   "summary": "临死前的一番话，让他决定离开家族",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "丹布朗",
+     "q": "你们没有变得更文明，你们只是变得更虚伪了。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "因为当我面对阿尔贝托时，当我听到那名洗车工对我的控诉时，我意识到——",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "如果不是卢比奥的死以及丹布朗的指责让他在关键时刻得以觉悟",
+     "src": "ops2/伺夜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝纳尔多",
+   "b": "扎罗",
+   "kind": "獠牙和狼主",
+   "strength": 1,
+   "summary": "被培养六十八年，用自尽毁掉他的胜利",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "扎罗",
+     "q": "我改变主意了，因为贝纳尔多毁了我的计划！",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "扎罗",
+     "q": "我苦心培养了他六十八年。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "你教了我一辈子的权力与背叛，你是如此地傲慢与自信，以至于，你从来都没有想过，有一天，我也会背叛你。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德克萨斯",
+   "b": "扎罗",
+   "kind": "欠他一笔债",
+   "strength": 1,
+   "summary": "放她离开哥伦比亚，七年后来讨债",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德克萨斯",
+     "q": "七年前，当我想要离开哥伦比亚时，扎罗与我做了一个交易。",
+     "src": "story2/IS-ST-1 沉疴__NBT.wiki"
+    },
+    {
+     "who": "扎罗",
+     "q": "你应当感到庆幸，德克萨斯家最后的狼。我们的交易依然成立，这代表你仍有机会还清你的债。",
+     "src": "story2/IS-ST-1 沉疴__NBT.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "我已经完成了与贝纳尔多的约定，我不再欠你什么。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-02"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "扎罗",
+   "kind": "打出来的同行者",
+   "strength": 1,
+   "summary": "荒野里打了三个月，狼主向她低头",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "扎罗与拉普兰德在荒野上战斗了三个月。",
+     "src": "story2/IS-ST-4 缝合__NBT.wiki"
+    },
+    {
+     "who": "扎罗",
+     "q": "在分出胜负之前，我会与你同行。",
+     "src": "story2/IS-ST-4 缝合__NBT.wiki"
+    },
+    {
+     "who": "恺撒",
+     "q": "扎罗，我承认你比我们更早地发现了这里面的乐趣。所以，你想取消“獠牙”，让拉普兰德带领我们参与这新游戏？",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "狂欢节后，狼主们又认她作头狼，牵头的是扎罗。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "子月",
+   "b": "阿涅塞",
+   "kind": "养大她的狼之主",
+   "strength": 1,
+   "summary": "捡到她养大，本该当獠牙使，却把她当朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "我捡到了子月，抚养了她，按照规则，她应该成为我的獠牙",
+     "src": "ops2/子月.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "成为一位朋友的感觉不错，比成为一个主人要强得多",
+     "src": "ops2/子月.wiki"
+    },
+    {
+     "who": "子月",
+     "q": "阿涅塞教我的可多了！她教我生火教我找过夜的地方，教我怎么拿弓怎么用刀子",
+     "src": "story2/PV-5 “致新生活”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "西西里夫人",
+   "kind": "当面请愿",
+   "strength": 1,
+   "summary": "坐到她对面，借来一座没有家族的城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "于是，在事件的最后，我来到了西西里夫人面前并向她提出，我要向叙拉古借一座城市。",
+     "src": "story2/伺夜__干员密录__1.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "对了，西西里夫人同意了我的请求。",
+     "src": "story2/IS-ST-4 缝合__NBT.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "她愿意给我机会，也只是因为，我给出的答案，让她认为或许可以尝试一下，仅此而已。",
+     "src": "story2/IS-ST-4 缝合__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "卡彭",
+   "kind": "受她使唤的人",
+   "strength": 1,
+   "summary": "抓到他没杀，留着使唤，临走送他一辆车",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡彭",
+     "q": "“我改主意了，我希望你们两个活人比两具死尸的用处大一点。”",
+     "src": "story2/TC-ST3 狼与狼群__NBT.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "所以拉普兰德那个阴魂不散的家伙找来的时候，我还是很有负罪感的。",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "拉普兰德说，这辆车就留给我们了……算是报酬。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "甘比诺",
+   "kind": "被她带回来的人",
+   "strength": 1,
+   "summary": "龙门捉住他替自己办事，后来把他供出去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "甘比诺",
+     "q": "要不然呢？我们现在是在给那个疯女人做事！",
+     "src": "story2/TC-ST3 狼与狼群__NBT.wiki"
+    },
+    {
+     "who": "护卫",
+     "q": "阁下，根据拉普兰德提供的线索，我们抓到了这两个杀手。",
+     "src": "story2/IS-ST-2 切开__NBT.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "你还是自以为很了解我啊，甘比诺。而且都是老熟人了，我怎么会为难你呢？",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "甘比诺",
+   "b": "卡彭",
+   "kind": "互相背叛过的兄弟",
+   "strength": 1,
+   "summary": "卡彭背后偷袭过他；被逼互杀时却联手反抗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡彭",
+     "q": "顺带一提，我没有在说话的同时直接动手，已经算是对之前偷袭你的事道歉了。",
+     "src": "story2/TC-ST3 狼与狼群__NBT.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "真是一对好兄弟啊，傻的那个傻得冒烟，看起来聪明的那个也不过是个花架子。",
+     "src": "story2/TC-ST3 狼与狼群__NBT.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "说话客气点，甘比诺。别忘了你那天晚上莫名其妙晕倒在巷子里，是我救了你。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "后来两人留在新沃尔西尼，拿拉普兰德送的出租车搭伙谋生。",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弑君者",
+   "b": "弑君者的老师",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "老师教她战斗，她回来时老师已倒在血里",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弑君者",
+     "q": "我的战斗技巧？是老师教我的。老师教我把恨意化为力量，却让我不要仇恨，教我战斗，却让我不要走向战场。",
+     "src": "ops2/弑君者__语音记录.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她的老师仰面倒在地上，鲜血仍在向外流淌蔓延。",
+     "src": "story2/PV-5 “致新生活”__BEG.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "老师她明明没法再战斗了，为什么你还是要杀她？！",
+     "src": "story2/PV-6 “复仇于我”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-27"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "斥罪",
+   "b": "忍冬",
+   "kind": "法官和逃犯",
+   "strength": 1,
+   "summary": "斥罪放她离城，同时发通缉令，她认可这理由",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "我们会同时发布你的通缉令，英格丽女士。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "我认可你的理由，所以我认可你做的事情。更何况我说过，我对你的职业没什么特别的看法。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "英格丽女士承认了这份通缉令的效力",
+     "src": "ops2/忍冬.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "老威尼斯",
+   "kind": "养父女",
+   "strength": 1,
+   "summary": "他收养她当一家人，她为给女儿报仇交还家徽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老威尼斯",
+     "q": "威尼斯的家徽。接下它，意味着我们成为了一家人。",
+     "src": "story2/PV-ST-2 《复仇禁制令》__NBT.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "老爷，这枚家徽是您的祝福，也是我的枷锁。",
+     "src": "story2/PV-ST-2 《复仇禁制令》__NBT.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "爸爸收养了你，亲手将你抚养长大，我加入家族的时候，你已经是他最信任的人了。",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "安东尼奥",
+   "kind": "姐弟变仇敌",
+   "strength": 1,
+   "summary": "他害她女儿逼走她，她把他刺成重伤",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "英格丽",
+     "q": "那场刺杀根本就不存在，你一开始的目的便只是利用丽萨的受伤逼我自乱阵脚，将我赶出家族。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "但在当时，你挡在了我的路上，英格丽。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "总之当年要不是你处处帮我，我早就死了。",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安东尼奥",
+   "b": "铃兰",
+   "kind": "舅舅，也是加害者",
+   "strength": 1,
+   "summary": "照顾她的舅舅，为挤走忍冬设局害她染病",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "英格丽",
+     "q": "我将丽萨带回家里后，吃穿住用都是你在尽心尽力安排，那孩子曾经不止一次说你是“很会照顾人的佩洛舅舅”。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "丽萨，我爱那个可爱又聪明的孩子，她愿意叫我舅舅的时候，我由衷地开心。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "发生什么都不稀奇，我不会错过那样的机会——而丽萨是你唯一的软肋。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安东尼奥",
+   "b": "老威尼斯",
+   "kind": "翁婿",
+   "strength": 1,
+   "summary": "安东尼奥逼他交出陆行舰，他派卡尔处决女婿",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安东尼奥",
+     "q": "爸爸，家里有一艘陆行舰正在离此不远的航线上吧？我想要它的紧急调度权。",
+     "src": "story2/PV-8 无私铁棘__END.wiki"
+    },
+    {
+     "who": "紧张的家族成员",
+     "q": "是您在安东尼奥赶走我之后，重新给了我机会。您让我秘密处决他，可我……",
+     "src": "story2/PV-10 铳响__END.wiki"
+    },
+    {
+     "who": "老威尼斯",
+     "q": "不管怎样，安东做了错事，能早点去陪贝拉，对他来说算是仁慈的惩罚了。",
+     "src": "story2/PV-10 铳响__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "翁贝托",
+   "kind": "保镖和裁缝",
+   "strength": 1,
+   "summary": "她受瓦古之托保护他，帮他找回被抓的孙子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "翁贝托",
+     "q": "如果你能收到这则消息，求你——帮我找到他……他已经是我这个老家伙唯一的牵挂了……英格丽女士。",
+     "src": "story2/PV-3 恶客盈门__END.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "我答应了瓦古，要替你解决麻烦。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    },
+    {
+     "who": "翁贝托",
+     "q": "是你查到了卢奇诺的下落，也是你陪我到威尼斯的宅邸接他回来。你帮的忙已经够多了，我应该对你表示感谢。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "裁度",
+   "b": "翁贝托",
+   "kind": "祖孙",
+   "strength": 1,
+   "summary": "爷爷养大他教他裁缝，他被绑后上门领人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "翁贝托",
+     "q": "先生，卢奇诺这孩子已是卢卡留给我的，最后仅剩的希望。",
+     "src": "story2/PV-4 体面来宾__END.wiki"
+    },
+    {
+     "who": "翁贝托",
+     "q": "是你查到了卢奇诺的下落，也是你陪我到威尼斯的宅邸接他回来。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    },
+    {
+     "who": "卢奇诺",
+     "q": "先生，请允许我拒绝您的好意。我想追随爷爷最后的选择，靠自己的裁缝技术在新沃尔西尼立足。",
+     "src": "story2/裁度__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "翁贝托",
+   "b": "瓦古",
+   "kind": "獠牙和狼之主",
+   "strength": 1,
+   "summary": "他两次求宽限养孩子，狼主等到他老死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "瓦古",
+     "q": "翁贝托希望在为我赢得胜利之前，能够先将自己的幼崽抚养成人。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "瓦古",
+     "q": "漫长的时间里，我等待他抽身，却只等来了他的衰老。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "翁贝托",
+     "q": "不过真说起来，瓦古其实早就发现了我在骗他吧……唉，真是个嘴硬心软的家伙。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "翁贝托",
+   "b": "老威尼斯",
+   "kind": "旧部和恩主",
+   "strength": 1,
+   "summary": "受他救命，替他杀人，老来求他放过孙子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "翁贝托",
+     "q": "在我还只是个和卢奇诺差不多大的小裁缝的时候，是您救了我，给了我在蒙特卢佩活下去的机会。",
+     "src": "story2/PV-4 体面来宾__END.wiki"
+    },
+    {
+     "who": "老威尼斯",
+     "q": "可惜，我依旧记得你过去的风采，你曾替我解决了许多许多麻烦。",
+     "src": "story2/PV-4 体面来宾__END.wiki"
+    },
+    {
+     "who": "翁贝托",
+     "q": "无论您和安东尼奥先生的打算是什么，我恳求您，不要再将他牵扯进来。",
+     "src": "story2/PV-4 体面来宾__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "翁贝托",
+   "b": "红",
+   "kind": "猎物和猎手",
+   "strength": 1,
+   "summary": "红来杀他，他缝完衣服问她去处，先断了气",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "翁贝托",
+     "q": "咳咳……你呢，到那时，你要去哪里，你会做什么？",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "真狼死在了猎狼人面前，但猎狼人没有来得及出手。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "恺撒",
+     "q": "可罗德岛上的人也好，那个裁缝也好……他们并不理解荒野，你却轻易听信了那些说辞，你让我们的关系有了裂痕。",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红",
+   "b": "恺撒",
+   "kind": "假外婆",
+   "strength": 1,
+   "summary": "恺撒扮外婆养红去杀獠牙，赢了就丢下她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "恺撒",
+     "q": "红，我亲爱的孩子，无论是方式还是结果，她的狩猎远谈不上完美，更何况她还因为其他人类产生了动摇……",
+     "src": "story2/PV-2 择路__END.wiki"
+    },
+    {
+     "who": "外婆",
+     "q": "乖孩子，如果我不这样说，你又怎么会努力狩猎呢？",
+     "src": "story2/PV-10 铳响__END.wiki"
+    },
+    {
+     "who": "外婆",
+     "q": "终于，红杀死了最后的真狼，为外婆赢得了一场索然无味的胜利。",
+     "src": "story2/PV-10 铳响__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊雷妮",
+   "b": "索默尔",
+   "kind": "收养，像父女",
+   "strength": 1,
+   "summary": "他给她一个家，又为救她送了命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊雷妮",
+     "q": "还有我，索默尔。当初在西西里城，是你给了我活路，小古莉也是我的妹妹。",
+     "src": "story2/PV-1 失途__END.wiki"
+    },
+    {
+     "who": "索默尔",
+     "q": "这能帮到伊雷妮对吧？",
+     "src": "story2/PV-7 揭幕时刻__END.wiki"
+    },
+    {
+     "who": "伊雷妮",
+     "q": "我想让害死索默尔的凶手得到应有的惩罚",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弑君者",
+   "b": "伊雷妮",
+   "kind": "盯着她的朋友",
+   "strength": 1,
+   "summary": "伊雷妮为她担保，她说对方若变恶龙就来杀",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "法官助理",
+     "q": "伊雷妮这段时间为这件事没少往市政厅和法院跑，最后她亲自为你做了风险担保",
+     "src": "story2/PV-6 “复仇于我”__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "我会盯着你，伊雷妮，我是悬在你头顶的剑。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "伊雷妮",
+     "q": "柳德米拉，这份合同不是束缚，是个保障。",
+     "src": "story2/弑君者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-06"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "弑君者",
+   "b": "索默尔",
+   "kind": "救她的人",
+   "strength": 1,
+   "summary": "他把她从荒野捡回来，她没能守住他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索默尔",
+     "q": "这孩子一个人晕倒在荒野上，嘴里还一直念叨着要找一个穿红色连帽衫的家伙。",
+     "src": "story2/PV-5 “致新生活”__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "不是你说的吗——别把我当外人，索默尔。",
+     "src": "story2/PV-5 “致新生活”__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "那天晚上，我没能守在索默尔身边，他的死我有责任……",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-29"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "红",
+   "b": "弑君者的老师",
+   "kind": "猎手和猎物",
+   "strength": 1,
+   "summary": "红闯进家里杀了她，她没有反抗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红",
+     "q": "真狼死了，真狼没有反抗。",
+     "src": "story2/PV-5 “致新生活”__BEG.wiki"
+    },
+    {
+     "who": "红",
+     "q": "红杀死上一个真狼时，她完全没有反抗。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "红",
+     "q": "她只是捂着那只瘸腿，看着红的刀扎穿自己的胸膛。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安东尼奥",
+   "b": "卡尔（威尼斯家族）",
+   "kind": "上司和被赶走的人",
+   "strength": 1,
+   "summary": "他把卡尔赶出家族，最后死在卡尔的铳下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安东尼奥",
+     "q": "卡尔，你还能活着离开，已经是我能给你的最体面的结局。",
+     "src": "story2/PV-8 无私铁棘__END.wiki"
+    },
+    {
+     "who": "紧张的家族成员",
+     "q": "安东尼奥，你、你到底有什么资格？",
+     "src": "story2/PV-10 铳响__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "卡尔呆呆地看着眼前倒地的人。安东尼奥最后的表情写满了愤怒，这愤怒卡尔前所未见。",
+     "src": "story2/PV-10 铳响__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贾维",
+   "b": "奥斯塔",
+   "kind": "兄弟",
+   "strength": 1,
+   "summary": "不打不相识成了兄弟，闯了祸由奥斯塔收拾",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥斯塔",
+     "q": "当时你还是个修车工，然后把我家族的人打了一顿，我是被派去收拾你的。",
+     "src": "story2/BH-ST2 荒野路漫漫__NBT.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "哈，然后我们两个不打不相识，在那之后成了好朋友。",
+     "src": "story2/BH-ST2 荒野路漫漫__NBT.wiki"
+    },
+    {
+     "who": "奥斯塔",
+     "q": "在帮贾维擦屁股的过程中，我发现了一件事，那就是——想要真正变得强大，光靠暴力是不够的。",
+     "src": "ops2/奥斯塔__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贾维",
+   "b": "布洛卡",
+   "kind": "兄弟",
+   "strength": 1,
+   "summary": "和奥斯塔从小巷里救下他，后来一起逃亡",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "布洛卡",
+     "q": "如果没有贾维和奥斯塔，我已经死在那天那条小巷子里了。所以，我这条命是他们的",
+     "src": "ops2/布洛卡__语音记录.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "不过放心，我绝对不会卖了你的。",
+     "src": "story2/BH-ST2 荒野路漫漫__NBT.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "废话，你和奥斯塔是我最好的兄弟，我当然不能放着你们不管。",
+     "src": "story2/布洛卡__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安洁莉娜",
+   "b": "铃兰",
+   "kind": "同病相怜",
+   "strength": 1,
+   "summary": "铃兰做了本家乡照片册，送给回不了家的她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铃兰",
+     "q": "所以呀，自从博士跟我说了以后，我就决定也要给安洁莉娜姐姐做一本……",
+     "src": "story2/安洁莉娜__干员密录__1-2.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "安洁莉娜姐姐一定也是因为某个原因才没法回家的吧？",
+     "src": "story2/安洁莉娜__干员密录__1-2.wiki"
+    },
+    {
+     "who": "安洁莉娜",
+     "q": "我在说，我真的很喜欢丽萨的礼物。",
+     "src": "story2/安洁莉娜__干员密录__1-2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "裁度",
+   "b": "老威尼斯",
+   "kind": "祖父的旧主",
+   "strength": 1,
+   "summary": "老威尼斯请他为家族做事，他当面回绝了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老威尼斯",
+     "q": "你是翁贝托的孙子，我很欣赏你，卢奇诺。我可以给你一个位置。",
+     "src": "story2/裁度__干员密录__1.wiki"
+    },
+    {
+     "who": "卢奇诺",
+     "q": "先生，请允许我拒绝您的好意。我想追随爷爷最后的选择，靠自己的裁缝技术在新沃尔西尼立足。",
+     "src": "story2/裁度__干员密录__1.wiki"
+    },
+    {
+     "who": "老威尼斯",
+     "q": "你会是个好裁缝的，卢奇诺。",
+     "src": "story2/裁度__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "卢娜",
+   "kind": "收留的孩子",
+   "strength": 1,
+   "summary": "肩膀挨了一箭，拦住她杀人报仇",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "我答应了你父亲要照顾你，而且，无论如何，我也不可能看着卢比奥阁下的女儿流落街头。",
+     "src": "story2/斥罪__干员密录__1.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "也许他并不希望你和我走上同一条道路，但是，我不能眼睁睁地看着你的双手染上鲜血。",
+     "src": "story2/斥罪__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "拉维妮娅走到卢娜身边，紧紧地把这个已经泪流满面的孩子抱在怀中。",
+     "src": "story2/斥罪__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "罗索",
+   "kind": "拦他又护他的少主",
+   "strength": 1,
+   "summary": "拦下他的私刑，又护着他重审一次",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "以您的所作所为，根本不配被称作法官。",
+     "src": "story2/伺夜__干员密录__2.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "第一个选择，重新审理恩佐的案件，这一次，我会在场，萨卢佐家族的人也会在场。",
+     "src": "story2/伺夜__干员密录__2.wiki"
+    },
+    {
+     "who": "老法官",
+     "q": "一个家族继承人，为了维护法律的尊严而站在了这里。",
+     "src": "story2/伺夜__干员密录__2.wiki"
+    }
+   ],
+   "note": "莱昂图索昏迷中想起的真事，醒来后他亲口告诉了拉维妮娅。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红云",
+   "b": "迪伦马特",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "给她装上铁臂，临终把一切留给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红云",
+     "q": "……你救过我，你不是个坏人。为了报仇，我很需要一只胳膊，谢谢。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "所以我想把我的一切赠送给她，尽管我几乎一无所有，只剩那么点可悲的遗物。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "红云",
+     "q": "那位拉特兰老爷爷已经去世了，但罗德岛还在这里。",
+     "src": "ops2/红云__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-38"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "恺撒",
+   "kind": "头狼和狼之主",
+   "strength": 1,
+   "summary": "设局骗她去取匕首，身上再也去不掉红的气味",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "恺撒",
+     "q": "还不明白？拉普兰德故意支使我来到这里。",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "恺撒，看来。未来你只能带着红的气味行走在这片大地上了。",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    },
+    {
+     "who": "恺撒",
+     "q": "身为头狼，你居然只是为了幼稚的同僚之情，而如此算计、羞辱自己的狼群？",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    }
+   ],
+   "note": "红砍伤恺撒是在恺撒造的梦里，气味却真的留在了她身上。",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "地灵",
+   "b": "普罗旺斯",
+   "kind": "同行、朋友",
+   "strength": 2,
+   "summary": "每次回船都塞给她报告，还把她名气传遍信使圈",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "地灵",
+     "q": "每次回来，就塞给我一堆工作。",
+     "src": "story2/地灵__干员密录__1.wiki"
+    },
+    {
+     "who": "普罗旺斯",
+     "q": "嘿嘿嘿嘿！多亏了我！你的名气已经在天灾信使当中传开了！",
+     "src": "story2/地灵__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-1-11"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "车尔尼",
+   "b": "复奏",
+   "kind": "师生",
+   "strength": 2,
+   "summary": "她求他作曲，他给她的乐团写了一首新曲",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "有车尔尼老师为我们作曲，这种希望一定能经由我们的演奏传递到听众的心里的！",
+     "src": "ops2/复奏.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "那首曲子是您为我们乐团写的，这一点我始终记得",
+     "src": "ops2/复奏.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-30"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "斥罪",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "设伏要除掉她没成，后来成了她审的被告",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "啧，不该放任拉维妮娅和那个废物聊那么久的。",
+     "src": "story2/IS-3 万箭所指__END.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "依据《新都市管理法案》，新沃尔西尼刑事法庭，公诉德米特里·贝洛内涉嫌谋杀葆拉女士一案，案号01452，开庭审理。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "庭审上他洗脱了嫌疑，事后却承认早知有人要杀葆拉，只是放任。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "复奏",
+   "b": "斥罪",
+   "kind": "证人和法官",
+   "strength": 2,
+   "summary": "她出庭作证，法官后来给凶手判了刑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "梅明格小姐，您是黑绒幕乐团的工作人员，受害者葆拉女士的养女？",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "那个杀害了葆拉妈妈的卡普里尼最后被拉维妮娅大法官判了刑。",
+     "src": "ops2/复奏.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝洛内",
+   "b": "沙雷",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "先咬定他是凶手，审判后又上门谈合伙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "是吗？我以为您是这座城里最希望看到我因此事而被捕的人。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "沙雷",
+     "q": "让“黄金平原”为萨卢佐酒业注资，我们强强联合，必然能横扫叙拉古的市场。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-11"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "伺夜",
+   "b": "沙雷",
+   "kind": "向他施压的商人",
+   "strength": 2,
+   "summary": "抬出商业联合会，压他给德米特里定罪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "他始终认为我们不会秉公审判，所以一直拿他背后的商业联合会来说事，以此来向我施压。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "沙雷",
+     "q": "这只是您力所能及范围之内的一桩小事，市长先生。请把那位在我的红酒锦标赛上杀人的黑帮头子绳之以法！",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-05"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "复奏",
+   "b": "沙雷",
+   "kind": "撤约的雇主",
+   "strength": 2,
+   "summary": "葆拉一死，他不付尾款，也不再续约",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沙雷",
+     "q": "但正如我刚才所说，后续的话，我们酒业已经决定不再与贵乐团续约了。",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    },
+    {
+     "who": "莉泽尔",
+     "q": "而且，沙雷先生说……合同上写的是全部演出都完成才会给我们结钱，但现在……",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-09"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "埃里奥",
+   "kind": "老板和采购员",
+   "strength": 2,
+   "summary": "给他一份工作，他犯事后当庭愿替他受罚",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃里奥",
+     "q": "要不是德米特里老爷向我提出加入酒业的邀请，给了我这份采购的工作，我都不知道往后该怎么维持生计！",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "德米特里",
+     "q": "不过，作为他的老板，我愿意替他承担相应的处罚，无论是罚款，还是刑期。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "埃里奥",
+   "kind": "老街坊",
+   "strength": 2,
+   "summary": "上门露面替他缓下房租，他却认准了家族",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃里奥",
+     "q": "您能在房东上门问我讨要房租时到我家来拜访，您的露面就足以让他再掂量掂量。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "埃里奥",
+     "q": "您刚才问我，为什么还在为德米特里老爷做事。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝洛内",
+   "b": "露彼娜",
+   "kind": "常来喝酒的朋友",
+   "strength": 2,
+   "summary": "她卖掉祖传酒庄，把老工人托给他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "露彼娜",
+     "q": "萨卢佐酒业旗下拥有十数家酒庄，总有些需要熟手的地方？",
+     "src": "story2/CG-ST3 见证__NBT.wiki"
+    },
+    {
+     "who": "德米特里",
+     "q": "你照顾你的家人，这是应该的，我的酒业也确实缺人手。",
+     "src": "story2/CG-ST3 见证__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊雷妮",
+   "b": "贝洛内",
+   "kind": "不领他的情",
+   "strength": 2,
+   "summary": "他传话要替司机付医药费，她回话说不需要",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "山姆",
+     "q": "我们就接受吧，伊雷妮，萨卢佐酒业的老板也是好心",
+     "src": "story2/CG-ST4 撞车__NBT.wiki"
+    },
+    {
+     "who": "伊雷妮",
+     "q": "总之，给那位托你跑腿的朋友回个话吧，就说我们不需要。",
+     "src": "story2/CG-ST4 撞车__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "霜叶",
+   "b": "红",
+   "kind": "说得上话的人",
+   "strength": 2,
+   "summary": "霜叶给红讲作业，又劝她别和伊芙利特动手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红",
+     "q": "也可以。但红觉得和霜叶说话轻松。",
+     "src": "story2/SW-ST5 课后作业__NBT.wiki"
+    },
+    {
+     "who": "霜叶",
+     "q": "不要动手，红！她只是一时发热！",
+     "src": "story2/SW-ST5 课后作业__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-03"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "梓兰",
+   "b": "裁度",
+   "kind": "时装同好",
+   "strength": 2,
+   "summary": "一起写文章、试做样衣，求干员来当模特",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "在他们共同完成几篇文章和试做了几件样衣之后，梓兰立刻开始宣扬一些“新风貌、新时尚”",
+     "src": "ops2/裁度.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "他们肯定是答应了裁度和梓兰的苦苦哀求，成了义务的模特。",
+     "src": "ops2/裁度.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-22"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "罗比菈塔",
+   "b": "阿罗玛",
+   "kind": "同乡兼同事",
+   "strength": 2,
+   "summary": "阿罗玛请她改造水疗仪治掉毛，她应下了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿罗玛",
+     "q": "罗比菈塔小姐，请看看文件中水疗仪升级改造的设计是否具有可行性吧。",
+     "src": "story2/阿罗玛__干员密录__1.wiki"
+    },
+    {
+     "who": "阿罗玛",
+     "q": "我记得，罗比菈塔小姐好像也是在叙拉古出生的吧？我们算是同乡呢。",
+     "src": "story2/阿罗玛__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-01"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "月禾",
+   "b": "普罗旺斯",
+   "kind": "天灾信使同行",
+   "strength": 2,
+   "summary": "先劝她别去荒地报信，后来决定陪她去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "月禾",
+     "q": "是的，我不会阻拦。我会和普罗旺斯小姐一起去。",
+     "src": "story2/普罗旺斯__干员密录__1.wiki"
+    },
+    {
+     "who": "普罗旺斯",
+     "q": "我明白了。就这么办吧，月禾小姐，我们立刻出发！",
+     "src": "story2/普罗旺斯__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-02"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "铃兰",
+   "b": "泥岩",
+   "kind": "对手变同伴",
+   "strength": 2,
+   "summary": "战场上拖慢过她的法术，后来劝她留下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萨卡兹战士",
+     "q": "减缓了泥岩的法术生效时间……真是奇异的技巧。",
+     "src": "story2/TW-8 月光沉沦__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "干员亚叶和干员铃兰的劝说，也促使泥岩最终选择留在了罗德岛",
+     "src": "ops2/泥岩.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-30"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "调香师",
+   "b": "红云",
+   "kind": "拿匕首换药草",
+   "strength": 2,
+   "summary": "红云拿匕首换药草，她推不掉只好收下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红云",
+     "q": "一把匕首……换莱娜的药草。",
+     "src": "story2/红云__干员密录__1.wiki"
+    },
+    {
+     "who": "调香师",
+     "q": "小红云，我不需要你这么做。发生了什么吗？",
+     "src": "story2/红云__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "埃拉托",
+   "b": "贾维",
+   "kind": "取材",
+   "strength": 2,
+   "summary": "为写诗来问英雄事迹，被他的飞行钳带上半空",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃拉托",
+     "q": "太好了，我有个问题想问你，你有没有觉得自己有过什么英雄事迹",
+     "src": "story2/埃拉托__干员密录__1.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "抱歉啊，埃拉托，没给你你要的英雄事迹。",
+     "src": "story2/埃拉托__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-07"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "Mon3tr",
+   "b": "红",
+   "kind": "都想念凯尔希",
+   "strength": 2,
+   "summary": "红爱蜷在她身边，她不知怎么回应那眼神",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Mon3tr",
+     "q": "红喜欢默默蜷在我身边休息，亚叶也总是会温柔地替我处理一些遗漏的事情。博士，我该怎么回应她们的眼神？",
+     "src": "ops2/Mon3tr__语音记录.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她期待今天听到凯尔希的消息，她知道博士和Mon3tr一直在秘密研究些什么。",
+     "src": "story2/15-21 大地与一隅的归宿__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-36"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "Castle-3",
+   "b": "贾维",
+   "kind": "兄弟",
+   "strength": 2,
+   "summary": "以为Castle-3要报废，想带他逃跑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贾维",
+     "q": "我早就听可露希尔说了，你的核心马上就要坏了吧？她是不是打算把你报废了",
+     "src": "story2/Castle-3__干员密录__1.wiki"
+    },
+    {
+     "who": "Castle-3",
+     "q": "谢谢你，贾维兄弟，你也是我的好小弟。",
+     "src": "story2/Castle-3__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-29"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "清道夫",
+   "b": "普罗旺斯",
+   "kind": "一饭之恩",
+   "strength": 2,
+   "summary": "她饿坐街头，普罗旺斯给她饭吃，教她用餐具",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "哈莫琳抬起头，看见了一位大尾巴的鲁珀女孩。她将哈莫琳领回自己的办公室，把仅剩的食物摆在了哈莫琳面前。",
+     "src": "ops2/清道夫.wiki"
+    },
+    {
+     "who": "清道夫",
+     "q": "那家伙就是普罗旺斯吧……说是因为进入天灾区救人，结果被感染的倒霉家伙什么的……唔，尾巴居然变得那么大了吗……",
+     "src": "ops2/清道夫__语音记录.wiki"
+    }
+   ],
+   "note": "故事里只写“大尾巴的鲁珀女孩”。靠清道夫惊讶普罗旺斯尾巴变大、档案说她一提普罗旺斯就情绪异常认出。",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-20"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "幽灵鲨",
+   "b": "铃兰",
+   "kind": "圣诞礼物",
+   "strength": 2,
+   "summary": "抽签抽中她，请人做了玩偶托华法琳转交",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铃兰",
+     "q": "我抽到的赠送对象是幽灵鲨干员，所以就想着制作一只符合“幽灵鲨”气质的普通玩偶。",
+     "src": "story2/幽灵鲨__干员密录__1.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "委托奥斯塔先生制作的玩偶，已经拜托华法琳医生在圣诞节当天转交给幽灵鲨小姐了。",
+     "src": "story2/幽灵鲨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-06"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "燧石",
+   "b": "布洛卡",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "假打一架，骗走帕夏派来的探子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "燧石",
+     "q": "这么一来，那边的人才更容易相信我们这些野蛮人脑子里只有拳头吧。",
+     "src": "story2/燧石__干员密录__1.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "原本看你经常和布洛卡干架，还以为你会是那种直接冲上去，把人都揍翻的家伙呢。",
+     "src": "story2/燧石__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-36"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "锡兰",
+   "b": "普罗旺斯",
+   "kind": "恩人，同伴",
+   "strength": 2,
+   "summary": "林子里救下她，又一起进了火山",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "普罗旺斯",
+     "q": "就是如此，我们在火山脚下的森林里，碰到了锡兰小姐。",
+     "src": "story2/OF-1 火山制造__END.wiki"
+    },
+    {
+     "who": "普罗旺斯",
+     "q": "倒是能理解你的想法啦，不过站不稳的时候找同伴搭把手，也是成熟的女性应该学会的事情喔？",
+     "src": "story2/OF-8 汐斯塔狂想曲__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siesta-1-54"
+   ],
+   "checked": true,
+   "cross": [
+    "汐斯塔",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "空",
+   "kind": "讲旧事给她听",
+   "strength": 2,
+   "summary": "剧院里把七年前清算那天讲给她听",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "既然你站在舞台上出演了这部歌舞剧……现在，你对七年前发生的事了解了多少？",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    },
+    {
+     "who": "空",
+     "q": "那么，至少告诉我，那一天，到底发生了什么。",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-11"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "炎"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "能天使",
+   "kind": "临时并肩",
+   "strength": 2,
+   "summary": "一起挡着打上门的人，等德克萨斯想明白",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "我只是和你一样，都在等待一个答案罢了。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "但你毕竟是萨卢佐的人，你真的有必要派甘比诺去跟着那个萨科塔，还要自己在这里帮她们看家吗？",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-38"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "斥罪",
+   "kind": "搅了她的庭审",
+   "strength": 2,
+   "summary": "开卡车撞进她的法庭，自称真凶被收押",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "收音机",
+     "q": "目前，拉维妮娅法官已经中止了本次庭审，并将其逮捕。",
+     "src": "story2/IS-4 苦夜惊雷__END.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "但是，如果你真的是凶手，我会这么做的，拉普兰德·萨卢佐。",
+     "src": "story2/IS-ST-2 切开__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "贝洛内",
+   "kind": "一场交易",
+   "strength": 2,
+   "summary": "他正要认输，她上门说能搅黄庭审",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "在我就要承认自己的失败时，她出现了。",
+     "src": "story2/IS-4 苦夜惊雷__END.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "来做个交易吧，贝洛内的狼崽。",
+     "src": "story2/IS-4 苦夜惊雷__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "伺夜",
+   "kind": "一起要城的人",
+   "strength": 2,
+   "summary": "陪他们要来新城，后来目睹他车祸去报警",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "德克萨斯，一年前，我也坐在了灰厅那张破圆桌前，陪着你们一起，从西西里那个老太婆手里要来了这座崭新的移动城市。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "作为第一目击者，我可以明确告诉你，贝洛内家那个幼崽的车祸是纯粹的意外。",
+     "src": "story2/PV-7 揭幕时刻__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "子月",
+   "b": "伺夜",
+   "kind": "受托来帮他",
+   "strength": 2,
+   "summary": "答应过他父亲，扎罗要杀他时赶来帮忙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "子月",
+     "q": "我答应了贝纳尔多，我会帮助他的子嗣。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "能天使",
+   "b": "斥罪",
+   "kind": "外乡人和法官",
+   "strength": 2,
+   "summary": "街头救人时认识了她，后来自愿帮她占塔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "能天使，你们现在回龙门的话，还来得及。",
+     "src": "story2/IS-ST-1 沉疴__NBT.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "我也是自愿的！作为报酬，你可以之后告诉我，哪里的披萨比较好吃。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-39"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "伺夜",
+   "b": "瓦拉赫",
+   "kind": "拿赌约换来的盟友",
+   "strength": 2,
+   "summary": "剧院里拦下他，赌赢了把他拉过来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "来打个赌吧，瓦拉赫。",
+     "src": "story2/IS-6 旧日碾轧__END.wiki"
+    },
+    {
+     "who": "德米特里",
+     "q": "笼络瓦拉赫，并不是首领的打算，对吧。",
+     "src": "story2/IS-7 何以忘却__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-31"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "瓦拉赫",
+   "kind": "险些杀他的盟友",
+   "strength": 2,
+   "summary": "剧院里险些被他杀，转头又并肩作战",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "你真有这个工夫，帮我和莱昂图索说一声抱歉吧。",
+     "src": "story2/IS-6 旧日碾轧__END.wiki"
+    },
+    {
+     "who": "瓦拉赫",
+     "q": "贝洛内的，某种意义上，我们也算是同病相怜了。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-19"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "伺夜",
+   "b": "阿尔贝托",
+   "kind": "逼他归附的家主",
+   "strength": 2,
+   "summary": "给他十秒，选当附庸还是死在这里",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔贝托",
+     "q": "是成为萨卢佐的附庸，还是死在这里。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "阿尔贝托从腰间掏出一块古朴的怀表，开始了莱昂图索命运的倒计时。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空",
+   "b": "乔万娜",
+   "kind": "写戏的和演戏的",
+   "strength": 2,
+   "summary": "乔万娜给她钥匙练戏，受伤后由她守着醒来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡特琳娜",
+     "q": "对，外面比较危险，你要是想要找个地方练习的话，不如来我这里吧。",
+     "src": "story2/IS-ST-2 切开__NBT.wiki"
+    },
+    {
+     "who": "空",
+     "q": "乔万娜小姐，你、你醒了？！",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "空",
+   "b": "贝纳尔多",
+   "kind": "演员和总监",
+   "strength": 2,
+   "summary": "收她进剧团，她自愿当人质，他却放她走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空",
+     "q": "所以，开门见山地说，我愿意留在这里，成为那个人质。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "空小姐，我叫你来不是为了责备你的，事实上，剧院这一次本来就是和罗塞蒂打一声招呼。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-22"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "空",
+   "b": "文",
+   "kind": "点拨她演戏的人",
+   "strength": 2,
+   "summary": "路过吃披萨看她排练，几句话带她入了戏",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "文",
+     "q": "你太习惯于舞台了，这反而让你难以作为一名歌舞剧演员站在舞台上。",
+     "src": "story2/IS-1 雨落无声__END.wiki"
+    },
+    {
+     "who": "空",
+     "q": "这其实要感谢剧团里一位叫做文的先生，如果不是他的指导，我也做不到马上调整自己。",
+     "src": "story2/IS-2 荣誉之人__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "manual-02"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "斥罪",
+   "b": "博尔托洛蒂",
+   "kind": "敬重过的同行",
+   "strength": 2,
+   "summary": "她曾佩服的法官，成了杀手死在眼前",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "三年前，在一场法律论坛上。索伦托市的博尔托洛蒂法官发表了异常精彩的演讲。",
+     "src": "story2/IS-3 万箭所指__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "他今天被一支箭射穿，死在我面前。",
+     "src": "ops2/斥罪.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "卡拉奇",
+   "kind": "为他追凶",
+   "strength": 2,
+   "summary": "没见过几次，却当众担保要找出杀他的凶手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "我和卡拉奇部长并没有见过几次。",
+     "src": "story2/IS-3 万箭所指__END.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "我拉维妮娅以自己的名誉担保，一定会尽全力找出凶手，绝不姑息！",
+     "src": "story2/IS-2 荣誉之人__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "卡拉奇",
+   "kind": "秘书和部长",
+   "strength": 2,
+   "summary": "给他当了两年秘书，办事手段受他影响",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝纳尔多",
+     "q": "莱昂，你这两年也在卡拉奇身边做事，我知道你对他评价很高。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "不是对他言传身教的卡拉奇部长，也不是以一声铳响惊醒了全城的卢比奥部长。",
+     "src": "story2/伺夜__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德克萨斯",
+   "b": "丹布朗",
+   "kind": "放过他的人",
+   "strength": 2,
+   "summary": "清算那天她视而不见，让他从身边走过",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "洗车工",
+     "q": "她就像这样，让我经过了她的身边。",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "当她对那名洗车工视而不见时，当她对父亲求助的命令视而不见时",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-15"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "丹布朗",
+   "b": "文",
+   "kind": "酒友，替他收尸",
+   "strength": 2,
+   "summary": "请他喝酒谈文明，他死后来收走遗体",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "文",
+     "q": "只是这个无名之辈的朋友罢了。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "文",
+     "q": "但我会记住你，洗车工丹布朗。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "扎罗",
+   "kind": "来索命的狼之主",
+   "strength": 2,
+   "summary": "父亲害它输了，它要断他家血脉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "扎罗",
+     "q": "贝纳尔多之子，今天，你必须代替你的父亲付出代价。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "扎罗，狼之主之间不是约定好了，不会干涉凡人的事务吗！",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "大帝",
+   "b": "扎罗",
+   "kind": "看不顺眼的同类",
+   "strength": 2,
+   "summary": "找来一群狼之主，当面宣布他输了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大帝",
+     "q": "你看，我特意找来了其他闲得发慌的狼之主们。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "大帝",
+     "q": "我亲爱的朋友，你失败了。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "子月",
+   "b": "贝纳尔多",
+   "kind": "来杀他的獠牙",
+   "strength": 2,
+   "summary": "来猎杀他，没动手还答应帮他儿子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝纳尔多",
+     "q": "奇怪的是你，阿涅塞的獠牙，你并不打算杀我，不是吗？",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "子月",
+     "q": "我答应了贝纳尔多，我会帮助他的子嗣。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "能天使",
+   "b": "阿格尼尔",
+   "kind": "异乡的同族",
+   "strength": 2,
+   "summary": "请教他怎么和没共感的人相处，他说靠岁月",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "那您是怎么跟西西里夫人相处了几十年的？",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "阿格尼尔",
+     "q": "岁月会填平绝大多数的鸿沟，也会牢牢地将人绑在一起，无论他们对此作何想法。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-40"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "贝纳尔多",
+   "b": "阿格尼尔",
+   "kind": "本来要杀他的人",
+   "strength": 2,
+   "summary": "来了结他，听完父子谈话就放下了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿格尼尔",
+     "q": "你的做法毫无疑问破坏了西西里制定的规矩，所以，我确实是为了了结你而来。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    },
+    {
+     "who": "阿格尼尔",
+     "q": "而你，你有一个优秀的儿子，贝纳尔多。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝纳尔多",
+   "b": "西西里夫人",
+   "kind": "挑战者",
+   "strength": 2,
+   "summary": "拿自家作饵，要毁掉她定下的秩序",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "西西里夫人",
+     "q": "贝纳尔多了解狼群，他的计划归根结底，不过是顺势而为四个字而已。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    },
+    {
+     "who": "阿格尼尔",
+     "q": "你的做法毫无疑问破坏了西西里制定的规矩，所以，我确实是为了了结你而来。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "西西里夫人",
+   "kind": "替她执法的法官",
+   "strength": 2,
+   "summary": "身为她意志的代理人，当面说要改变它",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "西西里夫人",
+     "q": "拉维妮娅法官，我意志的代理人，你又作何看法？",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "但从现在开始，我会去改变它。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德克萨斯",
+   "b": "西西里夫人",
+   "kind": "家族被她下令清算",
+   "strength": 2,
+   "summary": "能换自己离开，却先替罗塞蒂家求情",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空",
+     "q": "这招致了西西里夫人的震怒，她派遣了由十二家族组成的精锐前往哥伦比亚对德克萨斯家族进行清算。",
+     "src": "story2/IS-7 何以忘却__BEG.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "我希望，你能放过罗塞蒂家族。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-05"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "西西里夫人",
+   "kind": "招揽不成",
+   "strength": 2,
+   "summary": "来信请她效力，她把信烧了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "真没意思。西西里夫人在上面邀请我成为巨狼之口的一员。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "甘比诺",
+     "q": "你疯了，你敢烧……西西里夫人的信？！",
+     "src": "story2/TC-ST3 狼与狼群__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝洛内",
+   "b": "西西里夫人",
+   "kind": "请她点头的家主",
+   "strength": 2,
+   "summary": "动手前先去见她，她准他去新沃尔西尼试试",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "当贝洛内终于站到西西里夫人面前时，他的内心感受到的只有恐惧。",
+     "src": "ops2/贝洛内.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "你在做之前先来找我，也展露了你对我的尊敬，那就去吧，去新沃尔西尼试一试。",
+     "src": "ops2/贝洛内.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "乔万娜",
+   "b": "西西里夫人",
+   "kind": "得过她的信物",
+   "strength": 2,
+   "summary": "收拾德克萨斯家残局，得她一条项链",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔万娜",
+     "q": "作为对我为德克萨斯收拾残局，以及带领哥伦比亚家族回归叙拉古的回报。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    },
+    {
+     "who": "西西里夫人",
+     "q": "看来，乔万娜将我给她的项链转交给了你。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "文",
+   "b": "西西里夫人",
+   "kind": "老朋友",
+   "strength": 2,
+   "summary": "拿定主意之前，先来听他怎么看",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "西西里夫人",
+     "q": "但我从阿格尼尔那里，听说了一些别的东西，我想听听你这个老朋友的建议。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    },
+    {
+     "who": "文",
+     "q": "你是来做什么的，西西里？",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝纳尔多",
+   "b": "阿尔贝托",
+   "kind": "各怀心思的盟友",
+   "strength": 2,
+   "summary": "说动他联手刺杀乔万娜，暗里也算计了他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔贝托",
+     "q": "我被你的父亲说动，决定以你我两家之力，共同对抗西西里夫人。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "现在想来，贝纳尔多，虽然拉普兰德只是一时起意，但你在那时就把我们萨卢佐也算计进去了，对吧。",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝纳尔多",
+   "b": "乔万娜",
+   "kind": "设局刺杀她",
+   "strength": 2,
+   "summary": "借她自己写的戏，在剧院里动手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝纳尔多",
+     "q": "我的剧场经理告诉我，罗塞蒂家族预约了明晚那场演出的贵宾包厢。",
+     "src": "story2/IS-5 恒久法则__END.wiki"
+    },
+    {
+     "who": "阿格尼尔",
+     "q": "高调地刺杀罗塞蒂家族的小丫头，一方面是要阿尔贝托放心与你同盟",
+     "src": "story2/IS-9 文明的谎言__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝纳尔多",
+   "b": "瓦拉赫",
+   "kind": "说动他叛变",
+   "strength": 2,
+   "summary": "劝他别再守着乔万娜，他随后夺了位",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝纳尔多",
+     "q": "当然，瓦拉赫，我做这些，不过是想要让你明白，你的阻碍究竟是谁。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    },
+    {
+     "who": "瓦拉赫",
+     "q": "但我看得出来，贝洛内真的想要开创一个新的时代。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-20"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "德克萨斯",
+   "b": "贝纳尔多",
+   "kind": "召她回来还债的人",
+   "strength": 2,
+   "summary": "派她去刺杀乔万娜，事后拿她当筹码",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝纳尔多",
+     "q": "切利尼娜会是一柄刺穿罗塞蒂的利刃。",
+     "src": "story2/IS-5 恒久法则__END.wiki"
+    },
+    {
+     "who": "贝纳尔多",
+     "q": "从现在开始，切利尼娜不再受到贝洛内的保护。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-06"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "乔万娜",
+   "b": "萨尔瓦多雷·德克萨斯",
+   "kind": "奶奶爱过的人",
+   "strength": 2,
+   "summary": "奶奶等了他一辈子，她挑起他留下的担子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔万娜",
+     "q": "实际上，她这一生都在等待着萨尔瓦多雷爷爷能够回心转意。",
+     "src": "story2/IS-10 “狼之主”__END.wiki"
+    },
+    {
+     "who": "瓦拉赫",
+     "q": "为了不让萨尔瓦多雷的心血白费，你知不知道，乔万娜花了多少力气才将剩下的哥伦比亚家族重新统合起来？",
+     "src": "story2/IS-5 恒久法则__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-23"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "甘比诺",
+   "kind": "雇主和杀手",
+   "strength": 2,
+   "summary": "雇他灭口，又派他去刺杀自家少爷",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "听着，甘比诺，我对你和卡彭回到叙拉古来做什么没兴趣，我也对你们背后的人究竟是谁不感兴趣。",
+     "src": "story2/IS-1 雨落无声__END.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "看新闻写的，我们昨天刺杀的，可是那个贝洛内家的大少",
+     "src": "story2/IS-3 万箭所指__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "拉普兰德",
+   "kind": "暗中引路的人",
+   "strength": 2,
+   "summary": "拉普兰德让卡彭把安东尼奥引到她面前",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "帮她找到了凶手，只是一件力所能及的小事而已。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "你要谢就谢拉普兰德吧，虽然我到现在还是不知道那家伙到底图什么。",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "裁度",
+   "kind": "帮忙救他的人",
+   "strength": 2,
+   "summary": "查到他被关在威尼斯家，陪他爷爷去接人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "翁贝托",
+     "q": "是你查到了卢奇诺的下落，也是你陪我到威尼斯的宅邸接他回来。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "有老爷在，翁贝托和卢奇诺会很安全。",
+     "src": "story2/PV-4 体面来宾__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "裁度",
+   "kind": "客人和裁缝",
+   "strength": 2,
+   "summary": "他送她订的礼服时被绑，她让人透出下落",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "她曾经推开德蒙塔诺的门，一口气下单了两套最高规格的狂欢节礼服",
+     "src": "ops_new/荒芜拉普兰德.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "只是那个小裁缝还欠我两套礼服，见到他之后，麻烦替我催催他。",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弑君者",
+   "b": "子月",
+   "kind": "救过她",
+   "strength": 2,
+   "summary": "子月被红刺中后，是弑君者救下的",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "柳德米拉",
+     "q": "我发现了那个拿着猎弓的女孩……",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "我查看了她的伤口，你最后那一刀避开了要害，她没死，我救下了她。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "弑君者只说“拿着猎弓的女孩”；红那晚最后刺中的人是子月，事后也说出了她的名字",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-18"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "忍冬",
+   "b": "子月",
+   "kind": "交过手",
+   "strength": 2,
+   "summary": "忍冬为护翁贝托截住她，接下她三支箭",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "她手中的刀鞘里，稳稳地插着三支长箭。",
+     "src": "story2/PV-3 恶客盈门__BEG.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "游戏还没有结束，所谓的“獠牙”还在城内，我和她们交过手，两个孩子，但身手都不弱。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "红",
+   "kind": "交过手",
+   "strength": 2,
+   "summary": "忍冬为护翁贝托当街拦下红，把她打退了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红",
+     "q": "突然冒出来的沃尔珀，红失败了。",
+     "src": "story2/PV-6 “复仇于我”__BEG.wiki"
+    },
+    {
+     "who": "英格丽",
+     "q": "你大可继续试试。当然，你也是，“红”。",
+     "src": "story2/PV-3 恶客盈门__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "子月",
+   "kind": "想留住她的法官",
+   "strength": 2,
+   "summary": "斥罪搬出贝纳尔多劝她留下，她还是溜了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "子月，你还记得我吗？不要试图贸然行动，周围已经被警察包围起来了。",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    },
+    {
+     "who": "拉维妮娅",
+     "q": "安心待在我身边，你能避开很多麻烦，也有足够的时间联系那位阿涅塞。",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弑君者",
+   "b": "斥罪",
+   "kind": "暗中护送的人",
+   "strength": 2,
+   "summary": "见家族的人尾随斥罪，她跟车看她进了法院",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柳德米拉",
+     "q": "那个法官的确去营地找了你。她走后，后面还有几个家族的成员鬼鬼祟祟跟着她。",
+     "src": "story2/PV-8 无私铁棘__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "我一直开车跟在后面，看她走进了法院才回来。",
+     "src": "story2/PV-8 无私铁棘__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-28"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "老威尼斯",
+   "b": "铃兰",
+   "kind": "外公和外孙女",
+   "strength": 2,
+   "summary": "她染病后亲自照料，后来想出钱资助罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老威尼斯",
+     "q": "我做了防护。再说，丽萨是因为我才受的伤。",
+     "src": "story2/PV-ST-2 《复仇禁制令》__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "我的外孙女小丽萨一直在贵司接受矿石病治疗，近日她的母亲英格丽也去到了贵司",
+     "src": "ops2/忍冬.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "忍冬",
+   "b": "瓦古",
+   "kind": "有约在先",
+   "strength": 2,
+   "summary": "保护翁贝托，换当年害她女儿的真相",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "英格丽",
+     "q": "我答应了瓦古，要替你解决麻烦。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    },
+    {
+     "who": "翁贝托",
+     "q": "这是你和瓦古的约定，但既然你已经知道了答案，它也就没了继续的意义。",
+     "src": "story2/PV-ST-3 《狂欢节章程》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "裁度",
+   "b": "瓦古",
+   "kind": "爷爷的狼主",
+   "strength": 2,
+   "summary": "把他带离武器船，讲了爷爷当獠牙的往事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "瓦古",
+     "q": "我是这片荒野的主人，幼崽，你的爷爷是我的獠牙。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "瓦古",
+     "q": "你想要销毁那些武器，还是炸毁这艘船？无论你今晚想做什么，都不会成功。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "翁贝托",
+   "b": "阿格尼尔",
+   "kind": "旧相识",
+   "strength": 2,
+   "summary": "行刺神父失手，后来靠他重新当回裁缝",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "翁贝托",
+     "q": "我没有想过那次要刺杀的人居然是萨科塔，而且还是一位神父，只是一瞬间的愣神，您已经从长袍底下掏出了一把铳……",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "翁贝托",
+     "q": "没有您，我也没法重新当回一个裁缝。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "裁度",
+   "b": "甘比诺",
+   "kind": "绑过他的人",
+   "strength": 2,
+   "summary": "甘比诺绑过他；他要炸武器时又说喜欢他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "甘比诺",
+     "q": "放了你一条生路，你反过来一路跟踪我去了新沃尔西尼港，又混进这艘陆行舰？",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    },
+    {
+     "who": "甘比诺",
+     "q": "小子，说真的，我有点喜欢你了。你让我想起了年轻的时候。",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "子月",
+   "b": "大帝",
+   "kind": "送她去罗德岛的人",
+   "strength": 2,
+   "summary": "大帝受阿涅塞之托，把她介绍进罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "子月是由企鹅物流的那位老板介绍到罗德岛的",
+     "src": "ops2/子月.wiki"
+    },
+    {
+     "who": "大帝",
+     "q": "你教了这孩子这么多厮杀之外的本领，难道还希望她和其他獠牙一样厮杀到死？当初让我送她去罗德岛，也不是为了今天吧？",
+     "src": "story2/PV-5 “致新生活”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-17"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "炎"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "阿涅塞",
+   "kind": "头狼和狼之主",
+   "strength": 2,
+   "summary": "阿涅塞认她作头狼，把狼群旧俗讲给她听",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿涅塞",
+     "q": "既然拉普兰德成为了我们的头狼，那……",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "阿涅塞告诉我，遥远的岁月前，这片大地唯有荒蛮，狼群各自出没，你们会通过交换气味来识别、交流和标记领地……",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "伊雷妮",
+   "kind": "载过她的司机",
+   "strength": 2,
+   "summary": "开出租车载她，几句话让她改道去找家族",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "侃侃而谈的司机",
+     "q": "很多时候，你要做的只是换一种思路，给自己加上一点点胆量。",
+     "src": "story2/PV-2 择路__BEG.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "我只和这个可怜的小司机有过一面之缘，但我却能猜到她的下场。",
+     "src": "story2/PV-7 揭幕时刻__END.wiki"
+    }
+   ],
+   "note": "车上只写“司机”；拉普兰德后来说和她有过一面之缘。伊雷妮改道后，下一场就坐在阿尔贝托的酒桌前",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "伊雷妮",
+   "kind": "市长和工会主席",
+   "strength": 2,
+   "summary": "他和斥罪请她管卡车工会，事后不让她辞职",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊雷妮",
+     "q": "我和索默尔也只是读了几遍，转身要走，您和莱昂图索先生拦住了我们。",
+     "src": "story2/PV-ST-1 《新都市管理法案》__NBT.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "收回你的辞职信，伊雷妮。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "阿尔贝托",
+   "kind": "法官和被查的家主",
+   "strength": 2,
+   "summary": "不给他的新酒庄过审，狂欢节前把他拘走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "但只要没有通过资质审核，就不会有任何一瓶贴着萨卢佐新酒庄酒标的酒摆在新沃尔西尼的货架上。",
+     "src": "story2/PV-ST-1 《新都市管理法案》__NBT.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "她当然不会认为凭借这样不痛不痒的罪名就能拿我怎么样，但起码接下来这几天，可以将我困在监狱里。",
+     "src": "story2/PV-8 无私铁棘__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斥罪",
+   "b": "安东尼奥",
+   "kind": "表面合作的商人",
+   "strength": 2,
+   "summary": "他从她手里保释忍冬，狂欢节派人去占法院",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "但安东尼奥先生，你确定要用整个企业的声誉来为英格丽担保吗？",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "广场的安保力量相对薄弱，趁着这个空档，尽快控制法院和其他行政大楼。",
+     "src": "story2/PV-9 狼群与群狼__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "安东尼奥",
+   "kind": "谈不拢的对手",
+   "strength": 2,
+   "summary": "安东尼奥谈物流被他拒绝，听他讲理想只想笑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安东尼奥",
+     "q": "我去找年轻有为的市长大人商讨新沃尔西尼的物流建设，他在拒绝我后，向我分享了这座新城市的由来和使命……",
+     "src": "story2/PV-8 无私铁棘__END.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "爸爸，莱昂图索当时讲得很真诚，也很振奋，我却差点按捺不住地想笑出声……",
+     "src": "story2/PV-8 无私铁棘__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伺夜",
+   "b": "阿格尼尔",
+   "kind": "被考察的市长",
+   "strength": 2,
+   "summary": "神父受夫人之托来看他的城，最后没有动手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿格尼尔",
+     "q": "但我来到这座城市，确实是受了西西里的委托，走走，看看……必要的时候了结一些人，或者宣布一道她的命令。",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "神父，我有一件事不解，既然您确实是为了解决麻烦而来的……那为什么，最终您没有出手？",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德克萨斯",
+   "b": "阿尔贝托",
+   "kind": "寄住过的人家",
+   "strength": 2,
+   "summary": "小时候寄住他家，如今陪警察上门带走他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "你在我们家待过那么长的时间，应该很清楚萨卢佐的家主是个怎样的坏种。",
+     "src": "story2/PV-10 铳响__BEG.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "无缘无故闯进我的酒庄，这可不像是你会做的事情。",
+     "src": "story2/PV-8 无私铁棘__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-32"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "老威尼斯",
+   "b": "阿尔贝托",
+   "kind": "灰厅旧交",
+   "strength": 2,
+   "summary": "十年前替他家调停过，重逢时被他当面试探",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔贝托",
+     "q": "威尼斯家族愿意在那时站出来居中调停，当然值得萨卢佐的尊重。",
+     "src": "story2/PV-3 恶客盈门__END.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "可家族的底色从不会因为岁月变迁而被磨灭，老威尼斯。你比我更清楚，你们的载具公司私下在做什么生意。",
+     "src": "story2/PV-3 恶客盈门__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安东尼奥",
+   "b": "卡彭",
+   "kind": "老板和内鬼",
+   "strength": 2,
+   "summary": "卡彭替他办事，狂欢节夜里把他引到忍冬面前",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡彭",
+     "q": "呼，让你从阴影里走出来真不容易啊，老板。",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "背信弃义也是西西里人的光荣传统？",
+     "src": "story2/PV-9 狼群与群狼__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊雷妮",
+   "b": "阿尔贝托",
+   "kind": "被套住的交易",
+   "strength": 2,
+   "summary": "她找他脱身，他作证保她，要工会日后行方便",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔贝托",
+     "q": "我希望卡车工会能在未来，为萨卢佐酒业提供一些方便，一些只有你们能提供的方便。",
+     "src": "story2/PV-2 择路__END.wiki"
+    },
+    {
+     "who": "阿尔贝托",
+     "q": "我可以证明，伊雷妮小姐并没有纵火。",
+     "src": "story2/PV-7 揭幕时刻__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊雷妮",
+   "b": "安东尼奥",
+   "kind": "缠上她的商人",
+   "strength": 2,
+   "summary": "他作证替她脱罪，狂欢节她带司机拦他的人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安东尼奥",
+     "q": "但起码卡车工会不存在违规用车的情况，伊雷妮小姐在整件事情中没有那么大的过失。",
+     "src": "story2/PV-7 揭幕时刻__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "狂欢节的那个晚上，当你命令我们将武器对准威尼斯的人时……你究竟在想什么？",
+     "src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "奥斯塔",
+   "b": "布洛卡",
+   "kind": "兄弟",
+   "strength": 2,
+   "summary": "和贾维一起救过他，又劝他加入罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "布洛卡",
+     "q": "如果没有贾维和奥斯塔，我已经死在那天那条小巷子里了。所以，我这条命是他们的",
+     "src": "ops2/布洛卡__语音记录.wiki"
+    },
+    {
+     "who": "奥斯塔",
+     "q": "我知道你不喜欢，布洛卡，但是老实说，这是我们最好的选择。",
+     "src": "story2/布洛卡__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拉普兰德",
+   "b": "红",
+   "kind": "替她出头的同事",
+   "strength": 2,
+   "summary": "设局替红报复骗她的外婆",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "恺撒",
+     "q": "身为头狼，你居然只是为了幼稚的同僚之情，而如此算计、羞辱自己的狼群？",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    },
+    {
+     "who": "拉普兰德",
+     "q": "恺撒，看来。未来你只能带着红的气味行走在这片大地上了。",
+     "src": "story2/荒芜拉普兰德__干员密录__1.wiki"
+    }
+   ],
+   "note": "红挥刀是在恺撒给她的梦里，恺撒却真的沾上了她的气味。",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红云",
+   "b": "芙蓉",
+   "kind": "医生和病人",
+   "strength": 2,
+   "summary": "误会要被赶走，煮药汤想换自己留下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红云",
+     "q": "我给你煮了一份，你喝下去，如果感觉到舒服一些，就代表我能帮到你了。",
+     "src": "story2/红云__干员密录__1.wiki"
+    },
+    {
+     "who": "芙蓉",
+     "q": "……红云，你完全理解错了。",
+     "src": "story2/红云__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "红云",
+   "b": "霜叶",
+   "kind": "一夜的同伙",
+   "strength": 2,
+   "summary": "借刀帮她跑出后厨，又分她听一首歌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红云",
+     "q": "没有……霜叶，你扛着肉跑得很快。",
+     "src": "story2/红云__干员密录__1.wiki"
+    },
+    {
+     "who": "霜叶",
+     "q": "歌声的价值是没办法衡量的，也就不能用来交换。",
+     "src": "story2/红云__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-41"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "普罗旺斯",
+   "b": "天火",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "度假时一起进火山，合力把巨虫赶回去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "天火",
+     "q": "这是我和普罗旺斯之前在火山内部探索，然后跟艾雅法拉远程交流得出的结论。",
+     "src": "story2/OF-8 汐斯塔狂想曲__BEG.wiki"
+    },
+    {
+     "who": "普罗旺斯",
+     "q": "虽然有些可怜，但我们也不能手下留情！天火！",
+     "src": "story2/OF-8 汐斯塔狂想曲__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-31"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "铃兰",
+   "b": "亚叶",
+   "kind": "师姐妹",
+   "strength": 2,
+   "summary": "陪她去沃伦姆德找失踪的同学，劝她冷静",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铃兰",
+     "q": "而且亚叶姐姐总是愁眉苦脸的，这怎么行！我不放心！",
+     "src": "story2/TW-ST-1 老栎树下__NBT.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "亚叶姐姐……如果不拦着塞弗林长官的话，事情真的会变得很糟糕的。",
+     "src": "story2/TW-5 冬灵挽歌__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-29"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "铃兰",
+   "b": "奥斯塔",
+   "kind": "委托",
+   "strength": 2,
+   "summary": "托他缝幽灵鲨玩偶送人，他接了单",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥斯塔",
+     "q": "铃兰小妹，你确实想要委托我制作幽灵鲨干员的玩偶作为礼物吧？",
+     "src": "story2/幽灵鲨__干员密录__1.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "嘿嘿，这一次，委托奥斯塔先生制作的玩偶，已经拜托华法琳医生在圣诞节当天转交给幽灵鲨小姐了。",
+     "src": "story2/幽灵鲨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "巫恋",
+   "b": "铃兰",
+   "kind": "讲故事的伴",
+   "strength": 2,
+   "summary": "节日夜里让莫提送她苹果，听她讲故事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "巫恋",
+     "q": "（小声）小莫提，拿一个苹果给铃兰。",
+     "src": "story2/FA-ST7 天空的故事__NBT.wiki"
+    },
+    {
+     "who": "巫恋",
+     "q": "走吧，我们去把书还给铃兰。",
+     "src": "story2/FA-ST7 天空的故事__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "巫恋",
+   "b": "泡普卡",
+   "kind": "照看她的姐姐",
+   "strength": 2,
+   "summary": "看着她玩，眼睛发热时让她戴回眼罩",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泡普卡",
+     "q": "巫恋姐姐也一直板着脸的，但巫恋姐姐很会照顾人。",
+     "src": "story2/泡普卡__干员密录__1.wiki"
+    },
+    {
+     "who": "巫恋",
+     "q": "眼罩戴好。",
+     "src": "story2/泡普卡__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-26"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "斥罪",
+   "b": "罗索",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "老师私下处决家族的人，多年后她才知情",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "你从没告诉过我，老师也没有。",
+     "src": "story2/伺夜__干员密录__2.wiki"
+    },
+    {
+     "who": "莱昂图索",
+     "q": "在罗索阁下去世前，他原本想对你坦白。",
+     "src": "story2/伺夜__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贾维",
+   "b": "林顿",
+   "kind": "前老大",
+   "strength": 2,
+   "summary": "把他的豪车改得飞上天，染病后被他当弃子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "记者A",
+     "q": "林顿先生，林顿先生！我是《怀特城邮报》的记者，请问这次飞行实验是您的主意还是这位贾维先生的主意？",
+     "src": "story2/贾维__干员密录__1.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "嘿，因为这个病，我们被林顿那个混账当做弃子一样随手就扔掉了。",
+     "src": "story2/BH-ST2 荒野路漫漫__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贝娜",
+   "b": "巫恋",
+   "kind": "帮过忙的同事",
+   "strength": 2,
+   "summary": "拿了她的苹果，替她缝好莫提当谢礼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝娜",
+     "q": "我可以帮你把缝补的那部分做好，就当是苹果的谢礼了。",
+     "src": "story2/贝娜__干员密录__1.wiki"
+    },
+    {
+     "who": "巫恋",
+     "q": "那莫提就交给你了，我去准备符号。",
+     "src": "story2/贝娜__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-35"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "林舸瑞",
+   "b": "卡彭",
+   "kind": "放他一命的对手",
+   "strength": 2,
+   "summary": "背叛兄弟来投靠，被他一句“滚”打发",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡彭",
+     "q": "我会将整个家族双手奉上，我们要在龙门活下去，而不是陪着什么荣誉毫无意义地去死。",
+     "src": "story2/CB-9 0_01A.M.__BEG.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "别忘了我们是怎么成了鼠王的手下败将，他又是怎么放我们一条生路的。",
+     "src": "story2/TC-ST3 狼与狼群__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-28"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "德克萨斯",
+   "b": "红",
+   "kind": "想亲近却被躲",
+   "strength": 3,
+   "summary": "红想摸她尾巴，她却叫博士小心这头红狼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红",
+     "q": "她们都躲着红。红其实只是想……摸摸她们的尾巴。普罗旺斯的，德克萨斯的……",
+     "src": "ops2/红__语音记录.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "红色的狼，务必要小心。她不坏，但……她和我们不一样。",
+     "src": "ops2/德克萨斯__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-19"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "刻俄柏",
+   "b": "子月",
+   "kind": "同伙",
+   "strength": 3,
+   "summary": "结伙溜食堂找吃的，逼得主管开会防她们",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "子月和刻俄柏一定在其中。她们抓住一切机会，试图绕过我们所把守的大门",
+     "src": "ops2/子月.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-12"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "斥罪",
+   "kind": "合作",
+   "strength": 3,
+   "summary": "返舰途中拜访她，由她协助考察了新城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "我在返舰之前途经叙拉古进行物资补给时，在新沃尔西尼拜访了伺夜先生和斥罪小姐。",
+     "src": "story2/15-4 深渊之侧__END.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "他们协助我对新沃尔西尼现在的城市状况做了一定考察。",
+     "src": "story2/15-4 深渊之侧__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-38"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "伺夜",
+   "kind": "合作",
+   "strength": 3,
+   "summary": "返舰途中拜访他，由他协助考察了新城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "我在返舰之前途经叙拉古进行物资补给时，在新沃尔西尼拜访了伺夜先生和斥罪小姐。",
+     "src": "story2/15-4 深渊之侧__END.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "他们协助我对新沃尔西尼现在的城市状况做了一定考察。",
+     "src": "story2/15-4 深渊之侧__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-37"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "弑君者",
+   "b": "伺夜",
+   "kind": "车祸两头的人",
+   "strength": 3,
+   "summary": "她坐的卡车撞伤了他，事后她把车烧了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柳德米拉",
+     "q": "我知道你们的事情……我昨晚就在索默尔的车上。",
+     "src": "story2/PV-6 “复仇于我”__END.wiki"
+    },
+    {
+     "who": "柳德米拉",
+     "q": "事情竟然比走私轮胎，误撞了代理市长还要复杂！",
+     "src": "story2/PV-6 “复仇于我”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-3-12"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "普罗旺斯",
+   "b": "红",
+   "kind": "想亲近却被怕",
+   "strength": 3,
+   "summary": "红想摸她的尾巴，她见了红却抖个不停",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "普罗旺斯",
+     "q": "那、那个红色的孩子是怎么回事……我……颤抖，止不住呢……",
+     "src": "ops2/普罗旺斯__语音记录.wiki"
+    },
+    {
+     "who": "红",
+     "q": "她们都躲着红。红其实只是想……摸摸她们的尾巴。普罗旺斯的，德克萨斯的……",
+     "src": "ops2/红__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿罗玛",
+   "b": "贾维",
+   "kind": "清洁工和捣蛋鬼",
+   "strength": 3,
+   "summary": "他闯进打扫区，被她的泡泡困过一整天",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "贾维，你注意一点，如果再看到走廊上立着这样的“正在清扫”告示牌，就换条路去维修工坊。",
+     "src": "ops2/阿罗玛.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "难道你还想被阿罗玛小姐的泡泡困住一整天吗？",
+     "src": "ops2/阿罗玛.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贾维",
+   "b": "伺夜",
+   "kind": "老乡",
+   "strength": 3,
+   "summary": "午餐时勾着他的肩，当众说贾维团伙欢迎他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "贾维勾着伺夜的肩膀，向周围干员表示，贾维团伙将欢迎伺夜的到来",
+     "src": "ops2/伺夜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "贾维",
+   "b": "贝洛内",
+   "kind": "老乡",
+   "strength": 3,
+   "summary": "上前勾肩搭背欢迎他，看得旁人替贾维担心",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "贝洛内对此似乎有些惊讶，但最终以微笑默许了贾维的勾肩搭背。",
+     "src": "ops2/贝洛内.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "Miss.Christine",
+   "b": "拉普兰德",
+   "kind": "黑猫和头狼",
+   "strength": 3,
+   "summary": "特准她摸下巴，还要她让聒噪的扎罗安静",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Miss.Christine",
+     "q": "那个银白色的小狼，你就是他们的头狼？让扎罗安静，以及，我特别允许，你可以抚摸我的下巴。",
+     "src": "ops2/Miss.Christine__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "Miss.Christine和拉普兰德的关系很奇妙地还不错，女士不知为何总是允许她抚摸自己的下巴",
+     "src": "ops2/Miss.Christine.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-4-16"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "叙拉古"
+   ]
+  }
+ ]
+}

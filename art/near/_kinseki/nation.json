@@ -1,0 +1,149 @@
+{
+ "id": "higashi",
+ "name": "东",
+ "color": "#e8cf55",
+ "camera": {
+  "target": [
+   1043.5,
+   165.5
+  ],
+  "dist": 108,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 17,
+  "color": [
+   1.0,
+   0.95,
+   0.84
+  ]
+ },
+ "hero": "yuji",
+ "cities": {
+  "yuji": {
+   "name": "御机",
+   "at": [
+    1051,
+    182
+   ],
+   "r": 11.8,
+   "rot": -6,
+   "sit": 88
+  },
+  "suochuan": {
+   "name": "锁川",
+   "at": [
+    1012,
+    131
+   ],
+   "r": 6,
+   "sit": 85
+  },
+  "luhua": {
+   "name": "露华村",
+   "at": [
+    1056,
+    153.5
+   ],
+   "r": 6.2,
+   "sit": 50
+  },
+  "jinja": {
+   "name": "神社",
+   "at": [
+    1047,
+    166.5
+   ],
+   "r": 5.4,
+   "sit": 45,
+   "label": false
+  }
+ },
+ "hamlets": {
+  "shansi": {
+   "at": [
+    1018.1,
+    147.0
+   ],
+   "r": 2.0,
+   "sit": 90
+  },
+  "siyuan": {
+   "at": [
+    1035.5,
+    152
+   ],
+   "r": 1.5,
+   "sit": 85
+  }
+ },
+ "gain": {
+  "yuji": 4.3,
+  "suochuan": 1.45,
+  "luhua": 1.9,
+  "jinja": 2.4
+ },
+ "glow": {
+  "yuji": "#c9c6a4",
+  "jinja": "#b9b8a2"
+ },
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "out_len": 200,
+ "outside_cost": 1.6,
+ "labels": {
+  "yuji": [
+   0.013,
+   0.112
+  ],
+  "suochuan": [
+   0.096,
+   0.066
+  ],
+  "luhua": [
+   -0.098,
+   0.13
+  ]
+ },
+ "sky": "#6b7b7a",
+ "sky_energy": 0.55,
+ "city_tint": [
+  1.035,
+  0.995,
+  0.935
+ ],
+ "hero_foot": "#1b2015",
+ "rim": false,
+ "grey_tint": 0.3,
+ "grey_haze": "#5a6a6c",
+ "outside_ok": [
+  [
+   1028,
+   172,
+   1041,
+   192
+  ],
+  [
+   1072,
+   176,
+   1092,
+   196
+  ]
+ ],
+ "water": {
+  "river": "#6f8076",
+  "deep": "#1c2a26",
+  "shallow": "#4e6055",
+  "glint": "#d9dfde",
+  "shine": 0.12
+ },
+ "curve": {},
+ "scale": 0.375,
+ "note": "kinseki 推近用的副本，由 art/near/_push/new.py 从 art/near/higashi/ 复制。镜头在 view_1.json 起的几份里"
+}

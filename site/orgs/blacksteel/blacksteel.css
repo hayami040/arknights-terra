@@ -1,0 +1,173 @@
+/* 黑钢国际的界面。颜色照《大地巡旅》6_020 的靶场和《不义之财》PV 的工牌、黄带；黄只给选中的那一圈、“工牌”和黄带 */
+
+.org.blacksteel {
+  --night: #10191e;
+  --deep: #14110e;
+  --pale: #e9ecec;
+  --red: #c22c31;
+  --string: #e0413f;
+  --lit: #ff5247;
+  --yellow: #f3ea71;
+  --card: #dfe5e7;
+  --ink: #16191b;
+  --soft: #434b4f;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--night);
+  color: var(--pale);
+  font: 400 15px/1.5 "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.blacksteel a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.blacksteel i, .blacksteel em { font-style: normal; }
+.blacksteel h1, .blacksteel h2 { text-wrap: balance; }
+.blacksteel svg { display: block; }
+.blacksteel .plate svg, .blacksteel .list svg, .blacksteel .more svg { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- 靶场 ---------- */
+
+.blacksteel .room, .blacksteel .rods, .blacksteel .cables, .blacksteel .bonds, .blacksteel .plates, .blacksteel .night, .blacksteel .veil, .blacksteel .desk, .blacksteel .dots { position: absolute; inset: 0; pointer-events: none; }
+.blacksteel .room img { position: absolute; max-width: none; }
+.blacksteel .cables { width: 100%; height: 100%; }
+/* 灯光里的浮尘：两层整张平移，走完一格正好接上 */
+.blacksteel .room { overflow: hidden; }
+.blacksteel .dust { position: absolute; inset: -500px 0 0 -500px; background: url(img/dust-far.webp) 0 0 / 500px; opacity: .55; animation: bs-drift 58s linear infinite; }
+.blacksteel .dust.near { background-image: url(img/dust-near.webp); opacity: .5; animation: bs-rise 41s linear infinite; }
+@keyframes bs-drift { to { transform: translate(500px, 500px); } }
+@keyframes bs-rise { from { transform: translate(0, 500px); } to { transform: translate(500px, 0); } }
+.blacksteel .girder { position: absolute; left: calc(50% - var(--u) * 1050px); top: calc(var(--u) * -20px); width: calc(var(--u) * 2100px); height: calc(var(--u) * 96px); background: url(img/girder-wide.webp) 0 0 / 100% 100%; }
+.blacksteel .bench { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--u) * 170px); background: url(img/bench-wide.webp) 50% 0 / calc(var(--u) * 2100px) 100% repeat-x; }
+/* 竖窗里弹药箱往左挪，让开寻澜的名字 */
+.blacksteel.tall .bench { background-position-x: calc(50% - var(--u) * 270px); }
+.blacksteel.tall .girder { left: calc(50% - var(--u) * 500px); width: calc(var(--u) * 1000px); background-image: url(img/girder-tall.webp); }
+.blacksteel .rod { position: absolute; left: calc(var(--u) * -2.3px); top: 0; width: calc(var(--u) * 4.6px); background: 50% 100% / 100% calc(var(--u) * 120px); }
+.blacksteel .night { background: var(--night); }
+.blacksteel .veil { background: #060707; opacity: 0; }
+.blacksteel .dots { width: 100%; height: 100%; visibility: hidden; }
+
+/* ---------- 红缆画在画布上（cables.js）；这里只有能指到、能用键盘走到的那一层 ---------- */
+
+.blacksteel .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; cursor: default; }
+.blacksteel .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.blacksteel .bond path { fill: none; }
+.blacksteel .bond .hit { stroke: transparent; stroke-width: 18px; pointer-events: stroke; }
+.blacksteel .plates[inert] .plate, .blacksteel .bonds[inert] .hit { pointer-events: none; }
+
+/* ---------- 钢牌：--s 是头像多宽，零点在牌子正中 ---------- */
+
+.blacksteel .plate { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: auto; outline: none; }
+.blacksteel .steel { position: absolute; width: calc(var(--s) * 1.7); height: calc(var(--s) * 2.2); left: calc(var(--s) * -.85); top: calc(var(--s) * -1.35); background: 0 0 / 100% 100%; pointer-events: none; }
+.blacksteel .plate .hex { position: absolute; width: var(--s); height: calc(var(--s) * 1.1547); left: calc(var(--s) * -.5); top: calc(var(--s) * -.57735); }
+.blacksteel .hex .edge { fill: #7389ab; }
+.blacksteel .hex .bed { fill: #2c3036; }
+.blacksteel .hex .ink { fill: #1b1d1e; }
+.blacksteel .hex .sign { fill: #e1dc84; }
+.blacksteel .hex .unknown { fill: #aab3b7; }
+.blacksteel .plate .over { position: absolute; width: calc(var(--s) * 1.28); height: calc(var(--s) * 1.478); left: calc(var(--s) * -.64); top: calc(var(--s) * -.739); overflow: visible; }
+.blacksteel .shade { fill: #0c0c0a; opacity: 0; }
+.blacksteel .ring { opacity: 0; stroke: var(--yellow); }
+.blacksteel .ring path { fill: none; stroke-width: 3px; vector-effect: non-scaling-stroke; transform: scale(1.045); transform-origin: 50px 57.735px; }
+.blacksteel .ring .halo { stroke-width: 11px; opacity: .22; }
+.blacksteel .words { position: absolute; top: calc(var(--s) * .739 + 2px); left: 0; transform: translateX(-50%); display: grid; justify-items: center; white-space: nowrap; pointer-events: none; text-shadow: 0 0 3px var(--deep), 0 0 6px var(--deep), 0 0 10px var(--deep); }
+.blacksteel .words b { font-size: max(14px, calc(var(--u) * 16px)); font-weight: 600; line-height: 1.35; }
+.blacksteel .words i { font-size: max(12px, calc(var(--u) * 13px)); line-height: 1.4; }
+/* “工牌”挂在名字右边，不占位置，名字不动 */
+.blacksteel .words em { position: absolute; top: 0; left: calc(50% + var(--u) * 34px); display: flex; align-items: center; font-size: max(13px, calc(var(--u) * 15px)); font-weight: 600; line-height: calc(max(14px, var(--u) * 16px) * 1.35); color: var(--yellow); opacity: 0; }
+.blacksteel .words em svg { stroke: currentColor; stroke-width: 2; }
+/* 键盘走到的那块是白圈，选中的是黄圈 */
+.blacksteel .plate:focus-visible .ring { opacity: 1 !important; stroke: #fff; }
+.blacksteel .plate.chosen:focus-visible .ring { stroke: var(--yellow); }
+.blacksteel .plate.chosen:focus-visible .ring path:last-child { stroke-width: 5px; }
+@media (hover: hover) { .blacksteel .plate:not(.chosen):hover .ring { opacity: .55 !important; } }
+
+/* ---------- 指到线出的那句话 ---------- */
+
+.blacksteel .say { position: absolute; left: 0; top: 0; display: flex; flex-wrap: wrap; column-gap: 12px; width: max-content; max-width: min(480px, calc(100vw - 32px)); margin: 0; padding: 4px 12px; background: rgb(12 13 12 / .94); font-size: 16px; line-height: 24px; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.blacksteel .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.blacksteel .say b { font-weight: 600; }
+.blacksteel .say span { text-wrap: pretty; }
+
+/* ---------- 名字、回去的路 ---------- */
+
+.blacksteel .brand { position: absolute; left: calc(var(--u) * 40px); top: calc(var(--u) * 54px); margin: 0; font-size: max(20px, calc(var(--u) * 28px)); font-weight: 600; line-height: 1.4; outline: none; text-shadow: 0 0 4px var(--deep), 0 0 12px var(--deep); pointer-events: none; }
+.blacksteel .ways { position: absolute; left: calc(var(--u) * 40px); bottom: max(12px, calc(var(--u) * 20px)); display: grid; justify-items: start; gap: 8px; }
+.blacksteel .ways .leave { font-size: 14px; }
+
+/* ---------- 工牌：织带、夹子、软塑料套、硬卡，黄带从底下垂出来。--m 是跟着窗口的大小，--top 吊多低，--high 卡多高，--tilt 是晃到哪一边 ---------- */
+
+.blacksteel .desk { visibility: hidden; }
+.blacksteel .hang { --wide: clamp(600px, calc(var(--u) * 660px), 792px); --tilt: 0; position: absolute; left: calc(50% - var(--wide) / 2); top: 0; width: var(--wide); height: 100%; transform-origin: 50% calc(var(--top) - 24px); }
+.blacksteel.tall .hang { --wide: min(660px, calc(100vw - 72px)); }
+.blacksteel .file[inert] * { pointer-events: none; }
+.blacksteel .card { position: absolute; left: 0; right: 0; top: var(--top); display: flex; flex-direction: column; max-height: var(--most); padding: calc(var(--m) * 20px) 0 0; overflow: hidden; border-radius: 8px; background: url(img/print.webp) 100% 100% / 660px no-repeat, var(--card) url(img/paper.webp) 0 0 / 256px; color: var(--ink); box-shadow: 0 0 0 .5px rgb(20 24 24 / .5), 0 2px 5px rgb(0 0 0 / .55); pointer-events: auto; }
+.blacksteel .bar { flex: none; display: grid; place-items: center; height: calc(var(--m) * 46px); background: var(--red) url(img/bar.webp) 0 0 / 100% 100%; }
+.blacksteel .bar .word { width: calc(var(--m) * 250px); fill: #1a1012; opacity: .92; }
+/* 卡面受光：左上亮、右下暗，边上一线厚度 */
+.blacksteel .shade_ { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(152deg, rgb(255 255 255 / .16), rgb(255 255 255 / 0) 34%, rgb(16 26 28 / .05) 60%, rgb(12 20 22 / .20)); box-shadow: inset 0 1px 0 rgb(255 255 255 / .7), inset 1px 0 0 rgb(255 255 255 / .35), inset 0 -1.5px 1px rgb(20 30 32 / .30), inset -1px 0 0 rgb(20 30 32 / .18); pointer-events: none; }
+.blacksteel .foil { position: absolute; right: calc(var(--m) * 40px); top: calc(var(--m) * 88px); width: 56px; height: 64.6px; background: linear-gradient(118deg, #b9c7c6 0%, #a9c3c9 14%, #b7b6cf 26%, #cfb9c4 38%, #d3cbae 50%, #b4cbb4 62%, #a9c3c9 76%, #b9c7c6 100%) calc(50% + var(--tilt) * 60%) 0 / 300% 100%; -webkit-mask: url(img/foil-shape.webp) 0 0 / 100% 100%; mask: url(img/foil-shape.webp) 0 0 / 100% 100%; pointer-events: none; }
+.blacksteel .foil::after { content: ''; position: absolute; inset: 0; background: url(img/foil.webp) 0 0 / 100% 100%; }
+.blacksteel .pouch { position: absolute; left: -22px; right: -22px; top: calc(var(--top) - 42px); height: calc(var(--high) + 64px); border-radius: 18px; border: 48px solid transparent; border-image: url(img/pouch.webp) 96 fill / 48px round; box-shadow: 0 18px 50px rgb(0 0 0 / .55), 0 3px 10px rgb(0 0 0 / .5); pointer-events: none; }
+.blacksteel .sheen { position: absolute; left: -16px; right: -16px; top: calc(var(--top) - 36px); height: calc(var(--high) + 52px); border-radius: 14px; background: url(img/sheen.webp) calc(50% + var(--tilt) * 40%) 0 / 108% auto; pointer-events: none; }
+.blacksteel .hole { position: absolute; left: calc(50% - 48px); top: calc(var(--top) - 27px); width: 96px; height: 11px; border-radius: 6px; background: #070808; box-shadow: inset 0 1px 2px #000, 0 0 0 1.5px rgb(214 226 226 / .20), 0 1.5px 0 1px rgb(236 244 244 / .34); }
+.blacksteel .clip { position: absolute; left: calc(50% - 31.5px); top: calc(var(--top) - 92px); width: 63px; height: 108px; background: url(img/clip.webp) 0 0 / 100% 100%; filter: drop-shadow(0 3px 3px rgb(0 0 0 / .45)); }
+.blacksteel .webbing { position: absolute; left: calc(50% - 16px); bottom: calc(100% - var(--top) + 74px); width: 32px; height: 412px; background: url(img/webbing.webp) 50% 100% / 100% auto no-repeat; }
+.blacksteel .strap { --w: calc(var(--m) * 88px); position: absolute; left: calc(50% - var(--w) / 2); top: calc(var(--top) + var(--high) - 40px); width: var(--w); height: min(var(--hang), calc(var(--w) * 10.2)); background: url(img/strap.webp) 50% 0 / 100% auto no-repeat; filter: drop-shadow(0 4px 9px rgb(0 0 0 / .6)); }
+/* 套子压在黄带上的影子 */
+.blacksteel .strap::before { content: ''; position: absolute; left: 0; right: 0; top: 56px; height: 34px; background: linear-gradient(rgb(0 0 0 / .62), rgb(0 0 0 / 0)); }
+
+.blacksteel .who { flex: none; display: grid; grid-template-columns: 140px minmax(0, 1fr); column-gap: 32px; padding: 20px 40px 12px; }
+.blacksteel .who > .hex { width: 140px; height: 162px; filter: drop-shadow(0 1px .5px rgb(255 255 255 / .8)) drop-shadow(0 -.5px .5px rgb(20 28 30 / .55)); }
+.blacksteel .text { padding-top: 8px; }
+.blacksteel h2 { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 16px; margin: 0; font-size: 30px; font-weight: 600; line-height: 1.4; outline: none; }
+.blacksteel h2 small { font-size: 16px; font-weight: 400; }
+.blacksteel .unit { margin-top: 4px; font-size: 14px; color: var(--soft); text-wrap: pretty; }
+.blacksteel .who p { margin: 8px 0 0; font-size: 16px; line-height: 1.55; text-wrap: pretty; }
+.blacksteel .few .who { grid-template-columns: calc(var(--m) * 196px) minmax(0, 1fr); padding: 24px 40px 28px; }
+.blacksteel .few .who > .hex { width: calc(var(--m) * 196px); height: calc(var(--m) * 226px); }
+.blacksteel .few .text { padding-top: calc(var(--m) * 28px); }
+
+.blacksteel .scroll { position: relative; display: flex; flex: 0 1 auto; min-height: 0; margin: 0 28px 20px; }
+.blacksteel .scroll[data-more-above], .blacksteel .scroll[data-more-below] { margin-bottom: 44px; }
+.blacksteel .list { flex: 1; overflow: auto; outline: none; scrollbar-width: none; overscroll-behavior: contain; --up: 0px; --down: 0px; -webkit-mask-image: linear-gradient(transparent, #000 var(--up), #000 calc(100% - var(--down)), transparent); mask-image: linear-gradient(transparent, #000 var(--up), #000 calc(100% - var(--down)), transparent); scroll-padding: 48px 0; }
+.blacksteel .scroll[data-more-above] .list { --up: 40px; }
+.blacksteel .scroll[data-more-below] .list { --down: 48px; }
+.blacksteel .list ul { margin: 0; padding: 0; list-style: none; }
+.blacksteel .list .beyond { margin-top: 16px; }
+.blacksteel .list li { border-top: .5px solid #8f999d; margin: 0 12px; }
+.blacksteel .list a { --icon: 24px; display: grid; grid-template-columns: var(--icon) 76px minmax(0, 1fr) auto 16px; column-gap: 12px; align-items: center; height: max(33px, calc(var(--m) * 34px)); margin: 0 -12px; padding: 0 12px; font-size: 15px; line-height: 1.4; white-space: nowrap; outline: none; }
+.blacksteel .long .list a { grid-template-columns: var(--icon) 92px minmax(0, 1fr) auto 16px; }
+.blacksteel .few .list a { --icon: 32px; height: calc(var(--m) * 50px); font-size: max(15px, calc(var(--m) * 17px)); }
+.blacksteel .list .hex { width: var(--icon); height: calc(var(--icon) * 1.1547); }
+.blacksteel .list b { font-weight: 400; }
+.blacksteel .list a.strong b { font-weight: 600; }
+.blacksteel .list span { overflow: hidden; text-overflow: ellipsis; }
+.blacksteel .list i { font-size: 13px; color: var(--soft); }
+.blacksteel .list a > svg:last-child { grid-column: -2; stroke: var(--soft); stroke-width: 1.6; }
+.blacksteel .list a:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+@media (hover: hover) { .blacksteel .list a:hover { background: rgb(22 25 27 / .08); } }
+
+.blacksteel .more { position: absolute; left: calc(50% - 14px); display: none; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: var(--ink); color: #fff; cursor: pointer; }
+.blacksteel .more svg { stroke: currentColor; stroke-width: 1.8; }
+.blacksteel .more.up { top: -14px; }
+.blacksteel .more.down { bottom: -36px; }
+.blacksteel .scroll[data-more-above] .more.up, .blacksteel .scroll[data-more-below] .more.down { display: grid; }
+@media (hover: none) { .blacksteel .more { display: none !important; } }
+
+/* 矮窗口：长的那张收紧一点，介绍排得下一行 */
+@media (max-height: 800px) and (min-aspect-ratio: 1/1) {
+  .blacksteel .hang:not(.few) .who { grid-template-columns: 112px minmax(0, 1fr); padding: 14px 32px 8px; column-gap: 28px; }
+  .blacksteel .hang:not(.few) .who > .hex { width: 112px; height: 129px; }
+  .blacksteel .hang:not(.few) .text { padding-top: 0; }
+  .blacksteel .hang:not(.few) .scroll { margin-inline: 20px; }
+}
+/* 很窄的窗口（手机）：概括折到第二行 */
+@media (max-width: 640px) {
+  .blacksteel .who, .blacksteel .few .who { grid-template-columns: 88px minmax(0, 1fr); column-gap: 16px; padding: 16px 20px 12px; }
+  .blacksteel .who > .hex, .blacksteel .few .who > .hex { width: 88px; height: 102px; }
+  .blacksteel .text, .blacksteel .few .text { padding-top: 0; }
+  .blacksteel .scroll { margin-inline: 8px; }
+  .blacksteel .list a, .blacksteel .long .list a, .blacksteel .few .list a { grid-template: auto auto / var(--icon) minmax(0, 1fr) auto 16px; align-content: center; height: auto; min-height: 56px; font-size: 15px; white-space: normal; }
+  .blacksteel .list span { grid-area: 2 / 2 / 3 / 5; }
+}
+@media (prefers-reduced-motion: reduce) { .blacksteel .dust { animation: none; } .blacksteel .say { transition: none; } .blacksteel .room img, .blacksteel .desk, .blacksteel .veil { transition: opacity .15s; } }

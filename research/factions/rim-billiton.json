@@ -1,0 +1,3347 @@
+{
+ "nation": "雷姆必拓",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "嘉辛塔",
+   "aka": [
+    "嘉辛塔·坎贝尔"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "坎贝尔家",
+   "tier": 1,
+   "avatar": "头像_嘉辛塔.png",
+   "place": "大铁屯",
+   "place_quote": "再说我家在南边的大铁屯，我度假的时间也结束了，也该回家去了。",
+   "place_src": "story2/TO-2 记新友的混乱__BEG.wiki",
+   "why": "矿业大亨的女儿，重症感染者，甩开保镖跟朋友去了南境",
+   "note": "",
+   "nominated": 2,
+   "checked": true,
+   "lonely": "国内代表里只连着时隙、珊比；牵向外国的有安洁莉娜（罗德岛）"
+  },
+  {
+   "name": "时隙",
+   "aka": [
+    "阿梅",
+    "阿梅利亚",
+    "阿梅利亚小姐"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "纵贯红土公司（已离开）",
+   "tier": 1,
+   "avatar": "头像_时隙.png",
+   "place": "大铁屯",
+   "place_quote": "直到大铁屯——也就是我们公司的总部所在地。",
+   "place_src": "story2/TO-3 露营奇“叽”__END.wiki",
+   "why": "零号公路通讯网的工程师，设计出了大故障，偷跑出来沿路把塔修好",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "国内代表里只连着嘉辛塔、珊比；牵向外国的有安洁莉娜（罗德岛）、可露希尔（罗德岛）"
+  },
+  {
+   "name": "暴行",
+   "aka": [
+    "夏洛特",
+    "暴行大姐",
+    "暴行姐姐",
+    "雷厉风行的女性"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "雷姆必拓矿业公司（已离开）",
+   "tier": 1,
+   "avatar": "头像_暴行.png",
+   "place": "钢铁萝卜城，城外矿区",
+   "place_quote": "钢铁萝卜城城外矿区 26号矿井",
+   "place_src": "story2/暴行__干员密录__1.wiki",
+   "why": "矿场保安，围栏事件后出门散心，一路护送过博士和小阿米娅",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "温米",
+   "aka": [
+    "小温米",
+    "小锅盖",
+    "灰耳朵"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_温米.png",
+   "place": "塔尔干主矿脉上的矿业小镇，镇名没写",
+   "place_quote": "蕴藏着亿万矿藏的塔尔干主矿脉之上，坐落着雷姆必拓的诸多矿业城镇，温米便出生在其中的一座小型城镇上。",
+   "place_src": "ops2/温米.wiki",
+   "why": "矿难里没了父亲的小感染者，做得一手好菜，被阿兰娜收养",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "珊比",
+   "aka": [
+    "塔妮",
+    "小玩偶",
+    "小珊比",
+    "短耳朵塔妮"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_珊比.png",
+   "place": "大涌泉镇",
+   "place_quote": "忘记自我介绍了，我是大涌泉镇的接线员塔妮！",
+   "place_src": "story2/TO-1 收信地：终点__BEG.wiki",
+   "why": "大涌泉镇的接线员，沿着建镇的奶奶走过的路，一直走到南境",
+   "note": "",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "国内代表里只连着嘉辛塔、时隙；牵向外国的有安洁莉娜（罗德岛）"
+  },
+  {
+   "name": "石棉",
+   "aka": [
+    "姑奶奶"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_石棉.png",
+   "place": "没写哪座城；在一处移动平台上有间临时工作间",
+   "place_quote": "知道我这个临时工作间的人就没几个，你是哪家杂志社的？从哪里跟踪过来的？",
+   "place_src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki",
+   "why": "靠写游记出名的探险家，身后没有公司，哪里危险往哪里跑",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "莱伊",
+   "aka": [
+    "劫车人",
+    "劫车的",
+    "沉默寡言的顾客",
+    "莱伊姐",
+    "莱叶菈"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_莱伊.png",
+   "place": "咧嘴谷一带的荒野",
+   "place_quote": "十几年前，我在咧嘴谷遇到了它。",
+   "place_src": "story2/TG-ST6 被踩住的影子__NBT.wiki",
+   "why": "独自下矿的探井人，为找小时候救过她的一束光劫了运载车",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "阿兰娜",
+   "aka": [
+    "兰娜",
+    "兰娜姐",
+    "荒野上的阿兰娜"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "跑得快运输公司（已离开）",
+   "tier": 1,
+   "avatar": "头像_阿兰娜.png",
+   "place": "比格皮勒自治州，锈渣子镇",
+   "place_quote": "我是从锈渣子镇来的。",
+   "place_src": "story2/TG-ST2 不回头的车辙__NBT.wiki",
+   "why": "荒野运载车司机，收养了温米；车被莱伊劫走，还陪她找那束光",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "四月",
+   "aka": [
+    "爱尔莉"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_四月.png",
+   "place": "钢铁萝卜城",
+   "place_quote": "嗯，南边的钢铁萝卜城。",
+   "place_src": "story2/FA-ST5 四月的歌__NBT.wiki",
+   "why": "矿难孤儿，公司养大的猎人，感染后丢了工作，代号取自一首歌",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "夜半",
+   "aka": [
+    "老大"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_夜半.png",
+   "place": "荒地，没有固定城市",
+   "place_quote": "登记成为合作干员时，夜半在常住地一栏写下了“荒地”。",
+   "place_src": "ops2/夜半.wiki",
+   "why": "荒地长大的赏金猎人，受说书人白先生之托去尚蜀取一只酒盏",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "断崖",
+   "aka": [
+    "艾尔斯"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_断崖.png",
+   "place": "矿船上长大，没写哪座城",
+   "place_quote": "其实我和艾尔斯啊，算是在矿船上长大的哦。",
+   "place_src": "story2/莱恩哈特__干员密录__1.wiki",
+   "why": "天灾信使莱恩哈特的发小和护卫，黑市买来的武器是莱茵的实验品",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "洋灰",
+   "aka": [
+    "夏娜",
+    "夏娜·穆伊曼"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "夏娜工程小队",
+   "tier": 2,
+   "avatar": "头像_洋灰.png",
+   "place": "没写固定在哪；常年跑雷姆必拓各地矿场",
+   "place_quote": "洋灰常年在雷姆必拓各地的矿场和建筑工地上摸爬滚打",
+   "place_src": "ops2/洋灰.wiki",
+   "why": "包工头的女儿，招回父亲的旧部，把他没挖通的千米矿井挖通了",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "火哨",
+   "aka": [
+    "阿格妮"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "火哨安保公司",
+   "tier": 2,
+   "avatar": "头像_火哨.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "铁矿主的女儿，不肯继承家业，开安保公司照样收感染者",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "莱恩哈特",
+   "aka": [
+    "莱特"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_莱恩哈特.png",
+   "place": "尤立卡自治州",
+   "place_quote": "曾多次在雷姆必拓的尤立卡自治州的数支矿队中作为顾问天灾信使随行",
+   "place_src": "ops2/莱恩哈特.wiki",
+   "why": "矿船上长大的天灾信使，围栏事件里救过人质，断崖的发小和雇主",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "蜜莓",
+   "aka": [
+    "佐伊·伯里斯"
+   ],
+   "op": true,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_蜜莓.png",
+   "place": "西边林地里的村子",
+   "place_quote": "我老家是在雷姆必拓西边的林地里",
+   "place_src": "ops2/蜜莓__语音记录.wiki",
+   "why": "小时候被村子赶进森林的感染者女儿，回来给村里人讲防治",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "W",
+   "aka": [
+    "维什戴尔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 2,
+   "avatar": "头像_W.png",
+   "place": "疤痕商场，卡兹戴尔地下；战后在卡兹戴尔城里",
+   "place_quote": "从卡兹戴尔的疤痕商场到巴别塔的舰船，从切尔诺伯格的废墟到伦蒂尼姆的战场，她已见过足够多。",
+   "place_src": "story2/14-21 万千愿景__END.wiki",
+   "why": "特蕾西娅给她起名“维什戴尔”的佣兵头领，战后巴别塔的议长",
+   "note": "",
+   "nominated": 6,
+   "checked": true
+  },
+  {
+   "name": "克洛丝",
+   "aka": [
+    "寒芒克洛丝"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A1",
+   "tier": 2,
+   "avatar": "头像_克洛丝.png",
+   "place": "没写城名；老家有能躲天灾的屯堡",
+   "place_quote": "老家的叔叔阿姨还说要请我们去家里吃饭呢",
+   "place_src": "story2/米格鲁__干员密录__1.wiki",
+   "why": "A1小队的狙击手，带同伴投奔罗德岛，在家乡打过一仗后再难睡稳",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "凯尔希",
+   "aka": [
+    "AMa-10",
+    "Kal-tsit",
+    "凯尔希·思衡托",
+    "凯尔希修士",
+    "凯尔希勋爵",
+    "凯尔希医生",
+    "凯尔希女勋爵",
+    "凯尔希女士",
+    "凯尔希所长",
+    "勋爵",
+    "女勋爵",
+    "所长"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_凯尔希.png",
+   "place": "罗德岛本舰；后来在新基地",
+   "place_quote": "凯尔希，我的回答是，我希望这艘罗德岛能成为你的家。",
+   "place_src": "ops2/凯尔希.wiki",
+   "why": "罗德岛创立者之一，活了上万年，为护住博士和阿米娅而死，又复生",
+   "note": "15-17 死于普瑞赛斯之手；17-19 在乌萨斯泽尔格勒的石棺旁复生，从此会生病、会衰老。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "可露希尔",
+   "aka": [
+    "Closure",
+    "LeaderOne",
+    "卡兹戴尔百强青年"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "巴别塔，后来是罗德岛",
+   "tier": 2,
+   "avatar": "头像_可露希尔.png",
+   "place": "卡兹戴尔，自家的阁楼；后来在罗德岛本舰",
+   "place_quote": "你知道最早我在卡兹戴尔，他们来找我时的情形吗？",
+   "place_src": "story2/VI-ST6 我与最后的赌注__NBT.wiki",
+   "why": "被特蕾西娅从阁楼里请出来的血魔，罗德岛的总工程师",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "响石",
+   "aka": [
+    "费尔南",
+    "费尔南·伯恩"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_响石.png",
+   "place": "特伦多镇；常跑骸骨荒原",
+   "place_quote": "特伦多镇警局的琼斯警官——成立旅行社的那天，我把这个名字钉在了墙上。",
+   "place_src": "ops2/响石.wiki",
+   "why": "哪儿都敢带人去的导游，替迷路的老女妖找女儿娜斯提",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "塔露拉",
+   "aka": [
+    "“不死的黑蛇”（被附身时）",
+    "塔露拉·雅特利亚斯",
+    "小塔",
+    "白发德拉克",
+    "白发的德拉克",
+    "科西切之女",
+    "龙女"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "整合运动（已离开）",
+   "tier": 2,
+   "avatar": "头像_塔露拉.png",
+   "place": "切尔诺伯格；后来在乌卡边境、圣骏堡",
+   "place_quote": "而整合运动由那个在切城堵截你们，杀死你们战友的名叫塔露拉的女人控制着。",
+   "place_src": "story_text/6-16 黑兔子，白兔子__BEG.wiki",
+   "why": "整合运动的创始人，带队打进圣骏堡推翻帝国后离队",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "塞雷娅",
+   "aka": [
+    "塞雷娅主任"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 2,
+   "avatar": "头像_塞雷娅.png",
+   "place": "特里蒙，莱茵生命总部",
+   "place_quote": "克丽斯腾租了半层写字楼，就在特里蒙理工大学旁边。她和塞雷娅一起住在附近的老公寓里。",
+   "place_src": "story2/DV-S-2 衡虑__NBT.wiki",
+   "why": "莱茵生命的创始人之一，克丽斯腾离开后接任总辖",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "安洁莉娜",
+   "aka": [
+    "予愿安洁莉娜",
+    "信使安洁莉娜",
+    "安心院安洁莉娜",
+    "安洁"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛信使",
+   "tier": 2,
+   "avatar": "头像_安洁莉娜.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "感染后悄悄离家的高中生信使，靠罗德岛帮忙才回家见了父母",
+   "note": "",
+   "nominated": 0,
+   "home": "叙拉古",
+   "checked": true
+  },
+  {
+   "name": "安赛尔",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A4",
+   "tier": 2,
+   "avatar": "头像_安赛尔.png",
+   "place": "铁腕城",
+   "place_quote": "我是铁腕城出身的。",
+   "place_src": "story2/FA-ST5 四月的歌__NBT.wiki",
+   "why": "矿城出来的医生，没接大伯的班；回乡时老友的矿石病已拖到晚期",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "寻澜",
+   "aka": [
+    "蒂拉"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "黑钢国际",
+   "tier": 2,
+   "avatar": "头像_寻澜.png",
+   "place": "哥伦比亚荒野；后来在移动城市长大",
+   "place_quote": "其实我在荒野出生，是养父母把我带到了移动城市并抚养长大。",
+   "place_src": "ops2/寻澜__语音记录.wiki",
+   "why": "克里夫手下的情报员，靠拓荒日记认识早逝的亲生父母",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "格雷伊",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛工程部",
+   "tier": 2,
+   "avatar": "头像_格雷伊.png",
+   "place": "常停电的一座城，城名没写",
+   "place_quote": "我是玻利瓦尔人。在我过去生活的那座城市里，停电是常有的事。",
+   "place_src": "story2/DV-2 拓荒者小屋__BEG.wiki",
+   "why": "从停电的城里跑出来，被罗德岛办事处救下，成了机械师的学徒",
+   "note": "",
+   "nominated": 0,
+   "home": "玻利瓦尔",
+   "checked": true
+  },
+  {
+   "name": "桑葚",
+   "aka": [
+    "宁宁",
+    "谷宁宁"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "灾害救援组织“春乾”",
+   "tier": 2,
+   "avatar": "头像_桑葚.png",
+   "place": "姜齐",
+   "place_quote": "出生于炎国姜齐城一个传统家庭的桑葚",
+   "place_src": "ops2/桑葚.wiki",
+   "why": "“春乾”救援队员，查过谋善村泥石流，也告诉铎铃有罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "煌",
+   "aka": [
+    "烛煌",
+    "顾烛煌"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛精英干员",
+   "tier": 2,
+   "avatar": "头像_煌.png",
+   "place": "百灶（生在这里）；在维多利亚长大",
+   "place_quote": "我好不容易回到了百灶，就在我爸他以前生活过的地方",
+   "place_src": "story_text/OR-1 一清二白__END.wiki",
+   "why": "太师遗孤，婴儿时被顾筌带去维多利亚，如今是罗德岛精英干员",
+   "note": "",
+   "nominated": 0,
+   "home": "炎",
+   "checked": true
+  },
+  {
+   "name": "玫拉",
+   "aka": [
+    "布雷娜"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_玫拉.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "武器测试员，公司派她试的电磁炮让她染上矿石病",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "老鲤",
+   "aka": [
+    "鲤先生",
+    "鲤叔"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "鲤氏侦探事务所",
+   "tier": 2,
+   "avatar": "头像_老鲤.png",
+   "place": "龙门，鲤氏侦探事务所",
+   "place_quote": "龙门鲤氏侦探事务所的创办者。",
+   "place_src": "ops2/老鲤.wiki",
+   "why": "事务所老板，黑白两道都有交情，收留了吽、阿和槐琥",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "薄绿",
+   "aka": [
+    "埃莉诺"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_薄绿.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "天火的学妹，读地质的大学术师，一次实地考察时脚下塌陷而感染",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "诗怀雅",
+   "aka": [
+    "Missy",
+    "碧翠克斯·施怀雅",
+    "诗怀雅小姐"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "龙门近卫局",
+   "tier": 2,
+   "avatar": "头像_诗怀雅.png",
+   "place": "龙门，近卫局",
+   "place_quote": "诗怀雅，龙门近卫局局长。",
+   "place_src": "ops_new/琳琅诗怀雅.wiki",
+   "why": "近卫局局长，上任前脱离了自家的施怀雅集团",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "阿消",
+   "aka": [],
+   "op": true,
+   "nation": "炎",
+   "branch": "龙门消防局",
+   "tier": 2,
+   "avatar": "头像_阿消.png",
+   "place": "龙门消防局",
+   "place_quote": "阿消，龙门消防局消防员。",
+   "place_src": "ops2/阿消.wiki",
+   "why": "龙门消防员，主导过一次零伤亡的大楼救火，魏彦吾亲自接见",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "阿米娅",
+   "aka": [
+    "奇美拉",
+    "小兔子"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_阿米娅.png",
+   "place": "罗德岛本舰；后来在布查特市附近的新基地",
+   "place_quote": "在那场变故里，我们失去了那艘船……普瑞赛斯用源石彻底封锁了那里。",
+   "place_src": "story2/15-20 得以重回__END.wiki",
+   "why": "罗德岛的公开领袖，特蕾西娅死后，由她接过了“魔王”的王冠",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "魔王",
+   "aka": [
+    "特蕾西娅"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 2,
+   "avatar": "头像_魔王.png",
+   "place": "卡兹戴尔",
+   "place_quote": "这里是我的故乡，卡兹戴尔。",
+   "place_src": "story2/14-21 万千愿景__END.wiki",
+   "why": "巴别塔的创立者，萨卡兹的君主特蕾西娅；遇刺后被复活，终又远去",
+   "note": "干员“魔王”是她留在王冠里的一段程序，不是本人；阿米娅和得到阿米娅允许的人才看得见。",
+   "nominated": 6,
+   "checked": true
+  },
+  {
+   "name": "麦哲伦",
+   "aka": [
+    "薇恩塔·麦哲伦",
+    "麦麦"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 2,
+   "avatar": "头像_麦哲伦.png",
+   "place": "特里蒙，莱茵生命科考科；常年在北方冰原",
+   "place_quote": "哥伦比亚特里蒙市，莱茵生命总部，科学考察科",
+   "place_src": "story2/FD-ST1 沉于冰寒__NBT.wiki",
+   "why": "莱茵科考专员，常年独自跑萨米和北方冰原",
+   "note": "老家那座城的名字没写。",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "Guard",
+   "aka": [
+    "罗德岛近卫干员",
+    "罗德岛近卫干员？"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "整合运动",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷姆必拓的矿工家庭（没写城名）；后来在切尔诺伯格",
+   "place_quote": "在雷姆必拓，几乎每个大家庭都以矿脉为生，我们开采，我们加工，我们用尽一切方式防止自己被感染。",
+   "place_src": "story2/13-2 眼前的伤__END.wiki",
+   "why": "前罗德岛近卫干员，改投整合运动，为救人死在维多利亚",
+   "note": "本名没写。他为救非感染者梅斯和一捧草药，被埋在着火的私酒厂里（13-16）。",
+   "checked": true
+  },
+  {
+   "name": "“巨兽”",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "去咧嘴谷路上，荒野的地下",
+   "place_quote": "很遗憾，小家伙，这里并没有俺的同类。至少在俺知晓的这片荒野里，真的没有。",
+   "place_src": "story2/TG-ST5 咧嘴的矿井__NBT.wiki",
+   "why": "困在地下、满口土话的巨兽，把莱伊和沙地兽送回地面",
+   "note": "名字是莱伊叫的，它忘了自己从前的名字。莱伊小时候遇见的那道光不是它。",
+   "checked": true
+  },
+  {
+   "name": "乌露露",
+   "aka": [
+    "“引领者”"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "红砂镇",
+   "tier": 3,
+   "avatar": "",
+   "place": "红砂镇",
+   "place_quote": "红砂镇是我的老家，在没有远程通讯技术之前，我只能在镇上的广播电台跟大家说说话，还要被嫌吵……",
+   "place_src": "story2/TO-6 最难坦诚__BEG.wiki",
+   "why": "大嗓门播客，被求死的感染者当成引路人，劝走了不少人",
+   "note": "红砂镇为躲天灾已搬上移动平台，她把愿意活下去的人带走安顿。",
+   "checked": true
+  },
+  {
+   "name": "亨特",
+   "aka": [
+    "塔妮父亲"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "大涌泉镇",
+   "tier": 3,
+   "avatar": "",
+   "place": "大涌泉镇",
+   "place_quote": "塔妮这孩子是大涌泉镇体格最小的卡特斯，我和她妈妈曾经还为她长大后可能干不了体力活发愁过。",
+   "place_src": "story2/TO-1 收信地：终点__END.wiki",
+   "why": "珊比的父亲、伊娜拉的儿子，答应女儿出门又一再反悔",
+   "note": "后来跑到洋蓟村给珊比发消息，让她从南境多拍照片。",
+   "checked": true
+  },
+  {
+   "name": "伊娜拉",
+   "aka": [
+    "探路者伊娜拉",
+    "短耳朵伊娜拉"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "大涌泉镇",
+   "tier": 3,
+   "avatar": "",
+   "place": "大涌泉镇",
+   "place_quote": "对呀！伊娜拉是我的奶奶！大涌泉镇也是她建立的！",
+   "place_src": "story2/TO-3 露营奇“叽”__END.wiki",
+   "why": "珊比的奶奶，带着一大群人北上建起大涌泉镇的探路者",
+   "note": "已去世。洋蓟村的村址也是她选的；太阳谷的人叫她“短耳朵伊娜拉”。",
+   "checked": true
+  },
+  {
+   "name": "利亚姆·坎贝尔",
+   "aka": [
+    "严厉的先生",
+    "坎贝尔先生",
+    "坎贝尔夫妇"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "坎贝尔家",
+   "tier": 3,
+   "avatar": "",
+   "place": "终极大铁屯",
+   "place_quote": "安洁、我、嘉辛塔原本就打算一路南下，我跟安洁一起去南境，嘉辛塔回大铁屯的坎贝尔家，要不要一起？",
+   "place_src": "story2/TO-3 露营奇“叽”__END.wiki",
+   "why": "知名矿业大亨，怕感染的女儿出事，长年让她住疗养中心",
+   "note": "后来写信向嘉辛塔道歉，说她永远是父母的骄傲。",
+   "checked": true
+  },
+  {
+   "name": "吉拉",
+   "aka": [
+    "陌生的女性"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "钢铁萝卜城",
+   "place_quote": "明明我都离开旧厂区，自己去钢铁萝卜城搞生产线了，他们还挤在一辆运载车上坐了半天",
+   "place_src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki",
+   "why": "五金店老板，躲订婚装失踪，偏偏看中了订婚对象杰里",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塔梅卡",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "科威尔矿业（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "科威尔从前的护卫，为惨死的天灾信使挚友找他报仇",
+   "note": "她冒充天灾信使和断崖同行。最后有没有动手，剧情没有写出来。",
+   "checked": true
+  },
+  {
+   "name": "夜半的旧伙伴",
+   "aka": [
+    "大块头",
+    "小机灵",
+    "爱哭鬼",
+    "花头巾"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "“眠兽之家”农场",
+   "tier": 3,
+   "avatar": "",
+   "place": "荒野上的“眠兽之家”农场（没写在哪一带）",
+   "place_quote": "“眠兽之家”，这些都是我的伙伴们的农场产出来的东西，真不错啊，都卖到萨尔贡了。",
+   "place_src": "story2/夜半__干员密录__2.wiki",
+   "why": "夜半带过的荒地孩子，早年跟她当赏金猎人，如今开农场",
+   "note": "国籍是推出来的：夜半是雷姆必拓人，他们和她出自同一个荒地聚落。",
+   "checked": true
+  },
+  {
+   "name": "太阳谷维修员",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "太阳谷机械工业",
+   "tier": 3,
+   "avatar": "",
+   "place": "太阳谷",
+   "place_quote": "我被困不久，太阳谷的人就发现了，本来不应该等伊娜拉女士来救。",
+   "place_src": "story2/TO-5 勇敢的短耳朵__END.wiki",
+   "why": "小时候被伊娜拉、长大又被珊比从井下救出",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "安赛尔的大伯",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "铁腕城",
+   "place_quote": "我是铁腕城出身的。你在家乡没有什么要联络的亲人吗？",
+   "place_src": "story2/FA-ST5 四月的歌__NBT.wiki",
+   "why": "小公司经理，把安赛尔当儿子养大，盼他回来接班",
+   "note": "地点是推出来的：安赛尔说自己出身铁腕城，又从小在大伯的公司帮忙。",
+   "checked": true
+  },
+  {
+   "name": "小查理",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "锈渣子镇载具厂",
+   "tier": 3,
+   "avatar": "",
+   "place": "锈渣子镇",
+   "place_quote": "发动车子吧，小查理，咱们回锈渣子镇去。时间应该还够我和你们这帮老朋友喝几杯。",
+   "place_src": "story2/阿兰娜__干员密录__1.wiki",
+   "why": "阿兰娜的老朋友，打球赌她留在镇上，后来陪她找老家",
+   "note": "后来还开着她的旧运载车去了罗德岛。",
+   "checked": true
+  },
+  {
+   "name": "恩加拉",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "铁腕城",
+   "place_quote": "嗯，下个月A4预备小队的任务目的地就是铁腕城，所以，不用麻烦你从家乡带什么东西回来了。",
+   "place_src": "story2/安赛尔__干员密录__1.wiki",
+   "why": "安赛尔儿时的朋友，矿上的工程师，感染后把药都让给工友",
+   "note": "安赛尔回铁腕城老家时与他重逢，查出他的病正从中期转向晚期。",
+   "checked": true
+  },
+  {
+   "name": "时隙的母亲",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "在矿井做工养大时隙，没等到女儿的名字登上报纸就去世",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "杰里",
+   "aka": [
+    "畏畏缩缩的乘客",
+    "胆小鬼"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "胆小的保险推销员，被劫车后索性逃婚，娶了订婚对象吉拉",
+   "note": "札拉克，在卡特斯大家庭里长大。两人说定之后，才发现对方就是家里安排的订婚对象。",
+   "checked": true
+  },
+  {
+   "name": "温米的父亲",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "塔尔干主矿脉上的矿业小镇（没写镇名）",
+   "place_quote": "蕴藏着亿万矿藏的塔尔干主矿脉之上，坐落着雷姆必拓的诸多矿业城镇，温米便出生在其中的一座小型城镇上。",
+   "place_src": "ops2/温米.wiki",
+   "why": "断了无名指的矿工，1095年底矿难后下落不明",
+   "note": "没找到遗骸，只在失物里找到一枚夹着父女合影的胸针。",
+   "checked": true
+  },
+  {
+   "name": "火哨的父亲",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "露天铁矿的矿主，待工人不薄，想让女儿接手，被她拒绝",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "米娅·坎贝尔",
+   "aka": [
+    "优雅的夫人",
+    "坎贝尔夫人"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "坎贝尔家",
+   "tier": 3,
+   "avatar": "",
+   "place": "终极大铁屯",
+   "place_quote": "安洁、我、嘉辛塔原本就打算一路南下，我跟安洁一起去南境，嘉辛塔回大铁屯的坎贝尔家，要不要一起？",
+   "place_src": "story2/TO-3 露营奇“叽”__END.wiki",
+   "why": "嘉辛塔的母亲，先于丈夫想通，亲自来送女儿去南境",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "老穆伊曼",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "洋灰的父亲，包工头，矿难后掏光积蓄补足工友的赔偿",
+   "note": "工程队随后解散。他没打通的千米瓶颈，后来由洋灰打通。",
+   "checked": true
+  },
+  {
+   "name": "老约翰",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "雷姆必拓矿业公司",
+   "tier": 3,
+   "avatar": "",
+   "place": "钢铁萝卜城城外矿区",
+   "place_quote": "钢铁萝卜城城外矿区 26号矿井",
+   "place_src": "story2/暴行__干员密录__1.wiki",
+   "why": "暴行熟识的矿工班长，矿难中感染，打算举家去拓荒",
+   "note": "拓荒的去处是哥伦比亚。剧情停在他养病时，没写后来成行没有。",
+   "checked": true
+  },
+  {
+   "name": "莉迪亚",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写名字的村子；后来在一座移动城市",
+   "place_quote": "莉迪亚好得很快，和卡尔一起去移动城市上的矿业公司分部应聘了，这不也是高兴事？",
+   "place_src": "story2/蜜莓__干员密录__1.wiki",
+   "why": "蜜莓儿时的玩伴，因哥哥感染被赶出村，后来和恋人进城",
+   "note": "村子大概在雷姆必拓西部的林地：蜜莓一家被赶进的就是那片森林，莉迪亚住的是他们的旧居。",
+   "checked": true
+  },
+  {
+   "name": "阿什顿",
+   "aka": [
+    "阿什顿部长"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "纵贯红土公司",
+   "tier": 3,
+   "avatar": "",
+   "place": "终极大铁屯",
+   "place_quote": "三年前您回大铁屯的时候，我还在令尊举办的酒会上见过您",
+   "place_src": "story2/TO-7 谎言的重量__BEG.wiki",
+   "why": "时隙的部长，故意让她当负责人，出事好替公司背锅",
+   "note": "母公司在哥伦比亚特里蒙，大铁屯是雷姆必拓分公司的总部。他是哪国人没写，按任职地记。",
+   "checked": true
+  },
+  {
+   "name": "阿兰娜的父母",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "矿场边的小镇，后来被天灾抹掉（没写镇名）",
+   "place_quote": "不算吧，他们只是在矿场工作，我妈妈是会计，我爸爸是焊工。",
+   "place_src": "story2/阿兰娜__干员密录__1.wiki",
+   "why": "矿场的会计和焊工，死于矿难，留下一架焊得极牢的秋千",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿米娅的父母",
+   "aka": [],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "工程队",
+   "tier": 3,
+   "avatar": "",
+   "place": "一座移动平台，两人遇袭后被拆解（没写名字）",
+   "place_quote": "但是那次工程队遇袭之后，你以前生活的移动平台也被拆解了。",
+   "place_src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki",
+   "why": "工程队的人，替巴别塔运送开采模块时遇袭身亡",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "麦迪森",
+   "aka": [
+    "塔妮母亲"
+   ],
+   "op": false,
+   "nation": "雷姆必拓",
+   "branch": "大涌泉镇",
+   "tier": 3,
+   "avatar": "",
+   "place": "大涌泉镇",
+   "place_quote": "塔妮这孩子是大涌泉镇体格最小的卡特斯，我和她妈妈曾经还为她长大后可能干不了体力活发愁过。",
+   "place_src": "story2/TO-1 收信地：终点__END.wiki",
+   "why": "珊比的母亲，觉得女儿只适合当接线员，后来发消息道歉",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "Scout",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "精英干员",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰；战死在切尔诺伯格",
+   "place_quote": "在切尔诺伯格事件中我曾站在你们的对立面，并亲手杀死了Scout",
+   "place_src": "ops2/赫德雷.wiki",
+   "why": "侦察小队队长，救博士那一战里击杀了敌军领袖，和全队战死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "九",
+   "aka": [],
+   "op": false,
+   "nation": "炎",
+   "branch": "整合运动；龙门近卫局（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门近卫局；后来在维多利亚、乌萨斯",
+   "place_quote": "至于九，她已经走了。之前她离开近卫局，是因为她也被感染了。",
+   "place_src": "story_text/7-3 变节之刃__BEG.wiki",
+   "why": "陈在近卫局的前辈，感染后离开，后来领着新的整合运动",
+   "note": "圣骏堡一战后下落不明。",
+   "checked": true
+  },
+  {
+   "name": "博士",
+   "aka": [
+    "Dr.",
+    "义人",
+    "兜帽人",
+    "学者",
+    "巴别塔的恶灵",
+    "恶灵",
+    "罗德岛的博士",
+    "预言家"
+   ],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰",
+   "place_quote": "他可是罗德岛的指挥官与创始人之一，我见过的每个干员都很尊敬他",
+   "place_src": "story2/BW-ST5 一次重逢__NBT.wiki",
+   "why": "罗德岛的指挥官，从切尔诺伯格的石棺里救出来时失去了记忆",
+   "note": "失忆前是巴别塔的指挥官，被叫作“巴别塔的恶灵”；前文明时代叫“预言家”。",
+   "checked": true
+  },
+  {
+   "name": "塔季扬娜",
+   "aka": [
+    "塔季扬娜·叶甫盖尼耶夫娜·拉里娜"
+   ],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "切尔诺伯格；后来在罗德岛",
+   "place_quote": "如果不是为了回切尔诺伯格找我，妈妈是不会得病的。",
+   "place_src": "story2/烈夏__干员密录__1.wiki",
+   "why": "烈夏的母亲，探险家，回切尔诺伯格找女儿时染上矿石病",
+   "note": "年轻时在谢拉格和阿克托斯成婚，后来独自养大烈夏。现住罗德岛，仍常出门探险。",
+   "checked": true
+  },
+  {
+   "name": "宁辞秋",
+   "aka": [
+    "宁侍郎",
+    "宁小姐"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "礼部；宁家",
+   "tier": 3,
+   "avatar": "",
+   "place": "百灶，先后派驻尚蜀、大荒城",
+   "place_quote": "三年前，我被派至尚蜀，替礼部监管疑似定居于此的令",
+   "place_src": "story_text/IW-9 岁相__BEG.wiki",
+   "why": "礼部左侍郎，在尚蜀监管过令，又去大荒城督工，行箸的妹妹",
+   "note": "宁述的孙女，和梁洵彼此有意。",
+   "checked": true
+  },
+  {
+   "name": "爱国者",
+   "aka": [
+    "博卓卡斯替",
+    "大尉",
+    "大爹",
+    "感染者之盾",
+    "温迪戈"
+   ],
+   "op": false,
+   "nation": "乌萨斯",
+   "branch": "北原游击队，整合运动",
+   "tier": 3,
+   "avatar": "",
+   "place": "西北冻原；后来战死在切尔诺伯格",
+   "place_quote": "从此以后，西北冻原上多了一支让虐待感染者的乌萨斯人闻风丧胆的游击队。",
+   "place_src": "story_text/6-13 没有火，没有光__NBT.wiki",
+   "why": "本名博卓卡斯替，前帝国大尉，北原游击队的领袖",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "白定山",
+   "aka": [
+    "白叔叔",
+    "白天师",
+    "白老先生",
+    "白老头",
+    "青雷伯"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "天师府；礼部",
+   "tier": 3,
+   "avatar": "",
+   "place": "尚蜀；后来调回百灶",
+   "place_quote": "白叔叔在尚蜀做了十年陶工，每日下午三个时辰",
+   "place_src": "story_text/IW-ST-2 万物有灵__NBT.wiki",
+   "why": "天师府的青雷伯，在尚蜀当了十年陶工，暗中替礼部坐镇",
+   "note": "",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "麦哲伦",
+   "b": "石棉",
+   "kind": "探险搭档",
+   "strength": 1,
+   "summary": "同走冰原一百多天，滑坠时互相救了上来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "麦哲伦",
+     "q": "把镐子扎紧！往下滑了就钩住岩缝——不许解开保险绳！",
+     "src": "story2/麦哲伦__干员密录__1.wiki"
+    },
+    {
+     "who": "石棉",
+     "q": "抓住你了！",
+     "src": "story2/麦哲伦__干员密录__1.wiki"
+    },
+    {
+     "who": "麦哲伦",
+     "q": "为理想牺牲很伟大，石棉，但是有我在的话，我不会让任何一个同伴死去。",
+     "src": "story2/麦哲伦__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-36"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "塔露拉",
+   "b": "Guard",
+   "kind": "旧领袖和队员",
+   "strength": 1,
+   "summary": "他说她是罪人，还得当旗帜，她认了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Guard",
+     "q": "你是个罪人。而现在，其他人更需要团结的“希望”。",
+     "src": "story2/13-2 眼前的伤__END.wiki"
+    },
+    {
+     "who": "塔露拉",
+     "q": "我是旗帜，你们必须在维多利亚挥舞的旗帜……我接受。",
+     "src": "story2/13-2 眼前的伤__END.wiki"
+    },
+    {
+     "who": "塔露拉",
+     "q": "Guard曾建议，整合运动也应该为战士们颁发勋章。我本该为他，为那些同伴，亲手戴上这份荣誉",
+     "src": "ops_new/塔露拉__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-02"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "九",
+   "b": "Guard",
+   "kind": "同志",
+   "strength": 1,
+   "summary": "他死在火里，她照他生前的话重定纲领",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "九",
+     "q": "Guard……我们的讨论还没像样的结果，接下来，得靠我自作主张了。",
+     "src": "story2/13-16 “我们”__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "我们最终放弃了救出Guard的遗体。",
+     "src": "story2/13-16 “我们”__END.wiki"
+    },
+    {
+     "who": "塔露拉",
+     "q": "我想这足够你将Guard留下的宝贵看法解释给还愿意追随你的人听。",
+     "src": "story2/SE-ST2 到乌萨斯去__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-01"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "博士",
+   "b": "暴行",
+   "kind": "旅伴",
+   "strength": 1,
+   "summary": "同走几百天荒野，怕她遇险不告而别",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "博士",
+     "q": "夏洛特……这一路来，谢谢你。",
+     "src": "story2/BB-4 悠长的旅途__BEG.wiki"
+    },
+    {
+     "who": "博士",
+     "q": "所以，虽然不辞而别很不礼貌，但这样，暴行姐姐也不会遇到危险了。",
+     "src": "story2/BB-4 悠长的旅途__BEG.wiki"
+    },
+    {
+     "who": "暴行",
+     "q": "我……可是向博士要过一个承诺的。我实在放不下疑虑，可是我又想信任博士，所以我要过一个承诺。",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    }
+   ],
+   "note": "后来博士失忆，不记得这段路；暴行起过疑心，最后决定继续跟着。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "暴行",
+   "kind": "姐妹相称",
+   "strength": 1,
+   "summary": "暴行照看过年幼的她，分开两年后辞工来找",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "还有，我知道，暴行姐姐愿意陪着我……会像真正的姐姐一样照顾我。",
+     "src": "story2/暴行__干员密录__2-1.wiki"
+    },
+    {
+     "who": "暴行",
+     "q": "等着我吧，阿米娅。不论发生了什么，现在肩负着什么样的使命。",
+     "src": "story2/暴行__干员密录__1.wiki"
+    },
+    {
+     "who": "暴行",
+     "q": "但是……当我知道罗德岛的领袖是阿米娅的时候，就毫不犹豫地跳槽过来啦。",
+     "src": "story2/暴行__干员密录__2-2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-42"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "阿兰娜",
+   "b": "温米",
+   "kind": "收养人和孩子",
+   "strength": 1,
+   "summary": "收留等爸爸的她两年，最后认作家人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿兰娜",
+     "q": "我收留她，本来就是因为你们一个个的都赌我没耐心照顾小孩，我忍不下这口气。",
+     "src": "story2/TG-ST1 盖不住的锅盖__NBT.wiki"
+    },
+    {
+     "who": "阿兰娜",
+     "q": "求求您，求求您放过那个孩子……好不好？",
+     "src": "story2/TG-ST2 不回头的车辙__NBT.wiki"
+    },
+    {
+     "who": "温米",
+     "q": "兰娜姐，我们一起走了那么那么远的路，我们早就是家人了，不是吗？",
+     "src": "story2/阿兰娜__干员密录__1.wiki"
+    }
+   ],
+   "note": "起初温米说自己只是阿兰娜和朋友打赌的赌注，“应该不算是家人”，后来才改口。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莱伊",
+   "b": "温米",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "检查站带她逃走，她发烫失控时守着她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "劫车人跨过那些横七竖八的腿脚，来到小锅盖身边。",
+     "src": "story2/TG-ST2 不回头的车辙__NBT.wiki"
+    },
+    {
+     "who": "莱伊",
+     "q": "……平静下来吧，平静下来吧。灰耳朵，我会找到它的。",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    },
+    {
+     "who": "小锅盖",
+     "q": "莱伊姐让我看那个很大很大的影子，我努力了很久，但是怎么也看不清。",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿兰娜",
+   "b": "莱伊",
+   "kind": "从劫匪到朋友",
+   "strength": 1,
+   "summary": "莱伊拿弩劫了她的车，后来按月还她车钱",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿兰娜",
+     "q": "你劫了我的车，还用这把不知道是弩还是火炮的玩意指着我，却说不会伤害我？",
+     "src": "story2/TG-ST2 不回头的车辙__NBT.wiki"
+    },
+    {
+     "who": "阿兰娜",
+     "q": "……还有，刚才多谢了。多谢你救了小锅盖。",
+     "src": "story2/TG-ST2 不回头的车辙__NBT.wiki"
+    },
+    {
+     "who": "莱伊",
+     "q": "会回的。欠你的钱，到时候连本带利还。",
+     "src": "story2/莱伊__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莱伊",
+   "b": "魔王",
+   "kind": "不知名的恩人",
+   "strength": 1,
+   "summary": "小时候在沙暴里被她救下，以为是巨兽",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "莱伊",
+     "q": "当时我正跟着一支猎人的队伍。风沙很大，天很黑，我们迷路了很久。",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "在沙尘里……工程队与雷姆必拓当地的一队猎人擦肩而过……",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "我看见……她向受困的陌生猎人们，伸出了援手……",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    }
+   ],
+   "note": "原文没点名：阿米娅透过别人的眼睛看见运送罗德岛的“她”救了猎人，紧接着是特蕾西娅口吻的一段话。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-16"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "阿兰娜",
+   "b": "阿兰娜的父母",
+   "kind": "父母和女儿",
+   "strength": 1,
+   "summary": "父亲连夜焊牢秋千，多年后废墟里只剩它",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "第二份工作是替父母和其他工人讨要矿难赔偿款。",
+     "src": "ops2/阿兰娜.wiki"
+    },
+    {
+     "who": "阿兰娜",
+     "q": "小时候只记得爸爸忙了一夜，焊枪的光打在窗户上特别亮。",
+     "src": "story2/阿兰娜__干员密录__1.wiki"
+    },
+    {
+     "who": "阿兰娜",
+     "q": "这根带子，我妈妈缝了很多遍。她从来不让爸爸帮我系，说只有她来做这件事才安心。",
+     "src": "story2/阿兰娜__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "杰里",
+   "b": "吉拉",
+   "kind": "夫妻",
+   "strength": 1,
+   "summary": "各自逃婚撞到一起，逃的是同一桩婚",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰里",
+     "q": "因为这里所有人都没想到，我和吉拉能在逃婚之后，反而走到了一起……",
+     "src": "story2/莱伊__干员密录__1.wiki"
+    },
+    {
+     "who": "有点熟悉的女性",
+     "q": "……你刚刚说，你逃的也是今天的订婚仪式，对吧。",
+     "src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki"
+    },
+    {
+     "who": "杰里",
+     "q": "……愿不愿意做我购买的保险的受益人？",
+     "src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "温米",
+   "b": "温米的父亲",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "矿难后坐着运载车到处找他，最后去道别",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿兰娜",
+     "q": "就因为她老爸离家前的一句话吧，“像现在这样开开心心地长大”……",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "那断指工人的女儿每一天都坐着运载车去不同的矿场寻找父亲的下落",
+     "src": "ops2/温米.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她抚摸着那些沉默而冰冷的石块，就像抚摸着记忆里那只宽厚又粗糙的手，她从未想过松开。",
+     "src": "story2/温米__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安洁莉娜",
+   "b": "珊比",
+   "kind": "带她上路的朋友",
+   "strength": 1,
+   "summary": "在镇口叫她上车，一路带她走到南境",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔妮",
+     "q": "你能不能带我一起上路，去南境？",
+     "src": "story2/TO-1 收信地：终点__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "在塔妮反应过来之前，安洁莉娜紧紧抓住了她的手。",
+     "src": "story2/TO-1 收信地：终点__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "前来罗德岛接受矿石病治疗，并经由干员安洁莉娜的推荐",
+     "src": "ops2/珊比.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "安洁莉娜",
+   "b": "时隙",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "时隙从通讯塔顶跳下，被她用重力接住",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿梅利亚",
+     "q": "安洁把阿什顿部长他们拖住了？",
+     "src": "story2/TO-8 以决心做邮戳__END.wiki"
+    },
+    {
+     "who": "安洁莉娜",
+     "q": "跳下来，阿梅利亚，不要害怕！我会接住你，接住你们每个人！",
+     "src": "story2/TO-8 以决心做邮戳__END.wiki"
+    },
+    {
+     "who": "时隙",
+     "q": "我与安洁莉娜她们的友情，是从一个谎言开始的。",
+     "src": "ops2/时隙__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-33"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "嘉辛塔",
+   "b": "时隙",
+   "kind": "投资人和搭档",
+   "strength": 1,
+   "summary": "要投资她，被她骗过，仍在塔下喊她上去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嘉辛塔",
+     "q": "我还是很支持你脱离纵贯红土公司做你想做的事业，我愿意投资你的远程通讯技术！",
+     "src": "story2/TO-6 最难坦诚__END.wiki"
+    },
+    {
+     "who": "嘉辛塔",
+     "q": "你说，你想要我陪你去南境实现你的梦想，是不是真的？",
+     "src": "story2/TO-7 谎言的重量__BEG.wiki"
+    },
+    {
+     "who": "阿梅利亚",
+     "q": "嘉辛塔……真的对不起！你告诉我我其实很厉害的时候，我一开始其实——",
+     "src": "story2/TO-8 以决心做邮戳__END.wiki"
+    }
+   ],
+   "note": "时隙瞒下断连责任，又说去南境是梦话，两人闹翻；塔上塔下喊话后和好，合开了公司。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "珊比",
+   "b": "嘉辛塔",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "翻窗把她带出家，陪她第一次握方向盘",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嘉辛塔",
+     "q": "塔妮？！你怎么会跑到这里？",
+     "src": "story2/TO-8 以决心做邮戳__BEG.wiki"
+    },
+    {
+     "who": "嘉辛塔",
+     "q": "我警告过你了，我完全没有摸过真的方向盘",
+     "src": "story2/TO-8 以决心做邮戳__BEG.wiki"
+    },
+    {
+     "who": "塔妮",
+     "q": "嘉辛塔——我就知道——你其实什么都能做得很好——！",
+     "src": "story2/TO-8 以决心做邮戳__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "珊比",
+   "b": "伊娜拉",
+   "kind": "祖孙",
+   "strength": 1,
+   "summary": "沿路找奶奶丢的怀表，里面是自己的照片",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊娜拉",
+     "q": "你是奶奶最厉害的孙女，一定也能飞得这么高，这么远。",
+     "src": "story2/TO-1 收信地：终点__END.wiki"
+    },
+    {
+     "who": "塔妮",
+     "q": "我想要的只是重走奶奶的旅程，找到她不小心遗失的怀表，仅此而已。",
+     "src": "story2/TO-3 露营奇“叽”__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "塔妮忽然确信，奶奶正是在这里，在这太阳刚刚升起的时分，故意将怀表落在了这里。",
+     "src": "story2/TO-9 绘我们的黎明__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "珊比",
+   "b": "亨特",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "答应十八岁放她走，当天又说再等两年",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔妮父亲",
+     "q": "只要再等两年，等你到了二十岁，我跟妈妈就让你一个人去探险，好吗？",
+     "src": "story2/TO-1 收信地：终点__END.wiki"
+    },
+    {
+     "who": "From爸爸",
+     "q": "既然你要去南境，听说那里的景色很漂亮，帮爸爸拍几张照片，爸爸想挂在家里的墙上！",
+     "src": "story2/TO-9 绘我们的黎明__END.wiki"
+    }
+   ],
+   "note": "后来父母追到洋蓟村给她发消息，道了歉，承认她是大人了。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "珊比",
+   "b": "麦迪森",
+   "kind": "母女",
+   "strength": 1,
+   "summary": "说奶奶的故事当不得真，后来发消息道歉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔妮母亲",
+     "q": "那些毕竟是故事，不可能和事实一模一样，要是你听信了里面那些逗人玩儿的部分就出门了——",
+     "src": "story2/TO-1 收信地：终点__END.wiki"
+    },
+    {
+     "who": "From妈妈",
+     "q": "其实你生日那天的事……我们都欠你一个道歉。你是大人了，你该做你自己想做的。",
+     "src": "story2/TO-9 绘我们的黎明__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嘉辛塔",
+   "b": "利亚姆·坎贝尔",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "不许她出疗养中心，后来写信认了错",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "严厉的先生",
+     "q": "够了！只要你待在疗养中心，随便你做什么。但你想要随心所欲，那就靠做梦实现吧！",
+     "src": "story2/TO-7 谎言的重量__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "我很久很久都没有见过你笑得这么开心了。真的太久太久了。这是我的错。",
+     "src": "ops2/嘉辛塔.wiki"
+    },
+    {
+     "who": "优雅的夫人",
+     "q": "利亚姆·坎贝尔接下来要去给他的女儿接风，顺带道歉。",
+     "src": "story2/TO-ST-3 祝好 终途的我__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "时隙",
+   "b": "阿什顿",
+   "kind": "上司，后来闹翻",
+   "strength": 1,
+   "summary": "拿她当挡箭牌，她修好大铁屯的塔就辞职",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿什顿",
+     "q": "你以为当时为什么让阿梅利亚来当负责人？",
+     "src": "story2/TO-7 谎言的重量__END.wiki"
+    },
+    {
+     "who": "阿什顿",
+     "q": "一个没靠山又想出头的小研究员，做好了无非多发点绩效，出事了还有比她更合适的挡箭牌吗？",
+     "src": "story2/TO-7 谎言的重量__END.wiki"
+    },
+    {
+     "who": "阿梅利亚",
+     "q": "但她们不是你，阿什顿先生。",
+     "src": "story2/TO-7 谎言的重量__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "断崖",
+   "b": "莱恩哈特",
+   "kind": "发小",
+   "strength": 1,
+   "summary": "听说他死了也不信，闯进灾区把他找回来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "断崖和莱恩哈特从小就是好友，两人的分工也很明确",
+     "src": "ops2/断崖.wiki"
+    },
+    {
+     "who": "断崖",
+     "q": "我行动……只是因为莱特不会死。",
+     "src": "story2/断崖__干员密录__1.wiki"
+    },
+    {
+     "who": "莱恩哈特",
+     "q": "我都和你说我死了，合同终止了，你还来找我。",
+     "src": "story2/断崖__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "夜半",
+   "b": "桑葚",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "初见嫌她娇气，辞行后又从沙暴里救回她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夜半",
+     "q": "……啧，我就说了，和你们这样的娇娇女打交道是真的麻烦。",
+     "src": "story2/夜半__干员密录__1.wiki"
+    },
+    {
+     "who": "桑葚",
+     "q": "没关系，既然、既然误会澄清了，夜半小姐，请你留下吧！",
+     "src": "story2/夜半__干员密录__1.wiki"
+    },
+    {
+     "who": "夜半",
+     "q": "哎呀呀，没了我，你可怎么办呢？",
+     "src": "story2/夜半__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-23"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "炎"
+   ]
+  },
+  {
+   "a": "夜半",
+   "b": "白定山",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "劫了说书人反得他起名，多年后替他取盏",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "夜半",
+     "q": "夜半这个名字，是一个炎国说书人给我起的。",
+     "src": "ops2/夜半__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "时隔多年，她再一次收到了说书人的消息。这一次，白老先生委托她去尚蜀城取一样东西。",
+     "src": "ops2/夜半.wiki"
+    },
+    {
+     "who": "宁小姐",
+     "q": "你去找白天师吧，夜半。他就在说好的地方等你。",
+     "src": "story_text/IW-ST-3 再弈__NBT.wiki"
+    }
+   ],
+   "note": "夜半只叫他姓白的老头子，宁辞秋叫他白天师；司岁台说在尚蜀坐镇的是青雷伯白定山，对上是同一人。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-11"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "炎"
+   ]
+  },
+  {
+   "a": "夜半",
+   "b": "夜半的旧伙伴",
+   "kind": "老大和旧部",
+   "strength": 1,
+   "summary": "独自背债远走，回来时他们开了农场",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大块头",
+     "q": "当初老大你说还完债之前我们不能见面，不然可能有危险，我们真以为再也见不到你了！",
+     "src": "story2/夜半__干员密录__2.wiki"
+    },
+    {
+     "who": "夜半",
+     "q": "再说了，当年也是我带的队，我做的决策，责任肯定需要我来担。",
+     "src": "story2/夜半__干员密录__2.wiki"
+    },
+    {
+     "who": "夜半",
+     "q": "你们在这里开了个农场？",
+     "src": "story2/夜半__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安赛尔",
+   "b": "恩加拉",
+   "kind": "老朋友",
+   "strength": 1,
+   "summary": "寄药给他，他分给了更重的工友，自己病重",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安赛尔",
+     "q": "我给你寄的药，你有按时吃吗？前几次说的矿石病病情自我判断标准，你记住了吗？",
+     "src": "story2/安赛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "比我病重的工友那么多，许多人还有爱人和孩子……我就把药给他们了呗。",
+     "src": "story2/安赛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "安赛尔",
+     "q": "……现在病情已经从中期向晚期发展了。到了这个阶段，我知道的任何抑制手段，都不再有效。",
+     "src": "story2/安赛尔__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-24"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "安赛尔",
+   "b": "安赛尔的大伯",
+   "kind": "养父子",
+   "strength": 1,
+   "summary": "养大他想让他接班，他偏去当医生",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安赛尔",
+     "q": "我从小就在大伯的公司帮忙，大伯原本是希望我以后能够接替他的位置的。",
+     "src": "story2/FA-ST5 四月的歌__NBT.wiki"
+    },
+    {
+     "who": "安赛尔",
+     "q": "但我却不顾他的反对选择了成为医生，并且来到了罗德岛这么遥远的地方。",
+     "src": "story2/FA-ST5 四月的歌__NBT.wiki"
+    },
+    {
+     "who": "史都华德",
+     "q": "“如果你不接我的班，我怎么能叫后继有人呢？”……你大伯的这句话，真的很难回答。",
+     "src": "story2/安赛尔__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-42"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "火哨",
+   "b": "火哨的父亲",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "当面拒绝继承他的矿，后来自己开安保公司",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿格妮的父亲",
+     "q": "时间不等人。你晚一年毕业，我就得晚一年把矿上的担子交到你手里——",
+     "src": "story2/火哨__干员密录__1.wiki"
+    },
+    {
+     "who": "阿格妮",
+     "q": "我说过多少次了，我不想继承你的矿！",
+     "src": "story2/火哨__干员密录__1.wiki"
+    },
+    {
+     "who": "阿格妮",
+     "q": "爸，我怕，我真的怕体面人当得太久，我会看不见身边发生的事情，比如……一座学校的倒塌。",
+     "src": "story2/火哨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "洋灰",
+   "b": "老穆伊曼",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "接下父亲干不成的工程，挖通了差的七米",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夏娜",
+     "q": "你们都是爸爸的工程队解散后留在矿场的人，我跟着你们下过很多次矿",
+     "src": "story2/洋灰__干员密录__1.wiki"
+    },
+    {
+     "who": "夏娜",
+     "q": "那……那不是我给老爸做的那盏矿灯吗……？",
+     "src": "story2/洋灰__干员密录__1.wiki"
+    },
+    {
+     "who": "夏娜",
+     "q": "……也就是说老爸那次，其实就差这一点点吧……？",
+     "src": "story2/洋灰__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "爱国者",
+   "b": "Guard",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "放他出城，他却留下来，后来信了爱国者",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "爱国者",
+     "q": "在切尔诺伯格，有许多人，需要照料。你可以，亲眼看看。",
+     "src": "story2/SW-ST1 无名氏的战争__NBT.wiki"
+    },
+    {
+     "who": "罗德岛近卫干员？",
+     "q": "……爱国者原本打算放我出城。但我选择自己留下来……看看现状。",
+     "src": "story_text/7-10 暗淡者之火__END.wiki"
+    },
+    {
+     "who": "罗德岛近卫干员？",
+     "q": "真正为了整合运动着想，为了我们战斗的爱国者，已经死了！",
+     "src": "story_text/7-19 11_15_38__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "乌萨斯",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "Scout",
+   "b": "Guard",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "引开敌人保下他，留信劝他活下去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗德岛近卫干员？",
+     "q": "何况Scout先生为了保护我死在了那里。爱国者他尊重Scout先生。",
+     "src": "story_text/7-10 暗淡者之火__END.wiki"
+    },
+    {
+     "who": "罗德岛近卫干员？",
+     "q": "他为了让我活下来，自己去抵挡了萨卡兹雇佣兵。",
+     "src": "story_text/7-10 暗淡者之火__END.wiki"
+    },
+    {
+     "who": "Scout",
+     "q": "你得为自己活下去，不知姓名的罗德岛兄弟。",
+     "src": "story2/SW-ST1 无名氏的战争__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-39"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "宁辞秋",
+   "b": "夜半",
+   "kind": "雇主和猎人",
+   "strength": 2,
+   "summary": "托人请她去偷酒盏，事后才当面道谢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "左乐",
+     "q": "……果然这位赏金猎人，是宁侍郎的人。",
+     "src": "story_text/IW-ST-3 再弈__NBT.wiki"
+    },
+    {
+     "who": "宁小姐",
+     "q": "这次的事情，我也该谢谢你。",
+     "src": "story_text/IW-ST-3 再弈__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-40"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "格雷伊",
+   "b": "断崖",
+   "kind": "同事",
+   "strength": 2,
+   "summary": "头一回外勤，被断崖点破是在逼自己",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "断崖",
+     "q": "你只是在为了行动起来而假借那些责任来逼迫自己。",
+     "src": "story2/BH-ST5 盲盒旅途__NBT.wiki"
+    },
+    {
+     "who": "莱恩哈特",
+     "q": "不过话说回来，格雷伊你也挺有胆啊，头一回外勤就是这种天灾预警区域的救援任务。",
+     "src": "story2/BH-ST5 盲盒旅途__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-30"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "寻澜",
+   "b": "石棉",
+   "kind": "路过搭救",
+   "strength": 2,
+   "summary": "倒栽在石滩看日落，被她拔出来扛走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "有一次她去往一片乱石滩野营，最后还是由半路经过的石棉发现并扛回来的。",
+     "src": "ops2/寻澜.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "石棉因此对她的第一印象是“脑子不太聪明”。",
+     "src": "ops2/寻澜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-14"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "玫拉",
+   "b": "蜜莓",
+   "kind": "病人和医生",
+   "strength": 2,
+   "summary": "找她说记不住的梦，被劝别再躲开回忆",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蜜莓",
+     "q": "玫拉小姐，请坐，选个自己最舒服的姿势就好。这好像是你第一次主动来找我做访谈？",
+     "src": "story2/玫拉__干员密录__1.wiki"
+    },
+    {
+     "who": "蜜莓",
+     "q": "它们只是被藏了起来，藏在了意识难以触及的隐秘角落。你不可能永远抽离，永远逃避下去。",
+     "src": "story2/玫拉__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-34"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "莱伊",
+   "kind": "照顾她的人",
+   "strength": 2,
+   "summary": "看见了当年救她的是谁，没有告诉她",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "我看见……她向受困的陌生猎人们，伸出了援手……",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    },
+    {
+     "who": "莱伊",
+     "q": "阿米娅好像在照顾我，隐瞒着什么不肯告诉我。",
+     "src": "ops2/莱伊__语音记录.wiki"
+    }
+   ],
+   "note": "莱伊只说阿米娅在瞒着什么；瞒的内容靠阿米娅“看见”运送罗德岛的队伍救了一队猎人那段推出。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-15"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "暴行",
+   "b": "凯尔希",
+   "kind": "一起等答案的人",
+   "strength": 2,
+   "summary": "为阿米娅的变化质问她，后来和她一起等",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "暴行",
+     "q": "这不对，凯尔希。这里到底发生了什么？阿米娅身上到底发生了什么？",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    },
+    {
+     "who": "暴行",
+     "q": "你呢，凯尔希……你也在等吗？",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-05"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "暴行",
+   "b": "温米",
+   "kind": "引路人",
+   "strength": 2,
+   "summary": "看出她感染了，递名片，后来带她上船治病",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "暴行",
+     "q": "那时我注意到那个小妹妹是感染者，觉得她家里的大人应该能明白……",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    },
+    {
+     "who": "暴行",
+     "q": "我带你们去罗德岛本舰，给你的矿石病想想办法。",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "暴行",
+   "b": "老约翰",
+   "kind": "老搭档",
+   "strength": 2,
+   "summary": "从塌井里挖出他，他反劝她去找想护的人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老约翰",
+     "q": "你的锤子救了我们的命，接下来的日子，你也会拯救更多的人。",
+     "src": "story2/暴行__干员密录__1.wiki"
+    },
+    {
+     "who": "老约翰",
+     "q": "如果有必须要保护的人，那就离开吧。我也一样。",
+     "src": "story2/暴行__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿米娅",
+   "b": "阿米娅的父母",
+   "kind": "父母和女儿",
+   "strength": 2,
+   "summary": "他们死在运输途中，她回乡想说自己活下来了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "很遗憾，她的父母在事故中丧生，她自己也染上矿石病。",
+     "src": "story2/BB-4 悠长的旅途__BEG.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "我想告诉爸爸妈妈的只是——我活下来了。",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "阿兰娜",
+   "b": "小查理",
+   "kind": "老朋友",
+   "strength": 2,
+   "summary": "打赌也没留住她，后来开旧车去找她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "小查理",
+     "q": "如果我赢了，你就留下，要是你赢了，我们就不再留你，任你远走高飞。",
+     "src": "story2/TG-ST1 盖不住的锅盖__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "我是小查理，快点下来接我们上去！我终于赌赢你一次了！",
+     "src": "ops2/阿兰娜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿兰娜",
+   "b": "可露希尔",
+   "kind": "上下级，爱拌嘴",
+   "strength": 2,
+   "summary": "不认识可露希尔就教她解题，被招进工程部",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "说可露希尔要往新组建的机器人研发团队里塞一个叫“阿兰娜”的人",
+     "src": "ops2/阿兰娜.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她的解法是错的，可以说是错得离谱，不过看得出她身上带着股冲劲儿。",
+     "src": "ops2/阿兰娜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-08"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "莱伊",
+   "b": "杰里",
+   "kind": "劫车人和乘客",
+   "strength": 2,
+   "summary": "劫了他坐的车，他没订成婚，反而请客谢她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰里",
+     "q": "如果没有你劫车！或许我和吉拉这辈子都不会再遇到！",
+     "src": "story2/莱伊__干员密录__1.wiki"
+    },
+    {
+     "who": "莱伊",
+     "q": "我想了一下，杰里和吉拉一直和我说他们很感谢我。如果我不回来聚餐，他们应该会伤心。",
+     "src": "story2/莱伊__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "石棉",
+   "b": "阿兰娜",
+   "kind": "找上门的旧识",
+   "strength": 2,
+   "summary": "十分钟里告诉她“巨兽”这个词，她就信了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "石棉",
+     "q": "哈，麻烦死了，我竟然真的帮你想到了点东西。",
+     "src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki"
+    },
+    {
+     "who": "阿兰娜",
+     "q": "有你最开始那一句话，让我知道那种东西真的存在，就够了。",
+     "src": "story2/TG-ST3 狂奔的瓶树__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莱伊",
+   "b": "“巨兽”",
+   "kind": "她要找的巨兽",
+   "strength": 2,
+   "summary": "以为是它救过自己，它说不是，送她回地面",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“巨兽”",
+     "q": "你说，俺又怎么能救你，救其他小家伙呢？",
+     "src": "story2/TG-ST5 咧嘴的矿井__NBT.wiki"
+    },
+    {
+     "who": "莱伊",
+     "q": "当困在黑暗中几百年的巨兽起身，问我究竟想要什么的时候，我……只拜托它把我和沙地兽们送去安全的地表。",
+     "src": "story2/TG-ST6 被踩住的影子__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "珊比",
+   "b": "时隙",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "时隙抢修通讯塔，井下的她才接到指路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔妮",
+     "q": "要是没有阿梅，我可能也得在巷道里哭着等人来救了。",
+     "src": "story2/TO-5 勇敢的短耳朵__END.wiki"
+    },
+    {
+     "who": "塔妮",
+     "q": "一起吃完披萨，之后谁都不准再提阿梅被公司欺负的事，连开玩笑都不可以！",
+     "src": "story2/TO-8 以决心做邮戳__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安洁莉娜",
+   "b": "嘉辛塔",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "嘉辛塔躲进她车里，她早看出这人病得重",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嘉辛塔",
+     "q": "罗德岛的信使，我、我聘请你保护我的安全！",
+     "src": "story2/TO-2 记新友的混乱__BEG.wiki"
+    },
+    {
+     "who": "安洁莉娜",
+     "q": "我经常给罗德岛住院部的重症病人送信，我熟悉他们脸上的表情。",
+     "src": "story2/TO-6 最难坦诚__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-28"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "嘉辛塔",
+   "b": "米娅·坎贝尔",
+   "kind": "母女",
+   "strength": 2,
+   "summary": "看见她开车时的笑，赶来送她上路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "优雅的夫人",
+     "q": "你开车时的笑容，是自从你感染之后，我和你父亲就再也没在你脸上见到过的表情。",
+     "src": "story2/TO-8 以决心做邮戳__END.wiki"
+    },
+    {
+     "who": "嘉辛塔",
+     "q": "如果等我从南境回来时他还没想通，你会站在我这边的，对吗？",
+     "src": "story2/TO-8 以决心做邮戳__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "时隙",
+   "b": "时隙的母亲",
+   "kind": "母女",
+   "strength": 2,
+   "summary": "想随时能和妈妈说话，做成时她已不在",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "“要是能更快一点把想说的话传递给妈妈就好了”，时隙就是怀揣着这样的愿望",
+     "src": "ops2/时隙.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "母亲已经不能再收到她的消息了，但她知道测试消息会作为初始数据一直保留在系统之中",
+     "src": "ops2/时隙.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "时隙",
+   "b": "可露希尔",
+   "kind": "上下级",
+   "strength": 2,
+   "summary": "给她一间实验室，陪她熬通宵搭设备",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "可露希尔本人不仅认真听她磕磕绊绊讲完了自己所有的技术想法，甚至在她搭建实验环境不顺利时也跟着一起熬了一个通宵完成了工作",
+     "src": "ops2/时隙.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "被路过的可露希尔看到，塞给了她一本据说是呕心沥血亲自编写的大作《卖货方法论》",
+     "src": "ops2/时隙.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-07"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "安洁莉娜",
+   "b": "乌露露",
+   "kind": "合伙救人",
+   "strength": 2,
+   "summary": "合办一场生前葬礼，劝回一多半求死的人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安洁莉娜",
+     "q": "不，你至少愿意给他们物资，怪谁都不该怪你。",
+     "src": "story2/TO-6 最难坦诚__BEG.wiki"
+    },
+    {
+     "who": "乌露露",
+     "q": "我们至少可以救下三分之二的人。",
+     "src": "story2/TO-6 最难坦诚__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-23"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "珊比",
+   "b": "太阳谷维修员",
+   "kind": "救命恩人",
+   "strength": 2,
+   "summary": "塌方后循跺脚声找到她，扶着她走出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔妮",
+     "q": "我现在要做的事就只有一件，就是把维修员小姐救出去！",
+     "src": "story2/TO-5 勇敢的短耳朵__BEG.wiki"
+    },
+    {
+     "who": "塔妮",
+     "q": "维修员小姐，故事讲完了……我们出来了！",
+     "src": "story2/TO-5 勇敢的短耳朵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "伊娜拉",
+   "b": "太阳谷维修员",
+   "kind": "救命恩人",
+   "strength": 2,
+   "summary": "维修员小时候困在井下，被伊娜拉背出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "太阳谷维修员",
+     "q": "是伊娜拉女士听到了我的跺脚声，觉得不对劲，没有经过任何人同意，独自把我救了上来。",
+     "src": "story2/TO-5 勇敢的短耳朵__END.wiki"
+    },
+    {
+     "who": "伊娜拉",
+     "q": "好了，趴到我的背上吧，我带你出去。",
+     "src": "story2/TO-5 勇敢的短耳朵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "暴行",
+   "b": "莱伊",
+   "kind": "安保前辈",
+   "strength": 2,
+   "summary": "露营夜里陪她说话，后来测出她够格当安保",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "暴行",
+     "q": "……一开始，你究竟为什么会劫车？",
+     "src": "story2/TG-ST4 落定的锤子__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "暴行对莱伊进行了不少测试，最后确认，她的专业素质已经足够担任一个现代大型矿场的安保人员",
+     "src": "ops2/莱伊.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "暴行",
+   "b": "莱恩哈特",
+   "kind": "老乡",
+   "strength": 2,
+   "summary": "都为建自治州出过力，她做家乡派请他吃",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱恩哈特",
+     "q": "刚才路过走道的那位是暴行大姐？当初在自治州成立时",
+     "src": "ops2/莱恩哈特__语音记录.wiki"
+    },
+    {
+     "who": "莱恩哈特",
+     "q": "暴行大姐邀请我们参与的“家乡美食品尝会”",
+     "src": "story2/暴行__干员密录__2-1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "断崖",
+   "b": "塔梅卡",
+   "kind": "同路人",
+   "strength": 2,
+   "summary": "结伴进灾区，一个找朋友，一个替亡友报仇",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔梅卡",
+     "q": "可能我无法报仇，你也救不了朋友，我们两个都会死在这里。",
+     "src": "story2/断崖__干员密录__1.wiki"
+    },
+    {
+     "who": "塔梅卡",
+     "q": "说实话，我本来想利用你去干掉科威尔，但我现在必须得承认你说得很对。",
+     "src": "story2/断崖__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "夜半",
+   "b": "老鲤",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "抢走他的酒盏，反被他当饵，想再比一场",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夜半",
+     "q": "那个叫老鲤的，也在你们这里？上回不小心着了他的道，我想再跟他比划比划。",
+     "src": "ops2/夜半__语音记录.wiki"
+    },
+    {
+     "who": "老鲤",
+     "q": "正好有人抢了，我们就看看，到底几位钓客坐江边，又是几条大鳞会上钩。",
+     "src": "story_text/IW-ST-2 万物有灵__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-12"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "炎"
+   ]
+  },
+  {
+   "a": "石棉",
+   "b": "塔季扬娜",
+   "kind": "探险同伴",
+   "strength": 2,
+   "summary": "拗不过烈夏的母亲，答应带她一起探险",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塔季扬娜",
+     "q": "不过，要是小石棉真的很不喜欢和我一起的话，我也只能去和博士说一声……",
+     "src": "story2/烈夏__干员密录__1.wiki"
+    },
+    {
+     "who": "石棉",
+     "q": "啧，啊啊啊，我知道了，我知道了，你跟我一起行动，行了吧！",
+     "src": "story2/烈夏__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-20"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "安赛尔",
+   "b": "四月",
+   "kind": "同乡",
+   "strength": 2,
+   "summary": "请她吃饭聊家乡，聊得她也有点想回去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安赛尔",
+     "q": "咦，四月，你也是雷姆必拓出身吧？",
+     "src": "story2/FA-ST5 四月的歌__NBT.wiki"
+    },
+    {
+     "who": "四月",
+     "q": "虽然嘴上说着我一点也不牵挂雷姆必拓了，我会不会其实也是想回去的呢。",
+     "src": "story2/FA-ST5 四月的歌__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-41"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "蜜莓",
+   "b": "薄绿",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "她从高处往下跳，薄绿常在下面接住",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "轻盈地落在同伴怀里——那位同伴经常是薄绿，有时也会是博士。",
+     "src": "ops2/蜜莓.wiki"
+    },
+    {
+     "who": "薄绿",
+     "q": "你这次出外勤刚回来的时候，整个人都变了个样子，我都担心死了。",
+     "src": "story2/蜜莓__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-18"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "蜜莓",
+   "b": "莉迪亚",
+   "kind": "发小",
+   "strength": 2,
+   "summary": "小时候受她接济，长大后帮她回村见到恋人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蜜莓",
+     "q": "没关系的。我们被驱逐之后，你跑到这里来给我们送东西，我至今还记得。",
+     "src": "story2/蜜莓__干员密录__1.wiki"
+    },
+    {
+     "who": "蜜莓",
+     "q": "现在原因不重要，重要的是，莉迪亚无论如何都想再回村一趟。",
+     "src": "story2/蜜莓__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "W",
+   "b": "Guard",
+   "kind": "放过他的仇人",
+   "strength": 2,
+   "summary": "杀了Scout却放跑他，重逢时他让了路",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "W",
+     "q": "我认得出你也记得你，是我放跑了你，你想一想，我完全不用把你让给老爷子的。",
+     "src": "story_text/M8-7 恶言，报应不爽__BEG.wiki"
+    },
+    {
+     "who": "罗德岛近卫干员？",
+     "q": "够了，够了！迷迭香，让她走吧！",
+     "src": "story_text/M8-7 恶言，报应不爽__BEG.wiki"
+    }
+   ],
+   "note": "对话里他只叫“罗德岛近卫干员”；同行的迷迭香、阿米娅在前后几关都叫他 Guard。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-43"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "煌",
+   "b": "Guard",
+   "kind": "昔日同事",
+   "strength": 2,
+   "summary": "他回罗德岛抢塔露拉，带人在走廊拦住煌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Guard",
+     "q": "我曾经就在这条走廊上，第一次，见到您和其他精英干员们凯旋归来。",
+     "src": "story2/9-21 重燃__NBT.wiki"
+    },
+    {
+     "who": "煌",
+     "q": "至少……至少如果能从Guard那家伙嘴里问出更多的事情——！",
+     "src": "story2/9-21 重燃__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "响石",
+   "b": "石棉",
+   "kind": "同行",
+   "strength": 3,
+   "summary": "有人打听禁区旅行，石棉叫人去找她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "有我们这种本事的，就只有那个费尔南愿意带人。找她去。",
+     "src": "ops2/响石.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "干员石棉，在有人咨询“禁区旅行”时，没好气地说道",
+     "src": "ops2/响石.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-09"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "石棉",
+   "b": "莱伊",
+   "kind": "互换人情",
+   "strength": 3,
+   "summary": "给她洞穴图，约好下次带自己探地穴",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱伊",
+     "q": "作为你帮助我的回报，我可以带你去你想去的废弃矿井，或是地下洞穴。",
+     "src": "story2/莱伊__干员密录__1.wiki"
+    },
+    {
+     "who": "石棉",
+     "q": "给我留个联系方式，下次要探地穴，我联络你。",
+     "src": "story2/莱伊__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "时隙",
+   "b": "诗怀雅",
+   "kind": "请教的人",
+   "strength": 3,
+   "summary": "创业多次请教她，试讲后众人要请她特训",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "诗怀雅据说也被她咨询过多次",
+     "src": "ops2/时隙.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "最终决定请诗怀雅在空闲的时间对时隙干员展开特训，力求让她拥有足以说服对方的气势",
+     "src": "ops2/时隙.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-15"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "炎"
+   ]
+  },
+  {
+   "a": "断崖",
+   "b": "塞雷娅",
+   "kind": "看不惯他的武器",
+   "strength": 3,
+   "summary": "他的武器是莱茵失败品，她见他就皱眉",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "断崖",
+     "q": "莱茵的大人物见我就拧着眉头，好像遇到什么害兽一样。",
+     "src": "ops2/断崖__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "塞雷娅只是看不惯莱茵一些部门的行事风格，不会针对武器持有人做什么事情的。",
+     "src": "ops2/断崖.wiki"
+    }
+   ],
+   "note": "断崖没点名那位莱茵的大人物；档案录音里说看不惯他这件武器来路的是塞雷娅，两处对上。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-10"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "嘉辛塔",
+   "b": "莱伊",
+   "kind": "素未谋面",
+   "strength": 3,
+   "summary": "听人讲她拿证书补窝，自己也放走了证书",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "小七",
+     "q": "我不知道，因为，我看到它的时候，它已经被折成了两半，作为瓦片，被用来修补沙地兽的棚窝了。",
+     "src": "story2/嘉辛塔__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她把那张纸一折为二，小心地用胶水固定在沙地兽的窝顶上。",
+     "src": "ops2/莱伊.wiki"
+    }
+   ],
+   "note": "小七没说那姑娘的名字；折证书补沙地兽窝这件事，和莱伊的模组文字对得上。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "克洛丝",
+   "b": "夜半",
+   "kind": "同乡",
+   "strength": 3,
+   "summary": "在尚蜀山道提议合作，被她当场回绝",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夜半",
+     "q": "……你总不能指望我信任一个陌生人。",
+     "src": "story_text/IW-6 传说__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "曾因某项委托进入大炎境内，并在尚蜀城与罗德岛干员克洛丝相识",
+     "src": "ops2/夜半.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-39"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "雷姆必拓"
+   ]
+  },
+  {
+   "a": "火哨",
+   "b": "阿消",
+   "kind": "误会",
+   "strength": 3,
+   "summary": "阿消见她就举水炮，她想请喝酒解开误会",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "火哨",
+     "q": "那个小消防员一看到我就浑身紧绷，还用水炮对着我，可爱是挺可爱的，但总这样也不好。",
+     "src": "ops2/火哨__语音记录.wiki"
+    }
+   ],
+   "note": "火哨没点名；阿消是罗德岛上的消防员，个子小，用高压水炮，见人玩火就拦，对得上。",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-17"
+   ],
+   "checked": true,
+   "cross": [
+    "雷姆必拓",
+    "炎"
+   ]
+  }
+ ]
+}

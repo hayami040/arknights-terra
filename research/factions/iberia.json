@@ -1,0 +1,4530 @@
+{
+ "nation": "伊比利亚",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "德·托莱多",
+   "aka": [
+    "埃斯特菲尼娅·科隆·德·托莱多",
+    "特菲"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "平民海军舰队",
+   "tier": 1,
+   "avatar": "头像_德·托莱多.png",
+   "place": "雷亚-伊比利亚（港都）",
+   "place_quote": "两周前，她刚刚来到港都的外围城区",
+   "place_src": "story2/YW-7 殉葬品__BEG.wiki",
+   "why": "冒充海军将领后裔的骗子，带平民船队出海捞回港都",
+   "note": "真名叫特菲，没有姓氏；老军官和流浪儿的故事是她自己讲的，真假没说。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "旅骨",
+   "aka": [
+    "纳乔",
+    "纳乔·加西亚·洛佩兹"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "港都打捞中心",
+   "tier": 1,
+   "avatar": "头像_旅骨.png",
+   "place": "雷亚-伊比利亚（港都）",
+   "place_quote": "我会继续留在港都工作，有朝一日，我或许能亲眼看到",
+   "place_src": "story2/YW-ST-3 留给明天__NBT.wiki",
+   "why": "岛民技术工，靠奶奶留下的一枚螺栓找回沉没的港都",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "棘刺",
+   "aka": [
+    "伊西多",
+    "豪胆船长"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "宝宝摇篮号（原征服宣告号）",
+   "tier": 1,
+   "avatar": "头像_棘刺.png",
+   "place": "伊比利亚腹地；后来从盐漠出海",
+   "place_quote": "出身于伊比利亚腹地，于当地宗教局势动荡中离开家乡",
+   "place_src": "ops2/棘刺.wiki",
+   "why": "奥卢斯教出来的剑士和炼金术师，后来当了出海的船长",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "国内代表里只连着瑰盐；牵向外国的有极境（罗德岛）、温蒂（罗德岛）"
+  },
+  {
+   "name": "流明",
+   "aka": [
+    "乔迪",
+    "乔迪·方塔纳罗萨"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 1,
+   "avatar": "头像_流明.png",
+   "place": "格兰法洛",
+   "place_quote": "我在格兰法洛出生，也在格兰法洛长大，我没有离开过那里",
+   "place_src": "story2/BP-1 第一次接触__BEG.wiki",
+   "why": "格兰法洛的护工，阿戈尔人，被卡门收作学徒进了审判庭",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "瑰盐",
+   "aka": [
+    "小毛毛",
+    "帕斯卡拉"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_瑰盐.png",
+   "place": "雅隆镇和镇外的盐漠",
+   "place_quote": "没水的话，我根本没法活着走到雅隆镇……",
+   "place_src": "story2/EP-1 倒悬苍白海上__BEG.wiki",
+   "why": "家道中落的小贼，偷出审判庭的罗盘，被一路追捕",
+   "note": "自称富商的女儿；原来的家在哪座镇子没写。",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "国内代表里只连着棘刺；牵向外国的有极境（罗德岛）"
+  },
+  {
+   "name": "艾丽妮",
+   "aka": [
+    "审判官艾丽妮",
+    "审判庭信使",
+    "小鸟"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 1,
+   "avatar": "头像_艾丽妮.png",
+   "place": "格兰法洛；家乡小镇毁于灾害，没写名字",
+   "place_quote": "我也会尽快与格兰法洛的其他审判官将事务交接清楚。",
+   "place_src": "story2/BP-ST-1 浪潮守望者__NBT.wiki",
+   "why": "大审判官达里奥的学生，愚人号后辞去审判官，改当信使",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "格劳克斯",
+   "aka": [
+    "小格劳"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "雷神工业",
+   "tier": 2,
+   "avatar": "头像_格劳克斯.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "双腿萎缩，靠外骨骼站起来的雷神工业武器测评师",
+   "note": "出生在阿戈尔地区，在伊比利亚长大，哪座城没写。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "海沫",
+   "aka": [],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_海沫.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "差点变成海嗣又被水月救回来的岛民女孩",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "深靛",
+   "aka": [
+    "艾莉亚"
+   ],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_深靛.png",
+   "place": "岩湾镇（海边小镇，有灯塔）",
+   "place_quote": "深靛小姐来自伊比利亚一个名叫岩湾镇的地方。",
+   "place_src": "ops2/深靛.wiki",
+   "why": "见习灯塔看守人，想让灯塔重新亮起来",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "絮雨",
+   "aka": [],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_絮雨.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "一死就退回幼年、忘掉一切的巡游医生",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "蓝毒",
+   "aka": [],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_蓝毒.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "祖上被当成实验品卖到伊比利亚的安努拉人，总怕自己的毒伤到同伴",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "乌尔比安",
+   "aka": [
+    "Ul-pianus",
+    "三队长",
+    "古怪的猎人"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人（已离队）",
+   "tier": 2,
+   "avatar": "头像_乌尔比安.png",
+   "place": "弥利亚留姆的 C-22 研究所；后来独自在深海",
+   "place_quote": "C-22研究所，最早的一批深海猎人实验基地之一。",
+   "place_src": "story2/BP-5 不治的命运__BEG.wiki",
+   "why": "第一个深海猎人，遭阿戈尔追捕，独自混进海嗣找解决它们的办法",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "傀影",
+   "aka": [
+    "“血钻”",
+    "卢西恩",
+    "猩红血钻",
+    "血钻"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "猩红剧团（已离开）",
+   "tier": 2,
+   "avatar": "头像_傀影.png",
+   "place": "猩红剧团的古堡，地名没写",
+   "place_quote": "这是你第一次离开古堡，随剧团到这么远的地方演出吧？",
+   "place_src": "story2/AD-4 一个荒唐的早晨__BEG.wiki",
+   "why": "毁掉猩红剧团的主演，追查剧团长十年，杀死他后成了新的“酒神”",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "克莱门莎",
+   "aka": [
+    "克莱门莎执政官",
+    "克莱门莎监事",
+    "小魔鬼鱼"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "弥利亚留姆执政官（已卸任）；港都打捞中心",
+   "tier": 2,
+   "avatar": "头像_克莱门莎.png",
+   "place": "弥利亚留姆；后来在伊比利亚的港都",
+   "place_quote": "是阿戈尔的海底城市，弥利亚留姆，也是我曾经执政、生活的地方，我的家。",
+   "place_src": "story2/YW-1 互助会__BEG.wiki",
+   "why": "弥利亚留姆前执政官，和赫拉提娅打赌，上岸帮伊比利亚打捞港都",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "凯尔希",
+   "aka": [
+    "AMa-10",
+    "Kal-tsit",
+    "凯尔希·思衡托",
+    "凯尔希修士",
+    "凯尔希勋爵",
+    "凯尔希医生",
+    "凯尔希女勋爵",
+    "凯尔希女士",
+    "凯尔希所长",
+    "勋爵",
+    "女勋爵",
+    "所长"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_凯尔希.png",
+   "place": "罗德岛本舰；后来在新基地",
+   "place_quote": "凯尔希，我的回答是，我希望这艘罗德岛能成为你的家。",
+   "place_src": "ops2/凯尔希.wiki",
+   "why": "罗德岛创立者之一，活了上万年，为护住博士和阿米娅而死，又复生",
+   "note": "15-17 死于普瑞赛斯之手；17-19 在乌萨斯泽尔格勒的石棺旁复生，从此会生病、会衰老。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "可露希尔",
+   "aka": [
+    "Closure",
+    "LeaderOne",
+    "卡兹戴尔百强青年"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "巴别塔，后来是罗德岛",
+   "tier": 2,
+   "avatar": "头像_可露希尔.png",
+   "place": "卡兹戴尔，自家的阁楼；后来在罗德岛本舰",
+   "place_quote": "你知道最早我在卡兹戴尔，他们来找我时的情形吗？",
+   "place_src": "story2/VI-ST6 我与最后的赌注__NBT.wiki",
+   "why": "被特蕾西娅从阁楼里请出来的血魔，罗德岛的总工程师",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "安比尔",
+   "aka": [],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "戍卫队（已离开）",
+   "tier": 2,
+   "avatar": "头像_安比尔.png",
+   "place": "拉特兰城，帕尼拉大街与舒芙蕾大街交界",
+   "place_quote": "位于帕尼拉大街与舒芙蕾大街交界处的一面围墙完成合法爆破。",
+   "place_src": "story2/安比尔__干员密录__1.wiki",
+   "why": "爱偷懒的守城狙击手，把看守的围墙炸个洞给人放行",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "幽灵鲨",
+   "aka": [
+    "劳伦缇娜",
+    "归溟幽灵鲨",
+    "鲨鱼"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_幽灵鲨.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "我暂驻弥利亚留姆的那会儿，她给我准备的是一根熏香蜡烛。",
+   "place_src": "ops2/克莱门莎.wiki",
+   "why": "深海猎人，流落陆地后被深海教会拿去做实验，在愚人号上恢复记忆",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "斯卡蒂",
+   "aka": [
+    "Ska-di",
+    "吟游歌手",
+    "歌手",
+    "流浪歌手",
+    "灾星"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_斯卡蒂.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "三位深海猎人已经回到弥利亚留姆，她们正在东侧的城市单元清剿残留的海嗣。",
+   "place_src": "story2/BP-8 “何谓存续？”__END.wiki",
+   "why": "斩杀海嗣之“神”伊莎玛拉的深海猎人，祂却在她体内活了下来",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "极境",
+   "aka": [
+    "小红毛"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛特殊行动第三小队",
+   "tier": 2,
+   "avatar": "头像_极境.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "为救一镇人染上矿石病，后来给真言当通讯员",
+   "note": "老家是座阿戈尔人很少的城，没写名字；愚人号事件前在格兰法洛等了一个月。",
+   "nominated": 1,
+   "home": "伊比利亚",
+   "checked": true
+  },
+  {
+   "name": "歌蕾蒂娅",
+   "aka": [
+    "Gla-dia",
+    "二队长",
+    "剑鱼",
+    "小歌蕾蒂娅"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_歌蕾蒂娅.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "三位深海猎人已经回到弥利亚留姆，她们正在东侧的城市单元清剿残留的海嗣。",
+   "place_src": "story2/BP-8 “何谓存续？”__END.wiki",
+   "why": "深海猎人二队长、技术执政官，找回失散的猎人，一起回到阿戈尔",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "水月",
+   "aka": [],
+   "op": true,
+   "nation": "东",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_水月.png",
+   "place": "东国海边的小村（已毁）",
+   "place_quote": "他出生于东国某个偏远的，靠近海岸线的小村落中。",
+   "place_src": "ops2/水月.wiki",
+   "why": "村子被匪徒毁掉的孤儿，吃下海嗣血肉却没丢掉自己",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "波登可",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_波登可.png",
+   "place": "玻利瓦尔边境高原上的聚落",
+   "place_quote": "我记得波登可的老家是玻利瓦尔边境高原上的一个聚落吧",
+   "place_src": "story2/波登可__干员密录__1.wiki",
+   "why": "在老家只能把野花当杂草拔掉，来罗德岛后跟调香师学养花",
+   "note": "",
+   "nominated": 0,
+   "home": "玻利瓦尔",
+   "checked": true
+  },
+  {
+   "name": "深巡",
+   "aka": [
+    "海巡队指挥官",
+    "西昆妲"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "海巡队",
+   "tier": 2,
+   "avatar": "头像_深巡.png",
+   "place": "弥利亚留姆",
+   "place_quote": "我也是在那之后，随军团调来了弥利亚留姆。",
+   "place_src": "story2/BP-3 如海雪纷散__BEG.wiki",
+   "why": "乌尔比安的学生，没能当上猎人，带着海巡队一次次搜寻猎人的下落",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "深海色",
+   "aka": [
+    "怪异的画家"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海教会（已离开）",
+   "tier": 2,
+   "avatar": "头像_深海色.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "投过海嗣大群的画家，舍不得放下画笔，又转身离开",
+   "note": "密录没点名“深海教会”，按来清除她的“教士”和他说的“使者、大群、同胞”推断。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "温蒂",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "佩尼亚家族",
+   "tier": 2,
+   "avatar": "头像_温蒂.png",
+   "place": "伊比利亚内陆，没写哪座城",
+   "place_quote": "虽然我是阿戈尔人，但比起海边的礁石，我更熟悉内陆的风沙、晨雾和灌木。",
+   "place_src": "ops2/温蒂.wiki",
+   "why": "科研世家的后人，研究所被审判庭查封，后来回国办交接",
+   "note": "",
+   "nominated": 0,
+   "home": "伊比利亚",
+   "checked": true
+  },
+  {
+   "name": "特米米",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "“嘉维尔意志”部族（已离开）",
+   "tier": 2,
+   "avatar": "头像_特米米.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "特米米，萨尔贡阿卡胡拉地区的阿达克利斯人",
+   "place_src": "ops2/特米米.wiki",
+   "why": "“嘉维尔意志”部族的前首领，为追嘉维尔上了罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "红豆",
+   "aka": [],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_红豆.png",
+   "place": "辗转哥伦比亚几座城市，城名没写",
+   "place_quote": "干员红豆出生在卡兹戴尔，但当她记事的时候就已经随同父母在哥伦比亚的城市中生活了。",
+   "place_src": "ops2/红豆.wiki",
+   "why": "在哥伦比亚长大的萨卡兹，玩摇滚，替受欺负的同族出头",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "罗宾",
+   "aka": [],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "曼斯菲尔德越狱者",
+   "tier": 2,
+   "avatar": "头像_罗宾.png",
+   "place": "曼斯菲尔德监狱；后来在罗德岛",
+   "place_quote": "去曼斯菲尔德以前……我每天下班后，就会这样缩进被窝里。",
+   "place_src": "story2/罗宾__干员密录__1.wiki",
+   "why": "为凑父亲医药费进监狱刺杀山，失手一次后倒戈站到他那边",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "苦艾",
+   "aka": [
+    "卓娅"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "学生自治团",
+   "tier": 2,
+   "avatar": "头像_苦艾.png",
+   "place": "切尔诺伯格；后来在圣骏堡",
+   "place_quote": "作为切尔诺伯格-龙门事件的幸存者，以及本地警察的女儿",
+   "place_src": "ops2/苦艾.wiki",
+   "why": "切城警察的女儿，父亲死在彼得海姆，后来上听证会拖时间",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "佩尼亚所长",
+   "aka": [
+    "温蒂的爷爷"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "佩尼亚仿生科技研究所（已查封）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "温蒂的爷爷，海洋仿生研究坚持到十多年前，被审判庭查封",
+   "note": "只写了姓，没写名字；研究所有五间，没说在哪座城。",
+   "checked": true
+  },
+  {
+   "name": "加西亚",
+   "aka": [
+    "大副"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "愚人号",
+   "tier": 3,
+   "avatar": "",
+   "place": "斯图提斐拉号，也叫愚人号",
+   "place_quote": "“愚人号”不欢迎你们。加西亚……我的好大副，别和她们计较。",
+   "place_src": "story2/SN-ST-6 下层大厅__NBT.wiki",
+   "why": "愚人号大副，阿方索的爱人，变成海嗣仍有人的意识，救过艾丽妮",
+   "note": "性别和种族原文故意不说。最后咬住海嗣一起沉入海底。",
+   "checked": true
+  },
+  {
+   "name": "卡利托",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭文书官；原佩尼亚研究所",
+   "tier": 3,
+   "avatar": "",
+   "place": "卢阿尔卡，盐漠边的小镇",
+   "place_quote": "他会送您回您的家乡……那个叫卢阿尔卡的小镇",
+   "place_src": "story2/温蒂__干员密录__2.wiki",
+   "why": "研究所原第一科研秘书，忍了十几年，想送走温蒂后和审判庭拼命",
+   "note": "被温蒂捆上车送回老家，审判庭答应不追究。",
+   "checked": true
+  },
+  {
+   "name": "哈维尔",
+   "aka": [
+    "小哈"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "苍白海海盗（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "盐漠",
+   "place_quote": "自我有记忆起，便生活在这片盐漠了",
+   "place_src": "story2/EP-ST-1 别了，盐漠__NBT.wiki",
+   "why": "胡安娜养大的厨子，怕出海害死众人，带头哗变找上审判庭",
+   "note": "结尾卖掉盐船，把钱分给船员，打算换个地方开餐馆。",
+   "checked": true
+  },
+  {
+   "name": "圣徒卡门",
+   "aka": [
+    "伊比利亚阁下",
+    "卡门",
+    "卡门·伊·伊比利亚"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "港都外围城区",
+   "place_quote": "虽然知道您就在外围城区，但这还是我在启动仪式后第一次见到您",
+   "place_src": "story2/YW-7 殉葬品__BEG.wiki",
+   "why": "大静谧后重建审判庭的圣徒，后来打捞港都，不肯做教宗",
+   "note": "达里奥和斐戴拉的老师，后来也收下流明。",
+   "checked": true
+  },
+  {
+   "name": "安妮塔",
+   "aka": [
+    "女性居民",
+    "木框",
+    "画框"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "盐风城",
+   "place_quote": "那名叫安妮塔的女孩，尚会被来自阿戈尔的曲调打动，想要离开姑且可以维生的盐风城。",
+   "place_src": "story2/YW-8 鳞的记忆__BEG.wiki",
+   "why": "盐风城的女孩，听斯卡蒂唱过歌，收下她的琴，约好等她回来",
+   "note": "镇上人叫她“木框”，名字是她自己起的。",
+   "checked": true
+  },
+  {
+   "name": "安纳斯塔西奥",
+   "aka": [
+    "那位执裁官"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "雅隆镇，从外地追来",
+   "place_quote": "你初次见到我的时候，我也是受了伤，徒步穿越盐漠来到了雅隆。",
+   "place_src": "story2/EP-ST-2 倾泻腐朽的花__NBT.wiki",
+   "why": "守罗盘近十年的执裁官，把欲望都当成罪，一路追杀盗罗盘的人",
+   "note": "幼年吃过人肉，被教士救下。最后被棘刺刺穿脖颈坠下，残躯和海嗣残骸互相吞噬。",
+   "checked": true
+  },
+  {
+   "name": "德鲁莎",
+   "aka": [
+    "德鲁莎教官"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "惩戒军；陆巡队",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷亚-伊比利亚（港都外围城区）",
+   "place_quote": "将以雷亚-伊比利亚为据点，建立一支能正当地出现在任何地方，处理任何问题的力量",
+   "place_src": "story2/YW-ST-3 留给明天__NBT.wiki",
+   "why": "惩戒军里的岛民教官，当了十年教官，后来答应当陆巡队长",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "斐戴拉",
+   "aka": [
+    "斐戴拉大审判官"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "港都船厂",
+   "place_quote": "也正是因为那些战斗留下的沉疴，圣徒阁下才将您调至船厂。",
+   "place_src": "story2/YW-1 互助会__END.wiki",
+   "why": "卡门的学生，管港都船厂的大审判官，信念动摇，在打捞那晚离岗",
+   "note": "被瓦列里奥说动。事后没被革职，替卡门走遍各地给审判庭的士兵解惑。",
+   "checked": true
+  },
+  {
+   "name": "灯塔老师",
+   "aka": [
+    "老黎博利看守人"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "岩湾镇灯塔",
+   "tier": 3,
+   "avatar": "",
+   "place": "岩湾镇",
+   "place_quote": "老师说，她必须离开岩湾镇，认识更多人，经历更多事，才有资格回来接替自己。",
+   "place_src": "ops2/深靛.wiki",
+   "why": "岩湾镇的老灯塔看守人，教会深靛点灯，又赶她出去见世面",
+   "note": "黎博利，没写名字。",
+   "checked": true
+  },
+  {
+   "name": "瓦列里奥",
+   "aka": [
+    "圣徒瓦列里奥"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷亚-伊比利亚（港都）",
+   "place_quote": "他告诉我，他的家乡是雷亚-伊比利亚",
+   "place_src": "story2/YW-7 殉葬品__BEG.wiki",
+   "why": "和卡门一起建立审判庭的圣徒，被卡门送进火里，五十多年后回来",
+   "note": "和卡门决斗到一半放下了剑，之后卡门常去看他。",
+   "checked": true
+  },
+  {
+   "name": "科鲁兹",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "苍白海海盗",
+   "tier": 3,
+   "avatar": "",
+   "place": "盐漠地下的岩洞",
+   "place_quote": "科鲁兹拿自己当诱饵，把它引入洞窟，他们一起被困在了这里。",
+   "place_src": "story2/EP-4 重逢不乏意外__BEG.wiki",
+   "why": "胡安娜的爱人和前任船长，引海嗣进洞被吞掉，剑术留在它身上",
+   "note": "那只海嗣后来被棘刺刺倒，死在胡安娜膝头。",
+   "checked": true
+  },
+  {
+   "name": "胡安娜",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "苍白海海盗",
+   "tier": 3,
+   "avatar": "",
+   "place": "雅隆镇外的盐漠",
+   "place_quote": "盐漠无法供养我们世代生息，真正取之不竭的资源仍在海中。",
+   "place_src": "story2/EP-ST-1 别了，盐漠__NBT.wiki",
+   "why": "在盐漠里困了几十年的海盗首领，阿戈尔人，一心带船队回海上",
+   "note": "结尾请棘刺当船长，自己当大副。",
+   "checked": true
+  },
+  {
+   "name": "莫妮卡",
+   "aka": [
+    "白炽"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "罗德岛",
+   "tier": 3,
+   "avatar": "",
+   "place": "伊比利亚；后来在雷姆必拓",
+   "place_quote": "而安哲拉和白炽以及两人的家人就是共同离开伊比利亚并在雷姆必拓定居的",
+   "place_src": "ops2/安哲拉.wiki",
+   "why": "罗德岛聘来的“白炽”，收留过离家出走的安哲拉",
+   "note": "安哲拉是她的保镖，跟着她来的罗德岛。",
+   "checked": true
+  },
+  {
+   "name": "萨尔瓦多",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "港都船厂",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷亚-伊比利亚的船厂；家在外地村镇",
+   "place_quote": "他的家人都在原本的村镇，等着他在这里修船领到的薪酬",
+   "place_src": "story2/YW-4 走上街道__END.wiki",
+   "why": "来船厂找活的虔诚船工，在捕鳞钩前只顾念珠，被特菲救下",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "蒂亚戈",
+   "aka": [
+    "蒂亚戈叔叔",
+    "蒂亚戈镇长"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "格兰法洛",
+   "tier": 3,
+   "avatar": "",
+   "place": "格兰法洛",
+   "place_quote": "格兰法洛是蒂亚戈的家乡。",
+   "place_src": "story2/SN-ST-12 格兰法洛__NBT.wiki",
+   "why": "格兰法洛镇长，养大流明，混进深海教徒当中，把他们引进埋伏",
+   "note": "被没烧死的教徒重伤，死在卡门面前，没见到流明最后一面。",
+   "checked": true
+  },
+  {
+   "name": "蒂奇",
+   "aka": [
+    "小珍珠"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "苍白海海盗",
+   "tier": 3,
+   "avatar": "",
+   "place": "盐漠",
+   "place_quote": "这一辈子我都生活在盐漠里",
+   "place_src": "story2/EP-2 腿部拆卸疗法__BEG.wiki",
+   "why": "胡安娜看着长大的得力手下，重伤后仍跟着她出海",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "西塞罗",
+   "aka": [
+    "主教爷爷",
+    "老爷爷",
+    "西塞罗爷爷"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "离开教会四处巡礼的主教，救过水月，也让海沫接受了海嗣之躯",
+   "note": "就是海沫档案里的“主教爷爷”，水月叫他“西塞罗爷爷”。",
+   "checked": true
+  },
+  {
+   "name": "西尔弗",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "雅隆镇",
+   "place_quote": "曾经的雅隆也是如此。是我把半生都投进了这里",
+   "place_src": "story2/EP-ST-2 倾泻腐朽的花__NBT.wiki",
+   "why": "雅隆镇的证裁官，想造盐船把全镇人搬出盐漠",
+   "note": "被死里逃生的安纳斯塔西奥杀死，倒在镇民送的干花里。",
+   "checked": true
+  },
+  {
+   "name": "费利佩",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "爱做机械的黎博利年轻人，和棘刺一起重办小镇忘掉的纪念日",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "达里奥",
+   "aka": [
+    "大审判官",
+    "大审判官达里奥",
+    "达里奥大审判官"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "审判庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "伊比利亚之眼，海上的大灯塔",
+   "place_quote": "低等恐鱼无法击败大审判官达里奥，但为了守护伊比利亚之眼，他选择以生命拖延时间。",
+   "place_src": "story2/SN-ST-12 格兰法洛__NBT.wiki",
+   "why": "大审判官，艾丽妮的老师，独自守住伊比利亚之眼，力竭战死",
+   "note": "卡门的第八个学生。",
+   "checked": true
+  },
+  {
+   "name": "阿奎拉",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "岛民互助会",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷亚-伊比利亚，也叫港都",
+   "place_quote": "港都中心城区打捞完成之后，我们又会去哪？是被遣散出境，还是回到令人厌恶的家乡？",
+   "place_src": "story2/YW-1 互助会__BEG.wiki",
+   "why": "港都打捞中心的技术工，替岛民鸣不平，被捕后在牢里自杀",
+   "note": "从小就认识纳乔。",
+   "checked": true
+  },
+  {
+   "name": "阿方索",
+   "aka": [
+    "石榴树下的阿方索",
+    "船长阿方索"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "愚人号",
+   "tier": 3,
+   "avatar": "",
+   "place": "斯图提斐拉号，也叫愚人号",
+   "place_quote": "我是阿方索，旧伊比利亚的公爵，大舰队的总指挥，斯图提斐拉号的船长，我自己的王",
+   "place_src": "story2/SN-ST-6 下层大厅__NBT.wiki",
+   "why": "旧伊比利亚的公爵，愚人号船长，在海上守了六十多年",
+   "note": "船沉时自刎。",
+   "checked": true
+  },
+  {
+   "name": "阿玛雅",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "格兰法洛",
+   "place_quote": "因此我才选择在这座宁静的小镇落脚，安心做我的文书工作。",
+   "place_src": "story2/流明__干员密录__1.wiki",
+   "why": "格兰法洛的翻译家，暗中是深海教徒的“先知”，拿幽灵鲨做过实验",
+   "note": "黎博利人。让海嗣吃掉自己，那只海嗣从此学着她说话。",
+   "checked": true
+  },
+  {
+   "name": "马琳",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "深海教会（卡门的说法）",
+   "tier": 3,
+   "avatar": "",
+   "place": "格兰法洛",
+   "place_quote": "那位蒂亚戈镇长的妻子，一位被称为“马琳”的阿戈尔人，也在那场动荡中被带离了小镇，再也没有回来。",
+   "place_src": "ops2/流明.wiki",
+   "why": "蒂亚戈的妻子，被审判庭带走后没再回来，卡门说她是深海主教",
+   "note": "阿戈尔岛民。",
+   "checked": true
+  },
+  {
+   "name": "鲁斯",
+   "aka": [],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "苍白海海盗（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "盐漠",
+   "place_quote": "况且，它的感官在盐漠里比我们敏锐得多，靠它我们才能找到盐层下面的好东西。",
+   "place_src": "story2/EP-2 腿部拆卸疗法__BEG.wiki",
+   "why": "船队的水手长，反对出海，和哈维尔一起哗变",
+   "note": "结尾分到卖船的钱，独自上路。",
+   "checked": true
+  },
+  {
+   "name": "鲁菲纳",
+   "aka": [
+    "鲁菲纳奶奶"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "岛民",
+   "tier": 3,
+   "avatar": "",
+   "place": "雷亚-伊比利亚，也叫港都，她参与建造",
+   "place_quote": "她曾经参与港都的建设，是位优秀的工人",
+   "place_src": "story2/YW-1 互助会__END.wiki",
+   "why": "建过港都的岛民工人，纳乔的奶奶，后来带着岛民激烈抗争",
+   "note": "十年前病故。",
+   "checked": true
+  },
+  {
+   "name": "奥卢斯",
+   "aka": [
+    "奥卢斯主教",
+    "导师",
+    "温和的教士"
+   ],
+   "op": false,
+   "nation": "阿戈尔",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写在阿戈尔哪里；后来在雷亚-伊比利亚",
+   "place_quote": "他在百年以前就来到了伊比利亚，还参与过雷亚-伊比利亚的设计。",
+   "place_src": "story2/YW-5 三岔路口__END.wiki",
+   "why": "棘刺的老师，百年前到伊比利亚的炼金术师，后来成了深海主教",
+   "note": "自称阿戈尔人。最后受了不会愈合的伤，被克莱门莎放走，要他回深海教会牵制海嗣。",
+   "checked": true
+  },
+  {
+   "name": "安哲拉",
+   "aka": [],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 3,
+   "avatar": "头像_安哲拉.png",
+   "place": "没写；后来随家人搬到雷姆必拓",
+   "place_quote": "安哲拉和白炽以及两人的家人就是共同离开伊比利亚并在雷姆必拓定居的",
+   "place_src": "ops2/安哲拉.wiki",
+   "why": "白炽的保镖，铳迷狙击手，身上似乎被人掺过一点深海猎人的东西",
+   "note": "官方资料把她归在深海猎人，但档案和剧情都没说她当过猎人。",
+   "nominated": 0,
+   "home": "伊比利亚",
+   "checked": true
+  },
+  {
+   "name": "布雷奥甘",
+   "aka": [
+    "造船的"
+   ],
+   "op": false,
+   "nation": "阿戈尔",
+   "branch": "技术院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "弥利亚留姆，离开阿戈尔前的最后一站；后来在伊比利亚",
+   "place_quote": "弥利亚留姆，是你来到的第一座阿戈尔城市，而它恰巧是布雷奥甘离开阿戈尔前的最后一站。",
+   "place_src": "story2/BP-ST-2 如海流倒灌__NBT.wiki",
+   "why": "抛下一切去陆地的阿戈尔设计师，给伊比利亚造灯塔和舰队",
+   "note": "早已去世。《愚人号》的旁白叫他“科学院的天才”，阿维图斯说他出自技术院。",
+   "checked": true
+  },
+  {
+   "name": "昆图斯",
+   "aka": [
+    "主教",
+    "盐风主教"
+   ],
+   "op": false,
+   "nation": "阿戈尔",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "盐风城（伊比利亚）",
+   "place_quote": "盐风城的民众对昆图斯无疑是感激的，在被审判庭抛弃的角落，另一种怪异、邪恶的信仰，让他们存续。",
+   "place_src": "story2/YW-8 鳞的记忆__BEG.wiki",
+   "why": "盐风城的深海主教，拿食物笼络居民，拿幽灵鲨做实验",
+   "note": "阿玛雅当面说他是阿戈尔人，但他的戏都在伊比利亚。他变成海嗣后，被三位深海猎人杀死。",
+   "checked": true
+  },
+  {
+   "name": "洛拉",
+   "aka": [],
+   "op": false,
+   "nation": "没写",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "老家没写；后来在罗德岛住院",
+   "place_quote": "等我的矿石病病情稳定了，我才可以从罗德岛出院。",
+   "place_src": "story2/絮雨__干员密录__1.wiki",
+   "why": "在罗德岛住院的小女孩，视力渐失，絮雨陪她看了场电影",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿维图斯",
+   "aka": [],
+   "op": false,
+   "nation": "阿戈尔",
+   "branch": "科学院先史研究所",
+   "tier": 3,
+   "avatar": "",
+   "place": "弥利亚留姆；后来要随远洋舰队去泰拉背面",
+   "place_quote": "他们最终的结论是，我可以保留职务，继续留在弥利亚留姆。",
+   "place_src": "story2/BP-ST-3 歧路者与同行者__NBT.wiki",
+   "why": "失去密人的先史学者，早看出学生是深海教徒，却没有告发",
+   "note": "",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "艾丽妮",
+   "b": "斯卡蒂",
+   "kind": "追捕后成战友",
+   "strength": 1,
+   "summary": "盐风城里追着她打，后来当面向她认错",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "审判官艾丽妮",
+     "q": "我、我是想说，之前追着你不放，是我错了。",
+     "src": "story2/SV-ST-2 侥幸离去__NBT.wiki"
+    },
+    {
+     "who": "审判官艾丽妮",
+     "q": "而你，你做的是好事。你确实保护了这里……暂时。你做得比我好。",
+     "src": "story2/SV-ST-2 侥幸离去__NBT.wiki"
+    },
+    {
+     "who": "艾丽妮",
+     "q": "我还是忍不住想问问，斯卡蒂平时跟你说话也是那副德行吗？",
+     "src": "ops2/艾丽妮__语音记录.wiki"
+    }
+   ],
+   "note": "后来在愚人号上两人并肩追击海嗣",
+   "src_parts": [
+    "recheck",
+    "aegir-2-44"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "深巡",
+   "b": "艾丽妮",
+   "kind": "合作者",
+   "strength": 1,
+   "summary": "联手查失踪案，西昆妲为先前轻视她道歉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "西昆妲",
+     "q": "艾丽妮，我为之前对你的轻视致歉。",
+     "src": "story2/BP-4 牺牲与代价__END.wiki"
+    },
+    {
+     "who": "西昆妲",
+     "q": "图利娅的调查你既然已经参与，没有中途退出的道理。",
+     "src": "story2/BP-4 牺牲与代价__END.wiki"
+    },
+    {
+     "who": "艾丽妮",
+     "q": "审判庭很乐意看到这些复明的眼睛能够成为海陆联合防线的一部分。我们现在是合作关系，西昆妲。",
+     "src": "story2/BP-8 “何谓存续？”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "水月",
+   "b": "海沫",
+   "kind": "救命恩人",
+   "strength": 1,
+   "summary": "救下半变成海嗣的她，带她去罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "水月",
+     "q": "至于一些粘连在肉体上的部分我也帮你切除了，以后你还是能够像个正常人一样生活",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    },
+    {
+     "who": "水月",
+     "q": "我虽然没带干粮，但还算知道一个好去处，那里有许多好人，也会做各种好吃的。",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "术后，水月甚至提出我们是不是可以接纳海沫成为干员",
+     "src": "ops2/海沫.wiki"
+    }
+   ],
+   "note": "这场戏出自《水月与深蓝之树》的一个结局；海沫的档案也写，是水月他们送她到罗德岛的。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-31"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "水月",
+   "b": "西塞罗",
+   "kind": "恩人和受验者",
+   "strength": 1,
+   "summary": "坐视匪徒劫他的村，又给了他海嗣血肉",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "我坐视了那帮匪徒的恶行，这种不作为让我对自己感到不齿。",
+     "src": "ops2/水月.wiki"
+    },
+    {
+     "who": "西塞罗",
+     "q": "但是，你并没有这个过程，即便接受了海嗣之躯，你对自己的认知仍旧将你塑造成了现在这副模样。",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    },
+    {
+     "who": "水月",
+     "q": "哼……老爷爷还是和以前一样固执。",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    }
+   ],
+   "note": "档案里只叫“老爷爷”；水月在《水月与深蓝之树》的一个结局里叫他西塞罗爷爷，两处对上。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "艾丽妮",
+   "b": "幽灵鲨",
+   "kind": "战友",
+   "strength": 1,
+   "summary": "幽灵鲨抱她登船，沉船后又带她浮出海面",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "幽灵鲨",
+     "q": "可是不抱着你，孱弱的小鸟，你根本没法爬上这么高的甲板呀。",
+     "src": "story2/SN-6 中央通道__BEG.wiki"
+    },
+    {
+     "who": "幽灵鲨",
+     "q": "虽然这次不必把呛得半死的你从海里抱上来，但我觉得这次大战后的重逢会以另一种方式刻骨铭心。",
+     "src": "story2/BP-5 不治的命运__END.wiki"
+    },
+    {
+     "who": "幽灵鲨",
+     "q": "你好，伊比利亚的艾丽妮，我是幽灵鲨，深海猎人。",
+     "src": "story2/归溟幽灵鲨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-25"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "艾丽妮",
+   "b": "达里奥",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "从废墟里救出她的老师，独守灯塔战死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "她只剩下那本替她挡住房梁的经卷，以及将她从废墟下救出来的达里奥。",
+     "src": "ops2/艾丽妮.wiki"
+    },
+    {
+     "who": "大审判官达里奥",
+     "q": "将来有一天，你也会抱着我的提灯与武器来到这里，将它们放在我的坟前。",
+     "src": "story2/艾丽妮__干员密录__1.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "审判官没有时间哀伤，艾丽妮。达里奥对你寄予厚望，你必须前进下去。",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "达里奥",
+   "b": "圣徒卡门",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "卡门派最好的学生去灯塔，赶到时他已战死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "圣徒卡门",
+     "q": "达里奥，艾丽妮，你们与几位深海猎人同行。优先确保通往伊比利亚之眼的海路，等我们抵达再做判断。",
+     "src": "story2/SN-ST-4 临海长街__NBT.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "达里奥是我第八个学生，在我所有的学生中，他是最优秀的那一个。",
+     "src": "story2/艾丽妮__干员密录__1.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "如果我和达里奥一起前往伊比利亚之眼，他恐怕不会牺牲。",
+     "src": "story2/艾丽妮__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "艾丽妮",
+   "b": "圣徒卡门",
+   "kind": "上下级",
+   "strength": 1,
+   "summary": "准她辞审判官，派她当信使去罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "圣徒卡门",
+     "q": "艾丽妮，你可以辞去审判官的职务，但这并不意味着你需要离开审判庭。",
+     "src": "story2/艾丽妮__干员密录__1.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "你将成为审判庭的信使前往罗德岛，代表审判庭与罗德岛进行合作。",
+     "src": "story2/艾丽妮__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "圣徒卡门",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "破例收他进审判庭，亲自当他老师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "圣徒卡门",
+     "q": "乔迪，你将会……成为第一位加入审判庭的阿戈尔人。",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "乔迪，从今天开始，你将成为我的学徒。",
+     "src": "ops2/流明.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "审判庭同意你的申请，乔迪·方塔纳罗萨。你将作为伊比利亚的使节，与艾丽妮和凯尔希一同前往阿戈尔的城市。",
+     "src": "story2/BP-ST-1 浪潮守望者__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "艾丽妮",
+   "b": "流明",
+   "kind": "同伴",
+   "strength": 1,
+   "summary": "同守灯塔，他驾小船把她从海里拉起来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "审判官艾丽妮",
+     "q": "长官给我的任务是保护你。那些怪物无孔不入，你也看见了，我不能轻易离开你的身边。",
+     "src": "story2/SN-5 灯塔控制室__BEG.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "我远远看见那艘船爆炸的时候——真的吓了一跳！你们还好吗！？",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    },
+    {
+     "who": "艾丽妮",
+     "q": "你帮助伊比利亚点亮了最后的灯塔，也救起过三位深海猎人。",
+     "src": "story2/BP-4 牺牲与代价__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "达里奥",
+   "kind": "共守灯塔",
+   "strength": 1,
+   "summary": "一个在塔上修灯，一个在塔下战死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔迪",
+     "q": "审、审判官阁下呢？！他一直在下面死战，我、我不敢靠近他，也没法帮他，我只能在这里守着主控板……",
+     "src": "story2/SN-10 礼仪广场__BEG.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "至少，你，阿戈尔人。你捍卫了他牺牲的意义。你坚持到了现在，没有放弃。",
+     "src": "story2/SN-10 礼仪广场__BEG.wiki"
+    },
+    {
+     "who": "流明",
+     "q": "我看着他那盏照亮黑夜的提灯，突然意识到：他们都在为了未来奋战",
+     "src": "ops2/流明__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "蒂亚戈",
+   "kind": "养父子",
+   "strength": 1,
+   "summary": "把他养大的镇长，拼命送他逃出小镇",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔迪",
+     "q": "我知道，蒂亚戈叔叔……你就像是我的父亲，格兰法洛是我们的家。",
+     "src": "story2/SN-3 安静的步道__END.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "啊……算是吧。蒂亚戈叔叔把我养大的。",
+     "src": "story2/SN-ST-1 古井__NBT.wiki"
+    },
+    {
+     "who": "蒂亚戈",
+     "q": "往镇外跑，不要让审判官发现你，也不要让那群没良心的抓到你！",
+     "src": "story2/SN-3 安静的步道__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-46"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蒂亚戈",
+   "b": "马琳",
+   "kind": "爱人",
+   "strength": 1,
+   "summary": "他恨审判庭害死她，不知她真是主教",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蒂亚戈",
+     "q": "马琳死后，我甚至没有看过大海。我痛恨它。",
+     "src": "story2/SN-ST-1 古井__NBT.wiki"
+    },
+    {
+     "who": "阿玛雅",
+     "q": "审判庭夺走了那个阿戈尔女人的性命，夺走了你的爱人，你的不满与愤懑我可以理解",
+     "src": "story2/SN-ST-1 古井__NBT.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "为首的是一名女性主教，阿戈尔岛民，她被人们称作“马琳”。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "乌尔比安",
+   "kind": "合作者",
+   "strength": 1,
+   "summary": "合力给猎人报信，再分头修装置和守塔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔迪",
+     "q": "如果她们是去投放信标，而且还在巢穴的话，或许我们可以通过这座塔向信标发送讯号，来提醒她们。",
+     "src": "story2/BP-ST-2 如海流倒灌__NBT.wiki"
+    },
+    {
+     "who": "乌尔比安",
+     "q": "看看你此刻在做的事情，年轻人，或许你并非布雷奥甘的后裔，但你无疑继承了他的某些智慧。",
+     "src": "story2/BP-ST-2 如海流倒灌__NBT.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "可是这样的话……您会和信标塔一起沉入海底，您会被无穷无尽的海嗣包围，直到……",
+     "src": "story2/BP-7 从历史中来__BEG.wiki"
+    }
+   ],
+   "note": "愚人号时乌尔比安错认他是布雷奥甘的后裔，想强行带走他",
+   "src_parts": [
+    "recheck",
+    "aegir-2-01"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "圣徒卡门",
+   "kind": "谈判，结盟",
+   "strength": 1,
+   "summary": "老圣徒一路问她一百二十三问，后来答应联手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "稳重的老者",
+     "q": "我活到今天，度过了一百二十三年岁月。我问了你一百二十三个问题，与我曾经的体悟一一对应。",
+     "src": "story2/SN-ST-1 古井__NBT.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "审判庭愿意与深海猎人合作，帮助她们找到那艘遗失的大船。",
+     "src": "story2/SN-ST-4 临海长街__NBT.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "凯尔希已经同意作为伊比利亚的使节出访阿戈尔",
+     "src": "story2/BP-ST-1 浪潮守望者__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-35"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "阿玛雅",
+   "b": "幽灵鲨",
+   "kind": "实验者和实验品",
+   "strength": 1,
+   "summary": "拿她做实验的人，也和她聊故乡",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿玛雅",
+     "q": "我们对你做了许多实验，睡美人。",
+     "src": "story2/SN-ST-11 主桅杆__NBT.wiki"
+    },
+    {
+     "who": "幽灵鲨",
+     "q": "还不完全，但起码我已经记起你的名字来了，阿玛雅。希望这不会显得太失礼。",
+     "src": "story2/SN-ST-10 甲板室__NBT.wiki"
+    },
+    {
+     "who": "海嗣",
+     "q": "……啊，阿玛雅在死前将你托付给我。我会处理你的生命。",
+     "src": "story2/SN-10 礼仪广场__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "阿方索",
+   "b": "加西亚",
+   "kind": "爱人，船长和大副",
+   "strength": 1,
+   "summary": "大副变成怪物，船长照旧当它是爱人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "船长阿方索",
+     "q": "谢谢，加西亚。无论你变成什么，我们的感情都不会变。",
+     "src": "story2/SN-7 黄金回廊__END.wiki"
+    },
+    {
+     "who": "船长阿方索",
+     "q": "但你们只要知道，它是我的大副也是我的爱人",
+     "src": "story2/SN-ST-9 主舰桥__NBT.wiki"
+    },
+    {
+     "who": "大副",
+     "q": "（伊比利亚语）我的爱……回想起……你的职责。",
+     "src": "story2/SN-10 礼仪广场__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斯卡蒂",
+   "b": "安妮塔",
+   "kind": "约好重逢的人",
+   "strength": 1,
+   "summary": "给她唱了歌，约好在外面再唱一次",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安妮塔",
+     "q": "歌手，你答应了？这是不是就是约定？",
+     "src": "story2/SV-6 厌食__END.wiki"
+    },
+    {
+     "who": "斯卡蒂",
+     "q": "下一次遇见，如果是在外面，我也会为你唱歌的。",
+     "src": "story2/SV-ST-2 侥幸离去__NBT.wiki"
+    },
+    {
+     "who": "安妮塔",
+     "q": "我们约好了，你可要记得早点回来呀！我会在这等着你的。",
+     "src": "story2/SV-ST-2 侥幸离去__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-38"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "克莱门莎",
+   "b": "旅骨",
+   "kind": "上级，也是恩人",
+   "strength": 1,
+   "summary": "砍掉他臂上的海嗣，把螺栓还给他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "纳乔",
+     "q": "只不过，在那之后……克莱门莎监事，请您杀死我。",
+     "src": "story2/YW-8 鳞的记忆__BEG.wiki"
+    },
+    {
+     "who": "纳乔",
+     "q": "那些海嗣触肢……你都砍掉了？为什么？",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    },
+    {
+     "who": "纳乔",
+     "q": "可为什么，您只是又把这枚螺栓还给我了？",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-34"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "德·托莱多",
+   "b": "艾丽妮",
+   "kind": "引荐人",
+   "strength": 1,
+   "summary": "艾丽妮准她带平民出海，还把提灯给了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾丽妮",
+     "q": "如果这是你们的决定，审判庭也会保障你们执行这项决定的自由。",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    },
+    {
+     "who": "艾丽妮",
+     "q": "虽然没有审判庭的法术，但它依旧可以照亮你的路。",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "德·托莱多由干员艾丽妮推荐加入罗德岛。",
+     "src": "ops2/德·托莱多.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "克莱门莎",
+   "b": "圣徒卡门",
+   "kind": "合作者",
+   "strength": 1,
+   "summary": "她提议打捞港都他批准，联手处理岛民矛盾",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克莱门莎",
+     "q": "对于我的同胞们同样如此。或者说，其实这才是您这么快批准打捞计划的原因。",
+     "src": "story2/YW-ST-1 羽兽盘旋__NBT.wiki"
+    },
+    {
+     "who": "克莱门莎",
+     "q": "调和岛民与伊比利亚人的矛盾是我与伊比利亚阁下共同的愿望",
+     "src": "story2/YW-3 破手铐__BEG.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "我应当感谢你，克莱门莎监事，你为我们找到了遇袭灯塔的位置，避免了诸多损失。",
+     "src": "story2/YW-5 三岔路口__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-29"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "旅骨",
+   "b": "鲁菲纳",
+   "kind": "祖孙",
+   "strength": 1,
+   "summary": "奶奶留下的假肢螺栓，帮他找回了港都",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "纳乔",
+     "q": "我的假肢就是她做的，是它让我觉得奶奶一直在陪着我，可现在……",
+     "src": "story2/YW-1 互助会__END.wiki"
+    },
+    {
+     "who": "纳乔",
+     "q": "原本是伊比利亚人用来烧死鲁菲纳奶奶的。万幸的是，那天她正巧外出抗议，直到深夜都没回来，睡在床上的只有我。",
+     "src": "story2/YW-4 走上街道__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当我得知有一个岛民用一枚亲人留下的螺栓找到了伊比利亚曾经最繁荣的都城，我十分诧异",
+     "src": "ops2/旅骨.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "旅骨",
+   "b": "阿奎拉",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "一起长大，她死后他才加入互助会",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "愤怒的岛民",
+     "q": "纳乔，你和阿奎拉一起长大，你也不希望她白死，不是吗？",
+     "src": "story2/YW-4 走上街道__BEG.wiki"
+    },
+    {
+     "who": "纳乔",
+     "q": "我想知道阿奎拉到底是为了什么而死。",
+     "src": "story2/YW-3 破手铐__END.wiki"
+    },
+    {
+     "who": "克莱门莎",
+     "q": "你丢的螺栓……是阿奎拉找到的。",
+     "src": "story2/YW-4 走上街道__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "旅骨",
+   "b": "奥卢斯",
+   "kind": "被选中的继承人",
+   "strength": 1,
+   "summary": "奥卢斯用海嗣治好他的手，想让他接班",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥卢斯",
+     "q": "不论你如何选择，纳乔，我向你保证，我都可以治好你的手臂。",
+     "src": "story2/YW-4 走上街道__BEG.wiki"
+    },
+    {
+     "who": "纳乔",
+     "q": "我接受了奥卢斯先生的手术。如果不是那场手术，我没法从袭击现场救回那么多同胞，我不后悔。",
+     "src": "story2/YW-6 大人物__BEG.wiki"
+    },
+    {
+     "who": "奥卢斯",
+     "q": "把纳乔带来，然后我会告诉你中心城区的停泊处。",
+     "src": "story2/YW-7 殉葬品__END.wiki"
+    }
+   ],
+   "note": "看到同伴变成海嗣后他离开奥卢斯，向审判庭自首，拿奥卢斯的情报换岛民的命。",
+   "src_parts": [
+    "recheck",
+    "aegir-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "德·托莱多",
+   "b": "瓦列里奥",
+   "kind": "搭档、骗与被骗",
+   "strength": 1,
+   "summary": "结伴流浪，他借她的手抹掉港都坐标",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "她曾认为自己与瓦列里奥是最佳搭档，他知道许多大静谧之前的知识，也会为她纠正故事里的漏洞",
+     "src": "story2/YW-7 殉葬品__BEG.wiki"
+    },
+    {
+     "who": "瓦列里奥",
+     "q": "我们的旅途到此结束了，特菲。",
+     "src": "story2/YW-6 大人物__END.wiki"
+    },
+    {
+     "who": "特菲",
+     "q": "我到底帮瓦列里奥做了什么……我原本只是想点亮港都的坐标",
+     "src": "story2/YW-7 殉葬品__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "阿维图斯",
+   "kind": "引路人",
+   "strength": 1,
+   "summary": "带他认识阿戈尔，反被他一番话点醒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿维图斯",
+     "q": "乔迪，你还记得我和你说过血缘上的联系并不重要吗？",
+     "src": "story2/BP-5 不治的命运__BEG.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "您……并没有真的很坏。可是，我依然对您很失望。很失望。",
+     "src": "story2/BP-7 从历史中来__END.wiki"
+    },
+    {
+     "who": "阿维图斯",
+     "q": "没错，乔迪·方塔纳罗萨，我邀请你与我们，一同踏上这场遥远的征途。",
+     "src": "story2/BP-ST-3 歧路者与同行者__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-30"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "奥卢斯",
+   "kind": "师生，后来决裂",
+   "strength": 1,
+   "summary": "收留他教炼金和剑，同窗死后他动手想杀老师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "“我叫奥卢斯，就当是感激你帮我拾起这枚金币。”",
+     "src": "story2/EP-ST-1 别了，盐漠__NBT.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "况且那小家伙还用着和奥卢斯一样的剑术，言谈举止也有些相似。",
+     "src": "story2/EP-2 腿部拆卸疗法__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "“你尝试杀我，说明你决心已定。那么，你的同窗们做过的选择，你也该做了。”",
+     "src": "ops_new/引星棘刺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-01"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "克莱门莎",
+   "b": "德鲁莎",
+   "kind": "搭伙查案",
+   "strength": 1,
+   "summary": "拉她一起查案，请她当陆巡队长",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德鲁莎",
+     "q": "我不想与你作对，克莱门莎监事，可你无法消除一个人的好奇。",
+     "src": "story2/YW-2 浮浮沉沉__BEG.wiki"
+    },
+    {
+     "who": "德鲁莎",
+     "q": "行了，帮我联系克莱门莎吧，我找到线索了。",
+     "src": "story2/YW-4 走上街道__BEG.wiki"
+    },
+    {
+     "who": "克莱门莎",
+     "q": "我提议，由你来担任队长。",
+     "src": "story2/YW-ST-3 留给明天__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-33"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "圣徒卡门",
+   "b": "瓦列里奥",
+   "kind": "旧友，后来决斗",
+   "strength": 1,
+   "summary": "曾送他进火海，五十三年后对决",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊格纳西奥",
+     "q": "你与卡门阁下情同手足，我以为他无论如何都不可能怀疑你。",
+     "src": "story2/YW-7 殉葬品__END.wiki"
+    },
+    {
+     "who": "瓦列里奥",
+     "q": "我记恨的从不是那场大火，卡门。",
+     "src": "story2/YW-7 殉葬品__END.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "如果你需要的是为五十三年前的事做个了结，我向你道歉，瓦列里奥。",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    }
+   ],
+   "note": "决斗没打完，卡门为当年的事道歉停手；瓦列里奥后来被关着，卡门说会常来看他。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瓦列里奥",
+   "b": "奥卢斯",
+   "kind": "救命与偿还",
+   "strength": 1,
+   "summary": "奥卢斯火里救下他，他抹掉港都坐标来还",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "瓦列里奥",
+     "q": "我与奥卢斯从来就不是同路人，他给了我第二次生命，我不想亏欠他，但我另有目的。",
+     "src": "story2/YW-7 殉葬品__END.wiki"
+    },
+    {
+     "who": "奥卢斯",
+     "q": "如果你执意要把这件事当作你对我的偿还，那你还清了，瓦列里奥。",
+     "src": "story2/YW-6 大人物__END.wiki"
+    },
+    {
+     "who": "奥卢斯",
+     "q": "多亏你抹去了港都的坐标，遮住了审判庭的眼睛……",
+     "src": "story2/YW-6 大人物__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-39"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "斐戴拉",
+   "b": "瓦列里奥",
+   "kind": "说客",
+   "strength": 1,
+   "summary": "被死而复生的圣徒说动，离开岗位",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "瓦列里奥",
+     "q": "你不是一名合格的大审判官，斐戴拉。看看你的提灯，火苗在晃动。",
+     "src": "story2/YW-6 大人物__END.wiki"
+    },
+    {
+     "who": "斐戴拉",
+     "q": "圣徒瓦列里奥，我想要消除它们，在太阳重新升起的明天",
+     "src": "story2/YW-6 大人物__END.wiki"
+    },
+    {
+     "who": "瓦列里奥",
+     "q": "在打捞庆典的那个夜晚，离开这里。",
+     "src": "story2/YW-6 大人物__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斐戴拉",
+   "b": "德鲁莎",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "海边打赢她，叫她背着过错走下去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德鲁莎",
+     "q": "作为货真价实的岛民，我想我可以替自己的同胞向你讨个说法。",
+     "src": "story2/YW-8 鳞的记忆__BEG.wiki"
+    },
+    {
+     "who": "德鲁莎",
+     "q": "既然如此，你也应当能做到背负着过错走下去。哪怕伊比利亚没有一位圣徒阁下，你也能赎清自己的罪。",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    },
+    {
+     "who": "斐戴拉",
+     "q": "我……做了一个错误的决定，我会接受审判庭的一切惩罚。",
+     "src": "story2/YW-8 鳞的记忆__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斐戴拉",
+   "b": "阿奎拉",
+   "kind": "审问者和囚徒",
+   "strength": 1,
+   "summary": "审问她，她说选择恨下去，当面自尽",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿奎拉",
+     "q": "你的分析大部分都对，但有一点不准确。我其实并不想离开这里，大审判官阁下。",
+     "src": "story2/YW-3 破手铐__END.wiki"
+    },
+    {
+     "who": "阿奎拉",
+     "q": "我在这里迎来终结，或许对于我那些举棋不定的同胞而言更有价值。",
+     "src": "story2/YW-3 破手铐__END.wiki"
+    },
+    {
+     "who": "斐戴拉",
+     "q": "在阿奎拉死后，我又去翻阅了审判庭的档案——每一次审问或者处决岛民和深海教徒之后，我都会这样做。",
+     "src": "story2/YW-6 大人物__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "棘刺",
+   "b": "极境",
+   "kind": "老友、搭档",
+   "strength": 1,
+   "summary": "极境早看出他想出海，一样样塞给他要用的东西",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "极境",
+     "q": "没事，为好朋友受点小伤不算什么。棘刺有了想去做的事情，我要全力支持他才行。",
+     "src": "story2/EP-8 见证，征服，定义__BEG.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "都是极境之前塞给我的东西，但都没什么用，我都不知道到底是……",
+     "src": "story2/EP-ST-3 别了，大地__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "虽然我没出海，但我们还是搭档！早在豪胆船长出发之前，我就在心里把他的冒险完完整整预演过一遍了",
+     "src": "ops_new/引星棘刺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-07"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "瑰盐",
+   "kind": "互相救过的同伴",
+   "strength": 1,
+   "summary": "她把罗盘塞进他口袋，他仍带她逃到雅隆",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊西多",
+     "q": "刚刚是你把这东西放进我口袋的吗？",
+     "src": "story2/EP-1 倒悬苍白海上__BEG.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "事情虽然因你而起，但你救我一回，我也救你一回。",
+     "src": "story2/EP-1 倒悬苍白海上__BEG.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "我想要帕斯卡拉能够吃饱，而不是总在半夜被饿醒。",
+     "src": "story2/EP-7 我的罗盘__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "棘刺",
+   "b": "胡安娜",
+   "kind": "俘虏变船长",
+   "strength": 1,
+   "summary": "她扣住他修罗盘，最后做了他的大副",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "胡安娜",
+     "q": "如果你真想离开这里，那就给我把罗盘修好。",
+     "src": "story2/EP-ST-1 别了，盐漠__NBT.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "伊西多，要不要和我们一起出海？",
+     "src": "story2/EP-ST-2 倾泻腐朽的花__NBT.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "你可以当我的大副吗？",
+     "src": "story2/EP-ST-3 别了，大地__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "棘刺",
+   "b": "安纳斯塔西奥",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "执裁官为罗盘追杀他，被他一剑刺进脖颈",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安纳斯塔西奥",
+     "q": "伊西多，你已经两次几乎杀死我，从未有人做到过。",
+     "src": "story2/EP-7 我的罗盘__END.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "安纳斯塔西奥，你是真的不配死去，还是太想活着了？",
+     "src": "story2/EP-8 见证，征服，定义__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "最后一句话说出口的同时，伊西多已将剑送入安纳斯塔西奥的脖颈。",
+     "src": "story2/EP-8 见证，征服，定义__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "胡安娜",
+   "b": "哈维尔",
+   "kind": "养育",
+   "strength": 1,
+   "summary": "她养大的孩子，带头反了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "哈维尔",
+     "q": "当我的母亲离开我，你牵起我的手，告诉我从此你就是我的家人。",
+     "src": "story2/EP-5 熄灭过去的灯__END.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "小哈，我不明白，究竟是怎样的不满让你与我走到这一步。",
+     "src": "story2/EP-5 熄灭过去的灯__END.wiki"
+    },
+    {
+     "who": "哈维尔",
+     "q": "不要迁怒剩下的那些船员……是我带领着他们背叛你的。",
+     "src": "story2/EP-8 见证，征服，定义__BEG.wiki"
+    }
+   ],
+   "note": "后来变了：他夺罗盘、把审判庭引进船队；决斗他输了，她没杀他，反而认他做新首领。",
+   "src_parts": [
+    "recheck",
+    "iberia-1-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "胡安娜",
+   "b": "科鲁兹",
+   "kind": "爱人",
+   "strength": 1,
+   "summary": "他被海嗣吞掉，她把那海嗣关了多年才送走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "胡安娜",
+     "q": "科鲁兹拿自己当诱饵，把它引入洞窟，他们一起被困在了这里。",
+     "src": "story2/EP-4 重逢不乏意外__BEG.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "我没法亲手去杀……哪怕我知道那是一只海嗣。我爱他，正如我深爱过去那些远航的时日。",
+     "src": "story2/EP-4 重逢不乏意外__BEG.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "很抱歉，一直将你关在这不见天日的地洞。",
+     "src": "story2/EP-5 熄灭过去的灯__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "胡安娜",
+   "b": "蒂奇",
+   "kind": "看着长大的部下",
+   "strength": 1,
+   "summary": "蒂奇抗命带人折返，把被关的胡安娜救出",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蒂奇",
+     "q": "记得小时候，您抱着我，指着远处说，继续往前，就能看到比天空还要湛蓝的海洋。",
+     "src": "story2/EP-2 腿部拆卸疗法__BEG.wiki"
+    },
+    {
+     "who": "蒂奇",
+     "q": "当然，小子，但我不在乎罗盘，我只在乎胡安娜女士。",
+     "src": "story2/EP-5 熄灭过去的灯__BEG.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "小珍珠……宝宝呢？你们不该回来的。",
+     "src": "story2/EP-6 若退路在燃烧__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "西尔弗",
+   "b": "安纳斯塔西奥",
+   "kind": "同僚反目",
+   "strength": 1,
+   "summary": "西尔弗拦着不让救他，他活着回来杀了西尔弗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "西尔弗",
+     "q": "而你，安纳斯塔西奥，你只看得见自己偏执而古板的信仰。",
+     "src": "story2/EP-ST-2 倾泻腐朽的花__NBT.wiki"
+    },
+    {
+     "who": "安纳斯塔西奥",
+     "q": "当你一次又一次地阻止教士们来救我，当你肆无忌惮地在内心想象我的死亡……你是在谋求什么？",
+     "src": "story2/EP-ST-2 倾泻腐朽的花__NBT.wiki"
+    },
+    {
+     "who": "哈维尔",
+     "q": "没什么阴谋，鲁斯，西尔弗死了，安纳斯塔西奥杀的。",
+     "src": "story2/EP-7 我的罗盘__BEG.wiki"
+    }
+   ],
+   "note": "起初西尔弗谢他帮镇上围剿海盗，想送他一束花；后来为要不要留下盐船和船员谈崩。",
+   "src_parts": [
+    "recheck",
+    "iberia-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "温蒂",
+   "b": "佩尼亚所长",
+   "kind": "祖孙",
+   "strength": 1,
+   "summary": "爷爷听到风声，动用人脉送她离开伊比利亚",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡利托",
+     "q": "佩尼亚所长提前听到了一些风声，他动用了能动用的所有人脉，送您离开了伊比利亚",
+     "src": "story2/温蒂__干员密录__2.wiki"
+    },
+    {
+     "who": "温蒂",
+     "q": "那句话是爷爷说的。说起来我当时劝了很久，想带他一起离开伊比利亚，但没有成功。",
+     "src": "story2/温蒂__干员密录__1.wiki"
+    },
+    {
+     "who": "卡利托",
+     "q": "还有您的爷爷，佩尼亚所长……研究所已经不复存在了",
+     "src": "story2/温蒂__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-19"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "温蒂",
+   "b": "卡利托",
+   "kind": "爷爷的旧部",
+   "strength": 1,
+   "summary": "他豁出命送她走，她反把他送上回乡的车",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡利托",
+     "q": "今天晚上，我就送您离开伊比利亚。",
+     "src": "story2/温蒂__干员密录__2.wiki"
+    },
+    {
+     "who": "温蒂",
+     "q": "小叶，将卡利托爷爷捆好，放进车厢里……小心点。",
+     "src": "story2/温蒂__干员密录__2.wiki"
+    },
+    {
+     "who": "温蒂",
+     "q": "他会送您回您的家乡……那个叫卢阿尔卡的小镇。我小时候就听您说过",
+     "src": "story2/温蒂__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "格劳克斯",
+   "kind": "好友",
+   "strength": 1,
+   "summary": "她的毒伤不到的好友，总来吃蛋糕",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格劳克斯",
+     "q": "唉，真希望能有更多人像安比尔一样，愿意来尝尝蓝毒的手艺。这么好吃的蛋糕每次都只有我独享，稍微有点负罪感呢。",
+     "src": "story2/蓝毒__干员密录__1.wiki"
+    },
+    {
+     "who": "蓝毒",
+     "q": "而且，现在我也没那么讨厌我自己了。除了博士，还有小格劳的功劳啊。",
+     "src": "story2/PL-ST4 遗落灯塔__NBT.wiki"
+    },
+    {
+     "who": "格劳克斯",
+     "q": "别想那么多，蓝毒，你本就是我们的一员。",
+     "src": "story2/蓝毒__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "深靛",
+   "b": "灯塔老师",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "教她守灯塔，又赶她出去看世界",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "老师说，她必须离开岩湾镇，认识更多人，经历更多事，才有资格回来接替自己。",
+     "src": "ops2/深靛.wiki"
+    },
+    {
+     "who": "深靛",
+     "q": "可老师把我赶了出来。她说我需要多看看这片大地，才能守好海边一隅。所以，我来到了这里。",
+     "src": "ops2/深靛__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "这是在她离开故乡灯塔时，她的老师亲手交予她的。",
+     "src": "ops2/深靛.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安哲拉",
+   "b": "莫妮卡",
+   "kind": "收留者和保镖",
+   "strength": 1,
+   "summary": "离家出走被她收留，做了她保镖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安哲拉",
+     "q": "我和莫妮卡在伊比利亚时是一起生活的，照顾这个作息毫不规律又多事的女人真是一件麻烦的事。",
+     "src": "ops2/安哲拉__语音记录.wiki"
+    },
+    {
+     "who": "安哲拉",
+     "q": "我和家里的关系不好，没有去处，是她收留的我。",
+     "src": "ops2/安哲拉__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "伊比利亚出身，干员白炽的保镖，与白炽一同接受罗德岛的雇佣。",
+     "src": "ops2/安哲拉.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-26"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "海沫",
+   "b": "西塞罗",
+   "kind": "信徒和主教",
+   "strength": 1,
+   "summary": "吞掉要烧她母亲遗体的人，引她去变海嗣",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "主教爷爷就这么向我走来，他的身后蔓延着用星空与海洋共织成的活体地毯",
+     "src": "ops2/海沫.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当老人挥动起手臂，就像把人群啃去了一块一样。",
+     "src": "ops2/海沫.wiki"
+    },
+    {
+     "who": "海沫",
+     "q": "西塞罗爷爷离开了，我亲手证明了自己的盲目和无能……",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    }
+   ],
+   "note": "档案里只叫“主教爷爷”；海沫在《水月与深蓝之树》的一个结局里叫他西塞罗爷爷，两处对上。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "艾丽妮",
+   "b": "歌蕾蒂娅",
+   "kind": "同行者",
+   "strength": 2,
+   "summary": "教她怎么省力厮杀，训她不许优柔寡断",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "歌蕾蒂娅",
+     "q": "你太弱小，面对这些无止尽的怪物，你的动作应当更利落。省下呼吸的力气。",
+     "src": "story2/SN-5 灯塔控制室__END.wiki"
+    },
+    {
+     "who": "歌蕾蒂娅",
+     "q": "你的长官为你创造了前往斯图提斐拉的契机，接触阿戈尔的契机，不是为了让你这么优柔寡断。",
+     "src": "story2/SN-6 中央通道__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-26"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "艾丽妮",
+   "b": "凯尔希",
+   "kind": "引荐人",
+   "strength": 2,
+   "summary": "墓园里听完她的话，收她进罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "以及，罗德岛自然不会拒绝与一名出色的前审判官合作。",
+     "src": "story2/艾丽妮__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在“愚人号”事件后，辞去审判官职务，经凯尔希亲自推荐，现以审判庭信使的身份与罗德岛签订合作协议",
+     "src": "ops2/艾丽妮.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-23"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "流明",
+   "b": "斯卡蒂",
+   "kind": "救过她的同胞",
+   "strength": 2,
+   "summary": "愚人号沉后，驾小船救起她和同伴",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "幽灵鲨",
+     "q": "你一口气救下了三位深海猎人。作为阿戈尔人，你甚至可以以此受到执政官本人的表彰。",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    },
+    {
+     "who": "流明",
+     "q": "斯卡蒂、歌蕾蒂娅和幽灵鲨……我从没想过，有朝一日能与这些阿戈尔的大人物一起作战",
+     "src": "ops2/流明__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-46"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "罗宾",
+   "b": "絮雨",
+   "kind": "影友",
+   "strength": 2,
+   "summary": "罗宾约她下周六看电影，她应下了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗宾",
+     "q": "下周六，我打算借多媒体室放映《记忆漂流》。",
+     "src": "story2/絮雨__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在观影室偶遇絮雨小姐，和她一起看了一部很长的电影",
+     "src": "ops2/罗宾.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-34"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "圣徒卡门",
+   "b": "歌蕾蒂娅",
+   "kind": "谈判对手，结盟",
+   "strength": 2,
+   "summary": "在格兰法洛谈成合作，审判庭帮她找愚人号",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "圣徒卡门",
+     "q": "审判庭愿意与深海猎人合作，帮助她们找到那艘遗失的大船。",
+     "src": "story2/SN-ST-4 临海长街__NBT.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "那就让我们拭目以待吧，歌蕾蒂娅女士。",
+     "src": "story2/SN-2 广场南路__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "达里奥",
+   "b": "歌蕾蒂娅",
+   "kind": "同行，互相防着",
+   "strength": 2,
+   "summary": "他留下断后，让她带猎人坐船先走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大审判官达里奥",
+     "q": "足够了。带你的人离开这里。坐船走，否则你们确定不了方位。",
+     "src": "story2/SN-5 灯塔控制室__END.wiki"
+    },
+    {
+     "who": "歌蕾蒂娅",
+     "q": "好吧。努力活下来，大审判官。",
+     "src": "story2/SN-5 灯塔控制室__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-27"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "达里奥",
+   "b": "斯卡蒂",
+   "kind": "交过手",
+   "strength": 2,
+   "summary": "在盐风城和她打了一场，伤了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大审判官",
+     "q": "她受伤了，跑不了多远。",
+     "src": "story2/SV-4 海洋__BEG.wiki"
+    },
+    {
+     "who": "乌尔比安",
+     "q": "你打伤过斯卡蒂，奇怪，她一定是打算避战的。",
+     "src": "story2/SN-ST-4 临海长街__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-23"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "蒂亚戈",
+   "b": "圣徒卡门",
+   "kind": "仇人",
+   "strength": 2,
+   "summary": "蒂亚戈临死求问马琳的事，卡门不肯说",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蒂亚戈",
+     "q": "至少……马琳她……告诉我……",
+     "src": "story2/SN-8 观测所__END.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "得知真相无益于你苟延残喘的生命，蒂亚戈。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蒂亚戈",
+   "b": "极境",
+   "kind": "送终的人",
+   "strength": 2,
+   "summary": "老镇长死在他怀里，他替老人问出了真相",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "卡门扫视了一眼躺在极境怀里的老工人。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    },
+    {
+     "who": "极境",
+     "q": "我和蒂亚戈相处时间不长。但我刚才意识到……他不会诅咒伊比利亚。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-45"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "蒂亚戈",
+   "b": "阿玛雅",
+   "kind": "镇上的朋友",
+   "strength": 2,
+   "summary": "常找她求安心，她临别却勾起他恨审判庭",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蒂亚戈",
+     "q": "也许阿玛雅你能帮我，让我安心些……",
+     "src": "story2/SN-ST-1 古井__NBT.wiki"
+    },
+    {
+     "who": "阿玛雅",
+     "q": "那个雨夜，那些惩戒军，他们闯入镇上，撕碎房门。惨叫不绝于耳，盖过淅沥沥的雨点……",
+     "src": "story2/SN-ST-5 登陆点__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "极境",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "极境从乌尔比安手里救下他，又引荐他进岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "极境",
+     "q": "安静点好兄弟，我可是在救你。",
+     "src": "story2/SN-3 安静的步道__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "流明，经由极境以及凯尔希引荐，现作为罗德岛驻伊比利亚干员",
+     "src": "ops2/流明.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-44"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "流明",
+   "b": "幽灵鲨",
+   "kind": "救过她的人",
+   "strength": 2,
+   "summary": "驾小船出海碰运气，救回她和两位猎人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "幽灵鲨",
+     "q": "你一口气救下了三位深海猎人。作为阿戈尔人，你甚至可以以此受到执政官本人的表彰。",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "但劳伦缇娜小姐她们是我的朋友。您也是猎人，你们之间的故事，我大概知道一点。",
+     "src": "story2/BP-ST-2 如海流倒灌__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-23"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "流明",
+   "b": "歌蕾蒂娅",
+   "kind": "被他救回的同胞",
+   "strength": 2,
+   "summary": "她反对带他同行，最后是他驾船救回她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "歌蕾蒂娅",
+     "q": "我并不认为在厮杀中保护一个弱小的工人是什么高效的提议。",
+     "src": "story2/SN-ST-4 临海长街__NBT.wiki"
+    },
+    {
+     "who": "幽灵鲨",
+     "q": "你一口气救下了三位深海猎人。作为阿戈尔人，你甚至可以以此受到执政官本人的表彰。",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-25"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "极境",
+   "b": "圣徒卡门",
+   "kind": "对峙",
+   "strength": 2,
+   "summary": "蒂亚戈死后他追问真相，卡门说了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "极境",
+     "q": "卡门阁下，在看见家乡的诸多悲剧之后，您总不能……就叫我这么轻描淡写地无视。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "从格兰法洛带走的一百三十余名阿戈尔人中，有半数与深海教会牵连。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-40"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "流明",
+   "b": "阿玛雅",
+   "kind": "同镇的人",
+   "strength": 2,
+   "summary": "她替他支走教士，邀他一起译书，他推辞了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿玛雅",
+     "q": "乔迪，既然你是这里唯一的阿戈尔人，你愿意协助我进行翻译工作吗？",
+     "src": "story2/流明__干员密录__1.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "谢谢您的好意，但我……我得先做好护工的工作。",
+     "src": "story2/流明__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "凯尔希",
+   "b": "达里奥",
+   "kind": "押送她的人",
+   "strength": 2,
+   "summary": "她自愿代猎人受审，他放走猎人押走她",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "我可以代受审问。我可以梳理来龙去脉。你能得到你需要的信息。",
+     "src": "story2/SV-ST-2 侥幸离去__NBT.wiki"
+    },
+    {
+     "who": "大审判官",
+     "q": "所以你希望我把这几个人驱逐出境？",
+     "src": "story2/SV-ST-2 侥幸离去__NBT.wiki"
+    }
+   ],
+   "note": "盐风城里只称“大审判官”；他是艾丽妮的老师，后来在格兰法洛才写出达里奥这个名字。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "流明",
+   "kind": "引路人",
+   "strength": 2,
+   "summary": "她替他争到上船的机会，后来引荐他进罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "如果他是布雷奥甘的后人呢？",
+     "src": "story2/SN-ST-4 临海长街__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "流明，经由极境以及凯尔希引荐，现作为罗德岛驻伊比利亚干员",
+     "src": "ops2/流明.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "阿玛雅",
+   "b": "昆图斯",
+   "kind": "同教的主教",
+   "strength": 2,
+   "summary": "一起拿幽灵鲨做实验，她嫌他急于求成",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿玛雅",
+     "q": "所以说你不理解，昆图斯。",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    },
+    {
+     "who": "阿玛雅",
+     "q": "昆图斯稍显急于求成，而他的这一脾性，不仅导致了他的失败，更是他仍旧生而为人的证明。",
+     "src": "story2/SN-ST-7 宴会厅__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-24"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "阿玛雅",
+   "b": "乌尔比安",
+   "kind": "互相利用的敌人",
+   "strength": 2,
+   "summary": "靠她上了愚人号，放话很快会杀她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "古怪的猎人",
+     "q": "我会杀死你，很快，阿玛雅。",
+     "src": "story2/SN-2 广场南路__END.wiki"
+    },
+    {
+     "who": "阿玛雅",
+     "q": "怎么，没有我，你根本不可能顺利抵达斯图提斐拉号。",
+     "src": "story2/SN-5 灯塔控制室__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-15"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "阿玛雅",
+   "b": "艾丽妮",
+   "kind": "敌人",
+   "strength": 2,
+   "summary": "说她老师的死毫无意义，她当场顶回去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿玛雅",
+     "q": "他的牺牲毫无意义，艾丽妮。",
+     "src": "story2/SN-ST-10 甲板室__NBT.wiki"
+    },
+    {
+     "who": "审判官艾丽妮",
+     "q": "长官的死一定是有意义的。审判庭不存在“无意义的牺牲”。",
+     "src": "story2/SN-ST-10 甲板室__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿玛雅",
+   "b": "歌蕾蒂娅",
+   "kind": "敌人",
+   "strength": 2,
+   "summary": "在船上现身，劝她去听海嗣的话，随后脱身",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿玛雅",
+     "q": "不过您真打算回阿戈尔吗？您真没有半点心思……去听一听使者们的话？",
+     "src": "story2/SN-ST-7 宴会厅__NBT.wiki"
+    },
+    {
+     "who": "阿玛雅",
+     "q": "再会了，歌蕾蒂娅。你让我有些遗憾，不过无妨，也许有一个突破口就是好的。",
+     "src": "story2/SN-ST-7 宴会厅__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-28"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "阿方索",
+   "b": "圣徒卡门",
+   "kind": "旧友",
+   "strength": 2,
+   "summary": "得知他在船上熬了六十多年，卡门说不出话",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "圣徒卡门",
+     "q": "阿方索他……这不可能！",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "我们已故的友人阿方索已经向我们展现了收复国土的意义。",
+     "src": "story2/YW-8 鳞的记忆__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-43"
+   ],
+   "checked": true
+  },
+  {
+   "a": "艾丽妮",
+   "b": "阿方索",
+   "kind": "后辈和旧英雄",
+   "strength": 2,
+   "summary": "他拖住海嗣，沉船前要她回陆上讲他的事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "船长阿方索",
+     "q": "哈……多可笑！记住吧，艾丽妮！去陆上歌颂阿方索的事迹！",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    },
+    {
+     "who": "审判官艾丽妮",
+     "q": "你……您如果真的是阿方索阁下。",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "艾丽妮",
+   "b": "加西亚",
+   "kind": "救命恩人",
+   "strength": 2,
+   "summary": "变成怪物的大副开口说话，替她挡下海嗣",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大副",
+     "q": "我……救你。别让……他知道。",
+     "src": "story2/SN-8 观测所__END.wiki"
+    },
+    {
+     "who": "审判官艾丽妮",
+     "q": "你……刚才弹了一段，伊比利亚军歌……？你……为什么？",
+     "src": "story2/SN-7 黄金回廊__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "阿方索",
+   "b": "幽灵鲨",
+   "kind": "较劲的对手",
+   "strength": 2,
+   "summary": "比着猎海嗣，沉船时她答应他护住艾丽妮",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "幽灵鲨",
+     "q": "证明我不是海嗣之后，您愿意把船借给我们吗？",
+     "src": "story2/SN-ST-9 主舰桥__NBT.wiki"
+    },
+    {
+     "who": "船长阿方索",
+     "q": "保护好这个伊比利亚人。她可游不回去。",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "乌尔比安",
+   "b": "加西亚",
+   "kind": "送它最后一程",
+   "strength": 2,
+   "summary": "它将被同化时他赶到，告诉它死时仍是人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乌尔比安",
+     "q": "……你是以人类的身份死去的。加西亚。",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "乌尔比安注视着仿佛相拥的二者沉入海底。",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-08"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "艾丽妮",
+   "b": "安妮塔",
+   "kind": "互相救过",
+   "strength": 2,
+   "summary": "安妮塔替她砸过恐鱼，她替居民挡落石",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "审判官艾丽妮",
+     "q": "你也帮我打过恐鱼。就当交换了。",
+     "src": "story2/SV-9 笃信者__BEG.wiki"
+    },
+    {
+     "who": "安妮塔",
+     "q": "呃，审判官帮我们挡下了？",
+     "src": "story2/SV-9 笃信者__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "旅骨",
+   "b": "艾丽妮",
+   "kind": "岛民和信使",
+   "strength": 2,
+   "summary": "替同胞来问判决，她说判他们留下建港都",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "纳乔",
+     "q": "艾丽妮长官，我约您来就是想问问，那些曾经参与袭击的同胞……",
+     "src": "story2/YW-ST-3 留给明天__NBT.wiki"
+    },
+    {
+     "who": "艾丽妮",
+     "q": "他们将用自己的双手建设这座他们的祖辈建造的城市，让它变得更像岛民心中的样子，也变得更好。",
+     "src": "story2/YW-ST-3 留给明天__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流明",
+   "b": "布雷奥甘",
+   "kind": "误认的先人",
+   "strength": 2,
+   "summary": "曾以为是他后人，靠他的习惯绕开封锁",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乔迪",
+     "q": "我刚刚搜索了船舶设计师布雷奥甘——我曾以为他是我的先人。我看到了他的相貌，听到了他的录音，见到了他做过的设计……",
+     "src": "story2/BP-3 如海雪纷散__END.wiki"
+    },
+    {
+     "who": "乔迪",
+     "q": "布雷奥甘先生参与过这座塔的工程重构……那么或许，只是或许，我有一个很笨的方法。",
+     "src": "story2/BP-ST-2 如海流倒灌__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-21"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "艾丽妮",
+   "b": "斐戴拉",
+   "kind": "同僚",
+   "strength": 2,
+   "summary": "送去铁匣，没说出里面关的是海嗣",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斐戴拉",
+     "q": "这个铁匣子里面的，就是圣徒阁下想让船厂接手的东西——",
+     "src": "story2/YW-3 破手铐__END.wiki"
+    },
+    {
+     "who": "艾丽妮",
+     "q": "是的。其实……其实圣徒阁下还说——",
+     "src": "story2/YW-3 破手铐__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德·托莱多",
+   "b": "斐戴拉",
+   "kind": "船厂上司",
+   "strength": 2,
+   "summary": "饶过她行骗，给她船厂的活",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斐戴拉",
+     "q": "来船厂报到吧，我们用得上她。",
+     "src": "story2/YW-2 浮浮沉沉__END.wiki"
+    },
+    {
+     "who": "斐戴拉",
+     "q": "如果不是我仁慈，你此刻应该已经身在牢狱之中。",
+     "src": "story2/YW-5 三岔路口__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德·托莱多",
+   "b": "圣徒卡门",
+   "kind": "自首的人和圣徒",
+   "strength": 2,
+   "summary": "她自首丢了港都坐标，他放她去赎罪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特菲",
+     "q": "圣徒阁下，我、我本就打算去审判庭自首！是我恢复了海图系统的功能，是我看着港都的坐标消失！",
+     "src": "story2/YW-7 殉葬品__BEG.wiki"
+    },
+    {
+     "who": "圣徒卡门",
+     "q": "去践行你阐释的经义吧，伊比利亚人。",
+     "src": "story2/YW-7 殉葬品__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "德·托莱多",
+   "b": "萨尔瓦多",
+   "kind": "骗子和信徒",
+   "strength": 2,
+   "summary": "从捕鳞钩下救他，想让他信自己不信念珠",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特菲",
+     "q": "船厂封锁的时候我发现萨尔瓦多不见了，就出去找。他被一个岛民堵在巷子里，手里拿着念珠。",
+     "src": "story2/YW-5 三岔路口__END.wiki"
+    },
+    {
+     "who": "特菲",
+     "q": "萨尔瓦多，如果我向你证明，我能成为那个点亮海图的人呢？",
+     "src": "story2/YW-5 三岔路口__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "圣徒卡门",
+   "b": "斐戴拉",
+   "kind": "师生",
+   "strength": 2,
+   "summary": "没告诉她铁匣里是海嗣，被人拿来动摇她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "圣徒卡门",
+     "q": "我了解我的学生，她对审判庭过分忠诚。在一切尘埃落定之前，她不会知道自己接手的是什么。",
+     "src": "story2/YW-5 三岔路口__BEG.wiki"
+    },
+    {
+     "who": "斐戴拉",
+     "q": "不！圣徒阁下不会向我隐瞒如此重要的事。",
+     "src": "story2/YW-6 大人物__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "奥卢斯",
+   "b": "阿奎拉",
+   "kind": "导师与追随者",
+   "strength": 2,
+   "summary": "阿奎拉认他作导师，为替同伴保密死在狱中",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥卢斯",
+     "q": "别担心，我是阿奎拉的导师，我会帮助你。",
+     "src": "story2/YW-3 破手铐__BEG.wiki"
+    },
+    {
+     "who": "奥卢斯",
+     "q": "所以她做了选择，她死在了狱中，为了保守一个秘密。",
+     "src": "story2/YW-3 破手铐__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-40"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "旅骨",
+   "b": "德鲁莎",
+   "kind": "暗中相助",
+   "strength": 2,
+   "summary": "把他按进水里躲盘查，后来识破他撒谎",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "德鲁莎",
+     "q": "不好意思啊，把你按进水里的时候有点急，手没伤着吧？",
+     "src": "story2/YW-ST-1 羽兽盘旋__NBT.wiki"
+    },
+    {
+     "who": "德鲁莎",
+     "q": "你不也辜负了同胞的心意，那个叫纳乔的孩子，他根本不擅长说谎，你倒是没想过牵连他。",
+     "src": "story2/YW-2 浮浮沉沉__END.wiki"
+    }
+   ],
+   "note": "启动仪式那场只写“技术工”，靠右手是假肢、喊奶奶、在打捞中心做工认出是纳乔。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "极境",
+   "b": "瑰盐",
+   "kind": "老板和伙计",
+   "strength": 2,
+   "summary": "她用三天咸鳞汁买下他，哗变时他替她出头",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕斯卡拉",
+     "q": "三天份的咸鳞汁，账记在我的名字下面，成交？",
+     "src": "story2/EP-4 重逢不乏意外__BEG.wiki"
+    },
+    {
+     "who": "极境",
+     "q": "不是，她就是一个小丫头，你们这是干什么？",
+     "src": "story2/EP-5 熄灭过去的灯__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-09"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "温蒂",
+   "kind": "同伴",
+   "strength": 2,
+   "summary": "她推迟回罗德岛，留下修他要出海的船",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "温蒂",
+     "q": "我刚才和胡安娜女士还有棘刺商量了一下，他们打算出海，但是现在船只受损严重。",
+     "src": "story2/EP-8 见证，征服，定义__END.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "我想要温蒂能平安回去继续她的研究，想要极境赶上他念叨了很久的那场演唱会。",
+     "src": "story2/EP-7 我的罗盘__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-10"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "圣徒卡门",
+   "kind": "招揽者和拒绝者",
+   "strength": 2,
+   "summary": "亲自去找他，想让他替审判庭办事，被拒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "您还是去见那位年轻的所谓‘豪胆船长’了，卡门阁下。",
+     "src": "ops_new/引星棘刺.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "以审判庭的名义行动……他就不会对我们构成威胁，甚至，可以成为我们的助力。”“那么，他作何回应？”“呵，他拒绝了。",
+     "src": "ops_new/引星棘刺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "棘刺",
+   "b": "费利佩",
+   "kind": "帮忙的同乡",
+   "strength": 2,
+   "summary": "帮他在被淡忘的纪念日放白天的烟花",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "棘刺",
+     "q": "我只是帮忙。费利佩的想法很好，现在只差最后的调整。",
+     "src": "story2/棘刺__干员密录__1.wiki"
+    },
+    {
+     "who": "费利佩",
+     "q": "再配合上棘刺先生帮忙制作的药剂，明天我们一定能给大家一个惊喜！",
+     "src": "story2/棘刺__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑰盐",
+   "b": "蒂奇",
+   "kind": "照顾过她的人",
+   "strength": 2,
+   "summary": "背着重伤的蒂奇，死也不肯放下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蒂奇",
+     "q": "帕斯卡拉，你把我放下，自己先跑……快！",
+     "src": "story2/EP-7 我的罗盘__END.wiki"
+    },
+    {
+     "who": "帕斯卡拉",
+     "q": "你把你的毯子给我盖，把你的水给我喝，还哄我睡觉……",
+     "src": "story2/EP-7 我的罗盘__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑰盐",
+   "b": "胡安娜",
+   "kind": "主顾",
+   "strength": 2,
+   "summary": "她替胡安娜偷来罗盘，事后被胡安娜保下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卑鄙的摊贩",
+     "q": "要不是我，你们的首领能拿到罗盘吗！",
+     "src": "story2/EP-ST-1 别了，盐漠__NBT.wiki"
+    },
+    {
+     "who": "伊西多",
+     "q": "我知道，是你为我们承受了船员们的愤怒，也是你保下了帕斯卡拉。",
+     "src": "story2/EP-6 若退路在燃烧__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑰盐",
+   "b": "安纳斯塔西奥",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "她偷走他守的罗盘，被他一路追进盐漠",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕斯卡拉",
+     "q": "天杀的执裁官简直阴魂不散，就连这毛都不长一根的破地方他也追得上来。",
+     "src": "story2/EP-1 倒悬苍白海上__BEG.wiki"
+    },
+    {
+     "who": "安纳斯塔西奥",
+     "q": "她的欲望又将帕斯卡拉拖入深渊，那个只是想吃饱的小女孩，如今却为了荣华富贵而盗窃审判庭的禁物。",
+     "src": "story2/EP-7 我的罗盘__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "胡安娜",
+   "b": "西尔弗",
+   "kind": "对头",
+   "strength": 2,
+   "summary": "他带人埋伏，抢走她拼死猎来的盐鳞",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "胡安娜",
+     "q": "审判庭的，你带着我的猎物想去哪里啊？",
+     "src": "story2/EP-3 大出血的舞步__END.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "是你啊，小西尔弗……还以为你当了证裁官能有多大长进",
+     "src": "story2/EP-3 大出血的舞步__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "哈维尔",
+   "b": "鲁斯",
+   "kind": "同伙",
+   "strength": 2,
+   "summary": "一起反了首领，卖掉船各走各路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "哈维尔",
+     "q": "鲁斯，消息我已经让人递出去了，护送的队伍马上就准备好",
+     "src": "story2/EP-5 熄灭过去的灯__BEG.wiki"
+    },
+    {
+     "who": "鲁斯",
+     "q": "后来我觉得你也是个疯子，跟着你也不会安稳。",
+     "src": "story2/EP-ST-3 别了，大地__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "温蒂",
+   "b": "艾丽妮",
+   "kind": "审查者和被审查者",
+   "strength": 2,
+   "summary": "艾丽妮叫停审查，答应她不追究卡利托",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾丽妮",
+     "q": "结束对温蒂干员的资质审查吧，她已经证明了",
+     "src": "story2/温蒂__干员密录__2.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "与刚来罗德岛的艾丽妮干员和流明干员有过交流，大致了解了伊比利亚已经发生的事情和正在发生的事情。",
+     "src": "ops2/温蒂.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-32"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "温蒂",
+   "b": "絮雨",
+   "kind": "保密的朋友",
+   "strength": 2,
+   "summary": "答应替她保密，还帮她搭临时影院",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "温蒂",
+     "q": "那，需要我帮你保密吗？",
+     "src": "story2/絮雨__干员密录__1.wiki"
+    },
+    {
+     "who": "温蒂",
+     "q": "别担心，这些我应该能帮你做到。虽然跟我的部门不相关，但这只是个简单的小工程。",
+     "src": "story2/絮雨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-31"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "温蒂",
+   "b": "格劳克斯",
+   "kind": "同乡朋友",
+   "strength": 2,
+   "summary": "聊起家乡，发现两人记得的完全不同",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格劳克斯",
+     "q": "偶尔，我和温蒂会聊起来。哪怕我们都是在伊比利亚长大的阿戈尔人，我发现她眼里的伊比利亚，都和我眼里的完全不同。",
+     "src": "story2/PL-ST4 遗落灯塔__NBT.wiki"
+    },
+    {
+     "who": "温蒂",
+     "q": "和格劳克斯约好的自动化工程实验时间差不多快到了，博士有兴趣一起去看看吗？",
+     "src": "ops2/温蒂__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-36"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "深靛",
+   "kind": "好友",
+   "strength": 2,
+   "summary": "初见拿毒箭抵着她，后来成了好友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "深靛",
+     "q": "不过，一开始的时候，她不知道我是敌是友，一度把弩箭架在我脖子上来着。",
+     "src": "story2/深靛__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "不，请别误会。我并不准备在她身上做实验。她是我的好友，我也并非这样的人。",
+     "src": "ops2/深靛.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "格劳克斯",
+   "b": "深靛",
+   "kind": "好友",
+   "strength": 2,
+   "summary": "她想研究灯塔核心，深靛听了要进罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格劳克斯",
+     "q": "可能……唔，如果你没意见的话，我想带回罗德岛，和可露希尔小姐一起研究一下。",
+     "src": "story2/PL-ST4 遗落灯塔__NBT.wiki"
+    },
+    {
+     "who": "艾莉亚",
+     "q": "你们真的可以让灯塔重新亮起来吗？",
+     "src": "story2/PL-ST4 遗落灯塔__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "深靛",
+   "b": "艾丽妮",
+   "kind": "同乡",
+   "strength": 2,
+   "summary": "怕她怪罪朋友，刚缓过来就追去求情",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "深靛",
+     "q": "艾丽妮小姐，请千万不要怪罪蓝毒和格劳克斯她们，她们不是故意的！",
+     "src": "story2/深靛__干员密录__1.wiki"
+    },
+    {
+     "who": "深靛",
+     "q": "你和我以前见过的其他审判官……确实不太一样。",
+     "src": "story2/深靛__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蓝毒",
+   "b": "安比尔",
+   "kind": "同队队友",
+   "strength": 2,
+   "summary": "包里备着解毒剂，还是吃了她两块蛋糕",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安比尔",
+     "q": "这些解毒剂是我之前就开好的，毕竟过几天我们要一起出外勤嘛……",
+     "src": "story2/蓝毒__干员密录__1.wiki"
+    },
+    {
+     "who": "安比尔",
+     "q": "以前听古米说起过蓝毒的手艺，没想到比我想象的还好吃",
+     "src": "story2/蓝毒__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-24"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "特米米",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "借时装杂志给她看，听她诉苦，约她试衣服",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特米米",
+     "q": "请问是蓝毒姐姐吗，我叫特米米。",
+     "src": "story2/特米米__干员密录__1.wiki"
+    },
+    {
+     "who": "蓝毒",
+     "q": "我想带特米米去试一下衣服，您要是方便的话——",
+     "src": "story2/特米米__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-33"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "絮雨",
+   "b": "洛拉",
+   "kind": "医患",
+   "strength": 2,
+   "summary": "陪快失明的女孩看完一场电影",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蜜莓",
+     "q": "对了，你之前说带洛拉去看电影，是说周六的那场放映会吗？",
+     "src": "story2/絮雨__干员密录__1.wiki"
+    },
+    {
+     "who": "洛拉",
+     "q": "谢谢你呀，医生，陪了我这么长时间。",
+     "src": "story2/絮雨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-26"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "没写"
+   ]
+  },
+  {
+   "a": "絮雨",
+   "b": "傀影",
+   "kind": "医患",
+   "strength": 2,
+   "summary": "私下替他治伤，劝他放假去看场电影",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "傀影",
+     "q": "要求絮雨小姐进行治疗的是我。",
+     "src": "story2/傀影__干员密录__1.wiki"
+    },
+    {
+     "who": "絮雨",
+     "q": "接下来的假期，就请傀影先生好好休息吧。",
+     "src": "story2/傀影__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-20"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "科鲁兹",
+   "kind": "跟他学剑的人",
+   "strength": 2,
+   "summary": "跟吞掉他的海嗣学剑，最后用剑结束了它",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊西多",
+     "q": "我在它身上找到了一把刀，上边刻着科鲁兹的名字……",
+     "src": "story2/EP-5 熄灭过去的灯__BEG.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "我很高兴，能遇到那孩子，能让你死于一场堂堂正正的剑术对决。",
+     "src": "story2/EP-5 熄灭过去的灯__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "波登可",
+   "b": "蓝毒",
+   "kind": "教她烘焙的人",
+   "strength": 3,
+   "summary": "蓝毒教她做饼干，她加进金线菊做成花饼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蓝毒",
+     "q": "我只是教了波登可怎么做饼干而已，怎么将鲜花的花蕊加进去，是她自己摸索的。",
+     "src": "story2/波登可__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-04"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "红豆",
+   "b": "棘刺",
+   "kind": "合不来",
+   "strength": 3,
+   "summary": "她拉他去帮博士，他说没必要，她气走了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红豆",
+     "q": "咦，是棘刺，吓我一跳……既然你也在这，就说明你也是日落即逝的歌迷咯？",
+     "src": "story2/OF-ST6 邂逅潮声__NBT.wiki"
+    },
+    {
+     "who": "红豆",
+     "q": "我和你这人，绝对合不来！帮个忙而已哪需要想那么多啊！",
+     "src": "story2/OF-ST6 邂逅潮声__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "布雷奥甘",
+   "b": "阿方索",
+   "kind": "造船的人和船长",
+   "strength": 3,
+   "summary": "阿方索临终前想起造船人落寞的神色",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "加西亚的手的温度，布雷奥甘的落寞神色，卡门的笑容。",
+     "src": "story2/SN-10 礼仪广场__END.wiki"
+    },
+    {
+     "who": "船长阿方索",
+     "q": "你们……认识那个造船的？",
+     "src": "story2/SN-10 礼仪广场__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-20"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "安哲拉",
+   "kind": "同乡",
+   "strength": 3,
+   "summary": "给她的弩加了仿铳效果，她在甲板乱射",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "棘刺",
+     "q": "试试手。我刚给她的弩加了点新东西，仿拉特兰铳的射击效果。",
+     "src": "story2/FA-ST3 不知返__NBT.wiki"
+    },
+    {
+     "who": "极境",
+     "q": "还不是安哲拉她突然用墨弹一通乱射，我一时没反应过来才会失手啊！",
+     "src": "story2/FA-ST3 不知返__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-45"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "棘刺",
+   "b": "苦艾",
+   "kind": "请托",
+   "strength": 3,
+   "summary": "答应替她保养父亲留下的法杖",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "苦艾",
+     "q": "其实是有关武器的保养，有些想向棘刺先生请教的地方……",
+     "src": "story2/FA-ST3 不知返__NBT.wiki"
+    },
+    {
+     "who": "棘刺",
+     "q": "正好最近我有新想法，如果你能放心交给我，可以试试。",
+     "src": "story2/FA-ST3 不知返__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-46"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "瑰盐",
+   "b": "可露希尔",
+   "kind": "被抓现行的小偷",
+   "strength": 3,
+   "summary": "偷手链被拍下，罚她照样编三百条",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "为了让瑰盐吸取教训，可露希尔决定让她照着那条手链的样子认认真真再编上三百条，随后全部拿去卖掉。",
+     "src": "ops2/瑰盐.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-24"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "瑰盐",
+   "b": "艾丽妮",
+   "kind": "舞伴",
+   "strength": 3,
+   "summary": "跳完舞才知道对方是审判庭的人",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "瑰盐",
+     "q": "绝对不要和他们扯上关系！欸？你说刚才和我跳舞的小鸟就是？",
+     "src": "ops2/瑰盐__语音记录.wiki"
+    }
+   ],
+   "note": "语音只叫“小鸟”。艾丽妮是黎博利，又是审判庭派到罗德岛的信使，幽灵鲨也叫她小鸟。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "胡安娜",
+   "b": "奥卢斯",
+   "kind": "旧识",
+   "strength": 3,
+   "summary": "凭一枚金币认出他的学生",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "胡安娜",
+     "q": "我认识金币原来的主人，奥卢斯，他是那一派中最有才的炼金术师。",
+     "src": "story2/EP-2 腿部拆卸疗法__BEG.wiki"
+    },
+    {
+     "who": "胡安娜",
+     "q": "况且那小家伙还用着和奥卢斯一样的剑术，言谈举止也有些相似。",
+     "src": "story2/EP-2 腿部拆卸疗法__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-02"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "傀影",
+   "kind": "战友",
+   "strength": 3,
+   "summary": "他替她挡下一箭，她托人送胸针道谢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "亚叶",
+     "q": "蓝毒说，你帮她挡下了一支弩箭。",
+     "src": "story2/傀影__干员密录__1.wiki"
+    },
+    {
+     "who": "亚叶",
+     "q": "这枚胸针，是她赠送给你的礼物，请你收下。",
+     "src": "story2/傀影__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "斯卡蒂",
+   "kind": "没问出口的事",
+   "strength": 3,
+   "summary": "走廊上撞见她，想问海怪的事又没敢问",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蓝毒",
+     "q": "有一次，我在走廊上撞见了干员斯卡蒂。在那一瞬间，这些藏在我心底的问题浮了起来。",
+     "src": "story2/PL-ST4 遗落灯塔__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-48"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "深海色",
+   "b": "格劳克斯",
+   "kind": "朋友",
+   "strength": 3,
+   "summary": "两人互为友人，格劳克斯多半默默看她画画",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "干员格劳克斯，少数几位愿意试吃蓝毒小姐的甜点的干员之一。与干员深海色互为友人，不过多数时候只是默默看着深海色小姐作画。",
+     "src": "ops2/格劳克斯.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-47"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "伊比利亚"
+   ]
+  }
+ ]
+}

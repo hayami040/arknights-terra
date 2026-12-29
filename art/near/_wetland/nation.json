@@ -1,0 +1,147 @@
+{
+ "id": "sami",
+ "name": "萨米",
+ "color": "#a4bfd8",
+ "camera": {
+  "target": [
+   474.5,
+   133
+  ],
+  "dist": 106,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 12,
+  "color": [
+   1,
+   0.97,
+   0.93
+  ]
+ },
+ "hero": "chapat",
+ "cities": {
+  "chapat": {
+   "name": "察帕特",
+   "at": [
+    464.5,
+    156.5
+   ],
+   "r": 10,
+   "sit": 8
+  },
+  "zedi": {
+   "name": "泽地部族",
+   "at": [
+    476,
+    142
+   ],
+   "r": 6.5,
+   "sit": 55
+  },
+  "zushu": {
+   "name": "族树",
+   "at": [
+    454.6,
+    131
+   ],
+   "r": 6.8
+  },
+  "yanku": {
+   "name": "冬牙群山",
+   "at": [
+    475.2,
+    114.6
+   ],
+   "r": 7.4,
+   "sit": 55,
+   "hz": 1
+  }
+ },
+ "hamlets": {
+  "shaosuo": {
+   "at": [
+    494,
+    146
+   ],
+   "r": 3.2
+  },
+  "dujia_e": {
+   "at": [
+    487,
+    150
+   ],
+   "r": 2.8,
+   "sit": 78
+  },
+  "dujia_w": {
+   "at": [
+    445,
+    148
+   ],
+   "r": 2.8,
+   "sit": 78
+  },
+  "yaosai": {
+   "at": [
+    463,
+    105
+   ],
+   "r": 2.8,
+   "sit": 45
+  }
+ },
+ "gain": {
+  "chapat": 4.1,
+  "zedi": 3.4,
+  "zushu": 3.6,
+  "yanku": 2.4,
+  "dujia_e": 3.2,
+  "dujia_w": 4.6,
+  "shaosuo": 1.6,
+  "yaosai": 1.8
+ },
+ "glow": {
+  "chapat": "#e08a3c",
+  "zedi": "#b8602c"
+ },
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "curve": {},
+ "labels": {
+  "chapat": [
+   0.165,
+   0.016
+  ],
+  "zedi": [
+   0.071,
+   0.041
+  ],
+  "zushu": [
+   -0.05,
+   0.12
+  ],
+  "yanku": [
+   0.14,
+   0.28
+  ]
+ },
+ "out_len": 120,
+ "rim": false,
+ "relief": 1.6,
+ "hero_foot": "#1a2430",
+ "city_tint": [
+  1.03,
+  0.99,
+  0.94
+ ],
+ "grey_tint": 0.3,
+ "line_shadow": "#273044",
+ "scale": 0.3680555555555555,
+ "note": "wetland 推近用的副本，由 art/near/_push/new.py 从 art/near/sami/ 复制。镜头在 view_1.json 起的几份里"
+}

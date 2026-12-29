@@ -1,0 +1,236 @@
+/* 莱茵生命的界面。颜色照《莱茵生命：访问》和《大地巡旅》6_007：暖灰纸、近黑、灰绿的米色，橙只给关系线 */
+
+.org.rhine {
+  --paper: #ebeae6;
+  --black: #080b0b;
+  --linen: #d3d1be;
+  --white: #f6f5f1;
+  --ink: #171716;
+  --soft: #56544e;
+  --orange: #ee7a2b;
+  --orange-deep: #c9570f;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 calc(var(--u) * 15px)/1.5 "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.rhine a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.rhine i, .rhine em { font-style: normal; }
+.rhine h1, .rhine h2 { text-wrap: balance; }
+.rhine .filters { position: absolute; }
+.rhine .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* 纸底：中间亮一点，压着大徽记的水印和纸的颗粒 */
+.rhine .paper {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(70% 80% at 50% 44%, #f2f1ee 0%, #edece8 45%, #e5e3de 100%);
+}
+.rhine .paper::after { content: ""; position: absolute; inset: 0; background: url(img/grain.webp) 0 0 / 160px; opacity: .5; }
+.rhine .watermark { position: absolute; width: 74vh; right: -13vh; top: -15vh; fill: #fff; opacity: .52; }
+
+.rhine .slabs, .rhine .wires { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.rhine .slabs { visibility: hidden; }
+
+/* 档案那一页左边的竖线：牌就挂在这条线上，换人时线不动 */
+.rhine .spine {
+  position: absolute;
+  left: var(--line-x, 0);
+  top: 0;
+  width: 1.5px;
+  height: 100%;
+  background: var(--ink);
+  transform: translateX(-50%) scaleY(var(--line, 0));
+  transform-origin: 50% 0;
+}
+
+.rhine .wires path { fill: none; stroke: var(--ink); stroke-width: calc(var(--u) * 1.6px); stroke-linejoin: miter; }
+
+/* ---------- 关系线 ---------- */
+
+.rhine .bonds, .rhine .guests, .rhine .plates { position: absolute; inset: 0; pointer-events: none; }
+.rhine .bonds { z-index: 2; }
+.rhine .guests { z-index: 3; }
+.rhine .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; cursor: default; }
+.rhine .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.rhine .bond path { fill: none; stroke-linecap: butt; }
+.rhine .bond .core { stroke: var(--orange); }
+.rhine .bond.s2 .core { stroke: var(--orange-deep); }
+.rhine .bond .end { fill: var(--orange); }
+.rhine .bond.s2 .end { fill: var(--orange-deep); }
+.rhine .bond .hit { stroke: transparent; stroke-width: 18px; pointer-events: stroke; }
+
+/* ---------- 科室牌 ---------- */
+
+.rhine .plate { position: absolute; left: 0; top: 0; display: block; pointer-events: auto; outline: none; transform-origin: 50% 50%; }
+.rhine .plate .body { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.rhine .plate .shade { position: absolute; inset: 0; box-shadow: 0 1px 2px rgb(58 50 38 / .22), 0 calc(var(--u) * 10px) calc(var(--u) * 26px) rgb(82 70 52 / .24); }
+.rhine .plate .face { position: relative; flex: 0 0 67%; display: grid; place-items: center; overflow: hidden; }
+.rhine .plate .strip { position: relative; flex: 1; padding: calc(var(--u) * 8px) calc(var(--u) * 12px) 0; display: grid; align-content: start; white-space: nowrap; }
+.rhine .plate.center .face { flex-basis: 74%; }
+.rhine .plate b { min-height: 1.3em; font-size: max(13px, calc(var(--u) * 16px)); font-weight: 600; line-height: 1.3; }
+.rhine .plate i { font-size: max(12px, calc(var(--u) * 13px)); line-height: 1.45; transform-origin: 0 50%; }
+.rhine .plate.center b { font-size: calc(var(--u) * 20px); }
+.rhine .plate.center i { font-size: max(12px, calc(var(--u) * 14px)); }
+.rhine .stamp { display: block; }
+.rhine .mark { display: block; width: 100%; height: auto; overflow: visible; }
+
+.rhine .research .face, .rhine .center .face, .rhine .service .strip { background: var(--black) 50% 50% / calc(var(--u) * 260px); color: var(--white); }
+.rhine .research .strip, .rhine .center .strip, .rhine .service .face { background: var(--linen) url(img/linen.webp) 0 0 / 260px; color: var(--ink); }
+.rhine .research .mark, .rhine .center .mark { fill: var(--white); }
+.rhine .service .mark { fill: var(--black); }
+.rhine .center .face { background-size: calc(var(--u) * 380px); }
+
+/* 书里每块牌左上角都有一小条反色的标签，一半露在牌外面 */
+.rhine .tab { position: absolute; left: 3.4%; top: calc(var(--u) * -4px); width: 45.8%; height: calc(var(--u) * 7px); background: var(--linen); }
+.rhine .center .tab { top: calc(var(--u) * -6px); height: calc(var(--u) * 11px); }
+.rhine .service .tab { background: var(--black); }
+
+/* 和现在这个人没关系的牌，蒙成一块磨砂白板 */
+.rhine .blank { position: absolute; inset: calc(var(--u) * -6px - 1px) -1px -1px; background: rgb(243 242 238 / .88); opacity: 0; }
+
+/* 片子里挂在竖线上的牌有一圈细白边 */
+.rhine .plate .frame { position: absolute; inset: 0; outline: calc(var(--u) * 1.4px) solid #fbfaf8; opacity: 0; }
+.rhine .plate .ring { position: absolute; inset: calc(var(--u) * -6px); border: calc(var(--u) * 3px) solid var(--orange); opacity: 0; pointer-events: none; }
+.rhine .plate:focus-visible .ring { opacity: 1 !important; }
+.rhine .plate:focus-visible:not(.chosen) .ring { border-color: var(--ink); border-width: 2px; }
+.rhine .plate .body, .rhine .plate .shade { transition: translate .18s ease-out; }
+
+/* 已经选中的牌上露出“档案”：再点一下就抽出来 */
+.rhine .plate em { position: absolute; right: calc(var(--u) * 12px); top: calc(var(--u) * 8px); display: flex; align-items: center; gap: 4px; font-size: max(12px, calc(var(--u) * 13px)); font-weight: 600; opacity: 0; }
+.rhine .arrow { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+@media (hover: hover) {
+  .rhine .plate:hover .body, .rhine .plate:hover .shade { translate: 0 calc(var(--u) * -3px); }
+}
+
+/* ---------- 头像 ---------- */
+
+.rhine .guest { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: auto; outline: none; }
+.rhine .guest .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
+.rhine .guest span { position: absolute; top: calc(var(--r) + 4px); left: 0; transform: translateX(-50%); font-size: max(13px, calc(var(--u) * 14px)); font-weight: 600; line-height: 1.4; white-space: nowrap; }
+.rhine .guest em { position: absolute; top: calc(var(--r) + 25px); left: 0; transform: translateX(-50%); display: none; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; white-space: nowrap; color: var(--orange-deep); }
+.rhine .guest.chosen em { display: flex; }
+.rhine .hex .back { fill: #3b424c; }
+.rhine .hex .edge { fill: none; stroke: #7389ab; stroke-width: 9; }
+.rhine .hex .ink { fill: #101313; }
+.rhine .hex .sign { fill: var(--white); }
+.rhine .hex .unknown { fill: rgb(120 112 98 / .16); }
+.rhine .guest.chosen .edge { stroke: var(--orange); }
+.rhine .guest.chosen .ink { stroke: var(--orange); stroke-width: 6; }
+.rhine .hex .focus { fill: none; stroke: var(--ink); stroke-width: 5; opacity: 0; }
+.rhine .guest:focus-visible .focus { opacity: 1; }
+
+/* ---------- 指到线出的那句话：黑条写谁和谁，下面白底写什么事 ---------- */
+
+.rhine .say {
+  position: absolute;
+  z-index: 7;
+  left: 0;
+  top: 0;
+  margin: 0;
+  display: grid;
+  justify-items: start;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .16s, visibility 0s .16s;
+}
+.rhine .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.rhine .say b { background: var(--black); color: var(--white); padding: 2px 12px; font-size: 14px; font-weight: 600; line-height: 24px; }
+.rhine .say span { background: #fbfaf8; padding: 8px 12px; font-size: 16px; line-height: 24px; text-wrap: pretty; box-shadow: 0 8px 24px rgb(82 70 52 / .2); }
+
+/* ---------- 左上角的名字、左下角回去的路 ---------- */
+
+.rhine .brand { position: absolute; z-index: 6; left: calc(var(--u) * 48px); top: calc(var(--u) * 40px); margin: 0; display: flex; align-items: center; gap: calc(var(--u) * 16px); outline: none; }
+.rhine .brand .emblem { height: calc(var(--u) * 28px); width: auto; fill: var(--ink); }
+.rhine .brand .wordmark { height: calc(var(--u) * 26px); width: auto; fill: var(--ink); }
+
+.rhine .ways { position: absolute; z-index: 6; left: calc(var(--u) * 48px); bottom: calc(var(--u) * 32px); display: grid; gap: 8px; }
+/* 样子在 site/style.css 的 .leave，这里在浅纸底上去掉字影 */
+.rhine .leave { --leave-shade: none; --leave-arrow-shade: none; font-size: max(14px, calc(var(--u) * 15px)); }
+
+/* ---------- 档案 ---------- */
+
+.rhine .file { position: absolute; z-index: 5; visibility: hidden; display: grid; grid-template-columns: calc(var(--u) * 294px) minmax(0, 1fr); }
+.rhine .file.bare { background: #f1f0ec; box-shadow: 0 10px 40px rgb(82 70 52 / .22); }
+.rhine .who { position: relative; padding: calc(var(--u) * 48px) 0 0 calc(var(--u) * 40px); }
+/* 头像后面那张淡蓝的衬纸，片子里每位主任背后都有 */
+.rhine .portrait { height: calc(var(--u) * 296px); width: calc(var(--u) * 256px); display: grid; place-items: center; background: linear-gradient(160deg, #dbe6e6, #c9d8d8); box-shadow: 0 6px 20px rgb(82 90 88 / .18); }
+.rhine .hex.large { width: calc(var(--u) * 190px); height: calc(var(--u) * 219.4px); margin-top: calc(var(--u) * -12px); }
+.rhine .hex.large .edge { stroke-width: 6; }
+.rhine .file h2 { position: relative; width: max-content; max-width: calc(var(--u) * 290px); margin: calc(var(--u) * -32px) 0 0 calc(var(--u) * -16px); padding: 0 calc(var(--u) * 16px); background: var(--black) url(img/black-3.webp) 40% 30% / 480px; color: var(--white); font-size: calc(var(--u) * 24px); font-weight: 600; line-height: calc(var(--u) * 48px); outline: none; white-space: nowrap; box-shadow: 0 8px 20px rgb(40 36 28 / .24); }
+.rhine .who p { margin: 0 0 0 calc(var(--u) * -16px); width: calc(var(--u) * 272px); padding: calc(var(--u) * 16px); background: #fbfaf8; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.65; text-wrap: pretty; box-shadow: 0 8px 20px rgb(82 70 52 / .12); }
+
+.rhine .scroll { position: relative; min-width: 0; min-height: 0; margin: calc(var(--u) * 36px) calc(var(--u) * 40px) calc(var(--u) * 36px) calc(var(--u) * 40px); }
+.rhine .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.rhine .list::-webkit-scrollbar { display: none; }
+.rhine .list[data-more-above] { --above: 40px; }
+.rhine .list[data-more-below] { --below: 56px; }
+.rhine .list { display: grid; grid-template-columns: calc(var(--u) * 26px + 8px) minmax(calc(var(--u) * 80px), max-content) minmax(0, 1fr) auto 16px; align-content: start; }
+/* 几列对着整张单子排，名字长短不一也不错位 */
+.rhine .list ul, .rhine .list li, .rhine .list a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.rhine .list ul { list-style: none; margin: 0; padding: 0; }
+.rhine .list .beyond { margin-top: calc(var(--u) * 24px); }
+.rhine .list li { border-bottom: .5px solid rgb(74 66 52 / .26); text-wrap: pretty; }
+.rhine .list li:first-child { border-top: .5px solid rgb(74 66 52 / .26); }
+.rhine .list, .rhine .list ul, .rhine .list li, .rhine .list a { column-gap: calc(var(--u) * 12px); }
+.rhine .list a { align-items: center; min-height: calc(var(--u) * 38px); padding: 4px 0; outline: 2px solid transparent; outline-offset: -2px; }
+.rhine .list .hex { width: calc(var(--u) * 26px); height: calc(var(--u) * 30px); margin-left: 8px; }
+.rhine .list .edge { stroke-width: 11; }
+.rhine .list b { font-weight: 400; font-size: max(14px, calc(var(--u) * 16px)); white-space: nowrap; }
+.rhine .list .strong b { font-weight: 600; }
+.rhine .list span { font-size: max(14px, calc(var(--u) * 15px)); line-height: 1.45; }
+.rhine .list i { font-size: max(12px, calc(var(--u) * 14px)); color: var(--soft); white-space: nowrap; }
+.rhine .list .arrow { grid-column: 5; color: rgb(74 66 52 / .5); }
+.rhine .list a:hover { background: rgb(255 255 255 / .62); }
+.rhine .list a:hover .arrow { color: var(--orange-deep); }
+.rhine .list a:focus-visible { outline-color: var(--ink); }
+
+.rhine .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fbfaf8; color: var(--ink); box-shadow: 0 4px 12px rgb(82 70 52 / .24); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.rhine .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.rhine .more.up { top: 0; }
+.rhine .more.down { bottom: 0; }
+.rhine .list[data-more-above] ~ .up, .rhine .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+/* Safari 的 pretty 会把中文每一行都排短，退回普通折行（和 site/style.css 里同一条） */
+@supports (hanging-punctuation: first) { .rhine :is(.who p, .list li, .say span) { text-wrap: wrap; } }
+
+/* ---------- 竖窄窗 ---------- */
+
+.rhine[data-mode="tall"] .spine { top: 52px; height: auto; bottom: 60px; }
+.rhine[data-mode="tall"] .brand { left: 20px; top: 16px; gap: 8px; }
+.rhine[data-mode="tall"] .brand .emblem { height: 20px; }
+.rhine[data-mode="tall"] .brand .wordmark { height: 18px; }
+.rhine[data-mode="tall"] .ways { left: 20px; bottom: 8px; grid-auto-flow: column; }
+.rhine[data-mode="tall"] .plate .strip { padding: 4px 6px 0; }
+.rhine[data-mode="tall"] .plate b { font-size: 14px; }
+.rhine[data-mode="tall"] .plate i { font-size: 12px; line-height: 1.3; }
+.rhine[data-mode="tall"] .plate em { top: 5px; right: 6px; }
+.rhine[data-mode="tall"] .guest span { font-size: 13px; }
+.rhine[data-mode="tall"] .file { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); }
+.rhine[data-mode="tall"] .who { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 16px; padding: 24px 24px 0; }
+.rhine[data-mode="tall"] .portrait { width: 104px; height: 112px; grid-row: 1 / 3; }
+.rhine[data-mode="tall"] .hex.large { width: 78px; height: 90px; margin-top: 0; }
+.rhine[data-mode="tall"] .file h2 { margin: 0; font-size: 20px; line-height: 40px; padding: 0 12px; max-width: 100%; align-self: end; }
+.rhine[data-mode="tall"] .who p { margin: 0; width: auto; padding: 8px 12px; font-size: 14px; align-self: start; }
+.rhine[data-mode="tall"] .scroll { margin: 16px 20px 24px; }
+.rhine[data-mode="tall"] .list { grid-template-columns: 30px minmax(60px, max-content) minmax(0, 1fr) auto 12px; }
+.rhine[data-mode="tall"] :is(.list, .list ul, .list li, .list a) { column-gap: 8px; }
+.rhine[data-mode="tall"] .list a { min-height: 40px; }
+.rhine[data-mode="tall"] .list .hex { width: 26px; height: 30px; margin-left: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rhine .plate .body, .rhine .plate .shade, .rhine .say, .rhine .say.shown, .rhine .more { transition: none; }
+}
+
+/* “放回档案”随档案出现时淡入，不猛地冒出一个框 */
+@media (prefers-reduced-motion: no-preference) {
+  .rhine .leave { transition: opacity .18s; }
+  @starting-style { .rhine .leave { opacity: 0; } }
+}

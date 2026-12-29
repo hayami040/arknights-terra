@@ -1,0 +1,16 @@
+{
+ "near": "minos",
+ "city": "athenus",
+ "end": {
+  "at": [
+   386.66,
+   480.619,
+   4.773
+  ],
+  "h": 0.842
+ },
+ "smooth": [
+  "athenus"
+ ],
+ "levels": 7
+}

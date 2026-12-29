@@ -1,0 +1,108 @@
+{
+ "id": "laterano",
+ "name": "拉特兰",
+ "color": "#f0bf66",
+ "camera": {
+  "target": [
+   729,
+   475.5
+  ],
+  "dist": 156,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 55,
+  "energy": 4.0,
+  "color": [
+   1,
+   0.95,
+   0.86
+  ]
+ },
+ "hero": "laterano",
+ "cities": {
+  "laterano": {
+   "name": "拉特兰",
+   "at": [
+    709.3,
+    479.2
+   ],
+   "r": 20,
+   "sit": 90,
+   "zh": 0.24
+  },
+  "requiem": {
+   "name": "安魂教堂",
+   "at": [
+    743.5,
+    452.5
+   ],
+   "r": 10.2,
+   "zh": 0.32
+  },
+  "ambrosius": {
+   "name": "安布罗修修道院",
+   "at": [
+    753,
+    483.5
+   ],
+   "r": 10.2,
+   "zh": 0.5
+  }
+ },
+ "hamlets": {
+  "farm": {
+   "at": [
+    780,
+    495
+   ],
+   "r": 4.6
+  },
+  "mine": {
+   "at": [
+    667,
+    446
+   ],
+   "r": 3.4
+  }
+ },
+ "gain": {
+  "laterano": 1.8,
+  "requiem": 2.0,
+  "ambrosius": 1.6,
+  "farm": 1.8,
+  "mine": 1.6
+ },
+ "glow": {},
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "sky": "#7fa3d2",
+ "sky_energy": 0.44,
+ "line_shadow": "#304461",
+ "rim": false,
+ "outside_cost": 0,
+ "people": {},
+ "curve": {},
+ "labels": {
+  "laterano": [
+   0.055,
+   0.039
+  ],
+  "requiem": [
+   0.06,
+   0.36
+  ],
+  "ambrosius": [
+   0.027,
+   0.143
+  ]
+ },
+ "hero_foot": "#3d4d2f",
+ "scale": 0.5416666666666666,
+ "note": "curia 推近用的副本，由 art/near/_push/new.py 从 art/near/laterano/ 复制。镜头在 view_1.json 起的几份里"
+}

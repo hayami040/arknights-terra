@@ -1,0 +1,137 @@
+@font-face { font-family: "Lungmen Signs"; src: url(fonts/lungmen-signs-bold.woff2) format("woff2"); font-weight: 700; }          /* 思源黑体的子集，许可在 fonts/LICENSE.txt */
+.org.lungmen {
+  --night: #12142b; --ring: #ef9189; --tube: #ff5fd6; --core: #ffe3f8; --words: #f4f5fb;
+  overflow: hidden; background: var(--night); color: var(--words);
+  font: 400 var(--font, 15px)/1.4 "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+}
+.lungmen a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.lungmen i, .lungmen em { font-style: normal; }
+.lungmen .brand { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); outline: none; }          /* 标题就是主楼上那块牌；这一份给读屏软件 */
+
+/* 街 */
+.lungmen .street, .lungmen .glows img { position: absolute; top: 0; left: 0; max-width: none; pointer-events: none; }
+.lungmen .night, .lungmen .shade { position: absolute; inset: 0; background: #0a0b1a; opacity: 0; pointer-events: none; }
+.lungmen .glows, .lungmen .boards { position: absolute; inset: 0; pointer-events: none; }
+.lungmen .glows img[hidden] { display: none; }
+.lungmen .board-sign { position: absolute; top: 0; left: 0; }
+.lungmen .board-sign img { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* 人 */
+.lungmen .crowd { position: absolute; inset: 0; pointer-events: none; }
+.lungmen .post { position: absolute; top: 0; left: -3px; width: 6px; background: linear-gradient(90deg, #0a0b16, #30344f 45%, #0a0b16); }
+.lungmen .post::after { content: ""; position: absolute; left: -10px; bottom: -4px; width: 26px; height: 8px; border-radius: 50%; background: #0a0b16; }
+.lungmen .post[hidden] { display: none; }
+.lungmen .person-link { position: absolute; top: 0; left: 0; z-index: 3; width: 0; height: 0; outline: none; pointer-events: auto; }
+.lungmen .person-link.away { z-index: 1; }
+.lungmen .crowd[inert] .person-link { pointer-events: none; }
+.lungmen .hex { display: block; overflow: visible; }
+.lungmen .person-link > .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); opacity: calc(1 - var(--pale, 0) * .8); }
+.lungmen .hex .seat { fill: #0b0c1c; stroke: #3a3e5e; stroke-width: 1.5; }
+.lungmen .seat, .lungmen .halo, .lungmen .halo-haze { pointer-events: none; }          /* 相邻两人之间那一小段线也要指得到 */
+.lungmen .hex .edge { fill: none; stroke: var(--ring); stroke-width: 7; }
+.lungmen .hex .ground { fill: #1a1d31; }
+.lungmen .hex .ground.gov { fill: #1f2670; }
+.lungmen .hex .ground.lgd { fill: #174a55; }
+.lungmen .hex .ground.pl { fill: #22308c; }
+.lungmen .hex .ground.slum { fill: #1c8a5c; }
+.lungmen .hex .unknown { fill: #262a40; }
+.lungmen .ink { fill: #f0f2fb; }
+.lungmen .hex .ink.slum { fill: #06160e; }
+.lungmen .ink .weave { opacity: .5; }
+.lungmen .halo, .lungmen .halo-haze { fill: none; stroke: var(--tube); stroke-width: 5; opacity: var(--halo, 0); }
+.lungmen .halo-haze { stroke-width: 16; opacity: calc(var(--halo, 0) * .28); }
+.lungmen .person-link:hover .edge { stroke: #ffc3bc; }
+.lungmen .person-link:focus-visible .seat { stroke: #fff; stroke-width: 6; }
+.lungmen .person-link > span { position: absolute; top: calc(var(--r) + 4px * var(--u)); left: 0; transform: translateX(-50%); font-weight: 600; white-space: nowrap; text-align: center; opacity: calc(1 - var(--pale, 0) * .5); text-shadow: 0 1px 3px #0a0b1a, 0 0 8px #0a0b1a; }
+.lungmen .person-link small { display: block; font-size: var(--small); font-weight: 400; line-height: 1.4; color: #cfd1e4; opacity: var(--was, 1); }
+.lungmen .person-link em { position: absolute; top: calc(var(--r) + 4px * var(--u) + var(--font) * 1.4); left: 0; transform: translateX(-50%); display: flex; align-items: center; gap: 2px; font-size: max(12px, calc(var(--u) * 13px)); font-weight: 600; white-space: nowrap; color: #ffb7ec; opacity: 0; text-shadow: 0 0 6px #0a0b1a; }
+.lungmen em svg, .lungmen .list a > svg:last-child, .lungmen .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.lungmen em svg { width: 12px; height: 12px; }
+
+/* 灯管：三层描边，不用模糊 */
+.lungmen .bond { position: absolute; inset: 0; z-index: 2; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.lungmen .bond[hidden] { display: none; }
+.lungmen .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lungmen .bond path { fill: none; stroke-linecap: round; }
+.lungmen .bond .haze { stroke: rgb(255 95 214 / .22); stroke-width: calc(var(--u) * (9px + var(--hot, 0) * 3px)); }
+.lungmen .bond .tube { stroke: var(--tube); stroke-width: calc(var(--u) * (2.6px + var(--hot, 0) * 1.4px)); }
+.lungmen .bond .core { stroke: none; }
+.lungmen .bond.s1 .haze { stroke-width: calc(var(--u) * (17px + var(--hot, 0) * 4px)); }
+.lungmen .bond.s1 .tube { stroke-width: calc(var(--u) * (5.4px + var(--hot, 0) * 1.4px)); }
+.lungmen .bond.s1 .core { stroke: var(--core); stroke-width: calc(var(--u) * 1.8px); }
+.lungmen .bond .hit { stroke: transparent; stroke-width: 18; pointer-events: stroke; cursor: help; }
+.lungmen .bond:focus-visible .tube { stroke: #fff; }
+.lungmen .say { position: absolute; top: 0; left: 0; z-index: 5; display: grid; gap: 2px; width: max-content; max-width: min(400px, calc(100% - 32px)); margin: 0; padding: 8px 12px; background: #0b0c1c; opacity: 0; visibility: hidden; transition: opacity .12s, visibility 0s .12s; pointer-events: none; }
+.lungmen .say.shown { opacity: 1; visibility: visible; transition: opacity .12s; }
+.lungmen .say b { font-size: 13px; font-weight: 600; color: #ffb7ec; }
+.lungmen .say span { font-size: 16px; line-height: 1.5; text-wrap: pretty; }
+
+/* 退回 */
+.lungmen .ways { position: absolute; left: 24px; bottom: 24px; z-index: 6; display: flex; gap: 12px; }
+.lungmen .ways .leave { color: var(--words); font-size: max(14px, calc(var(--u) * 14px)); }
+
+/* 档案舱（路线 1：深夜金属卷帘 + 曜石雾面玻璃 + 势力霓虹灯带） */
+.lungmen .file { position: absolute; z-index: 4; visibility: hidden; font-size: var(--font); --of: #0e1220; --accent: #8fa2cc; --accent-glow: rgb(143 162 204 / .28); }
+.lungmen .file[data-of="gov"] { --of: #101836; --accent: #84a4ff; --accent-glow: rgb(132 164 255 / .44); }
+.lungmen .file[data-of="lgd"] { --of: #0b2630; --accent: #4aeef5; --accent-glow: rgb(74 238 245 / .46); }
+.lungmen .file[data-of="pl"] { --of: #111b48; --accent: #4c7aff; --accent-glow: rgb(76 122 255 / .48); }
+.lungmen .file[data-of="lee"] { --of: #0f1814; --accent: #52e272; --accent-glow: rgb(82 226 114 / .44); }
+.lungmen .file[data-of="slum"] { --of: #0b261d; --accent: #6eb898; --accent-glow: rgb(110 184 152 / .12); }          /* 下城区不自发霓虹强光，仅保留冷白街灯微光 */
+.lungmen .file.moving { will-change: transform, opacity; }
+.lungmen .file.moving .door { will-change: transform; }
+.lungmen .file > *, .lungmen .room > * { position: absolute; }
+.lungmen .room { inset: var(--front) 0 var(--step); background: #0a0e1c url(img/shop-wall.webp) 50% 0 / 100% 100%; box-shadow: inset 0 0 0 1px rgb(168 188 240 / .16), 0 18px 46px #000c; overflow: hidden; }
+.lungmen .who { left: calc(var(--u) * 28px); top: calc(var(--roll) + var(--gap) + 6px); width: calc(var(--who) - var(--u) * 6px); }
+.lungmen .who p { margin: 0; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.6; color: #e2e8f8; text-wrap: pretty; text-shadow: 0 1px 2px #05070e; }
+.lungmen .blackboard { right: 20px; bottom: calc(var(--counter) + var(--gap)); left: calc(var(--who) + 40px); height: var(--board); background: #0c1020 url(img/shop-board.webp) 50% 50% / 100% 100%; box-shadow: inset 0 0 0 1px rgb(164 186 242 / .22), inset 0 1px 0 rgb(225 236 255 / .14), 0 4px 18px #0008; }
+.lungmen .counter { right: 0; bottom: 0; left: 0; height: var(--counter); background: #111626 url(img/shop-counter.webp) 50% 0 / 100% 100%; box-shadow: inset 0 1px 0 rgb(186 208 255 / .22); }
+.lungmen .lampshade { inset: 0; background: linear-gradient(180deg, var(--accent-glow), transparent 34%); opacity: .34; pointer-events: none; }
+.lungmen .doorway { inset: var(--front) 0 var(--step); overflow: hidden; pointer-events: none; }
+.lungmen .door { position: absolute; inset: 0; background: #1e2538 url(img/shop-door.webp) 50% 100% / 100% auto repeat-y; box-shadow: 0 8px 20px #000c; }
+.lungmen .grip { position: absolute; bottom: 7px; left: 50%; width: calc(var(--u) * 120px); height: 7px; margin-left: calc(var(--u) * -60px); background: linear-gradient(#647294, #1b2133); box-shadow: 0 1px 3px #000a; }
+.lungmen .slit { position: absolute; right: 0; bottom: 0; left: 0; z-index: 1; height: 3px; background: var(--accent); box-shadow: 0 0 12px var(--accent); opacity: 0; }
+.lungmen .plate { top: 0; right: 0; left: 0; display: flex; align-items: center; height: var(--front); padding: 5px; background: linear-gradient(180deg, color-mix(in srgb, var(--of) 86%, #1f2948), #080b16); box-shadow: inset 0 0 0 1px rgb(224 234 255 / .28), inset 0 -2px 0 0 var(--accent), 0 3px 16px var(--accent-glow), 0 8px 24px #000c; }
+.lungmen .crest { flex: none; display: grid; place-items: center; width: calc(var(--front) - 10px); height: calc(var(--front) - 10px); background: #eef2ff; }
+.lungmen .crest[hidden] { display: none; }
+.lungmen .crest svg { width: 100%; height: 100%; opacity: var(--words, 1); }
+.lungmen .crest .ink { fill: #0c101e; }
+.lungmen .plate h2 { flex: 1; min-width: 0; margin: 0 16px; font-size: calc(var(--front) * .45); font-weight: 600; line-height: 1.3; color: #f6f8ff; white-space: nowrap; outline: none; opacity: var(--words, 1); text-shadow: 0 1px 4px #050712; }
+.lungmen .plate small { margin-left: .7em; font-size: .52em; font-weight: 400; color: #b8c4e0; }
+.lungmen .whose { flex: none; margin-right: 24px; font-size: max(14px, calc(var(--u) * 17px)); color: #cdd8f2; opacity: var(--words, 1); }
+.lungmen .plate { --words: 1; }
+.lungmen .sill { right: calc(var(--u) * -14px); bottom: 0; left: calc(var(--u) * -14px); height: var(--step); background: linear-gradient(#536082, #171d30 32%, #090c18); box-shadow: 0 4px 12px #000a; }
+.lungmen .stand { left: calc(var(--u) * 24px + var(--who) / 2 - var(--face) * .866); bottom: var(--step); width: calc(var(--face) * 1.732); }
+.lungmen .stand .hex { width: 100%; }
+.lungmen .stand .seat { fill: #0d1222; stroke: var(--accent); stroke-width: 1.8; }
+.lungmen .spill { top: 100%; right: 4%; left: 4%; height: calc(var(--u) * 78px); background: radial-gradient(58% 100% at 50% 0, var(--accent-glow), transparent 72%); pointer-events: none; opacity: 0; }
+
+.lungmen .list { position: absolute; inset: 6px 4px; display: grid; grid-template: minmax(0, 1fr) / var(--column) minmax(0, 1fr); column-gap: var(--gap); padding: 0 calc(var(--gap) - 4px); outline: none; }
+.lungmen .single .list { grid-template-columns: minmax(0, 1fr); }
+.lungmen .list ul { min-width: 0; margin: 0; padding: 4px 0; list-style: none; }
+.lungmen .overflow .list { bottom: 40px; }
+.lungmen .beyond, .lungmen.tall .list { overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; }
+.lungmen .beyond::-webkit-scrollbar, .lungmen.tall .list::-webkit-scrollbar { display: none; }
+.lungmen.tall .list { display: block; }
+.lungmen.tall .beyond { overflow: visible; margin-top: var(--between); }
+.lungmen .list a { display: grid; grid-template-columns: 22px minmax(4em, max-content) minmax(0, 1fr) auto 10px; column-gap: 8px; align-items: center; height: var(--row); outline: none; color: #d6dff5; white-space: nowrap; }
+.lungmen .list .hex { width: 22px; height: 25.4px; }
+.lungmen .list .hex .edge { stroke-width: 11; }
+.lungmen .list b { font-weight: 400; color: #eef3ff; }
+.lungmen .list .strong b { font-weight: 700; color: #ffffff; }
+.lungmen .list i { font-size: 12.5px; color: #92a0c4; }
+.lungmen .here a { grid-template-columns: 22px minmax(4em, max-content) minmax(0, 1fr) 10px; }
+.lungmen .list a > svg:last-child { width: 12px; height: 12px; margin-left: -2px; color: #92a0c4; }
+.lungmen .list a:hover { background: rgb(148 184 255 / .12); }
+.lungmen .list a:focus-visible { box-shadow: inset 0 0 0 2px #fff; }
+.lungmen [data-more-below] .beyond, .lungmen.tall [data-more-below] .list { mask-image: linear-gradient(#000 calc(100% - 40px), transparent calc(100% - 4px)); }
+.lungmen [data-more-above] .beyond, .lungmen.tall [data-more-above] .list { mask-image: linear-gradient(transparent 4px, #000 40px); }
+.lungmen [data-more-above][data-more-below] .beyond, .lungmen.tall [data-more-above][data-more-below] .list { mask-image: linear-gradient(transparent 4px, #000 40px, #000 calc(100% - 40px), transparent calc(100% - 4px)); }
+.lungmen.tall .beyond.beyond { mask-image: none; }
+.lungmen .more { position: absolute; bottom: 5px; left: calc(var(--column) + var(--gap) * 2 + (100% - var(--column) - var(--gap) * 3) / 2); display: grid; place-items: center; width: 30px; height: 30px; margin-left: 4px; padding: 0; border: 0; border-radius: 50%; background: #161d34; color: #eef3ff; box-shadow: 0 2px 8px #0008; cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .15s, visibility 0s .15s; }
+.lungmen .more.up { margin-left: -34px; }
+.lungmen.tall .more { left: 50%; }
+.lungmen [data-more-below] .more.down, .lungmen [data-more-above] .more.up { opacity: 1; visibility: visible; transition: opacity .15s; }
+
+.lungmen.tall .who { left: calc(32px + var(--face) * 1.732 + 28px); top: calc(var(--roll) + var(--gap)); right: 32px; width: auto; height: calc(var(--intro) - 12px); display: grid; align-items: center; }
+.lungmen.tall .blackboard { right: 16px; bottom: var(--gap); left: 16px; }
+.lungmen.tall .stand { left: 32px; bottom: auto; top: calc(var(--front) + var(--roll) + var(--gap) + var(--intro) / 2 - 6px - var(--face)); }

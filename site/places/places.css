@@ -1,0 +1,71 @@
+/* 建筑档案。颜色、字都跟着地图：夜色的底，画里人名地名的那种米白，宋体。 */
+
+/* ---------- 近景上的提示，见 marks.js ---------- */
+
+.spot { position: absolute; padding: 0; outline: none; cursor: pointer; }
+.spot .area { fill: transparent; pointer-events: fill; }
+.spot .under { stroke: var(--line-glow); stroke-width: 14; opacity: 0; transition: opacity .18s; }
+.spot .outline { stroke: var(--line); stroke-width: 3.5; opacity: 0; transition: opacity .18s; }
+.spot .arrow { stroke: #f6eedd; stroke-width: 3.6; transition: transform .18s ease-out; }
+.spot .arrow.shade { stroke: rgb(6 9 13 / .75); stroke-width: 9; }
+.spot .name { fill: var(--ink); stroke: rgb(6 9 13 / .8); stroke-width: 7; paint-order: stroke; stroke-linejoin: round; font-size: 32px; letter-spacing: 2px; opacity: 0; transition: opacity .18s; }
+.spot.lit .under { opacity: .26; }
+.spot.lit .outline { opacity: .9; }
+.spot.lit .arrow { transform: translateX(5px); }
+.spot.lit .name { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .spot .arrow { transition: none; } }
+
+/* ---------- 档案，见 view.js ---------- */
+
+.places { --night: 7 10 14; user-select: none; overflow: hidden; }
+.places > * { position: absolute; }
+
+.places .veil { inset: 0; background: rgb(var(--night)); opacity: 0; }
+
+.places .scene { top: 0; left: 0; width: 3200px; height: 2000px; transform-origin: 0 0; will-change: transform, opacity; opacity: 0; }
+.places .pictures { position: absolute; inset: 0; opacity: 0; }
+.places .pictures.here { opacity: 1; }
+.places .pictures.late { transition: opacity .3s; }          /* 字已经出来了图才到：淡进来，不闪 */
+.places .ground { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.places .bright, .places .ink { opacity: 0; will-change: opacity; }
+.places .bright[hidden] { display: none; }
+/* 停稳时露在窗口里的图边化成夜色；退回近景时随暗度一起收掉，不让底下的静止画布从边上透出来 */
+.places .edges { position: absolute; inset: 0; pointer-events: none; opacity: 0; will-change: opacity; background:
+  linear-gradient(to right, rgb(var(--night) / var(--el, 0)), transparent 5%),
+  linear-gradient(to left, rgb(var(--night) / var(--er, 0)), transparent 5%),
+  linear-gradient(to bottom, rgb(var(--night) / var(--et, 0)), transparent 7%),
+  linear-gradient(to top, rgb(var(--night) / var(--eb, 0)), transparent 7%); }
+.places .edges[data-bare=""] { display: none; }
+.places .edges[data-bare~="left"] { --el: 1; }
+.places .edges[data-bare~="top"] { --et: 1; }
+.places .edges[data-bare~="right"] { --er: 1; }
+.places .edges[data-bare~="bottom"] { --eb: 1; }
+
+/* 光只留在这座建筑上。画成半径 100 像素的一小张，移动、变大都靠 transform，不用每一帧重画 */
+.places .light { top: -1200px; left: -1200px; width: 2400px; height: 2400px; will-change: transform, opacity; opacity: 0; background:
+  radial-gradient(circle 100px, rgb(var(--night) / 0) 42%, rgb(var(--night) / .16) 62%, rgb(var(--night) / .44) 84%, rgb(var(--night) / .62) 108%, rgb(var(--night) / .74) 150%); }
+
+/* 字的那一边沉得更深。--edge 是正文靠建筑那一头在哪，从那里开始往外化开 */
+.places .dusk { inset: 0; opacity: 0; --deep: rgb(var(--night) / .88), rgb(var(--night) / .78) var(--edge), rgb(var(--night) / .5) calc(var(--edge) + 7%), rgb(var(--night) / .2) calc(var(--edge) + 15%), transparent calc(var(--edge) + 25%); }
+.places .dusk.left { background: linear-gradient(to right, var(--deep)); }
+.places .dusk.right { background: linear-gradient(to left, var(--deep)); }
+.places .dusk.below { background: linear-gradient(to top, var(--deep)); }
+
+.places .entry { display: flex; flex-direction: column; font-size: var(--size); font-weight: 400; line-height: 1.95; user-select: text; -webkit-user-select: text; }
+.places .entry > * { flex: none; }
+.places h2 { margin: 0; width: max-content; max-width: 100%; font-size: 2.75em; font-weight: 900; line-height: 1.25; letter-spacing: .04em; text-wrap: balance; transform-origin: 0 0; outline: none; will-change: transform; }
+.places .what { margin: .5em 0 0; text-wrap: pretty; opacity: 0; font-weight: 700; color: rgb(246 238 221 / .72); }
+.places .entry .text { flex: 0 1 auto; min-height: 0; margin-top: 1.25em; opacity: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgb(246 238 221 / .4) transparent; }      /* 窗口很矮、字放不下时自己滚 */
+.places .text p { margin: 0; text-indent: 2em; text-align: justify; text-wrap: pretty; overflow-wrap: anywhere; }
+.places .text p:lang(zh) { text-spacing-trim: space-first; }
+
+.places .others a { position: absolute; top: 0; left: 0; padding: 8px 12px; font-size: 14px; font-weight: 700; white-space: nowrap; color: rgb(246 238 221 / .7); text-decoration: none; text-shadow: var(--ink-shade); }
+.places .others a:hover, .places .others a:focus-visible { color: var(--ink); }
+
+.places .others a:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; border-radius: 4px; }
+.places .others a[hidden] { display: none; }
+
+.places .leave { top: 16px; left: 20px; color: var(--ink); font-size: 16px; }
+
+/* Safari 的 pretty 会把中文每一行都排短，两端对齐时字距被撑开 */
+@supports (hanging-punctuation: first) { .places :is(p):lang(zh) { text-wrap: wrap; } }

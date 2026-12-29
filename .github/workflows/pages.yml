@@ -1,0 +1,41 @@
+# 自动上线：main 分支一有新内容，GitHub 就把 site/ 里的成品发布到 GitHub Pages（GitHub 免费放网页的地方）。
+# 网页没有打包这一步，发的就是仓库里的 site/。
+# 跑到哪了、哪里出错，看仓库网页的 Actions 那一栏。
+name: 上线
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:     # 也可以在 Actions 那一栏手动点 Run workflow
+
+permissions: {}
+
+# 一次只发一版：上一版没发完，新的排队等着
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: 发布
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read     # 读仓库里的文件
+      pages: write       # 往 GitHub Pages 上发
+      id-token: write    # 向 GitHub Pages 证明这一版是从这个仓库发出来的
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: 取仓库里的文件
+        uses: actions/checkout@v7
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: 发到 GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,144 @@
+/* 深池和塔拉。黑取自官方插画 Avg_59_i10 的四角，紫火取自骨架两边，黄火取自 Avg_59_i11 正中；纸照“手抄歌谣集” */
+
+.org.dublinn {
+  --night: #111515;
+  --bone: #e9e4da;
+  --violet: #8c74e0;
+  --amber: #f0ba56;
+  --ink: #261e17;
+  --brown: #785f3c;
+  --line: #ec9440;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--night);
+  color: var(--bone);
+  font: 400 15px/1.5 "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+}
+
+.dublinn a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.dublinn i, .dublinn em { font-style: normal; }
+.dublinn h1, .dublinn h2, .dublinn h3 { margin: 0; text-wrap: balance; }
+.dublinn .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.dublinn .plait { fill: none; stroke: currentColor; }
+
+.dublinn .scene, .dublinn .plain { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dublinn .plain { overflow: hidden; }
+.dublinn .plain[hidden], .dublinn .scene[hidden] { display: none; }
+.dublinn .plain img { position: absolute; max-width: none; }
+.dublinn .plain .still { mix-blend-mode: plus-lighter; }
+
+/* ---------- 左上角的名字、两边的名字、回去的路 ---------- */
+
+.dublinn .brand { position: absolute; z-index: 6; left: calc(var(--u) * 44px); top: calc(var(--u) * 32px); display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 700; line-height: 44px; letter-spacing: .04em; outline: none; }
+.dublinn .brand .mark { width: 44px; height: 44px; fill: var(--bone); }
+.dublinn .sides b { position: absolute; font-size: max(20px, calc(var(--u) * 26px)); font-weight: 700; line-height: 1.4; letter-spacing: .2em; transition: color .2s; }
+.dublinn .sides .pool { color: #a28ef0; }
+.dublinn .sides .tara { color: var(--amber); margin-right: -.2em; }
+.dublinn.picked .sides b { color: #8b8d90; }
+.dublinn .ways { position: absolute; z-index: 6; left: calc(var(--u) * 44px); bottom: calc(var(--u) * 32px); display: grid; justify-items: start; gap: 8px; }
+.dublinn .leave { font: 400 14px/24px "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; }
+
+/* ---------- 人 ---------- */
+
+.dublinn .faces, .dublinn .bonds { position: absolute; inset: 0; pointer-events: none; }
+.dublinn .bonds { z-index: 2; }
+.dublinn .faces { z-index: 3; }
+.dublinn .face { position: absolute; width: 0; height: 0; outline: none; pointer-events: auto; }
+.dublinn .faces[inert] .face { pointer-events: none; }
+.dublinn .face .hex { position: absolute; left: calc(var(--w) * -.5); top: calc(var(--w) * -.577); width: var(--w); height: calc(var(--w) * 1.1547); transition: translate .18s ease-out; }
+.dublinn .hex { overflow: visible; }
+.dublinn .hex .ground { fill: #1b1f29; }
+.dublinn .hex .edge { fill: none; stroke: var(--line); stroke-width: 7; }
+.dublinn .head .hex .edge { stroke-width: 5.4; }
+.dublinn .hex .focus { fill: none; stroke: #fff; stroke-width: 5; opacity: 0; }
+.dublinn .face:focus-visible .focus { opacity: 1; }
+.dublinn .hex .blank { fill: rgb(56 45 32 / .34); }
+.dublinn .hex .cold { fill: #545864; }
+.dublinn .hex .sign.pool { fill: #a28ef0; }
+.dublinn .hex .sign.tara { fill: var(--amber); }
+.dublinn .face .fire { position: absolute; left: calc(var(--w) * -1.35); top: calc(var(--w) * -.12); width: calc(var(--w) * 2.7); height: calc(var(--w) * 1.2); pointer-events: none; }
+.dublinn .fire .pool, .dublinn .fire .tara { position: absolute; inset: 0; background: url(img/glow-pool.webp) 0 0 / 100% 100% no-repeat; mix-blend-mode: plus-lighter; }
+.dublinn .fire .tara { background-image: url(img/glow-tara.webp); }
+.dublinn .face .name { position: absolute; top: calc(var(--w) * .577 + 4px); left: 0; transform: translateX(-50%); font-size: var(--type); font-weight: 600; line-height: 1.3; white-space: nowrap; text-shadow: 0 0 3px var(--night), 0 0 5px var(--night), 0 0 8px var(--night); }
+.dublinn .head .name { font-size: max(16px, calc(var(--u) * 18px)); font-weight: 700; }
+.dublinn .name em { position: absolute; left: calc(100% + 10px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 2px; font-size: max(14px, calc(var(--u) * 15px)); font-weight: 600; opacity: 0; transition: opacity .14s; }
+.dublinn .chosen .name em { opacity: 1; transition: opacity .14s .4s; }
+@media (hover: hover) { .dublinn .face:hover .hex { translate: 0 -3px; } }
+
+/* ---------- 关系线：一缕火 ---------- */
+
+.dublinn .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; cursor: default; transition: opacity .16s; }
+.dublinn .bond[hidden] { display: none; }
+.dublinn .bond.back { opacity: .5; }
+.dublinn .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.dublinn .bond .halo { fill-opacity: .12; stroke: inherit; stroke-width: 7; stroke-opacity: .06; stroke-linejoin: round; }
+.dublinn .bond.s2 .halo { stroke-width: 5; }
+.dublinn .bond.s2 .core { opacity: .92; }
+.dublinn .bond .hit { fill: none; stroke: transparent; stroke-width: 18px; pointer-events: stroke; }
+.dublinn .bond:focus-visible .core { fill: #fff; }
+
+/* 片子里的字幕条：旧金色的底，右端一小段编织纹 */
+.dublinn .say { position: absolute; z-index: 7; left: 0; top: 0; margin: 0; width: max-content; max-width: calc(100vw - 32px); padding: 4px 44px 4px 12px; background: #3a2f16; color: #fff; font-size: max(15px, calc(var(--u) * 17px)); line-height: 1.5; text-wrap: pretty; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.dublinn .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.dublinn .say b { margin-right: 12px; font-weight: 700; }
+.dublinn .say .plait { position: absolute; right: 6px; top: 50%; width: 28px; height: 28px; margin-top: -14px; color: #a07a2c; stroke-width: 1.6; }
+
+/* ---------- 档案：几张没装订的手抄散页 ---------- */
+
+.dublinn .file { position: absolute; z-index: 5; inset: 0; visibility: hidden; color: var(--ink); font-size: var(--text); pointer-events: none; }
+.dublinn .file:not([inert]) .paper.n1, .dublinn .file:not([inert]) .paper.n2:not(.empty) { pointer-events: auto; }
+.dublinn .paper { position: absolute; z-index: 1; }
+.dublinn .paper.n2 { z-index: 2; }
+.dublinn .paper.n1 { z-index: 3; }
+.dublinn .skin { position: absolute; inset: -4px; background: url(img/paper-1.webp) 0 0 / 100% 100% no-repeat; transform: rotate(var(--tilt, 0deg)); }
+.dublinn .n2 .skin { background-image: url(img/paper-2.webp); }
+.dublinn .n3 .skin { background-image: url(img/paper-3.webp); }
+.dublinn .skin.dim { filter: brightness(.2) saturate(.6); }
+.dublinn .lit, .dublinn .text { position: absolute; inset: 0; }
+.dublinn .text { display: grid; grid-template-rows: auto minmax(0, 1fr); padding: var(--pad) 0 calc(var(--pad) * .5); }
+.dublinn .n2 .text { grid-template-rows: minmax(0, 1fr); }
+.dublinn .who { padding: 0 var(--pad) 14px; }
+.dublinn .file h2 { font-size: calc(var(--text) * 2); font-weight: 700; line-height: 1.2; outline: none; }
+.dublinn .file h2 small { margin-left: .8em; font-size: calc(var(--text) + 1px); font-weight: 400; }
+.dublinn .who p { margin: 6px 0 0; font: 400 calc(var(--text) + 1px)/1.6 "Kaiti SC", "KaiTi", "STKaiti", serif; text-wrap: pretty; }
+.dublinn .file h3 { padding: 0 0 8px; font-size: calc(var(--text) + 4px); font-weight: 700; line-height: 1.4; }
+.dublinn .n1 .list h3 { margin-top: 24px; }
+.dublinn .n1 .plait { position: absolute; right: 8px; bottom: 22px; width: 24px; height: auto; color: var(--brown); stroke-width: 2.4; opacity: .55; pointer-events: none; }
+.dublinn .tight .plait { display: none; }
+
+.dublinn .scroll { position: relative; min-width: 0; min-height: 0; }
+.dublinn .list { position: absolute; inset: 0; overflow: auto; padding: 0 calc(var(--pad) - 8px); scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.dublinn .n2 .list { padding-left: 48px; }
+.dublinn .list::-webkit-scrollbar { display: none; }
+.dublinn .list[data-more-above] { --above: 40px; }
+.dublinn .list[data-more-below] { --below: 56px; }
+.dublinn .list ul { margin: 0; padding: 0; list-style: none; }
+.dublinn .n2 .list h3, .dublinn .n1 .list h3 { padding-left: 8px; }
+.dublinn .list a { display: grid; grid-template: auto auto / 30px minmax(0, 1fr) auto 16px; column-gap: 12px; align-content: center; align-items: center; min-height: var(--row); padding: 2px 8px; outline: 2px solid transparent; outline-offset: -2px; }
+.dublinn .list .hex { grid-row: 1 / 3; width: 30px; height: 34.6px; }
+.dublinn .list .hex .edge { stroke: none; }
+.dublinn .list .hex .focus { display: none; }
+.dublinn .list b { grid-area: 1 / 2; font-weight: 400; font-size: calc(var(--text) + 1px); line-height: 1.4; white-space: nowrap; }
+.dublinn .list .strong b { font-weight: 700; }
+.dublinn .list span { grid-area: 2 / 2 / 3 / 4; line-height: 1.4; text-wrap: pretty; }
+.dublinn .list i { grid-area: 1 / 3; font-size: max(14px, calc(var(--text) - 1px)); white-space: nowrap; }
+.dublinn .list .arrow { grid-area: 1 / 4 / 3 / 5; color: rgb(38 30 23 / .5); }
+.dublinn .list a:hover { background: rgb(255 250 238 / .3); }
+.dublinn .list a:hover .arrow { color: var(--ink); }
+.dublinn .list a:focus-visible { outline-color: var(--ink); }
+.dublinn .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #d8cfc2; cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.dublinn .more.up { top: 0; }
+.dublinn .more.down { bottom: 0; }
+.dublinn .list[data-more-above] ~ .up, .dublinn .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+.dublinn .portrait { position: absolute; left: 0; top: 0; aspect-ratio: 1 / 1.1547; transform-origin: 0 0; }
+.dublinn .portrait .hex { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dublinn .portrait .hex .edge { stroke-width: 3.6; }
+.dublinn .portrait .cold, .dublinn .portrait.pool .sign.tara, .dublinn .portrait.tara .sign.pool, .dublinn .list .cold { display: none; }
+.dublinn .portrait .ember { position: absolute; left: -85%; top: 36%; width: 270%; height: 104%; background: url(img/glow-pool.webp) 0 0 / 100% 100% no-repeat; opacity: .8; }
+.dublinn .portrait .ember.tara { background-image: url(img/glow-tara.webp); }
+
+@media (prefers-reduced-motion: reduce) {
+  .dublinn .face .hex, .dublinn .name em, .dublinn .chosen .name em, .dublinn .sides b { transition: none; }
+}

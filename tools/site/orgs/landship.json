@@ -1,0 +1,89 @@
+{
+  "id": "landship",
+  "name": "罗德岛本舰",
+  "place": "rhodes",
+  "city": "罗德岛本舰",
+  "building": "ship",
+  "note": "2026-12-28 方案设计定稿。26 人照 docs/次级势力/名单.md 第 2 节。分块依据都核过原文：lead：不是部门，是舱室“舰桥”。博士在行动指挥平台指挥（《大地巡旅》6_061），阿米娅在舰桥下令（story2/VI-ST2），凯尔希“我一直在舰桥监控”（4-5 官僚主义 BEG）。凯尔希同时是医疗部总负责人（ops2/凯尔希），所以医疗部不写 head。elite：迷迭香、真言、煌、机械师、逻各斯、电弧档案写“所属组织=罗德岛-精英干员”；Ace story_text/6-2 BEG；Scout story_text/JT8-2 END（间接）；Outcast ops2/琴柳；Misery ops2/号角。放在船身底下第一层，是推的：凯尔希约煌谈当精英干员时说“到舰桥下层来……我们会在那里等你”（story2/煌__干员密录__1）。medical：书 6_061 医疗中心和住院部在中层甲板后方。Lancet-2 档案只写“医疗机器人”，照关系文件归这里。engineering：书 6_062 下层甲板除工程部外很少有人出入；主管可露希尔 6_055。THRM-EX 原文没有写部门，照关系文件；Friston-3 档案里有“工程部智能作业平台实验室”。Whitesmith 是工坊前任主人（ops2/机械师），已去世，不写头衔。sweep：主管阿斯卡纶 6_053；红 ops2/红。放在上层甲板：书 6_061“各部门办公室所在之处”，放在船尾是推的。名字用代号；有原文的本名写在 extra.real，档案里写在代号下面：煌（ops_new/烛煌__语音记录）、电弧（ops2/电弧）、迷迭香（story2/CW-6）、逻各斯（ops2/逻各斯，和卡兹戴尔城那家一致）。Whitesmith 已去世，介绍里没写到，补在 extra.fate（ops2/机械师__语音记录：“用钢铁泛起的每一抹光来纪念她”）。没有干员头像的六位用官方徽记：Ace、Scout、Outcast、Misery 用精英干员 E.O. 徽记，博士、Whitesmith 用罗德岛总徽记的塔楼（工程部没找到官方徽记）。",
+  "sections": {
+    "lead": {
+      "name": "舰桥",
+      "deck": 0
+    },
+    "elite": {
+      "name": "精英干员",
+      "deck": 1
+    },
+    "medical": {
+      "name": "医疗部",
+      "deck": 2
+    },
+    "engineering": {
+      "name": "工程部",
+      "head": "可露希尔",
+      "deck": 3
+    },
+    "sweep": {
+      "name": "S.W.E.E.P.",
+      "head": "阿斯卡纶",
+      "deck": 0
+    }
+  },
+  "members": {
+    "凯尔希": "lead",
+    "阿米娅": "lead",
+    "博士": "lead",
+    "迷迭香": "elite",
+    "真言": "elite",
+    "煌": "elite",
+    "机械师": "elite",
+    "逻各斯": "elite",
+    "Ace": "elite",
+    "Scout": "elite",
+    "电弧": "elite",
+    "Outcast": "elite",
+    "Misery": "elite",
+    "Mon3tr": "medical",
+    "华法琳": "medical",
+    "亚叶": "medical",
+    "Lancet-2": "medical",
+    "Friston-3": "engineering",
+    "Whitesmith": "engineering",
+    "Castle-3": "engineering",
+    "布丁": "engineering",
+    "THRM-EX": "engineering",
+    "格雷伊": "engineering",
+    "红": "sweep"
+  },
+  "colour": [
+    0.059,
+    0.102,
+    0.149
+  ],
+  "badge": {
+    "file": "orgs/landship/badge.svg"
+  },
+  "label": [
+    2600,
+    720,
+    2790,
+    754
+  ],
+  "extra": {
+    "煌": {
+      "real": "顾烛煌"
+    },
+    "电弧": {
+      "real": "塞拉菲娜·伊万诺夫娜·彼得罗娃"
+    },
+    "迷迭香": {
+      "real": "纳西莎"
+    },
+    "逻各斯": {
+      "real": "哀珐尼尔"
+    },
+    "Whitesmith": {
+      "fate": "已经去世"
+    }
+  }
+}

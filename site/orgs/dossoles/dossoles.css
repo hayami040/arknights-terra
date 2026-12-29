@@ -1,0 +1,147 @@
+/* 多索雷斯：转播画面里的白模城市。城、路线、落点、海面板是 town.js 用显卡画的，这里是牌、标题、排行榜 */
+.dossoles { --u: 1; --black: #0b0b0b; --yellow: #ffd004; --cyan: #22c4de; --red: #d3121b; color: var(--black); font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; font-weight: 400; background: #27cde3; overflow: hidden; }
+.dossoles :is(h1, h2, h3, p, ul) { margin: 0; padding: 0; font-weight: inherit; }
+.dossoles :is(h1, h2, h3) { text-wrap: balance; }
+.dossoles :is(em, i, u) { font-style: normal; text-decoration: none; }
+.dossoles :is(.town, .pins, .bonds) { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dossoles :is(.town, .still) { pointer-events: none; }
+.dossoles :is(.town, .still, .logo)[hidden] { display: none; }
+.dossoles .still { position: absolute; max-width: none; }
+.dossoles[data-plain] { background: #f8c60a; }
+
+/* ---------- 插牌：黑牌、红牌、白模三层皮，换样子只换透明度 ---------- */
+.dossoles .pins, .dossoles .bonds { pointer-events: none; }
+.dossoles .pins { z-index: 1; display: contents; }
+.dossoles .pin { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 3; outline: none; text-decoration: none; }
+.dossoles :is(.body, .skin) { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.dossoles .skin { --ink: #0b0b0b; --word: #ffd004; --check: #ffd004; color: var(--word); }
+.dossoles .skin.red { --ink: #d3121b; --word: #fff; --check: #fff; }
+.dossoles .skin.pale { --ink: #efebe2; --word: #6b6457; --check: #d3cdbf; }
+.dossoles .skin:is(.red, .pale) { will-change: opacity; }
+.dossoles .foot { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; }
+.dossoles .tail { fill: var(--ink); pointer-events: auto; }
+.dossoles .pin .hex { position: absolute; pointer-events: auto; }
+.dossoles .tag { position: absolute; display: flex; box-sizing: border-box; padding-bottom: calc(var(--u) * 7px); overflow: hidden; border-radius: max(4px, calc(var(--u) * 4px)); background: conic-gradient(var(--check) 25%, var(--ink) 0 50%, var(--check) 0 75%, var(--ink) 0) left bottom / calc(var(--u) * 16px) calc(var(--u) * 8px) repeat-x var(--ink); font-size: max(12px, calc(var(--u) * 16px)); line-height: calc(var(--u) * 27px); white-space: nowrap; pointer-events: auto; }
+.dossoles .tag b { flex: none; width: 100%; box-sizing: border-box; font-weight: 600; text-align: center; }
+.dossoles .tag em { flex: 1; display: flex; align-items: center; justify-content: flex-end; gap: calc(var(--u) * 5px); padding-right: calc(var(--u) * 12px); font-size: max(12px, calc(var(--u) * 15px)); font-weight: 600; }
+.dossoles .tag .arrow { width: calc(var(--u) * 7px); height: calc(var(--u) * 11px); }
+.dossoles .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.dossoles .pin:hover:not(.chosen) .live .tag { --word: #fff; color: #fff; }
+.dossoles .pin:hover .pale .tag { color: #2b271f; }
+.dossoles .ring { position: absolute; outline: 3px solid #fff; outline-offset: 2px; border-radius: 4px; box-shadow: 0 0 0 7px #0b0b0b; visibility: hidden; pointer-events: none; }
+.dossoles .pin:focus-visible .ring { visibility: inherit; }
+.dossoles .pin:focus-visible { z-index: 5 !important; }
+
+.dossoles .hex .back { fill: #22c4de; }
+.dossoles .hex .edge { fill: none; stroke: #74ab82; stroke-width: 9; }
+.dossoles .hex .ink { fill: #74ab82; }
+.dossoles .hex .rim { fill: #0b0b0b; }
+.dossoles .hex .sign { fill: #ffd004; }
+.dossoles .hex .unknown { fill: none; stroke: #74ab82; stroke-width: 8; }
+.dossoles .pale .hex .back { fill: #dcd7cb; }
+.dossoles .pale .hex .edge { stroke: #fffdf6; }
+.dossoles .pale .hex .ink { fill: #fffdf6; }
+.dossoles .pale .hex .rim { fill: #efebe2; }
+.dossoles .pale .hex .sign { fill: #a39c90; }
+.dossoles .pale .hex image { filter: grayscale(1) contrast(.62) brightness(1.28); }
+
+/* ---------- 关系线：看得见的路线是显卡画的，这里是点得到、读得到的那一条；没有显卡画布时才露出来 ---------- */
+.dossoles .bonds { z-index: 2; }
+.dossoles .bond { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; pointer-events: none; outline: none; color: inherit; font: inherit; }
+.dossoles .bond[hidden] { display: none; }
+.dossoles .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.dossoles .bond path { fill: none; stroke-linecap: round; }
+.dossoles .bond :is(.road, .core) { display: none; }
+.dossoles .bond .hit { stroke: transparent; stroke-width: 24px; pointer-events: stroke; cursor: pointer; }
+.dossoles .bond:focus-visible .hit { stroke: rgb(11 11 11 / .32); }
+.dossoles[data-plain] .bond :is(.road, .core) { display: inline; }
+.dossoles[data-plain] .bond .road { stroke: #fff; stroke-width: calc(var(--u) * 9px); }
+.dossoles[data-plain] .bond .core { stroke: #d9152f; stroke-width: calc(var(--u) * 6.5px); }
+.dossoles[data-plain] .bond.s1 .road { stroke-width: calc(var(--u) * 16px); }
+.dossoles[data-plain] .bond.s1 .core { stroke-width: calc(var(--u) * 12px); }
+.dossoles[data-plain] .bond.faint .core { stroke: #cfc8ba; }
+
+/* ---------- 指到线出的那句话 ---------- */
+.dossoles .say { position: absolute; z-index: 7; left: 0; top: 0; width: max-content; max-width: calc(100vw - 32px); padding: calc(var(--u) * 7px) calc(var(--u) * 12px); background: var(--black); color: #fff; font-size: max(13px, calc(var(--u) * 15px)); line-height: 1.5; text-wrap: pretty; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.dossoles .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.dossoles .say b { margin-right: calc(var(--u) * 10px); color: var(--yellow); font-weight: 600; }
+
+/* ---------- 标题、退回按钮 ---------- */
+.dossoles .brand { position: absolute; z-index: 6; left: calc(var(--u) * 44px); top: calc(var(--u) * 32px); display: flex; align-items: center; gap: calc(var(--u) * 13px); box-sizing: border-box; height: calc(var(--u) * 52px); padding: 0 calc(var(--u) * 15px) 0 calc(var(--u) * 12px); background: var(--black); outline: none; }
+.dossoles .brand svg { width: auto; fill: var(--yellow); }
+.dossoles .brand .emblem { height: calc(var(--u) * 29px); }
+.dossoles .brand .wordmark { height: calc(var(--u) * 29px); }
+.dossoles .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dossoles .ways { position: absolute; z-index: 6; left: calc(var(--u) * 44px); bottom: calc(var(--u) * 32px); display: grid; grid-auto-flow: column; justify-items: start; gap: calc(var(--u) * 10px); }
+.dossoles .leave { --leave-shade: none; --leave-arrow-shade: none; --ink: #0b0b0b; color: #0b0b0b; font-size: max(14px, calc(var(--u) * 15px)); font-weight: 600; }
+
+/* ---------- 排行榜 ---------- */
+.dossoles .file { position: absolute; inset: 0; z-index: 5; visibility: hidden; pointer-events: none; --k: 1; --hex: 1; --strong: 1; --weak: 1; }
+.dossoles .file > * { position: absolute; }
+.dossoles .sea { background: url(img/sea.webp) left top / calc(var(--u) * 780px); }
+.dossoles .sea.left { left: 0; }
+.dossoles .sea.right { right: 0; background-position: 40% 60%; }
+.dossoles:not([data-plain]) .sea { display: none; }
+.dossoles .logo { background: #fff; mask: url(badge.svg) center / contain no-repeat; }
+.dossoles .portrait { left: 0; top: 0; transform-origin: 0 0; }
+.dossoles .hex.large { display: block; width: 100%; height: 100%; }
+.dossoles .hex.large .edge { stroke-width: 6; }
+.dossoles .hex.large .rim { transform: scale(.985); transform-origin: 50% 50%; }
+.dossoles .who { z-index: 1; left: calc(var(--u) * 44px); top: calc(var(--face) + var(--u) * 96px); width: calc(var(--left) - var(--u) * 72px); box-sizing: border-box; padding: calc(var(--u) * 16px) calc(var(--u) * 20px) calc(var(--u) * 26px); background: conic-gradient(var(--yellow) 25%, var(--black) 0 50%, var(--yellow) 0 75%, var(--black) 0) left bottom / calc(var(--u) * 16px) calc(var(--u) * 8px) repeat-x var(--black); color: #fff; }
+.dossoles .who > * { display: block; opacity: var(--words, 1); }
+.dossoles .who em { margin-bottom: calc(var(--u) * 6px); color: var(--yellow); font-size: max(13px, calc(var(--u) * 15px)); font-weight: 600; line-height: 1.5; }
+.dossoles .who p { font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.6; text-wrap: pretty; }
+.dossoles .shade { left: var(--left); top: var(--top); width: var(--board); height: var(--tall); transform-origin: 50% 0; background: #ffce02; box-shadow: 0 calc(var(--u) * 10px) calc(var(--u) * 40px) rgb(96 58 0 / .38); }
+.dossoles .bar { z-index: 1; left: var(--left); top: calc(var(--top) - var(--u) * 52px); width: calc(var(--board) - var(--u) * 60px); height: calc(var(--u) * 48px); overflow: hidden; background: var(--black); border-radius: 0 calc(var(--u) * 12px) 0 0; }
+.dossoles .title { position: absolute; left: calc(var(--u) * 22px); top: 0; max-width: calc(100% - var(--u) * 44px); display: flex; align-items: baseline; gap: calc(var(--u) * 16px); color: var(--yellow); white-space: nowrap; }
+.dossoles .bar h2 { font-size: calc(var(--u) * 36px); font-weight: 600; line-height: calc(var(--u) * 47px); outline: none; -webkit-text-stroke: calc(var(--u) * .9px) currentColor; paint-order: stroke; }
+.dossoles .real { font-size: max(14px, calc(var(--u) * 18px)); font-weight: 500; }
+.dossoles .bar .trail { position: absolute; inset: 0; background: linear-gradient(90deg, #22c4de, #43eef4); transform-origin: 0 50%; }
+
+/* 表底：平黄，左上角一片渐渐稀掉的网点，右边淡印他所在的那栋楼。行的深浅是半透明的，压在上面 */
+.dossoles .board { z-index: 1; left: var(--left); top: var(--top); width: var(--board); height: var(--tall); background: #ffce02; pointer-events: auto; }
+.dossoles .print { position: absolute; inset: calc(var(--u) * 34px) 0 auto; height: var(--first); pointer-events: none; }
+.dossoles .print::before { content: ""; position: absolute; inset: 0 40% 0 0; background: radial-gradient(circle, #fff27a 30%, transparent 36%) 0 0 / calc(var(--u) * 8px) calc(var(--u) * 8px); mask: linear-gradient(112deg, rgb(0 0 0 / .8), transparent 62%); }
+.dossoles .print::after { content: ""; position: absolute; inset: calc(var(--u) * 8px) calc(var(--u) * 36px) calc(var(--u) * 6px) auto; width: 44%; background: var(--print) right center / contain no-repeat; opacity: .88; }
+.dossoles .list { position: absolute; inset: 0; overflow: auto; outline: none; scrollbar-width: none; display: grid; align-content: start; grid-template-columns: calc(var(--u) * 24px) calc(var(--u) * 44px * var(--hex)) minmax(calc(var(--u) * 92px), max-content) minmax(0, 1fr) auto auto calc(var(--u) * 24px); column-gap: 0; }
+.dossoles .list::-webkit-scrollbar { display: none; }
+.dossoles .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.dossoles .list ul { list-style: none; }
+.dossoles .list h3 { grid-column: 1 / -1; position: sticky; z-index: 1; top: 0; box-sizing: border-box; height: calc(var(--u) * 34px); padding-left: calc(var(--u) * 24px); overflow: hidden; background: var(--black); color: var(--yellow); font-size: max(12px, calc(var(--u) * 15px)); font-weight: 600; line-height: calc(var(--u) * 34px); }
+.dossoles .list li { overflow: hidden; }
+.dossoles .list li:nth-child(even) { background: rgb(247 160 0 / .17); }
+.dossoles .list li.strong { background: rgb(255 246 32 / .44); }
+.dossoles .list li.strong:nth-child(even) { background: rgb(255 238 20 / .30); }
+.dossoles .list a { align-items: center; height: calc(var(--u) * 41px * var(--k)); color: var(--black); text-decoration: none; font-size: max(12px, calc(var(--u) * 15px * var(--weak))); line-height: 1.35; outline: 3px solid transparent; outline-offset: -3px; }
+.dossoles .list a.strong { height: calc(var(--u) * 60px * var(--k)); font-size: calc(var(--u) * 18px * var(--strong)); }
+.dossoles .list a > * { transform: translateY(calc(var(--rise, 0) * var(--u) * 41px * var(--k))); }          /* 字从自己那行的底边升上来，照假日 0:44.75 */
+.dossoles .list a.strong > * { transform: translateY(calc(var(--rise, 0) * var(--u) * 58px * var(--k))); }
+.dossoles .list .hex { grid-column: 2; justify-self: center; width: calc(var(--u) * 27.7px * var(--hex)); height: calc(var(--u) * 32px * var(--hex)); }
+.dossoles .list .strong .hex { width: calc(var(--u) * 39.8px * var(--hex)); height: calc(var(--u) * 46px * var(--hex)); }
+.dossoles .list b { grid-column: 3; padding: 0 1.1em 0 .8em; font-weight: 600; white-space: nowrap; }
+.dossoles .list .strong b { font-size: calc(var(--u) * 20px * var(--strong)); }
+.dossoles .list span { grid-column: 4; text-wrap: pretty; }
+.dossoles .list i { grid-column: 5; padding: 0 calc(var(--u) * 8px); font-size: max(12px, calc(var(--u) * 15px)); text-align: right; white-space: nowrap; }
+.dossoles .list .arrow { grid-column: 6; width: calc(var(--u) * 7px); height: calc(var(--u) * 11px); }
+.dossoles .list a:hover { background: rgb(255 255 255 / .42); }
+.dossoles .list a:focus-visible { outline-color: var(--black); }
+.dossoles .more { position: absolute; z-index: 2; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--black); color: var(--yellow); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.dossoles .more svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.dossoles .more.up { top: calc(var(--u) * 42px); }
+.dossoles .more.down { bottom: 8px; }
+.dossoles .list[data-more-below] { mask-image: linear-gradient(to top, transparent 0, transparent 6px, #000 56px); }
+.dossoles .list[data-more-above] ~ .up, .dossoles .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+/* Safari 的 pretty 会把中文每一行都排短，退回普通折行 */
+@supports (hanging-punctuation: first) { .dossoles :is(.who p, .list span, .say) { text-wrap: wrap; } }
+
+/* ---------- 竖窗 ---------- */
+.dossoles[data-mode="tall"] .brand { left: calc(var(--u) * 24px); top: calc(var(--u) * 20px); }
+.dossoles[data-mode="tall"] .ways { left: calc(var(--u) * 24px); bottom: calc(var(--u) * 18px); }
+.dossoles[data-mode="tall"] .who { left: calc(var(--u) * 248px); top: calc(var(--u) * 132px); width: auto; right: calc(var(--u) * 32px); }
+
+@media (prefers-reduced-motion: reduce) { .dossoles :is(.say, .say.shown, .more) { transition: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .dossoles .leave { transition: opacity .18s; }
+  @starting-style { .dossoles .leave { opacity: 0; } }
+}

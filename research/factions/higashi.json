@@ -1,0 +1,3853 @@
+{
+ "nation": "东",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "吉星",
+   "aka": [
+    "锻冶町居民"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_吉星.png",
+   "place": "御机城，锻冶町",
+   "place_quote": "吉星，活跃在锻冶町的珠宝鉴定师，杂货铺“吉星”的所有者",
+   "place_src": "ops2/吉星.wiki",
+   "why": "萨科塔老妇人捡回的弃婴，接手杂货铺，收容落难的人",
+   "note": "店和家都随锻冶町被毁，暂住罗德岛治矿石病。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "宴",
+   "aka": [
+    "粉红武士刀"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "鵺切家",
+   "tier": 1,
+   "avatar": "头像_宴.png",
+   "place": "东国乡下的鵺切家老宅",
+   "place_quote": "毕竟我在东国的老家也是乡下呢。",
+   "place_src": "story2/RI-5 各有所长__END.wiki",
+   "why": "暗杀世家鵺切家的下任当家人选，只想当女高中生",
+   "note": "",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "国内代表里只连着绮良、赤冬；牵向外国的有嘉维尔（萨尔贡）"
+  },
+  {
+   "name": "嵯峨",
+   "aka": [
+    "云游僧",
+    "小师父",
+    "嵯峨师父"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_嵯峨.png",
+   "place": "东国北部，无名山上的寺庙",
+   "place_quote": "她成长的寺庙在她离开时建在东国北部的一座无名山上",
+   "place_src": "ops2/嵯峨.wiki",
+   "why": "下山云游的年轻僧人，在夕的画里度过了十年",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "和国内其他代表没有画得出的线；牵向外国的有夕（炎）、炎熔（罗德岛）、桑葚（炎）、乌有（炎）"
+  },
+  {
+   "name": "松桐",
+   "aka": [
+    "摊位老板",
+    "森内",
+    "森内彻",
+    "森内老板"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_松桐.png",
+   "place": "御机城，仁田街和锻冶町一带",
+   "place_quote": "松桐，本名森内彻，酒保、关东煮摊摊主，同时也是锻冶町周边情报交易的核心人物",
+   "place_src": "ops2/松桐.wiki",
+   "why": "关东煮摊主兼情报商，找了半辈子小时候遇见的神明",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "水月",
+   "aka": [],
+   "op": true,
+   "nation": "东",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_水月.png",
+   "place": "东国海边的小村（已毁）",
+   "place_quote": "他出生于东国某个偏远的，靠近海岸线的小村落中。",
+   "place_src": "ops2/水月.wiki",
+   "why": "村子被匪徒毁掉的孤儿，吃下海嗣血肉却没丢掉自己",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "和国内其他代表没有画得出的线；牵向外国的有海沫（伊比利亚）、陈（炎）、歌蕾蒂娅（阿戈尔）、凯尔希（罗德岛）"
+  },
+  {
+   "name": "绮良",
+   "aka": [
+    "云母",
+    "云母同学"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "南朝光元家治下",
+   "tier": 1,
+   "avatar": "头像_绮良.png",
+   "place": "东国南部的临海小城",
+   "place_quote": "绮良本人出身于东国靠南边的一座小型移动城市，隶属于南方的统治集团光元治下。",
+   "place_src": "ops2/绮良.wiki",
+   "why": "南朝的普通学生，染病后投奔老同学宴，来了罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "国内代表里只连着宴、赤冬；牵向外国的有贝娜（维多利亚）"
+  },
+  {
+   "name": "赤冬",
+   "aka": [],
+   "op": true,
+   "nation": "东",
+   "branch": "北朝光严家",
+   "tier": 1,
+   "avatar": "头像_赤冬.png",
+   "place": "东国北朝，光严家治下",
+   "place_quote": "光严家的剑士何曾有过这般屈辱！",
+   "place_src": "story2/赤冬__干员密录__1.wiki",
+   "why": "八大家族的私生女，替北朝领兵，战败后被主上赶出东国",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "国内代表里只连着绮良、宴；牵向外国的有孑（炎）"
+  },
+  {
+   "name": "遥",
+   "aka": [
+    "紫野遥",
+    "羽生萌萌香",
+    "萌萌亲",
+    "萌萌香"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "金石会的演艺事务所（已离开）",
+   "tier": 1,
+   "avatar": "头像_遥.png",
+   "place": "南部边境的后川城；后来在御机城",
+   "place_quote": "我老家，在南部边境的后川城。",
+   "place_src": "story2/AT-5 遗祸__BEG.wiki",
+   "why": "南院当红的“怪谈艺人”，在直播里当众指控三船是真凶",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "月禾",
+   "aka": [
+    "东国的御子",
+    "灾巡"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "天灾信使",
+   "tier": 2,
+   "avatar": "头像_月禾.png",
+   "place": "东国一座山顶的神社，名字官方有意不写",
+   "place_quote": "我和家族住在山上，离神社不远。",
+   "place_src": "ops2/月禾__语音记录.wiki",
+   "why": "大社出身的御子，不肯跳神乐，改当天灾信使",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "白雪",
+   "aka": [
+    "小雪"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "文月夫人的护卫",
+   "tier": 2,
+   "avatar": "头像_白雪.png",
+   "place": "没写在东国哪里；后来在龙门",
+   "place_quote": "对，你从小跟随我，来到龙门后也没有离开过我的身边。",
+   "place_src": "story2/白雪__干员密录__1.wiki",
+   "why": "家族遭清洗时被文月救下的忍者，奉命去了罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "缠丸",
+   "aka": [
+    "小缠丸"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_缠丸.png",
+   "place": "御机城外的山村，村名没写",
+   "place_quote": "缠丸一点没有放慢脚步的意思，干员大口喘着粗气跟在她身后。初夏阳光下的东国村庄很是安静，一派祥和景象。",
+   "place_src": "story2/缠丸__干员密录__1.wiki",
+   "why": "沃尔珀养父带大的鬼族武者，回村揪出骗他钱的骗子",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "风丸",
+   "aka": [
+    "凯特",
+    "记录员凯特"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_风丸.png",
+   "place": "没写在东国哪里；后来在维多利亚的卡拉顿城",
+   "place_quote": "风丸在卡拉顿政府“任职”有一段时间了。",
+   "place_src": "ops2/风丸.wiki",
+   "why": "东国家族的忍者，新家主改开公司后，她去卡拉顿当情报员",
+   "note": "在卡拉顿用的假身份是议会记录员“凯特”。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "乌有",
+   "aka": [
+    "楚师弟",
+    "荆先生"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "勾吴廉家武馆（已离开）",
+   "tier": 2,
+   "avatar": "头像_乌有.png",
+   "place": "勾吴；后来在罗德岛",
+   "place_quote": "乌有，炎国勾吴城人士",
+   "place_src": "ops2/乌有.wiki",
+   "why": "廉家武馆弟子，遭人设局，师父被逼死，隐姓埋名逃出勾吴",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "休谟斯",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_休谟斯.png",
+   "place": "拓荒地的一处废弃物处理站，站名没写",
+   "place_quote": "休谟斯，哥伦比亚某拓荒地废弃物处理站的实际负责人。",
+   "place_src": "ops2/休谟斯.wiki",
+   "why": "酒吧打架被重判二十年，成了处理站的带头大哥",
+   "note": "",
+   "nominated": 0,
+   "home": "哥伦比亚",
+   "checked": true
+  },
+  {
+   "name": "克洛丝",
+   "aka": [
+    "寒芒克洛丝"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A1",
+   "tier": 2,
+   "avatar": "头像_克洛丝.png",
+   "place": "没写城名；老家有能躲天灾的屯堡",
+   "place_quote": "老家的叔叔阿姨还说要请我们去家里吃饭呢",
+   "place_src": "story2/米格鲁__干员密录__1.wiki",
+   "why": "A1小队的狙击手，带同伴投奔罗德岛，在家乡打过一仗后再难睡稳",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "凯尔希",
+   "aka": [
+    "AMa-10",
+    "Kal-tsit",
+    "凯尔希·思衡托",
+    "凯尔希修士",
+    "凯尔希勋爵",
+    "凯尔希医生",
+    "凯尔希女勋爵",
+    "凯尔希女士",
+    "凯尔希所长",
+    "勋爵",
+    "女勋爵",
+    "所长"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_凯尔希.png",
+   "place": "罗德岛本舰；后来在新基地",
+   "place_quote": "凯尔希，我的回答是，我希望这艘罗德岛能成为你的家。",
+   "place_src": "ops2/凯尔希.wiki",
+   "why": "罗德岛创立者之一，活了上万年，为护住博士和阿米娅而死，又复生",
+   "note": "15-17 死于普瑞赛斯之手；17-19 在乌萨斯泽尔格勒的石棺旁复生，从此会生病、会衰老。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "可露希尔",
+   "aka": [
+    "Closure",
+    "LeaderOne",
+    "卡兹戴尔百强青年"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "巴别塔，后来是罗德岛",
+   "tier": 2,
+   "avatar": "头像_可露希尔.png",
+   "place": "卡兹戴尔，自家的阁楼；后来在罗德岛本舰",
+   "place_quote": "你知道最早我在卡兹戴尔，他们来找我时的情形吗？",
+   "place_src": "story2/VI-ST6 我与最后的赌注__NBT.wiki",
+   "why": "被特蕾西娅从阁楼里请出来的血魔，罗德岛的总工程师",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "嘉维尔",
+   "aka": [
+    "嘉维尔医生",
+    "百炼嘉维尔"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "荒野意志部族（已离开）",
+   "tier": 2,
+   "avatar": "头像_嘉维尔.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "嘉维尔的故乡——阿卡胡拉中某部族的族长",
+   "place_src": "ops2/森蚺.wiki",
+   "why": "离乡当医生的战士，说动几十万杜林人搬上地面避难",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "夕",
+   "aka": [
+    "先生",
+    "夕先生",
+    "夕小姐",
+    "幺妹",
+    "画中人"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "岁家",
+   "tier": 2,
+   "avatar": "头像_夕.png",
+   "place": "勾吴城外，灰齐山；后来在罗德岛",
+   "place_quote": "灰齐山顶，竹林陋屋",
+   "place_src": "ops2/夕.wiki",
+   "why": "岁家老十一，画家，躲在灰齐山避世，被年拉去了罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "夜刀",
+   "aka": [
+    "夜刀教官"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛行动组A4",
+   "tier": 2,
+   "avatar": "头像_夜刀.png",
+   "place": "东国深山里的鬼族村",
+   "place_quote": "在东国的深山中，有一个鬼族女孩。",
+   "place_src": "ops_new/麒麟R夜刀.wiki",
+   "why": "东国鬼族佣兵，和黑角逃出东国，守过巴别塔，今任A4组长",
+   "note": "",
+   "nominated": 2,
+   "home": "东",
+   "checked": true
+  },
+  {
+   "name": "天火",
+   "aka": [
+    "艾塞尔芙蕾",
+    "艾塞尔芙蕾·尤利叶·蒙贝兰",
+    "蒙贝兰小姐"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "卡拉顿城镇议会；王者之杖",
+   "tier": 2,
+   "avatar": "头像_天火.png",
+   "place": "卡拉顿",
+   "place_quote": "蒙贝兰家的那个大小姐已经回到维多利亚了，就在卡拉顿。",
+   "place_src": "story2/天火__干员密录__1.wiki",
+   "why": "蒙贝兰家大小姐，天才术师，在卡拉顿议会替感染者说话",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "孑",
+   "aka": [],
+   "op": true,
+   "nation": "炎",
+   "branch": "龙门",
+   "tier": 2,
+   "avatar": "头像_孑.png",
+   "place": "龙门，水产市场和码头边的鳞丸摊",
+   "place_quote": "龙门水产小贩，经星熊警官介绍，通过测试后加入罗德岛成为干员。",
+   "place_src": "ops2/孑.wiki",
+   "why": "卖鳞丸的水产小贩，为拦下走私的发小，给近卫局当了线人",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "忍冬",
+   "aka": [
+    "英格丽",
+    "英格丽·威尼斯"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族（已离开）",
+   "tier": 2,
+   "avatar": "头像_忍冬.png",
+   "place": "特尔尼城；后来在新沃尔西尼",
+   "place_quote": "六年前，在特尔尼城，我们和唐克雷蒂家族打得不可开交的那天，是你把我从死人堆里拖了出来。",
+   "place_src": "story2/PV-4 体面来宾__BEG.wiki",
+   "why": "威尼斯家族的前杀手，铃兰的母亲，回国为女儿感染一案报了仇",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "星熊",
+   "aka": [
+    "幽灵小姐",
+    "独角的鬼",
+    "青鬼",
+    "鬼姐"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "龙门近卫局",
+   "tier": 2,
+   "avatar": "头像_星熊.png",
+   "place": "龙门，近卫局",
+   "place_quote": "星熊，现任龙门近卫局特别督察组组长。",
+   "place_src": "ops_new/斩业星熊.wiki",
+   "why": "东国来的鬼族，混过黑帮，如今是近卫局特别督察组组长",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "普罗旺斯",
+   "aka": [
+    "大尾巴"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_普罗旺斯.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "不归任何城邦管的天灾信使，专给没人通知的小村庄报灾",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "月见夜",
+   "aka": [
+    "东夜魔王",
+    "小夜"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "A6 小队",
+   "tier": 2,
+   "avatar": "头像_月见夜.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "东国头牌男公关，嫉妒他的后辈设计让他染上矿石病",
+   "note": "",
+   "nominated": 0,
+   "home": "东",
+   "checked": true
+  },
+  {
+   "name": "末药",
+   "aka": [
+    "阿德莱"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "医疗部",
+   "tier": 2,
+   "avatar": "头像_末药.png",
+   "place": "罗德岛医疗部",
+   "place_quote": "目前于罗德岛担任医疗小组干员",
+   "place_src": "ops2/末药.wiki",
+   "why": "好友哈默妮因她的失误染上矿石病，想把好友的命夺回来的草药师",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "桑葚",
+   "aka": [
+    "宁宁",
+    "谷宁宁"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "灾害救援组织“春乾”",
+   "tier": 2,
+   "avatar": "头像_桑葚.png",
+   "place": "姜齐",
+   "place_quote": "出生于炎国姜齐城一个传统家庭的桑葚",
+   "place_src": "ops2/桑葚.wiki",
+   "why": "“春乾”救援队员，查过谋善村泥石流，也告诉铎铃有罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "歌蕾蒂娅",
+   "aka": [
+    "Gla-dia",
+    "二队长",
+    "剑鱼",
+    "小歌蕾蒂娅"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_歌蕾蒂娅.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "三位深海猎人已经回到弥利亚留姆，她们正在东侧的城市单元清剿残留的海嗣。",
+   "place_src": "story2/BP-8 “何谓存续？”__END.wiki",
+   "why": "深海猎人二队长、技术执政官，找回失散的猎人，一起回到阿戈尔",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "海沫",
+   "aka": [],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_海沫.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "差点变成海嗣又被水月救回来的岛民女孩",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "炎熔",
+   "aka": [
+    "小炎熔",
+    "炎狱炎熔"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A1（已离开）",
+   "tier": 2,
+   "avatar": "头像_炎熔.png",
+   "place": "伦蒂尼姆",
+   "place_quote": "生于维多利亚的伦蒂尼姆，干员芙蓉的孪生妹妹。",
+   "place_src": "ops2/炎熔.wiki",
+   "why": "伦蒂尼姆出生的萨卡兹术师，芙蓉的双胞胎妹妹，和年、夕打过交道",
+   "note": "",
+   "nominated": 1,
+   "home": "维多利亚",
+   "checked": true
+  },
+  {
+   "name": "调香师",
+   "aka": [
+    "莱娜",
+    "莱娜·阿苏普欧洛"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "罗德岛雅赛努斯办事处",
+   "tier": 2,
+   "avatar": "头像_调香师.png",
+   "place": "雅赛努斯",
+   "place_quote": "担任新建立的雅赛努斯办事处的负责人，为当地建立感染者医疗体系",
+   "place_src": "ops_new/撷英调香师.wiki",
+   "why": "雅赛努斯名门的女儿，感染后离家，多年后回乡给感染者建医疗",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "贝娜",
+   "aka": [],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "梦城堡",
+   "tier": 2,
+   "avatar": "头像_贝娜.png",
+   "place": "梦城堡",
+   "place_quote": "我是被奶奶捡到城堡的，从小在城堡长大",
+   "place_src": "ops2/贝娜__语音记录.wiki",
+   "why": "被奶奶捡回梦城堡的保管员，身边带着自己亲手造的人偶安妮",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "铃兰",
+   "aka": [
+    "丽萨",
+    "小丽萨"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "威尼斯家族（已离开）",
+   "tier": 2,
+   "avatar": "头像_铃兰.png",
+   "place": "威尼斯家的宅子，在哪座城没写；生在东国",
+   "place_quote": "于是，铃兰暗中被母亲带往叙拉古",
+   "place_src": "ops2/铃兰.wiki",
+   "why": "叙拉古杀手和东国宫司的九尾女儿，被家族内斗牵连而感染",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "陈",
+   "aka": [
+    "小陈",
+    "晖洁",
+    "老陈",
+    "赤刃明霄陈",
+    "陈女侠",
+    "陈小姐",
+    "陈晖洁",
+    "陈警司",
+    "陈长官",
+    "陈陈"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "龙门近卫局（已离开）",
+   "tier": 2,
+   "avatar": "头像_陈.png",
+   "place": "龙门；后来游历各地",
+   "place_quote": "龙门的大街小巷我都走过。码头、招牌、坡道，那些风景印在我的心上。",
+   "place_src": "ops2/陈__语音记录.wiki",
+   "why": "前近卫局督察组长，魏彦吾的外甥女，岁陵事件里一剑停下玉门",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "黑角",
+   "aka": [
+    "黑角大哥"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动组A4",
+   "tier": 2,
+   "avatar": "头像_黑角.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "听了夜刀的话不再当杀手，和她一起逃出东国",
+   "note": "家乡没写；档案里只有一句没说明的“九人狩、定胴世家”。",
+   "nominated": 1,
+   "home": "东",
+   "checked": true
+  },
+  {
+   "name": "三船光平",
+   "aka": [
+    "原田金兵卫",
+    "金兵卫",
+    "三船"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "金石会",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机",
+   "place_quote": "三船光平（1045—），斐迪亚，御机大社的商人、企业家，社会团体“金石会”成员",
+   "place_src": "ops_new/斩业星熊.wiki",
+   "why": "金石会实权派、金石台老板，编怪谈掩盖杀人，最后杀了铁斋",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "利藤裕",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "露华村",
+   "tier": 3,
+   "avatar": "",
+   "place": "露华村",
+   "place_quote": "我叫利藤裕，世代在这里生活",
+   "place_src": "story2/CF-2 坚硬磐石__BEG.wiki",
+   "why": "家里管着源石买卖的村民，天灾来时毁掉防护网，趁乱转移钱财",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "和也",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "露华村",
+   "tier": 3,
+   "avatar": "",
+   "place": "露华村",
+   "place_quote": "我是和也！我也是村里的猎人！",
+   "place_src": "story2/CF-9 决战！燃烧的狩魂！__BEG.wiki",
+   "why": "崇拜柏生义冈的孩子，举弓拦在火龙面前",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "哲也",
+   "aka": [
+    "反町哲也"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "金石会（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，锻冶町；后来离开御机",
+   "place_quote": "我叫反町哲也，是金石会的人。麻烦告诉我你是谁。锻冶町的人我都熟悉",
+   "place_src": "story2/AT-2 灵异特辑__BEG.wiki",
+   "why": "铁斋的儿子，和父亲闹翻去帮三船，父亲为他而死后找三船拼命",
+   "note": "文月说的姬户城蒙面少侠没点名，从御机来、用木刀打不要命的架，多半是他。",
+   "checked": true
+  },
+  {
+   "name": "宫司",
+   "aka": [
+    "东国的宫司",
+    "宫司大人",
+    "沉稳的神职",
+    "铃兰的父亲"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "结缘的神社",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，结缘的神社",
+   "place_quote": "不必消沉。这里本来就是结缘的神社",
+   "place_src": "story2/AT-3 夜逃通告__END.wiki",
+   "why": "御机结缘神社的宫司，铃兰的父亲、忍冬的丈夫，会用狐火",
+   "note": "剧情里只叫“沉稳的神职”，凭他说起女儿丽萨和英格丽认出是铃兰的父亲。",
+   "checked": true
+  },
+  {
+   "name": "小家主",
+   "aka": [
+    "小殿下",
+    "新任家主"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "大名家（没写家名）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "风丸的年轻主君，拿家产开公司，把家里的忍者都改成了经理",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "嵯峨的住持爷爷",
+   "aka": [
+    "住持",
+    "住持爷爷",
+    "小沙弥",
+    "师傅"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "山寺（没写寺名）",
+   "tier": 3,
+   "avatar": "",
+   "place": "东国北部，一座无名山上的寺庙",
+   "place_quote": "她成长的寺庙在她离开时建在东国北部的一座无名山上",
+   "place_src": "ops2/嵯峨.wiki",
+   "why": "收养嵯峨的老住持，年轻时游历炎国，落水被夕救起",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "惟任刑警",
+   "aka": [
+    "惟任"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "御机警察（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机警察局",
+   "place_quote": "警察局现在根本没个警察局的样子，那些无聊人士早就把我们当成了灵务局",
+   "place_src": "story2/AT-1 极道作风__BEG.wiki",
+   "why": "被杀的议员候选人的侄子，当年动不了三船，最后抗命护住直播",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "惟任真次郎",
+   "aka": [
+    "议员候选人"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，锻冶町周边",
+   "place_quote": "是对1078年发生在锻冶町周边的杀人、暴力对抗、失踪事件的统称。事件的第一阶段，金石会杀害了当地议员候选人惟任真次郎",
+   "place_src": "ops_new/斩业星熊.wiki",
+   "why": "带头驱逐金石会的议员候选人，1078年被杀，星熊因此去了龙门",
+   "note": "动手的是谁没有定论：星熊记不清，三船承认是自己决定除掉他。",
+   "checked": true
+  },
+  {
+   "name": "招财猫神明",
+   "aka": [
+    "久违的神明",
+    "招财猫大人"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机",
+   "place_quote": "在我看来，御机大大小小的怪谈，都可以用“神明大人作祟”解释。而我要找的，就是无数神明中的一位",
+   "place_src": "story2/AT-3 夜逃通告__BEG.wiki",
+   "why": "幸福来了才现身的神明，松桐儿时把它当朋友，找了它多年",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "更纱",
+   "aka": [
+    "锦织家的大小姐"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "锦织家",
+   "tier": 3,
+   "avatar": "",
+   "place": "北院锁川，偷跑到御机",
+   "place_quote": "她说前一阵子在御机玩得很开心，但是闹得有点大，怕被家里发现，所以回锁川执行灯下黑战术",
+   "place_src": "story2/AT-ST-3 过客__NBT.wiki",
+   "why": "自称忍客的锦织家大小姐，黑进金石台，帮遥向全城揭穿三船",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "月禾的家人",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "山巅神社",
+   "tier": 3,
+   "avatar": "",
+   "place": "山巅上的神社，社名没写",
+   "place_quote": "曾经有一个小女孩，生活在一座高山上的神社里",
+   "place_src": "story2/月禾__干员密录__1.wiki",
+   "why": "月禾家里的神职，天灾来时不肯撤离，她没能劝动",
+   "note": "出事这段是月禾当故事讲的，档案里人事部闲聊说她“对家里人一点办法都没有”，对得上。",
+   "checked": true
+  },
+  {
+   "name": "月见夜的后辈",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "嫉妒月见夜，头一回差点杀了他，后来买通经纪人害他染上矿石病",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "月见夜的父母",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "父亲用祖传铁剑也没拦住儿子离家，病重时两人传话向他道歉",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "柏生义冈",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "露华村",
+   "tier": 3,
+   "avatar": "",
+   "place": "露华村",
+   "place_quote": "柏生义冈，你是露华村的猎人，唯一的猎人，唯独你不可沉默",
+   "place_src": "story2/CF-7 锥心之刺__BEG.wiki",
+   "why": "露华村的老猎人，拿着亡子柏生明的矛，独自拖住火龙",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "柏生明",
+   "aka": [
+    "明",
+    "阿明"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "露华村",
+   "tier": 3,
+   "avatar": "",
+   "place": "苍暮山地，露华村",
+   "place_quote": "柏生明......是柏生老爷子的儿子，也是一名猎人，就是在这场兽潮的袭击中牺牲了",
+   "place_src": "story2/CF-7 锥心之刺__END.wiki",
+   "why": "柏生义冈的儿子，七年前给自己撒上诱兽粉，引开兽潮而死",
+   "note": "他死后和父亲的对话是父亲的幻觉，临死经过以泷居应的回忆为准。",
+   "checked": true
+  },
+  {
+   "name": "永吉",
+   "aka": [
+    "缠丸的养父"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机城外的山村，村名没写",
+   "place_quote": "御机城里的人骗不到了就找城外的人",
+   "place_src": "story2/缠丸__干员密录__1.wiki",
+   "why": "收养缠丸的沃尔珀，信了假中奖，缠丸抓来骗子当面对质",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "泷居应",
+   "aka": [
+    "泷居村长"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "露华村",
+   "tier": 3,
+   "avatar": "",
+   "place": "苍暮山地，露华村",
+   "place_quote": "我是现任露华村村长，也是露华村猎人的首领",
+   "place_src": "story2/CF-8 奸诈者必自食恶果__BEG.wiki",
+   "why": "露华村村长，带村民开源石矿脱贫，徒弟柏生明为护矿场而死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "泷居未来",
+   "aka": [
+    "未来"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "露华村",
+   "tier": 3,
+   "avatar": "",
+   "place": "露华村，平时在城里",
+   "place_quote": "先前我从城里回到村子，正是为了这个",
+   "place_src": "story2/CF-8 奸诈者必自食恶果__BEG.wiki",
+   "why": "村长的侄女，生态学者，想关掉矿场，给村里留了罗德岛的联系方式",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "浅井",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "金石会（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，在码头打工",
+   "place_quote": "其实我已经准备离开御机了",
+   "place_src": "story2/松桐__干员密录__1.wiki",
+   "why": "想退出黑道去锁川开酒馆的年轻人，退会当晚被人捅死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "澪",
+   "aka": [
+    "澪小姐"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "金石会（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机",
+   "place_quote": "御机要是没了你这家关东煮摊，我会觉得可惜的",
+   "place_src": "story2/AT-3 夜逃通告__BEG.wiki",
+   "why": "三船的助理，看护遥又奉命处理她，放走哲也，替金石会善后",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "紫野久美子",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "南部边境的后川城",
+   "place_quote": "我想回后川城去奔丧，但事务所无论如何都不让我去",
+   "place_src": "story2/AT-5 遗祸__BEG.wiki",
+   "why": "遥的母亲，常年喝被化工厂污染的水，遥当上艺人后不久病故",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "罗莎里娅·阿尔蒂加",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，锻冶町的杂货铺“吉星”",
+   "place_quote": "御机的春夜本不该如此阴冷。午夜骤起的暴雨把整条巷子打得昏黄迷离，街头屏幕反射出水光，广告曲断断续续地响着，时而刺耳，时而低沉。巷子尽头，只有“吉星”杂货铺招牌上那三盏老旧霓虹灯在水汽里闪烁。萨科塔老妇人罗莎里娅·阿尔蒂加刚拉下卷帘",
+   "place_src": "ops2/吉星.wiki",
+   "why": "在御机开杂货铺的萨科塔老妇，雨夜捡回弃婴，取名吉星养大",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "议员",
+   "aka": [
+    "议员大人"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，三十层的高级公寓",
+   "place_quote": "俯视着这间议员秘密买下，连通向这里的电梯都是VIP专属的三十层高级公寓",
+   "place_src": "story2/AT-ST-3 过客__NBT.wiki",
+   "why": "三船背后的靠山，要拿下锻冶町其实是为了一台小钢珠机",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "赤冬的姑母",
+   "aka": [
+    "主上",
+    "大人",
+    "稳重的声音"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "光严家",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写哪座城，在北朝",
+   "place_quote": "其中有一位原本效力于南朝光元一派的武将因不满身为家主的兄长再一次挑起内战，率部投向北朝",
+   "place_src": "ops2/赤冬.wiki",
+   "why": "投奔北朝的名将，收养教大赤冬，在她战败后把她逐出东国",
+   "note": "托罗德岛收留赤冬的委托人没点名，从“我这么多年培养她”看就是她。",
+   "checked": true
+  },
+  {
+   "name": "轮入道",
+   "aka": [
+    "好事的神明"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "结缘的神社",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，结缘的神社",
+   "place_quote": "我们神社之所以会传出结缘的名声，就是因为这家伙",
+   "place_src": "story2/AT-4 百物语__BEG.wiki",
+   "why": "骑独轮车追怪谈的神明，被当成怪谈“轮入道”，替松桐带话指路",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "铁斋",
+   "aka": [
+    "铁斋叔",
+    "铁斋老爷子"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "金石会",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，锻冶町",
+   "place_quote": "连最后的地盘，你面前这个锻冶町，也要被人夺走了",
+   "place_src": "story2/AT-1 极道作风__END.wiki",
+   "why": "金石会二代目会长，把星熊当女儿，般若的铸造者，死在三船刀下",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "锦织家主",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "锦织家",
+   "tier": 3,
+   "avatar": "",
+   "place": "北院，城名没写",
+   "place_quote": "锦织家……北院四大家族的那个锦织家",
+   "place_src": "story2/AT-ST-3 过客__NBT.wiki",
+   "why": "更纱的父亲，北院四大家族之一的家主，亲自到御机领她回家",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "须佐",
+   "aka": [],
+   "op": false,
+   "nation": "东",
+   "branch": "金石会",
+   "tier": 3,
+   "avatar": "",
+   "place": "御机，锻冶町",
+   "place_quote": "金石会一代目会长的家，也是他的诊疗所。他是金石会最好的医生，救过许多人的命",
+   "place_src": "story2/AT-2 灵异特辑__BEG.wiki",
+   "why": "星熊的父亲，金石会初代会长兼医生，发狂杀了铁斋的儿子",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "鵺切家",
+   "aka": [
+    "老爸老妈"
+   ],
+   "op": false,
+   "nation": "东",
+   "branch": "鵺切家",
+   "tier": 3,
+   "avatar": "",
+   "place": "东国一座秘密的宅邸，城没写",
+   "place_quote": "在那座秘密的宅邸里，她不知道什么使命，也不知道什么责任，就这样按照长辈的计划慢慢长大",
+   "place_src": "story2/宴__干员密录__2.wiki",
+   "why": "宴的本家，替东国一个大家族除掉被叫作“鵺”的人",
+   "note": "家族来历有两个版本，都是道听途说；宴受命去除“鵺”是旁白写实的。",
+   "group": true,
+   "checked": true
+  },
+  {
+   "name": "叶姿珍",
+   "aka": [],
+   "op": false,
+   "nation": "炎",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门",
+   "place_quote": "特别是你离开龙门以后，只剩下那几个熟客偶尔光顾，新客寥寥。",
+   "place_src": "story2/宴__干员密录__1.wiki",
+   "why": "服装店“原始纷争”的设计师，宴偷换她的展品，让她的旧作走红",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "周顺",
+   "aka": [
+    "老族长",
+    "谋善村族长"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "谋善村",
+   "place_quote": "谋善村住的主要是周姓人，老汉周顺，是村长，也是族长。",
+   "place_src": "story2/DC-ST2 中庭旅谷__NBT.wiki",
+   "why": "谋善村族长，炸驰道想多挣工钱，害死过路少年，又冒名骗赔偿",
+   "note": "最后答应向官府交代一切。两个月后他已不在村里，去向没写。",
+   "checked": true
+  },
+  {
+   "name": "德夫林",
+   "aka": [],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "追着天灾作画的画家，失去画具后被月禾劝得重新提笔",
+   "note": "已离开莱塔尼亚，新作寄回国内。",
+   "checked": true
+  },
+  {
+   "name": "文月",
+   "aka": [
+    "文月公主",
+    "文月夫人",
+    "魏文月"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "龙门",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门，魏彦吾身边",
+   "place_quote": "与彦吾在龙门初识时，我尚且不知道他的身世，只当他是一个带着妹妹的落魄武者",
+   "place_src": "ops_new/塔露拉.wiki",
+   "why": "龙门总督夫人，从东国来，写信托罗德岛保护塔露拉",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "苦根",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "卡拉顿办事处",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡拉顿",
+   "place_quote": "卡拉顿城的感染者社区中有很多怪人，苦根先生应该算是其中一个",
+   "place_src": "story2/TB-ST1 或许有时__NBT.wiki",
+   "why": "罗德岛卡拉顿办事处的负责人，收治当地感染者，招来了夏栎",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "西塞罗",
+   "aka": [
+    "主教爷爷",
+    "老爷爷",
+    "西塞罗爷爷"
+   ],
+   "op": false,
+   "nation": "伊比利亚",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "离开教会四处巡礼的主教，救过水月，也让海沫接受了海嗣之躯",
+   "note": "就是海沫档案里的“主教爷爷”，水月叫他“西塞罗爷爷”。",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "星熊",
+   "b": "铁斋",
+   "kind": "情同父女",
+   "strength": 1,
+   "summary": "铁斋为她铸般若、送她避祸，死前由她陪着",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铁斋",
+     "q": "没错，我怨你爹，可在我心中，你和我女儿没有分别！",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "铁斋",
+     "q": "甚至连一开始要铸般若的念头，也是因你而起，因为不想让你重蹈你爹的覆辙而起！",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "铁斋叔，我在这儿。我会一直在这儿陪着你的。",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-29"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "嵯峨",
+   "b": "夕",
+   "kind": "画师和画中客",
+   "strength": 1,
+   "summary": "在她画里过了十年，走出来让她输了赌约",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夕",
+     "q": "虽然你先后被点醒过两次……但你的悟性，还是让人……深感意外。",
+     "src": "story_text/WR-10 夕__END.wiki"
+    },
+    {
+     "who": "年",
+     "q": "我可知道这么多年来有不止一个人类冲破了你想象的边界，之前我就不追究啦，不过这次可是发生在我眼前的。",
+     "src": "story_text/WR-10 夕__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "嵯峨还“在夕的画卷里游历了十载岁月”",
+     "src": "ops2/夕.wiki"
+    }
+   ],
+   "note": "十年是画里的时间，画外只从秋天到入冬。赌约是夕和年打的。",
+   "src_parts": [
+    "recheck",
+    "higashi-2-31"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "嵯峨",
+   "b": "炎熔",
+   "kind": "画中相识的同伴",
+   "strength": 1,
+   "summary": "画里一起护镇，替她把信物交给夕",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嵯峨",
+     "q": "炎熔施主，这里有小僧看着，快去带他人避难。",
+     "src": "story_text/WR-5 拙山__END.wiki"
+    },
+    {
+     "who": "嵯峨",
+     "q": "可小僧答应过炎熔施主，至少，要将此物交给先生。",
+     "src": "story_text/WR-8 大梦__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "嵯峨进入罗德岛后，第一时间就是找到了正在训练的炎熔和克洛丝",
+     "src": "ops2/嵯峨.wiki"
+    }
+   ],
+   "note": "相识和护镇都发生在夕的画里，后来两人在罗德岛重逢。",
+   "src_parts": [
+    "recheck",
+    "higashi-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "白雪",
+   "b": "文月",
+   "kind": "主从，救命之恩",
+   "strength": 1,
+   "summary": "竹林里被公主救下，从此效忠于她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "女孩决定为眼前的公主献上她的忠诚",
+     "src": "ops2/白雪.wiki"
+    },
+    {
+     "who": "文月",
+     "q": "对，你从小跟随我，来到龙门后也没有离开过我的身边。",
+     "src": "story2/白雪__干员密录__1.wiki"
+    },
+    {
+     "who": "白雪",
+     "q": "文月公主是我的主上，你是我的雇主。",
+     "src": "ops2/白雪__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-21"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "水月",
+   "b": "海沫",
+   "kind": "救命恩人",
+   "strength": 1,
+   "summary": "救下半变成海嗣的她，带她去罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "水月",
+     "q": "至于一些粘连在肉体上的部分我也帮你切除了，以后你还是能够像个正常人一样生活",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    },
+    {
+     "who": "水月",
+     "q": "我虽然没带干粮，但还算知道一个好去处，那里有许多好人，也会做各种好吃的。",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "术后，水月甚至提出我们是不是可以接纳海沫成为干员",
+     "src": "ops2/海沫.wiki"
+    }
+   ],
+   "note": "这场戏出自《水月与深蓝之树》的一个结局；海沫的档案也写，是水月他们送她到罗德岛的。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-31"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "遥",
+   "kind": "共过患难的朋友",
+   "strength": 1,
+   "summary": "星熊替她挡追兵，她跑遍整条街给星熊买烟花",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "星熊",
+     "q": "萌萌香小姐，我可以保证，只要有我在，你就不会有事。",
+     "src": "story2/AT-3 夜逃通告__BEG.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "我答应过萌萌香，就这么简单。",
+     "src": "story2/AT-6 漩涡__BEG.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "我搞不来那么漂亮的烟花，整个仁田街跑了个遍，也只能买到这种拿在手里的不起眼小东西……",
+     "src": "story2/AT-8 逝川__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-28"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "遥",
+   "b": "吉星",
+   "kind": "偶像和粉丝",
+   "strength": 1,
+   "summary": "遥把台下的她拉上台，答应替锻冶町出力",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "就在那几个人堪堪摸到那个锻冶町居民时，她一下子被萌萌香拉到了台上。",
+     "src": "story2/AT-ST-1 鬼之影__NBT.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "怎么这一次反响这么大……我还答应吉星要为锻冶町出力，可这样下去……",
+     "src": "story2/AT-2 灵异特辑__BEG.wiki"
+    },
+    {
+     "who": "吉星",
+     "q": "萌萌香的粉丝俱乐部已经跑了不少人——我？我当然不会变心啦！我可是她的忠实粉丝！",
+     "src": "ops2/吉星__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "松桐",
+   "b": "星熊",
+   "kind": "互相搭救",
+   "strength": 1,
+   "summary": "她从三船手里救出他，他偷回般若扔给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "星熊",
+     "q": "般若能重铸当然是好事，只是……我还有人要救。我失了手，让森内被金兵卫抓了。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "森内",
+     "q": "嗯。她来救我的时候，我的五脏六腑都因为愧疚搅成一团，可我仍是什么都没能说出口。",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    },
+    {
+     "who": "森内",
+     "q": "就算电视台里一团乱，把它从金兵卫的房间里偷出来也快要了我这条老命……",
+     "src": "story2/AT-7 冷月__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-26"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "三船光平",
+   "kind": "反目的旧兄弟",
+   "strength": 1,
+   "summary": "他用假信骗她回来，河滩决斗落败，她留他一命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "星熊",
+     "q": "你写假信让我回来，究竟是为了什么？",
+     "src": "story2/AT-5 遗祸__END.wiki"
+    },
+    {
+     "who": "三船",
+     "q": "星熊，在你面前，我永远都是金兵卫。",
+     "src": "story2/AT-1 极道作风__BEG.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "我与你交手只为了一件事，为了斩断与你，与金石会，与御机，与东国的因缘。",
+     "src": "story2/AT-8 逝川__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-08"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "须佐",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "父亲发狂时对她举刀，她怕自己也变成那样",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "向哲也、向星熊、向我拔刀时的狂怒，力竭倒地时的惊怖，死前灵智清明时的沉痛。",
+     "src": "ops_new/斩业星熊.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "我只是知道，我和他那时……一模一样。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "别人叫我爹须佐，叫我星熊，叫他铁斋……我们都没姓氏，其他人却有。",
+     "src": "ops_new/斩业星熊.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-30"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "惟任刑警",
+   "kind": "从审问到联手",
+   "strength": 1,
+   "summary": "他替叔叔打她一拳，后来替她顶住上面的压力",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "惟任刑警",
+     "q": "当年死在你们金石会手里的那个议员候选人，他也姓惟任。",
+     "src": "story2/AT-6 漩涡__BEG.wiki"
+    },
+    {
+     "who": "惟任刑警",
+     "q": "但我要说的是，你不是灾星。你是我手中唯一一张能让三船感受到痛，感受到他在御机不是无所不能的牌。",
+     "src": "story2/AT-6 漩涡__BEG.wiki"
+    },
+    {
+     "who": "惟任刑警",
+     "q": "只要不出人命，从上面来的压力，我会尽量顶住。",
+     "src": "story2/AT-6 漩涡__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-23"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "铁斋",
+   "b": "三船光平",
+   "kind": "会长和二把手",
+   "strength": 1,
+   "summary": "三船拿哲也逼铁斋抵押地契，随后杀了铁斋",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "犯人三船光平因继任、发展方向等问题对时任金石会会长铁斋心生怨恨，在羞辱被害人铁斋并迫使其背负重大债务之后",
+     "src": "ops_new/斩业星熊.wiki"
+    },
+    {
+     "who": "三船的声音",
+     "q": "为了你没能从恶鬼的刀下救出的那个哲也，为了差点被你害得变成叛徒的这个哲也，你会低头的。",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    },
+    {
+     "who": "三船",
+     "q": "可惜啊，老东西，不是我把自己当回事，是你，除了你看得上眼的星熊之外，没有把任何人当回事！",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "铁斋",
+   "b": "哲也",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "儿子怨他害死母亲，他为保儿子低头送命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "哲也",
+     "q": "毒蛇？妈为什么死的？妈死的时候，你做了什么，他又做了什么？他要是毒蛇，你算什么？",
+     "src": "story2/AT-3 夜逃通告__BEG.wiki"
+    },
+    {
+     "who": "铁斋的声音",
+     "q": "答应我，不光是哲也，还有星熊和那两个女孩子。别杀他们。",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    },
+    {
+     "who": "哲也",
+     "q": "你唯独不该、不该——不该为了我，像这样……像这样……被人愚弄到这一步，才……才！",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "铁斋",
+   "b": "须佐",
+   "kind": "杀了他儿子的老友",
+   "strength": 1,
+   "summary": "须佐发狂杀他儿子，他对星熊承认怨他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铁斋",
+     "q": "你爹那时确实发狂杀了哲也，但节子，还有我的母亲，她们的死和你爹有什么关系？",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她知道我不怨她。她也知道，我绝不可能不怨须佐。",
+     "src": "ops_new/斩业星熊.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "向哲也、向星熊、向我拔刀时的狂怒，力竭倒地时的惊怖，死前灵智清明时的沉痛。",
+     "src": "ops_new/斩业星熊.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "三船光平",
+   "b": "哲也",
+   "kind": "利用和被利用",
+   "strength": 1,
+   "summary": "三船挑拨他和父亲，又让他隔着电视看父亲被逼死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "星熊",
+     "q": "让哲也死心塌地的人是你，让他亲眼见证你如何逼死他父亲的，也是你。",
+     "src": "story2/AT-8 逝川__END.wiki"
+    },
+    {
+     "who": "哲也",
+     "q": "他是骗子！三船是个骗子！别按！别按！！",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    },
+    {
+     "who": "三船",
+     "q": "毕竟是一对能被面具挑拨了关系的父子，他教你的刀法，你又能领会几分？",
+     "src": "story2/AT-8 逝川__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "三船光平",
+   "b": "澪",
+   "kind": "上下级",
+   "strength": 1,
+   "summary": "三船许她接班，她却放走了他要杀的哲也",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "三船",
+     "q": "说真的，金石集团和金石会剥离之后，我自然不能再当这个金石会的会长。除了你，会里还有第二个能接我班的人吗？",
+     "src": "story2/AT-4 百物语__BEG.wiki"
+    },
+    {
+     "who": "哲也",
+     "q": "三船让你杀了我，对不对？",
+     "src": "story2/AT-ST-2 对称__NBT.wiki"
+    },
+    {
+     "who": "澪",
+     "q": "为一个没有三船先生的金石会善后。",
+     "src": "story2/AT-7 冷月__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "遥",
+   "b": "澪",
+   "kind": "艺人和保镖",
+   "strength": 1,
+   "summary": "澪替她求过情，夜里来带她走，她吓得跳了窗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "澪",
+     "q": "萌萌香，你先跟我走。这件事还有余地。",
+     "src": "story2/AT-2 灵异特辑__END.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "澪小姐，刚才不知道为什么，我的电视上突然开始放……你和三船先生商量要……处理某个人的视频。",
+     "src": "story2/AT-2 灵异特辑__END.wiki"
+    },
+    {
+     "who": "澪",
+     "q": "唯独对萌萌香，我做不到问心无愧。",
+     "src": "story2/AT-7 冷月__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "遥",
+   "b": "三船光平",
+   "kind": "艺人和老板",
+   "strength": 1,
+   "summary": "三船要害她染上矿石病，她在全城直播里揭发他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萌萌香",
+     "q": "他无端疑心我与他的对头铁斋勾结，在我对自己身处的环境一无所知时，就已经在策划让我感染矿石病了。",
+     "src": "story2/AT-8 逝川__BEG.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "我在此指控三船光平，金石台和演艺事务所的所有者，黑道组织金石会的实际控制人，是幕后真凶。",
+     "src": "story2/AT-8 逝川__BEG.wiki"
+    },
+    {
+     "who": "三船",
+     "q": "至于现在，我们的第一要务，仍然是萌萌香。",
+     "src": "story2/AT-4 百物语__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "遥",
+   "b": "更纱",
+   "kind": "救场的粉丝",
+   "strength": 1,
+   "summary": "更纱放录像给她报信，又劫下电视信号让她揭发",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "更纱",
+     "q": "你在家看到的那段录像，就是三船和澪商量怎么让你感染矿石病的那段，那是我放出来提醒你的！",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "更纱，你能帮我连接整个御机的电视吗？我要向他们所有人告发金兵卫。",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    },
+    {
+     "who": "更纱",
+     "q": "行，不愧是我喜欢的明星。你刚刚那段话还挺酷的，感觉像是电影里的台词。",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "吉星",
+   "b": "罗莎里娅·阿尔蒂加",
+   "kind": "捡她回家的奶奶",
+   "strength": 1,
+   "summary": "雨夜从行李箱里捡回她，给她起名",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "萨科塔老妇人罗莎里娅·阿尔蒂加刚拉下卷帘，就隐约听见巷口传来了几乎被雨水淹没的婴啼。",
+     "src": "ops2/吉星.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "从今晚起，你就叫吉星。只要这盏灯还亮着，你就能在这里活下去。",
+     "src": "ops2/吉星.wiki"
+    },
+    {
+     "who": "吉星",
+     "q": "在我冷得发抖快要一命呜呼的时候出现了，是她给了我一个家。",
+     "src": "ops2/吉星__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "松桐",
+   "b": "招财猫神明",
+   "kind": "儿时的神明朋友",
+   "strength": 1,
+   "summary": "找了祂多年，见面被劝去夺权，他扔掉了挂坠",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森内",
+     "q": "可您是否想过，在一切的一切之前，我其实……只把您当成一个朋友，一个有点孤僻的孩子唯一的朋友。",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    },
+    {
+     "who": "久违的神明",
+     "q": "作为一个在锻冶町和仁田街摸爬滚打这么长时间，还活得下来的人，你的器量并不比金兵卫差多少。",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    },
+    {
+     "who": "森内",
+     "q": "祂很好，比我好得多。但我找到了祂，祂从此就和我再无关系。",
+     "src": "story2/AT-6 漩涡__END.wiki"
+    }
+   ],
+   "note": "见面前他在天台睡着了，像是梦；轮入道随后说祂确实来过、被拒绝后走了。",
+   "src_parts": [
+    "recheck",
+    "higashi-1-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "松桐",
+   "b": "三船光平",
+   "kind": "仇家",
+   "strength": 1,
+   "summary": "三船废过他一只眼，又逼他打电话引星熊",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "三船",
+     "q": "我废你一只眼，是因为你当初看了不该看的东西。而我留你另一只眼，是珍惜你的才能，也是对你的警告。",
+     "src": "story2/AT-5 遗祸__END.wiki"
+    },
+    {
+     "who": "森内",
+     "q": "……记得。当时是我为了追逐一桩怪谈，冲撞了三船先生和人谈事的场合……",
+     "src": "story2/AT-5 遗祸__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "松桐",
+   "b": "浅井",
+   "kind": "认识多年的朋友",
+   "strength": 1,
+   "summary": "陪他调出招牌酒，他死后瞒着他的恋人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "浅井",
+     "q": "不过我刚才说的帮忙，其实是想让你陪我一起想想，怎么调出一杯属于我的、最特别的酒。",
+     "src": "story2/松桐__干员密录__1.wiki"
+    },
+    {
+     "who": "森内",
+     "q": "作为摊子老板、作为认识多年的老朋友，给你的提醒。",
+     "src": "story2/松桐__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "而获知事件全貌后的森内彻，能做的也仅仅只有拜托相熟的警方，不要公开死者的信息。",
+     "src": "story2/松桐__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "铃兰",
+   "b": "宫司",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "父亲不愿她困在神社，和母亲一起送她出东国",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "他虽然坚信自己的所作所为能为民众带来宽慰，但他也自私地希望女儿能够有一个更天高地广的未来。",
+     "src": "ops2/铃兰.wiki"
+    },
+    {
+     "who": "铃兰",
+     "q": "爸爸变出的火焰很漂亮，明明是火，却像是水晶一样。来到罗德岛之后，我才意识到那是爸爸用来保护他人的力量",
+     "src": "ops2/铃兰__语音记录.wiki"
+    },
+    {
+     "who": "沉稳的神职",
+     "q": "我？凶丽萨？你在想什么？",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "东"
+   ]
+  },
+  {
+   "a": "忍冬",
+   "b": "宫司",
+   "kind": "夫妻",
+   "strength": 1,
+   "summary": "叙拉古杀手一路砍上山，赴他一壶茶",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "懒散的兽主",
+     "q": "每次看你为了见他一面，一路从外面杀进来，我还挺开心的",
+     "src": "story2/PV-3 恶客盈门__BEG.wiki"
+    },
+    {
+     "who": "安东尼奥",
+     "q": "你因为一趟旅行就和那个我们直到现在连面都还没见过的东国佬结了婚",
+     "src": "story2/PV-4 体面来宾__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "雪早已化完，但那人仍煮着一壶茶。年轻的宫司请她坐下，她却摇摇头。",
+     "src": "ops2/忍冬.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-10"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "东"
+   ]
+  },
+  {
+   "a": "柏生义冈",
+   "b": "柏生明",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "没拦住儿子，替他打了七年猎",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柏生义冈",
+     "q": "我说了让他不要去，那些家伙是他们自找的，可不管我拿多难听的话骂他，他只是反复地说......",
+     "src": "story2/CF-6 禁飞区__END.wiki"
+    },
+    {
+     "who": "泷居应",
+     "q": "毕竟您当时不是猎人，也反对阿明来做猎人，阿明的牺牲......让您改变了很多。",
+     "src": "story2/CF-8 奸诈者必自食恶果__END.wiki"
+    },
+    {
+     "who": "柏生义冈",
+     "q": "你不用再编些话骗我了，他可从来没有喊过我父亲。",
+     "src": "story2/CF-8 奸诈者必自食恶果__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泷居应",
+   "b": "柏生明",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "徒弟引开兽潮，保住师父的矿",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柏生明",
+     "q": "师父，你们回去，绝对不要跟上来！",
+     "src": "story2/CF-8 奸诈者必自食恶果__END.wiki"
+    },
+    {
+     "who": "泷居应",
+     "q": "明明你是最反对开矿场的不是吗？毁掉就毁掉了啊！",
+     "src": "story2/CF-8 奸诈者必自食恶果__END.wiki"
+    },
+    {
+     "who": "泷居未来",
+     "q": "他的挚友，他的徒弟，贯彻猎人意志到最后一刻......为他而死。",
+     "src": "story2/CF-7 锥心之刺__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "夜刀",
+   "b": "柏生义冈",
+   "kind": "救下的老猎人",
+   "strength": 1,
+   "summary": "冲进兽潮救他、骂醒他，两人并肩杀敌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夜刀",
+     "q": "柏生义冈，你是露华村的猎人，唯一的猎人，唯独你不可沉默。",
+     "src": "story2/CF-7 锥心之刺__BEG.wiki"
+    },
+    {
+     "who": "柏生义冈",
+     "q": "女娃子，你一定能救我回去的，不是吗？",
+     "src": "story2/CF-7 锥心之刺__END.wiki"
+    },
+    {
+     "who": "夜刀",
+     "q": "多谢您争取的时间，柏生先生。",
+     "src": "story2/CF-9 决战！燃烧的狩魂！__BEG.wiki"
+    }
+   ],
+   "note": "起初他赶她走，她逼问他儿子的死，两人走散；后来她当面道歉。",
+   "src_parts": [
+    "recheck",
+    "higashi-2-37"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "东"
+   ]
+  },
+  {
+   "a": "赤冬",
+   "b": "赤冬的姑母",
+   "kind": "养育她的主上",
+   "strength": 1,
+   "summary": "五岁被她收养，战败后被她赶出东国",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "直到五岁那年，她遇到了一位家族长辈，被那位长辈收养。",
+     "src": "ops2/赤冬.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "而这位将领，正是赤冬的姑母、也是她所侍奉的主上。",
+     "src": "ops2/赤冬.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "虽然被最信任的主上赶出了东国，但赤冬并没有任何怨言",
+     "src": "ops2/赤冬.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "绮良",
+   "b": "宴",
+   "kind": "中学同学",
+   "strength": 1,
+   "summary": "绮良患病向她求助，宴把她接到罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "绮良",
+     "q": "宴是我的中学同学，是她介绍我来这里的。",
+     "src": "ops2/绮良__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在向老同学递出求助信后不久，收到干员宴的回信，据信中的指点前往罗德岛寻求治疗。",
+     "src": "ops2/绮良.wiki"
+    },
+    {
+     "who": "宴",
+     "q": "放心，云母同学，你放在后备箱里的收藏我已经拿到了，你赶快跟赤冬下车，那个劫匪交给近卫局对付！",
+     "src": "story2/绮良__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "宴",
+   "b": "鵺切家",
+   "kind": "决裂的本家",
+   "strength": 1,
+   "summary": "家里派她潜入罗德岛杀“鵺”，她扬言灭了本家",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "而她的父母、她的家族都坚信，她会成为鵺切家的下一任当家。",
+     "src": "story2/宴__干员密录__2.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "在计划里，成为当家的最后一步，正是完成她在罗德岛的任务。",
+     "src": "story2/宴__干员密录__2.wiki"
+    },
+    {
+     "who": "宴",
+     "q": "回去一趟，灭掉鵺切家咯。",
+     "src": "story2/宴__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-45"
+   ],
+   "checked": true
+  },
+  {
+   "a": "月见夜",
+   "b": "月见夜的父母",
+   "kind": "离家的儿子",
+   "strength": 1,
+   "summary": "挨过父亲铁剑后离家，父母道歉才想回去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斑点",
+     "q": "你爸在雪地里用祖传铁剑把你抽得遍体鳞伤，但你还是毅然决然离家追梦",
+     "src": "story2/月见夜__干员密录__1.wiki"
+    },
+    {
+     "who": "疲惫的女声",
+     "q": "在寄出上一封信之后，你爸爸的身体一天不如一天，现在就连起床都有点费劲……",
+     "src": "story2/月见夜__干员密录__1.wiki"
+    },
+    {
+     "who": "月见夜",
+     "q": "你们先道歉的话，我岂不是……完全没有不回头的理由了？",
+     "src": "story2/月见夜__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-03"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "东"
+   ]
+  },
+  {
+   "a": "嵯峨",
+   "b": "嵯峨的住持爷爷",
+   "kind": "养大她的住持",
+   "strength": 1,
+   "summary": "收养她长大，对打一夜才放她下山",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "一人一棍，一问一答，从月正当空打到东方初明，住持爷爷最终同意了让她下山。",
+     "src": "ops2/嵯峨.wiki"
+    },
+    {
+     "who": "嵯峨",
+     "q": "小僧并非真的僧侣，只是被寺院收养。嵯峨是临行之际从住持爷爷那里求来的名字，意为山高路险。",
+     "src": "ops2/嵯峨__语音记录.wiki"
+    },
+    {
+     "who": "嵯峨",
+     "q": "如此更好！就让小僧来替住持爷爷，再看一遍这大地风光！",
+     "src": "story_text/WR-8 大梦__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "水月",
+   "b": "西塞罗",
+   "kind": "恩人和受验者",
+   "strength": 1,
+   "summary": "坐视匪徒劫他的村，又给了他海嗣血肉",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "我坐视了那帮匪徒的恶行，这种不作为让我对自己感到不齿。",
+     "src": "ops2/水月.wiki"
+    },
+    {
+     "who": "西塞罗",
+     "q": "但是，你并没有这个过程，即便接受了海嗣之躯，你对自己的认知仍旧将你塑造成了现在这副模样。",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    },
+    {
+     "who": "水月",
+     "q": "哼……老爷爷还是和以前一样固执。",
+     "src": "story2/RO2-END-1__NBT.wiki"
+    }
+   ],
+   "note": "档案里只叫“老爷爷”；水月在《水月与深蓝之树》的一个结局里叫他西塞罗爷爷，两处对上。",
+   "src_parts": [
+    "recheck",
+    "iberia-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "伊比利亚"
+   ]
+  },
+  {
+   "a": "风丸",
+   "b": "小家主",
+   "kind": "解了约的主仆",
+   "strength": 1,
+   "summary": "把她从忍者改成员工，后来放她去罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "风丸",
+     "q": "主君死后，小殿下用家产建了家公司。他还撕毁了誓约，转而和我们签了合同",
+     "src": "ops2/风丸__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "风丸向家主讲出了自己的想法，而后这位年轻的主君欣然应允，他解除了合同，并为风丸牵上了来罗德岛的线。",
+     "src": "ops2/风丸.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "小家主伸手，拂去了那些蒙住了风丸浅色头发的污泥，递出了一份解约合同，和一张罗德岛的名片。",
+     "src": "ops2/风丸.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "月禾",
+   "b": "德夫林",
+   "kind": "开解过的画家",
+   "strength": 1,
+   "summary": "把他要烧的画稿挂出来，请他画下她的舞",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德夫林",
+     "q": "再次感激你做的一切，画好你的画之后，我就会启程离开。",
+     "src": "story2/月禾__干员密录__1.wiki"
+    },
+    {
+     "who": "月禾",
+     "q": "德夫林先生，您知道的，总有一些人拼命向着理想奔跑，却完全没有留意身边的景色。",
+     "src": "story2/月禾__干员密录__1.wiki"
+    },
+    {
+     "who": "月禾",
+     "q": "您可以……画下我的舞蹈。",
+     "src": "story2/月禾__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-01"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "缠丸",
+   "b": "永吉",
+   "kind": "养父女",
+   "strength": 1,
+   "summary": "不嫌她长角的养父，这回换她护着",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "缠丸",
+     "q": "我很小的时候就被他收养了，他不介意我长着鬼角，把我养大。",
+     "src": "story2/缠丸__干员密录__1.wiki"
+    },
+    {
+     "who": "缠丸",
+     "q": "现在和小时候不一样啦，现在换我护着你了，老爸。",
+     "src": "story2/缠丸__干员密录__1.wiki"
+    },
+    {
+     "who": "缠丸的养父",
+     "q": "那个啥，缠丸啊，是老爸我不好，错怪你了。",
+     "src": "story2/缠丸__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嵯峨",
+   "b": "周顺",
+   "kind": "拦下他寻死的人",
+   "strength": 1,
+   "summary": "劈掉他怀里的炸药，不许他一死了之",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嵯峨",
+     "q": "莫非施主以为，结束了自己的性命，便足以让这几日的事情统统有个了结？",
+     "src": "story2/DC-ST5 无名之辈__NBT.wiki"
+    },
+    {
+     "who": "老族长",
+     "q": "老汉一直藏在怀里，还以为小师父没有发现……",
+     "src": "story2/DC-ST5 无名之辈__NBT.wiki"
+    },
+    {
+     "who": "老族长",
+     "q": "老汉、老汉会向官府交代清楚所有的事情……",
+     "src": "story2/DC-ST5 无名之辈__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-11"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "水月",
+   "b": "陈",
+   "kind": "赛场恩人",
+   "strength": 2,
+   "summary": "陈在巷子里替他解围，他后来跟去了罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "D.D.D.",
+     "q": "太惊人了，陈女侠，先是杀入巷子中救下被围攻的水月选手，然后直接在巷子中与其他参赛选手对峙。",
+     "src": "story2/DH-3 拔铳相助__END.wiki"
+    },
+    {
+     "who": "水月",
+     "q": "算啦，反正这座城市也差不多玩腻了，看一看陈姐姐她们会去哪里吧。",
+     "src": "story2/DH-ST-4 海浪照常拍岸__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "休谟斯",
+   "b": "吉星",
+   "kind": "同伙",
+   "strength": 2,
+   "summary": "合造小钢珠机，被可露希尔抓到没收",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "可露希尔没收了吉星和休谟斯一起造出来的那台还未经装饰的小钢珠机",
+     "src": "ops2/吉星.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "吉星和休谟斯正蹲在一个铁皮盒子前面，茫然地看向她",
+     "src": "ops2/吉星.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-13"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "东"
+   ]
+  },
+  {
+   "a": "遥",
+   "b": "松桐",
+   "kind": "熟客和摊主",
+   "strength": 2,
+   "summary": "她受惊后去他摊上诉苦，他没向澪透露她的去向",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "萌萌香",
+     "q": "散场之后，我又累又饿，而且又害怕，就去了一趟常去的那个关东煮摊子。",
+     "src": "story2/AT-1 极道作风__END.wiki"
+    },
+    {
+     "who": "澪",
+     "q": "森内，别装傻。萌萌香和青鬼去哪儿了？",
+     "src": "story2/AT-3 夜逃通告__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "吉星",
+   "b": "松桐",
+   "kind": "街坊",
+   "strength": 2,
+   "summary": "她讲被黑道讹诈的经过，他要帮她打听恩人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森内",
+     "q": "你要是想知道是谁帮你摆平的，我可以帮你打听打听？",
+     "src": "story2/吉星__干员密录__1.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "吉星和森内老板还在被那个一脸过劳相的警察问话，再过一会儿大概也就出来了。",
+     "src": "story2/AT-8 逝川__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "遥",
+   "b": "调香师",
+   "kind": "送她植物的人",
+   "strength": 2,
+   "summary": "硬塞给她一株“叶助”的同种，她养活了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "调香师从庭院里挑了一株与“叶助”品种相同的植物，强塞到遥的手里",
+     "src": "ops2/遥.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "疗养庭院每隔一段时间都能收到那株植物的照片和遥手写的植物近况。",
+     "src": "ops2/遥.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-33"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "哲也",
+   "kind": "喊她姐的后辈",
+   "strength": 2,
+   "summary": "他拿木刀要带她去见三船，被她徒手制住",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "哲也",
+     "q": "等等……独角，这么高，这样的头发……你真的是星熊姐？",
+     "src": "story2/AT-2 灵异特辑__BEG.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "我在电视台遇见哲也了。我听他说了铁斋叔死时的事。你本可以不那么残忍。",
+     "src": "story2/AT-8 逝川__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-18"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "惟任真次郎",
+   "kind": "认罪的人和死者",
+   "strength": 2,
+   "summary": "她赶去救他，他却死了，她认下杀他的罪名",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铁斋",
+     "q": "那个姓惟任的议员候选人到底是不是你杀的，是就是，不是就不是。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "我甚至想不起从失手杀掉修司到议员的尸体出现在我面前之间的任何事情。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-24"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "星熊",
+   "b": "澪",
+   "kind": "旗鼓相当的对手",
+   "strength": 2,
+   "summary": "澪和她两度交手，最后一击前托她善待遥",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "澪",
+     "q": "另一个监视我的人，麻烦去告诉三船先生，星熊一定会来，我会在这儿等她。",
+     "src": "story2/AT-7 冷月__END.wiki"
+    },
+    {
+     "who": "澪",
+     "q": "唯独对萌萌香，我做不到问心无愧。",
+     "src": "story2/AT-7 冷月__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-27"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "遥",
+   "b": "紫野久美子",
+   "kind": "母女",
+   "strength": 2,
+   "summary": "母亲病逝，事务所不许她回去奔丧",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "那不再是小动物或者植物的纪念，而是两个人的牌位，“紫野和彦”和“紫野久美子”。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "萌萌香",
+     "q": "我想回后川城去奔丧，但事务所无论如何都不让我去",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "吉星",
+   "b": "铁斋",
+   "kind": "看店的和老板",
+   "strength": 2,
+   "summary": "她替他看小钢珠店，被忍者打倒时他出手救命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "吉星",
+     "q": "铁斋老爷子的小钢珠店就在“吉星”楼下，所以我也帮他看店。",
+     "src": "story2/AT-2 灵异特辑__BEG.wiki"
+    },
+    {
+     "who": "吉星",
+     "q": "铁斋老爷子救了我一命，不然现在死的就是我了。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "吉星",
+   "b": "哲也",
+   "kind": "街坊",
+   "strength": 2,
+   "summary": "他替她包扎伤口，却不信那是三船派人打的",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "吉星",
+     "q": "没跟你开玩笑，我身上这些伤就是金兵卫派人打的！要不是你爹出手，我现在可能已经没命了！",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    },
+    {
+     "who": "哲也",
+     "q": "吉星，没必要对三船先生那么大敌意。他也是为了大家好。",
+     "src": "story2/AT-5 遗祸__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "松桐",
+   "b": "轮入道",
+   "kind": "聊得来的神明",
+   "strength": 2,
+   "summary": "祂告诉他怪谈不是神明做的，又替招财猫传话",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "好事的神明",
+     "q": "你以为御机的怪谈都是我们这样的神明做的，但我可以明确告诉你，基本上全都不是。",
+     "src": "story2/AT-4 百物语__END.wiki"
+    },
+    {
+     "who": "好事的神明",
+     "q": "那家伙只让我给你带一句话。",
+     "src": "story2/AT-5 遗祸__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "松桐",
+   "b": "宫司",
+   "kind": "神社常客",
+   "strength": 2,
+   "summary": "常年来神社求见神明，给他送关东煮，混熟了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沉稳的神职",
+     "q": "不求祝福，却非要见特定的神明一面的人，只有他这么一号。这么多年下来，我们甚至都算是混熟了。",
+     "src": "story2/AT-3 夜逃通告__END.wiki"
+    },
+    {
+     "who": "沉稳的神职",
+     "q": "这些年我也受了森内君不少恩惠，至少关东煮一直没断过。",
+     "src": "story2/AT-4 百物语__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "更纱",
+   "b": "宫司",
+   "kind": "闯祸的和兜底的",
+   "strength": 2,
+   "summary": "他看着她跪等家主谈完，还替她朋友作了保",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沉稳的神职",
+     "q": "居然还给朋友们寄信，说自己要回锁川搞什么灯下黑？要不是你一直在这儿，咳，土下座，现在连他们都要危险了。",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    },
+    {
+     "who": "更纱",
+     "q": "您不也说什么用生命担保萌萌香他们绝无异心，肯定是好人之类的。您这么急公好义，我就去上个厕所——",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "更纱",
+   "b": "锦织家主",
+   "kind": "父女",
+   "strength": 2,
+   "summary": "她溜到御机闯了祸，父亲替她赔礼，领她回家",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿戈尔男性",
+     "q": "那么，请再次容许我代表锦织家向您，向叶家致歉。锦织家管教后辈无方，给叶家添了麻烦，万分抱歉。",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "然后，换上一副乖巧而木然的表情，小步跟上父亲，缓缓离去。",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "惟任刑警",
+   "b": "三船光平",
+   "kind": "刑警和黑道头子",
+   "strength": 2,
+   "summary": "三船从他手里带走星熊，他后来顶着上面要查三船",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "三船",
+     "q": "不如你也来叫一声如何，惟任刑警？",
+     "src": "story2/AT-1 极道作风__BEG.wiki"
+    },
+    {
+     "who": "惟任刑警",
+     "q": "哪几位？我记一下。三船光平肯定是一号嫌疑人吧？他的电视台居然敢随便放那种东西——",
+     "src": "story2/AT-7 冷月__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "三船光平",
+   "b": "议员",
+   "kind": "靠山",
+   "strength": 2,
+   "summary": "议员要他拿下锻冶町，真正图的是一台钢珠机",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "议员",
+     "q": "我让金兵卫那小子把这台钢珠机给我弄回来。本来是很简单的一件事，对不对？",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    },
+    {
+     "who": "议员",
+     "q": "但我不可能直接跟他说，于是我说，去把锻冶町拿下，去做个开发计划，顺便去把这台钢珠机弄过来，那东西和我有点因缘。",
+     "src": "story2/AT-ST-3 过客__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "柏生义冈",
+   "b": "泷居应",
+   "kind": "怨了七年的旧识",
+   "strength": 2,
+   "summary": "怨他见死不救，兽潮里第一次没骂他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "柏生义冈",
+     "q": "我看见了......泷居应......还有那些*东国粗口*混蛋的背影。",
+     "src": "story2/CF-6 禁飞区__END.wiki"
+    },
+    {
+     "who": "泷居应",
+     "q": "而且，已经七年了，这是您第一次没有让我滚开，也没有骂我叛徒。",
+     "src": "story2/CF-8 奸诈者必自食恶果__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "柏生义冈",
+   "b": "和也",
+   "kind": "崇拜他的孩子",
+   "strength": 2,
+   "summary": "孩子举弓挡在火龙前，不许它靠近爷爷",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "和也",
+     "q": "怪、怪物......不许靠近爷爷！",
+     "src": "story2/CF-9 决战！燃烧的狩魂！__BEG.wiki"
+    },
+    {
+     "who": "和也",
+     "q": "明明是您一直在保护着大家，为什么大家要这么说呢？",
+     "src": "story2/CF-2 坚硬磐石__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泷居应",
+   "b": "泷居未来",
+   "kind": "叔侄",
+   "strength": 2,
+   "summary": "她要炸掉叔叔的矿，又替他稳住村民",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泷居未来",
+     "q": "比如泷居应是我的叔叔这回事，以及我是偷偷潜入了矿场这回事。",
+     "src": "story2/CF-7 锥心之刺__BEG.wiki"
+    },
+    {
+     "who": "泷居未来",
+     "q": "不那么说你们怎么肯撤离？危险来了都吓成傻子了，被利藤裕耍得团团转",
+     "src": "story2/CF-ST-3 晨曦__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泷居应",
+   "b": "利藤裕",
+   "kind": "共事后翻脸",
+   "strength": 2,
+   "summary": "私吞矿场的钱，天灾时煽动村民怪罪他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泷居应",
+     "q": "利藤，别以为我不知道你那点儿事，从你的家族负责交易开始，你私吞了多少，自己心里有数。",
+     "src": "story2/CF-8 奸诈者必自食恶果__BEG.wiki"
+    },
+    {
+     "who": "利藤裕",
+     "q": "那避难所又怎么解释？你早早准备好肯定有所企图......你才是想从矿场中独占财富吧！",
+     "src": "story2/CF-8 奸诈者必自食恶果__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "黑角",
+   "b": "泷居未来",
+   "kind": "矿洞里救出的学者",
+   "strength": 2,
+   "summary": "救她脱困，她带他下矿看火龙的巢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "黑角",
+     "q": "喂！是俺救你出来的，理俺一下行吗？",
+     "src": "story2/CF-7 锥心之刺__BEG.wiki"
+    },
+    {
+     "who": "黑角",
+     "q": "可你却毫不介意教给俺们破坏矿场的办法，也很乐意带俺们下去找火龙。",
+     "src": "story2/CF-7 锥心之刺__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "东"
+   ]
+  },
+  {
+   "a": "吉星",
+   "b": "星熊",
+   "kind": "街坊",
+   "strength": 2,
+   "summary": "吉星给她讲锻冶町近况，后来在电视台并肩作战",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "吉星",
+     "q": "不谢。你要是回来住，我们还是邻居呢，互相帮助是应该的。",
+     "src": "story2/AT-2 灵异特辑__BEG.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "就凭在你之后赶来的那些乌合之众，恐怕还过不了吉星和更纱那关。",
+     "src": "story2/AT-7 冷月__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-15"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "白雪",
+   "b": "陈",
+   "kind": "护卫和小姐",
+   "strength": 2,
+   "summary": "白雪替文月送信给陈，陈劝她改口，她仍叫小姐",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白雪",
+     "q": "白雪的回复也不会变，不可，小姐始终是小姐。",
+     "src": "story2/DH-ST-1 不期而遇__NBT.wiki"
+    },
+    {
+     "who": "白雪",
+     "q": "白雪，依照文月公主的嘱托，协助陈小姐行动，并听从你的差遣。",
+     "src": "ops2/白雪__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-38"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "白雪",
+   "b": "赤冬",
+   "kind": "被她提防的忍者",
+   "strength": 2,
+   "summary": "赤冬察觉到她，警告若害主上必拔刀",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "赤冬",
+     "q": "那个忍者……她能躲开你们的视线，但躲不开我的感觉。",
+     "src": "ops2/赤冬__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "应尽量避免赤冬与干员白雪单独见面。",
+     "src": "ops2/赤冬.wiki"
+    }
+   ],
+   "note": "赤冬只说“那个忍者”，档案另写要避免她与白雪单独见面，据此认作白雪。",
+   "src_parts": [
+    "recheck",
+    "higashi-2-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白雪",
+   "b": "可露希尔",
+   "kind": "看剧同好",
+   "strength": 2,
+   "summary": "白雪爬管道探舰被她叫下来，约好一起看剧",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "可露希尔",
+     "q": "你的忍者技巧确实还挺厉害的，只不过我一开始就知道你要做这件事啦。",
+     "src": "story2/白雪__干员密录__1.wiki"
+    },
+    {
+     "who": "可露希尔",
+     "q": "其实你要是真的觉得晚上无聊想跑来跑去，可以来陪我一起看剧。",
+     "src": "story2/白雪__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-40"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "白雪",
+   "b": "星熊",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "宽慰她别为陈多忧，送她一本漫画",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "星熊",
+     "q": "放心吧，白雪阁下。我真没那么担心老陈。",
+     "src": "story2/BH-ST1 无续集__NBT.wiki"
+    },
+    {
+     "who": "星熊",
+     "q": "多谢了。不过白雪阁下怎么也读这个？",
+     "src": "story2/BH-ST1 无续集__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-28"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "绮良",
+   "b": "赤冬",
+   "kind": "军师和大将",
+   "strength": 2,
+   "summary": "受伤的赤冬逼她开口，她设局退敌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赤冬",
+     "q": "都说了做判断的人是我！现在我就是你的大将，你是我的军师，还不快快献计！",
+     "src": "story2/绮良__干员密录__2.wiki"
+    },
+    {
+     "who": "赤冬",
+     "q": "绮良，干得好！我们这边顺利解决了，你那里怎么样？",
+     "src": "story2/绮良__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "宴",
+   "b": "叶姿珍",
+   "kind": "老顾客和设计师",
+   "strength": 2,
+   "summary": "宴偷换她的展品，旧作“狂野丛林”一下火了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "叶姿珍",
+     "q": "你别怪我。我知道你很喜欢我过去的设计，之后我会给你补偿的。",
+     "src": "story2/宴__干员密录__1.wiki"
+    },
+    {
+     "who": "工作人员",
+     "q": "发现您的展品和提交的单子上不一样，一位自称您助手的人说您为了更好的效果，临时更换了展出作品。",
+     "src": "story2/宴__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "宴",
+   "b": "赤冬",
+   "kind": "一起玩的同乡",
+   "strength": 2,
+   "summary": "一起追上劫匪的车，把绮良救下来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "宴",
+     "q": "云母同学，你放在后备箱里的收藏我已经拿到了，你赶快跟赤冬下车，那个劫匪交给近卫局对付！",
+     "src": "story2/绮良__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她会大笑着夸赞宴新做的指甲形状新潮",
+     "src": "ops2/赤冬.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "宴",
+   "b": "嘉维尔",
+   "kind": "带她去度假的人",
+   "strength": 2,
+   "summary": "听她说能度假才跟来，带人袭村被她喝住",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "宴",
+     "q": "比起这个，嘉维尔，说好的这里适合度假呢！",
+     "src": "story2/RI-5 各有所长__END.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "喂，宴，你这家伙在干什么啊！",
+     "src": "story2/RI-5 各有所长__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-09"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "绮良",
+   "b": "贝娜",
+   "kind": "一起打过游戏",
+   "strength": 2,
+   "summary": "陪她打通真结局，反被她的怪谈吓到",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝娜",
+     "q": "你放心，我之后会去好好和绮良姐姐赔礼道歉的。",
+     "src": "story2/PL-ST3 真假怪谈__NBT.wiki"
+    },
+    {
+     "who": "贝娜",
+     "q": "你说，我们吓唬绮良姐姐的东西，真的会在她的国家里生根发芽，变成新的“怪谈”吗？",
+     "src": "story2/PL-ST3 真假怪谈__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-30"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "月见夜",
+   "b": "月见夜的后辈",
+   "kind": "前辈和后辈",
+   "strength": 2,
+   "summary": "后辈嫉妒他，买通经纪人害他染上矿石病",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "月见夜",
+     "q": "他买通了我的经纪人，用一些我无法察觉的手段让我感染了矿石病。",
+     "src": "story2/SA-ST5 自讨苦吃__NBT.wiki"
+    },
+    {
+     "who": "梓兰",
+     "q": "他嫉妒你，而你没有发现？",
+     "src": "story2/SA-ST5 自讨苦吃__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-04"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "东"
+   ]
+  },
+  {
+   "a": "夕",
+   "b": "嵯峨的住持爷爷",
+   "kind": "救过一次的小沙弥",
+   "strength": 2,
+   "summary": "救过他，送他画，他自己添了“起”字",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "夕",
+     "q": "苦潭江上，我已救过他一次。这次，我没有帮他。",
+     "src": "story_text/WR-8 大梦__END.wiki"
+    },
+    {
+     "who": "夕",
+     "q": "当日赠予你那糊涂师傅的时候，我明明白白说了“拙山尽”三个字，这个“起”字……就是你师傅的意思了。",
+     "src": "story_text/WR-8 大梦__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "东"
+   ]
+  },
+  {
+   "a": "嵯峨",
+   "b": "桑葚",
+   "kind": "领路人和调查员",
+   "strength": 2,
+   "summary": "领她上山，查出滑坡处有火药残留",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "桑葚",
+     "q": "那个，谢、谢谢嵯峨师父愿意带我过来。要是村民们一直纠缠，我也不知道该怎么办才好了。",
+     "src": "story2/DC-ST4 出入平安__NBT.wiki"
+    },
+    {
+     "who": "嵯峨",
+     "q": "带桑葚施主上山，正是因为小僧觉得，还有些事情，没有弄明白。",
+     "src": "story2/DC-ST4 出入平安__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-12"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "水月",
+   "b": "歌蕾蒂娅",
+   "kind": "猎人和猎物",
+   "strength": 2,
+   "summary": "她劈开他的房门搜人，凯尔希已先把他转走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "名为“水月”的合作对象已经被我暂时转移，希望我们能够争取到心平气和的讨论和富有理性的结论。",
+     "src": "story2/水月__干员密录__1.wiki"
+    },
+    {
+     "who": "歌蕾蒂娅",
+     "q": "为了袒护一只被转化成邪恶生物的无知个体？",
+     "src": "story2/水月__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-07"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "水月",
+   "b": "凯尔希",
+   "kind": "看管和庇护",
+   "strength": 2,
+   "summary": "凯尔希赶在歌蕾蒂娅来前转移他，也限制他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "名为“水月”的合作对象已经被我暂时转移，希望我们能够争取到心平气和的讨论和富有理性的结论。",
+     "src": "story2/水月__干员密录__1.wiki"
+    },
+    {
+     "who": "水月",
+     "q": "凯尔希医生那些严苛的条约和限制都是为了保护我的信息和安全而定下的。",
+     "src": "story2/水月__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-39"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "风丸",
+   "b": "天火",
+   "kind": "议会里的朋友",
+   "strength": 2,
+   "summary": "劝过她别横冲直撞，又对队长说她没错",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "风丸",
+     "q": "我以前也这样劝过天火，她不能太横冲直撞地做事。",
+     "src": "story2/风丸__干员密录__1.wiki"
+    },
+    {
+     "who": "记录员凯特",
+     "q": "嗯——我也只是一个想努力让你别再喝的朋友。",
+     "src": "story2/TB-ST3 终将同行__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-45"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "风丸",
+   "b": "苦根",
+   "kind": "队长和情报员",
+   "strength": 2,
+   "summary": "他说不能干涉议会，她用纸人吓住议员",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "苦根",
+     "q": "风丸，我们不能干涉议会。",
+     "src": "story2/风丸__干员密录__1.wiki"
+    },
+    {
+     "who": "苦根",
+     "q": "（小声）风丸，你不要出面，尽量暗中把人群散开……尽量吧。",
+     "src": "story2/风丸__干员密录__2.wiki"
+    }
+   ],
+   "note": "吓议员的纸人没点名是谁的：风丸会操控纸人，苦根事后追问，她只回了一声“嘘”。",
+   "src_parts": [
+    "recheck",
+    "higashi-2-07"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "月禾",
+   "b": "普罗旺斯",
+   "kind": "天灾信使同行",
+   "strength": 2,
+   "summary": "先劝她别去荒地报信，后来决定陪她去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "月禾",
+     "q": "是的，我不会阻拦。我会和普罗旺斯小姐一起去。",
+     "src": "story2/普罗旺斯__干员密录__1.wiki"
+    },
+    {
+     "who": "普罗旺斯",
+     "q": "我明白了。就这么办吧，月禾小姐，我们立刻出发！",
+     "src": "story2/普罗旺斯__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-02"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "月禾",
+   "b": "月禾的家人",
+   "kind": "没能劝走的亲人",
+   "strength": 2,
+   "summary": "天灾来时劝走大多数人，却劝不动家里人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "小大名们的居城都给她移了，最后反而对家里人一点办法都没有？",
+     "src": "ops2/月禾.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "离她老家不远，算受灾范围的话大社也在里面。",
+     "src": "ops2/月禾.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嵯峨",
+   "b": "乌有",
+   "kind": "画中难友",
+   "strength": 2,
+   "summary": "同困画中小镇，他惦记她，她看出他会功夫",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "乌有",
+     "q": "——对了！那个云游僧……嵯峨呢？嵯峨在哪儿？她还好吗？",
+     "src": "story_text/WR-6 画中__BEG.wiki"
+    },
+    {
+     "who": "嵯峨",
+     "q": "看乌有施主扛着那小娃跑步的样子，疾如闪电，大气不喘，分明就不输小僧寺庙里的那些师兄！",
+     "src": "story_text/WR-6 画中__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-01"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "赤冬",
+   "b": "孑",
+   "kind": "鳞摊偶遇",
+   "strength": 2,
+   "summary": "赤冬买刺身时看中他的刀法，当他是落魄剑士",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赤冬",
+     "q": "有这样的身手，却沦落至鳞肆肉铺之间……看来你也是不得志的剑士。在这一点上，我们也算是同病相怜了。",
+     "src": "story2/赤冬__干员密录__1.wiki"
+    },
+    {
+     "who": "水产小贩",
+     "q": "我叫孑，是个水产贩子，用刀的本事是我阿伯教给我的……",
+     "src": "story2/赤冬__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-1-02"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "嵯峨",
+   "b": "克洛丝",
+   "kind": "画里结识的同伴",
+   "strength": 3,
+   "summary": "同困画中，重逢时又惊又喜",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "嵯峨进入罗德岛后，第一时间就是找到了正在训练的炎熔和克洛丝。",
+     "src": "ops2/嵯峨.wiki"
+    },
+    {
+     "who": "嵯峨",
+     "q": "嗯？这不是炎熔小姐吗，克洛丝小姐和乌有也在？",
+     "src": "story_text/WR-10 夕__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-2-03"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "月禾",
+   "b": "桑葚",
+   "kind": "指点过的后辈",
+   "strength": 3,
+   "summary": "桑葚自学防感染，她推荐去请教博士",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "桑葚",
+     "q": "最近我在自学天灾救援时的矿石病感染预防，月禾小姐推荐我来找您咨询",
+     "src": "ops2/桑葚__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-23"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "炎"
+   ]
+  },
+  {
+   "a": "末药",
+   "b": "宴",
+   "kind": "新朋友",
+   "strength": 3,
+   "summary": "宴陪她采药，当场把她加进通讯录",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "末药",
+     "q": "也不太会聊天……真的可以和宴小姐做朋友吗？",
+     "src": "story2/BH-ST7 为更好的自己__NBT.wiki"
+    },
+    {
+     "who": "宴",
+     "q": "看，我也把末药加进去了哟。",
+     "src": "story2/BH-ST7 为更好的自己__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-27"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "东"
+   ]
+  }
+ ]
+}

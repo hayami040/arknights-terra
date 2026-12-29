@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<title>陶片试页</title>
+<style>
+  body { margin: 0; overflow: hidden; background: #f1d9b4; color: #2b1b10; font: 14px/1.6 "PingFang SC", system-ui, sans-serif; }
+  .shards, canvas, .file { position: fixed; inset: 0; width: 100%; height: 100%; }
+  canvas { pointer-events: none; }
+  .shard { position: absolute; width: 128px; height: 128px; translate: -50% -50%; padding: 0; border: 0; background: none; cursor: pointer; }
+  .shard :is(img, svg) { position: absolute; inset: -10%; width: 120%; height: 120%; }          /* 和现在的网页一样：图占 128 的 120%，里面的陶片半径是 69.8 */
+  .shard:focus-visible { outline: 2px solid #2477b5; outline-offset: 8px; border-radius: 50%; }
+  .file { visibility: hidden; pointer-events: none; }
+  .file p { position: absolute; margin: 0; white-space: nowrap; border-top: .5px solid rgb(43 27 16 / .45); width: 644px; line-height: 37px; }
+  form { position: fixed; left: 16px; bottom: 16px; display: flex; gap: 16px; align-items: center; padding: 8px 16px; background: #fbeed0; }
+  input[type=range] { width: 200px; accent-color: #2477b5; }
+</style>
+<div class="shards"></div>
+<canvas></canvas>
+<div class="file"></div>
+<form>
+  <label>翻到 <input type="range" name="filed" min="0" max="1" step=".001" value="0"></label>
+  <label>光 <input type="range" name="sway" min="-1" max="1" step=".01" value="0"></label>
+  <label><input type="checkbox" name="art" checked> 背上的画</label>
+  <button type="button" name="play">翻一次</button>
+</form>
+<script type="module">
+import { Disc } from './disc.js'
+import { FIGURES } from '../figures/figures.js'
+const NAMES = ['佩里安德洛斯', '调香师', '里底娅', '行铃', '卡珊卓拉', '吕刻伊昂', '赫卡德墨', '帕拉斯', '缇缇', '摆渡人']
+const FACES = ['调香师', '行铃', '帕拉斯', '缇缇', '摆渡人']
+const SPOTS = [[489, 587], [950, 586], [720, 641], [217, 223], [309, 437], [1222, 223], [1131, 437], [690, 447], [449, 228], [907, 349]]
+const people = '../../../../site/orgs/athenus/people/'
+const query = new URLSearchParams(location.search)
+const [canvas, shards, file, form] = ['canvas', '.shards', '.file', 'form'].map(s => document.querySelector(s))
+const mix = (a, b, t) => a + (b - a) * t
+const smooth = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t) }
+const NS = 'http://www.w3.org/2000/svg'
+
+// 首屏的叠法：影子、陶片、头像（裁成六边形，外接圆半径 .63）、坑影，四样同一个方框
+const R = .63 / 2.2 * 100
+const hexagon = Array.from({ length: 6 }, (_, i) => [50 + R * Math.sin(i * Math.PI / 3), 50 - R * Math.cos(i * Math.PI / 3)].join(' ')).join('L')
+NAMES.forEach((name, i) => {
+  const b = document.createElement('button')
+  b.className = 'shard'
+  b.ariaLabel = name
+  b.style.left = `${SPOTS[i][0]}px`
+  b.style.top = `${SPOTS[i][1]}px`
+  const img = src => Object.assign(document.createElement('img'), { src, alt: '', draggable: false })
+  b.append(img(`web/cast-${i}.webp`), img(`web/face-${i}.webp`))
+  if (FACES.includes(name)) {
+    const svg = document.createElementNS(NS, 'svg')
+    svg.setAttribute('viewBox', '0 0 100 100')
+    svg.innerHTML = `<clipPath id="h${i}"><path d="M${hexagon}Z"/></clipPath><path d="M${hexagon}Z" fill="#3a332d"/><image href="${people}${encodeURIComponent(name)}.webp" x="${50 - R}" y="${50 - R}" width="${2 * R}" height="${2 * R}" clip-path="url(#h${i})"/>`
+    b.append(svg, img('web/well.webp'))
+  }
+  b.onclick = () => { who = name; play() }
+  shards.append(b)
+})
+
+const disc = window.disc = Disc.create(canvas, { names: NAMES, file: name => new URL(`web/${name}`, location.href).href })
+for (const name of FACES) fetch(`${people}${encodeURIComponent(name)}.webp`).then(r => r.blob()).then(createImageBitmap).then(image => disc.setFace(name, image))
+
+// 背上的黑像画：figures.js 的三种路径画进三个通道，框的单位是陶片半径
+const BOX = [-.149, .285, .240, .506]
+function picture(name) {
+  const c = Object.assign(document.createElement('canvas'), { width: 1408, height: 800 })
+  const g = c.getContext('2d')
+  g.fillRect(0, 0, c.width, c.height)
+  g.setTransform(c.width / 440, 0, 0, c.height / 250, 0, 0)
+  g.globalCompositeOperation = 'lighter'          // 三样叠着画，各进各的通道
+  const { black, cut, red } = FIGURES[name]
+  g.fillStyle = '#f00'
+  g.fill(new Path2D(black), 'evenodd')
+  g.fillStyle = '#00f'
+  if (red) g.fill(new Path2D(red))
+  g.strokeStyle = '#0f0'
+  for (const [width, path] of cut) { g.lineWidth = width; g.stroke(new Path2D(path)) }
+  return c
+}
+
+const LINES = ['缇缇　　　他盗走她带来的竖琴，决斗之后亲自送她渡河', '帕拉斯　　她喝止他盗琴，又在幻象里劝他传统能变', '吕刻伊昂　收留感染后退学的他做徒弟，他陪着盗琴坐牢', '卡珊卓拉　同悼一位亡友，她关注他五年，帮他备好出逃', '调香师　　他入狱后她参与劫狱送药，又荐他去罗德岛', '里底娅　　为邦交把他投进死牢，又悄悄给劫狱留了门', '赫卡德墨　赫卡德墨进死牢接应，把他和徒弟带出来']
+file.append(...LINES.map((text, i) => { const p = document.createElement('p'); p.textContent = text; p.style.left = `${604}px`; p.style.top = `${195 + i * 37}px`; return p }))
+
+let who = query.get('name') ?? '摆渡人'
+const FLIGHT = 1.1
+// 和网页里同一套走法；陶片图已经按各自的角度拍好，所以 roll 不再需要
+function pose(filed) {
+  const t = filed * FLIGHT
+  const u = Math.min(innerWidth / 1440, innerHeight / 900)
+  const [x0, y0] = SPOTS[NAMES.indexOf(who)]
+  const [x1, y1, r1] = [innerWidth / 2 - 396 * u, innerHeight * .42, 1018 * u]
+  const grow = smooth(.06, .74, t) ** 1.1
+  const swing = smooth(.05, .76, t)
+  const after = Math.min(1, Math.max(0, (t - .74) / .36))
+  const settled = after > 0 ? .10 * Math.sin(after * Math.PI * 2.6) * (1 - after) ** 2 : 0
+  return { x: mix(x0, x1, grow), y: mix(y0, y1, grow), r: Math.exp(mix(Math.log(128 * 1.2 / 2.2), Math.log(r1), grow)), turn: Math.PI * swing + settled, lean: .42 * Math.sin(Math.PI * swing), lift: Math.max(smooth(0, .12, t) * (1 - smooth(.6, .95, t)), .30 * smooth(.6, .95, t)) }
+}
+let filed = 0
+let drawn
+window.show = (value, { name = who, sway = Number(form.sway.value), shards: seen = true } = {}) => {
+  who = name
+  filed = value
+  form.filed.value = value
+  form.sway.value = sway
+  const wanted = form.art.checked && disc.ready ? who : null
+  if (wanted !== drawn) disc.setArt(wanted && picture(wanted), BOX), drawn = wanted
+  shards.style.visibility = seen ? 'visible' : 'hidden'
+  canvas.style.visibility = value > .001 ? 'visible' : 'hidden'
+  ;[...shards.children].forEach((b, i) => { b.style.opacity = NAMES[i] === who && value > .001 ? 0 : 1 - smooth(.03, .30, value) })
+  file.style.visibility = value > .97 ? 'visible' : 'hidden'
+  disc.draw({ ...pose(value), name: who, sway })
+}
+let started = 0
+function play() {
+  const from = filed > .5 ? 1 : 0
+  started = performance.now()
+  disc.prepare(who)
+  const step = now => { const t = Math.min(1, (now - started) / 1000 / FLIGHT); show(from ? 1 - t : t); if (t < 1) requestAnimationFrame(step) }
+  requestAnimationFrame(step)
+}
+form.play.onclick = play
+form.oninput = () => show(Number(form.filed.value))
+addEventListener('keydown', e => { if (e.key === 'Escape' && filed > .5) play() })
+const fit = () => { disc.resize(innerWidth, innerHeight, Math.min(2, devicePixelRatio)); if (disc.ready) show(filed) }
+addEventListener('resize', fit)
+disc.loading.then(() => { fit(); show(Number(query.get('filed') ?? 0), { sway: Number(query.get('sway') ?? 0) }); window.ready = true })
+</script>
+</html>

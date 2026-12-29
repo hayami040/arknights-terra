@@ -1,0 +1,6562 @@
+{
+ "nation": "拉特兰",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "信仰搅拌机",
+   "aka": [
+    "帕特里奇昂",
+    "帕特里奇昂·波佐",
+    "老头子"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "铳骑（已退休）",
+   "tier": 1,
+   "avatar": "头像_信仰搅拌机.png",
+   "place": "拉特兰城",
+   "place_quote": "帕特里奇昂，拉特兰公民，拉特兰目前任职时间最长的铳骑",
+   "place_src": "ops2/信仰搅拌机.wiki",
+   "why": "当了五十多年的铳骑，教宗的老友，菲亚梅塔的养祖父",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "塑心",
+   "aka": [
+    "阿尔图罗",
+    "阿尔图罗·吉亚洛"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 1,
+   "avatar": "头像_塑心.png",
+   "place": "拉特兰城；后来各国漫游，常在莱塔尼亚",
+   "place_quote": "阿尔图罗·吉亚洛，出身于拉特兰、活跃于泰拉大地的著名音乐家",
+   "place_src": "ops2/塑心.wiki",
+   "why": "琴声能放大人心的音乐家，被通缉多年，后来得教宗赦免",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "空构",
+   "aka": [
+    "小莉雅",
+    "斯普莉雅",
+    "莉雅"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "教皇厅第六厅",
+   "tier": 1,
+   "avatar": "头像_空构.png",
+   "place": "拉特兰城，教皇厅第六厅",
+   "place_quote": "拉特兰公民，就职于教皇厅第六厅",
+   "place_src": "ops2/空构.wiki",
+   "why": "帮福尔图娜修好铳，铳走火出了人命，此后一直看顾她",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "能天使",
+   "aka": [
+    "蕾缪乐",
+    "阿能"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "企鹅物流",
+   "tier": 1,
+   "avatar": "头像_能天使.png",
+   "place": "拉特兰城；后来在龙门",
+   "place_quote": "能天使出生在拉特兰一个普通家庭。",
+   "place_src": "ops_new/新约能天使.wiki",
+   "why": "蕾缪安的妹妹，为查姐姐重伤的真相，追莫斯提马到龙门",
+   "note": "近况：开了教皇厅扶持的“苹果派物流”，算企鹅物流的子公司。",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "莫斯提马",
+   "aka": [
+    "堕天使",
+    "蓝发的萨科塔"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "万国信使（已离任）",
+   "tier": 1,
+   "avatar": "头像_莫斯提马.png",
+   "place": "拉特兰城；后来在外送信",
+   "place_quote": "队员莫斯提马因堕天离开拉特兰",
+   "place_src": "ops2/菲亚梅塔.wiki",
+   "why": "朝同族举铳而堕天的信使，奉教宗之命带着锁与匙",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "菲亚梅塔",
+   "aka": [
+    "圣责讨债人",
+    "小菲",
+    "微光守夜人",
+    "独臂电锯侠",
+    "苦牢谜探",
+    "苦难陈述者",
+    "黎明破坏者"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 1,
+   "avatar": "头像_菲亚梅塔.png",
+   "place": "拉特兰城",
+   "place_quote": "帕特里奇昂在菲亚梅塔七岁时将这名戍卫队遗孤领回家中，立誓要完成战友的遗愿，将菲亚梅塔培养成足以令任何父母骄傲的拉特兰人",
+   "place_src": "ops2/信仰搅拌机.wiki",
+   "why": "四人小队里的黎博利，追捕打伤队友的队长安多恩八年",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "蕾缪安",
+   "aka": [
+    "噤声的蕾缪安",
+    "姐姐",
+    "学姐",
+    "老姐"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "教皇厅第七厅",
+   "tier": 1,
+   "avatar": "头像_蕾缪安.png",
+   "place": "拉特兰城，教皇厅第七厅",
+   "place_quote": "蕾缪安，拉特兰公民，适用于拉特兰一至十三项公民权益，现任拉特兰教皇厅第七厅枢机。",
+   "place_src": "ops2/蕾缪安.wiki",
+   "why": "被队长安多恩重伤的狙击手，坐着轮椅当上第七厅枢机",
+   "note": "",
+   "nominated": 4,
+   "checked": true
+  },
+  {
+   "name": "见行者",
+   "aka": [
+    "艾泽尔",
+    "艾泽尔·帕斯托莱"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 1,
+   "avatar": "头像_见行者.png",
+   "place": "拉特兰城；后来在卡兹戴尔",
+   "place_quote": "你甚至放弃了自己在公证所的工作，一路陪着我从拉特兰来到卡兹戴尔。",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "年轻的执行者，陪混血女孩塞茜莉亚去卡兹戴尔找父亲",
+   "note": "动身时公证所还保留他的执行者身份；后来塞茜莉亚说他放弃了公证所的工作。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "送葬人",
+   "aka": [
+    "费德里科",
+    "费德里科·吉亚洛",
+    "费迪"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 1,
+   "avatar": "头像_送葬人.png",
+   "place": "拉特兰城，米迦莱昂区公证所",
+   "place_quote": "以启示石塔右侧的街道为起点，经米迦莱昂区的公证所与大大小小的铳械工坊",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "公证所执行者，历任教宗之外首位圣徒，追捕堂姐七年",
+   "note": "",
+   "nominated": 4,
+   "checked": true
+  },
+  {
+   "name": "安比尔",
+   "aka": [],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "戍卫队（已离开）",
+   "tier": 2,
+   "avatar": "头像_安比尔.png",
+   "place": "拉特兰城，帕尼拉大街与舒芙蕾大街交界",
+   "place_quote": "位于帕尼拉大街与舒芙蕾大街交界处的一面围墙完成合法爆破。",
+   "place_src": "story2/安比尔__干员密录__1.wiki",
+   "why": "爱偷懒的守城狙击手，把看守的围墙炸个洞给人放行",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "空弦",
+   "aka": [
+    "席德佳"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "兰登修道院",
+   "tier": 2,
+   "avatar": "头像_空弦.png",
+   "place": "兰登修道院",
+   "place_quote": "我是拉特兰兰登修道院所属，请叫我席德佳。",
+   "place_src": "story2/BH-ST4 信仰号街车__NBT.wiki",
+   "why": "黎博利修士，为快倒闭的兰登修道院四处跑生意",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "隐现",
+   "aka": [
+    "里凯莱",
+    "里凯莱·科伦波"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 2,
+   "avatar": "头像_隐现.png",
+   "place": "拉特兰城，米迦莱昂区提奥铎斯街",
+   "place_quote": "住址：米迦莱昂区提奥铎斯街3-209号",
+   "place_src": "ops2/隐现.wiki",
+   "why": "叙拉古街头长大的资深执行者，替修道院的萨卡兹找活干",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "可颂",
+   "aka": [],
+   "op": true,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 2,
+   "avatar": "头像_可颂.png",
+   "place": "龙门，企鹅物流",
+   "place_quote": "今天龙门天气晴朗，和空一起去逛街，路过常去的装备店",
+   "place_src": "ops2/可颂.wiki",
+   "why": "企鹅物流的大力士信使，到处摆摊，想在龙门开间杂货店",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "妮芙",
+   "aka": [
+    "妮妮",
+    "小笞心魔",
+    "笞心魔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "笞心魔",
+   "tier": 2,
+   "avatar": "头像_妮芙.png",
+   "place": "卡兹戴尔城里",
+   "place_quote": "卡兹戴尔市民妮芙，通过罗德岛驻卡兹戴尔办事处加入罗德岛外勤部门。",
+   "place_src": "ops2/妮芙.wiki",
+   "why": "战乱里独自留守卡兹戴尔的小笞心魔，街坊有难处都来找她",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "守林人",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "边境游击队（已覆灭）",
+   "tier": 2,
+   "avatar": "头像_守林人.png",
+   "place": "卡西米尔和乌萨斯的边境",
+   "place_quote": "于卡西米尔-乌萨斯边境地区作战多年，推测身份：游击队员。",
+   "place_src": "ops2/守林人.wiki",
+   "why": "故乡被乌萨斯毁掉的游击队员，一直在找告密者",
+   "note": "官方档案的出身地写“未公开”，归到卡西米尔是按作战地区推的。",
+   "nominated": 0,
+   "home": "卡西米尔",
+   "checked": true
+  },
+  {
+   "name": "安德切尔",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛行动预备组A4",
+   "tier": 2,
+   "avatar": "头像_安德切尔.png",
+   "place": "拉特兰城",
+   "place_quote": "我只是选择了放弃这项权利，离开拉特兰外出游历。",
+   "place_src": "story2/安德切尔__干员密录__1.wiki",
+   "why": "能推演如先知的萨科塔，不愿受教皇厅管束，放弃了持铳",
+   "note": "",
+   "nominated": 0,
+   "home": "拉特兰",
+   "checked": true
+  },
+  {
+   "name": "崖心",
+   "aka": [
+    "二小姐",
+    "恩希亚",
+    "恩希亚·希瓦艾什",
+    "顾客C"
+   ],
+   "op": true,
+   "nation": "谢拉格",
+   "branch": "希瓦艾什家",
+   "tier": 2,
+   "avatar": "头像_崖心.png",
+   "place": "图里卡姆，希瓦艾什家的领地",
+   "place_quote": "而我们家的领地中，最繁荣的就是这座贸易港了",
+   "place_src": "story2/BI-1 不欢而聚__BEG.wiki",
+   "why": "希瓦艾什家的小妹，登圣山时感染，最想让哥哥姐姐和好",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "德克萨斯",
+   "aka": [
+    "切利尼娜",
+    "切利尼娜·德克萨斯",
+    "最后的德克萨斯",
+    "缄默德克萨斯"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 2,
+   "avatar": "头像_德克萨斯.png",
+   "place": "龙门，企鹅物流",
+   "place_quote": "在事情结束后，她立刻与其他企鹅物流的员工一起返回了龙门",
+   "place_src": "ops_new/缄默德克萨斯.wiki",
+   "why": "“最后的德克萨斯”，离开叙拉古后和大帝办起企鹅物流",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "拉普兰德",
+   "aka": [
+    "出租车司机",
+    "拉普兰德·萨卢佐",
+    "荒芜拉普兰德"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "萨卢佐家族（已离开）；狼之主们的头狼",
+   "tier": 2,
+   "avatar": "头像_拉普兰德.png",
+   "place": "沃尔西尼；后来在新沃尔西尼开出租车",
+   "place_quote": "现在简直让我想起了我们的老家，沃尔西尼的夜和雨",
+   "place_src": "story2/PV-7 揭幕时刻__END.wiki",
+   "why": "萨卢佐家主的独女，被赶出家族，如今是狼之主们认下的头狼",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "拜松",
+   "aka": [
+    "拜松老师"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "峯联贸易（从峯驰物流独立）",
+   "tier": 2,
+   "avatar": "头像_拜松.png",
+   "place": "龙门，峯驰物流；后来在汐斯塔办峯联贸易",
+   "place_quote": "因为父亲这一代在龙门扎根，我其实是土生土长的龙门人",
+   "place_src": "ops2/拜松__语音记录.wiki",
+   "why": "峯驰物流少东家，带峯联贸易独立出来，和诗怀雅合办",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "推进之王",
+   "aka": [
+    "亚历山德莉娜",
+    "亚历山德莉娜·维娜·维多利亚",
+    "亚历山德莉娜殿下",
+    "维娜",
+    "维娜·维多利亚",
+    "议长阁下"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "格拉斯哥帮；伦蒂尼姆议会",
+   "tier": 2,
+   "avatar": "头像_推进之王.png",
+   "place": "伦蒂尼姆诺伯特区；战后在伦蒂尼姆议会",
+   "place_quote": "我们还是诺伯特区的混混，知道怎么偷偷摸摸进去，悄无声息离开。",
+   "place_src": "story2/13-6 典范之名__BEG.wiki",
+   "why": "阿斯兰王储，格拉斯哥帮老大，战后当了议长",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "斥罪",
+   "aka": [
+    "大法官",
+    "拉维妮娅",
+    "拉维妮娅·法尔科内",
+    "拉维妮娅法官"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "新沃尔西尼法院",
+   "tier": 2,
+   "avatar": "头像_斥罪.png",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "而你是新沃尔西尼的大法官，这已经满足紧急审判程序的基本条件了",
+   "place_src": "story2/PV-9 狼群与群狼__END.wiki",
+   "why": "新沃尔西尼大法官；靠贝洛内家当上法官，却照判贝洛内家的人",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "泥岩",
+   "aka": [
+    "土石之子",
+    "石翼魔"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "泥岩小队",
+   "tier": 2,
+   "avatar": "头像_泥岩.png",
+   "place": "卡兹戴尔城外的聚居地；后来带人搬进城里",
+   "place_quote": "那么多人怀揣最后的希望来到卡兹戴尔，不可能让他们一直住在城外那片聚居地。",
+   "place_src": "story2/KR-ST3 披床单的怪物__NBT.wiki",
+   "why": "带各国感染者找家的石翼魔，从乌萨斯、莱塔尼亚一路回到卡兹戴尔",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "深律",
+   "aka": [
+    "平静的学徒",
+    "米夏",
+    "米夏·沃尔",
+    "米夏埃尔",
+    "米夏埃尔·沃尔夫冈"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "赫琳玛特的专属密使",
+   "tier": 2,
+   "avatar": "头像_深律.png",
+   "place": "崔林特尔梅；故乡在鲁珀坎大区",
+   "place_quote": "七年前，我来到崔林特尔梅觐见女皇。",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "鲁珀坎送来的贵族继承人，被赫琳玛特救下，做了她的密使",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "炎客",
+   "aka": [
+    "佣兵刀术师",
+    "背叛的刀术师"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_炎客.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "杀过亲王和将军的佣兵刀术师，冲着博士才来罗德岛",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "空",
+   "aka": [
+    "Sora"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 2,
+   "avatar": "头像_空.png",
+   "place": "龙门，企鹅物流；常去叙拉古巡演",
+   "place_quote": "在龙门小有名气的偶像少女。",
+   "place_src": "ops2/空.wiki",
+   "why": "想逃离公司安排的龙门偶像，被德克萨斯带回企鹅物流",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "红云",
+   "aka": [
+    "小红云"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "Vermeil聚落（已覆灭）",
+   "tier": 2,
+   "avatar": "头像_红云.png",
+   "place": "叙拉古的荒野，少天灾的地带",
+   "place_quote": "仅知其长期于叙拉古控制范围内的少天灾地带活动",
+   "place_src": "ops2/红云.wiki",
+   "why": "聚落几乎被乌萨斯佣兵杀光的猎人，义肢是一位拉特兰老人装的",
+   "note": "披风出自Vermeil聚落，她回家乡按父母教的手艺又织了一顶，据此认作她的聚落。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "红豆",
+   "aka": [],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_红豆.png",
+   "place": "辗转哥伦比亚几座城市，城名没写",
+   "place_quote": "干员红豆出生在卡兹戴尔，但当她记事的时候就已经随同父母在哥伦比亚的城市中生活了。",
+   "place_src": "ops2/红豆.wiki",
+   "why": "在哥伦比亚长大的萨卡兹，玩摇滚，替受欺负的同族出头",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "聆音",
+   "aka": [
+    "努艾达",
+    "努艾达修女"
+   ],
+   "op": true,
+   "nation": "玻利瓦尔",
+   "branch": "修道院",
+   "tier": 2,
+   "avatar": "头像_聆音.png",
+   "place": "三不管地带的修道院；后来在玻利瓦尔办事处",
+   "place_quote": "这几年，在这个“三不管”的地方，我们尽可能不去招惹是非",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "羽蛇修女，守着一座修道院，带玻利瓦尔的孩子去拉特兰朝圣",
+   "note": "剧情里叫努艾达。",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "蓝毒",
+   "aka": [],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_蓝毒.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "祖上被当成实验品卖到伊比利亚的安努拉人，总怕自己的毒伤到同伴",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "薇薇安娜",
+   "aka": [
+    "小薇薇安",
+    "德罗斯特女士",
+    "烛骑士",
+    "薇薇安",
+    "薇薇安娜·冯·霍赫贝格",
+    "薇薇安娜·德罗斯特",
+    "霍赫贝格女士"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "施彤领霍赫贝格家（已离开）",
+   "tier": 2,
+   "avatar": "头像_薇薇安娜.png",
+   "place": "施彤领；后来在卡西米尔的大骑士领和奥格尼斯科",
+   "place_quote": "莱塔尼亚施彤领选帝侯霍赫贝格家族后裔，前卡西米尔人气竞技骑士。",
+   "place_src": "ops2/薇薇安娜.wiki",
+   "why": "施彤领选帝侯的私生女，在卡西米尔当过烛骑士，不肯做女皇之声",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "豆苗",
+   "aka": [],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_豆苗.png",
+   "place": "农场，哪座城没写",
+   "place_quote": "哥伦比亚农场上长大的女孩开朗、活泼",
+   "place_src": "ops2/豆苗.wiki",
+   "why": "养磐蟹的农场主女儿，和父亲赌气出来创业",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "阿米娅",
+   "aka": [
+    "奇美拉",
+    "小兔子"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_阿米娅.png",
+   "place": "罗德岛本舰；后来在布查特市附近的新基地",
+   "place_quote": "在那场变故里，我们失去了那艘船……普瑞赛斯用源石彻底封锁了那里。",
+   "place_src": "story2/15-20 得以重回__END.wiki",
+   "why": "罗德岛的公开领袖，特蕾西娅死后，由她接过了“魔王”的王冠",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "魔王",
+   "aka": [
+    "特蕾西娅"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "巴别塔",
+   "tier": 2,
+   "avatar": "头像_魔王.png",
+   "place": "卡兹戴尔",
+   "place_quote": "这里是我的故乡，卡兹戴尔。",
+   "place_src": "story2/14-21 万千愿景__END.wiki",
+   "why": "巴别塔的创立者，萨卡兹的君主特蕾西娅；遇刺后被复活，终又远去",
+   "note": "干员“魔王”是她留在王冠里的一段程序，不是本人；阿米娅和得到阿米娅允许的人才看得见。",
+   "nominated": 6,
+   "checked": true
+  },
+  {
+   "name": "黑键",
+   "aka": [
+    "乌提卡伯爵",
+    "小伯爵",
+    "弗朗茨"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "乌提卡领",
+   "tier": 2,
+   "avatar": "头像_黑键.png",
+   "place": "乌提卡领",
+   "place_quote": "他生命中的绝大多数时间都在破败的小城乌提卡度过。",
+   "place_src": "ops2/黑键.wiki",
+   "why": "乌提卡伯爵，巫王最后的血脉，脑子里被人塞过一段尘世之音",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "CONFESS-47",
+   "aka": [
+    "告解车",
+    "拉特兰自律告解车047号"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "信仰辅助器械设计所",
+   "tier": 3,
+   "avatar": "头像_CONFESS-47.png",
+   "place": "拉特兰城，信仰辅助器械设计所",
+   "place_quote": "由拉特兰信仰辅助器械设计所研发的第一代自律告解车",
+   "place_src": "ops2/CONFESS-47.wiki",
+   "why": "会讲冷笑话的告解车，教皇厅送给罗德岛的礼物",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "克莱芒",
+   "aka": [
+    "克莱芒·杜波瓦",
+    "花匠"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "修道院居民克莱芒·杜波瓦已得到妥善安葬。",
+   "place_src": "ops_new/圣约送葬人.wiki",
+   "why": "修道院的花匠，纵火烧了圣堂，吞下深海血肉后死在圣像前",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卢恰娜",
+   "aka": [
+    "卢恰娜婶婶"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "吉亚洛家",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城；后来离开，去了战乱的荒野",
+   "place_quote": "我很想看看妈妈离开拉特兰后都去了哪里，于是我重新走了她走过的路，找到了她曾经帮过的人。",
+   "place_src": "story2/送葬人__干员密录__2.wiki",
+   "why": "塑心的母亲，离开拉特兰去战乱之地救人，已去世",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "吉亚洛夫妇",
+   "aka": [
+    "费德里科的父母",
+    "送葬人的父母"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，公证所",
+   "place_quote": "吉亚洛夫妇，两人都是隶属于公证所的法定执行者，非常优秀，能力出众，但不幸在十五年前的一次任务中双双殉职。",
+   "place_src": "ops_new/圣约送葬人.wiki",
+   "why": "送葬人的父母，从戍卫队特勤队转做执行者，双双殉职",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "吉阿达",
+   "aka": [],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安魂殡仪堂",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，安魂殡仪堂",
+   "place_quote": "这里是拉特兰新建的殡仪堂，我是在这里工作的葬礼经纪。",
+   "place_src": "story2/SR-ST-1 月落__NBT.wiki",
+   "why": "拉特兰第一位黎博利葬礼经纪，操办殡仪堂的第一场葬礼",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "吉雅",
+   "aka": [
+    "吉雅·洛佩兹"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰；后来被遣送出城",
+   "place_quote": "拉特兰公民吉雅·洛佩兹，现已确认您罹患矿石病，依据律法，您应在7月21日乘长途陆行舰“双子花”号离开拉特兰城。",
+   "place_src": "ops2/信仰搅拌机.wiki",
+   "why": "帕特里奇昂和潘的发小，染上矿石病被逐出圣城，死在外面",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塞茜莉亚",
+   "aka": [
+    "塞茜莉亚·拉珀尔塔"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城；后来到了卡兹戴尔",
+   "place_quote": "你甚至放弃了自己在公证所的工作，一路陪着我从拉特兰来到卡兹戴尔。",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "萨科塔和萨卡兹的混血女孩，头上却有光环，去卡兹戴尔寻父",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "奥伦",
+   "aka": [
+    "奥伦·亚吉奥拉斯"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "万国信使",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城；长年派驻维多利亚",
+   "place_quote": "我从维多利亚启程返回拉特兰时，高多汀公爵问了我一个问题，我相信这不是一个我能够回答的问题。",
+   "place_src": "story2/GA-1 灯下黑__END.wiki",
+   "why": "万国信使，私调特勤队想清剿修道院的萨卡兹，被同僚拦下",
+   "note": "万国峰会后被撤过职，后来又以万国信使身份出使",
+   "checked": true
+  },
+  {
+   "name": "奥罗拉",
+   "aka": [],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "铳骑（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城；被逐出后在玻利瓦尔十年",
+   "place_quote": "因为憎恶，在玻利瓦尔的这十年，我从未有一刻忘记过它！",
+   "place_src": "story2/MT-10 降生__BEG.wiki",
+   "why": "帕特里奇昂的学生，射杀同僚堕天，被老师亲手逐出圣城",
+   "note": "驱逐令没有撤销，教皇厅后来考虑雇她办事",
+   "checked": true
+  },
+  {
+   "name": "安多恩",
+   "aka": [
+    "先导",
+    "安多恩·雅迦坦哲罗思",
+    "殉道者"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "寻路者（已解散）；戍卫队特勤队（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "生于伊比利亚潮石镇；后来随移动修道院漂泊",
+   "place_quote": "我的家乡是潮石镇。我生在这里，长在这里，吉姆大叔。",
+   "place_src": "story2/MT-9 解经__BEG.wiki",
+   "why": "四人小队的队长，重伤蕾缪安使小队散掉，后来带领寻路者",
+   "note": "近乎失明，被联合法庭判处流放，乘移动修道院离开拉特兰",
+   "checked": true
+  },
+  {
+   "name": "帕蒂亚",
+   "aka": [],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "寻路者（已解散）；戍卫队（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "来自伊比利亚；后来随移动修道院在外",
+   "place_quote": "我曾对你说，我来自伊比利亚……你知道那是一个怎样的地方吗？",
+   "place_src": "story2/GA-2 散步时光__END.wiki",
+   "why": "来自伊比利亚的前戍卫队员，安多恩的寻路者，一路跟到最后",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "德尔菲娜",
+   "aka": [
+    "菲娜"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "我在乎这里的所有人。我只有这一个家，只有这么点家人。",
+   "place_src": "story2/HE-2 生命运河__BEG.wiki",
+   "why": "修道院的萨科塔女孩，宁可不去圣城也不丢下萨卡兹朋友",
+   "note": "争抢福尔图娜的守护铳时走火身亡",
+   "checked": true
+  },
+  {
+   "name": "教宗",
+   "aka": [
+    "伊万杰利斯塔十一世",
+    "教宗阁下",
+    "杰奥",
+    "老家伙",
+    "萨科塔信使"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "教皇厅",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，大教堂",
+   "place_quote": "所以，我决定把大教堂的地下结构改为公共空间，支持全体公民前来参观娱乐。",
+   "place_src": "story2/MT-ST-3 重逢__NBT.wiki",
+   "why": "现任教宗，建起万国信使，召集万国峰会提出“拉特兰主张”",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "斯特凡诺",
+   "aka": [
+    "主教阁下",
+    "修道院主教",
+    "斯特凡诺·托雷格罗萨"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "我是这里的主教斯特凡诺·托雷格罗萨，兼任这座修道院的院长。",
+   "place_src": "story2/HE-1 我有一个荣美家乡__END.wiki",
+   "why": "守修道院六十年，收留萨卡兹，险些投向深海教会",
+   "note": "最后答应让修道院回拉特兰，自己独自上路赎罪",
+   "checked": true
+  },
+  {
+   "name": "梵里妮",
+   "aka": [
+    "梵妮"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "铳械工坊",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，法柏尔区博尔戈街的铳械工坊",
+   "place_quote": "老师说他是在一间安魂教堂的花圃里发现我的，然后把我带回了这座工坊。",
+   "place_src": "story2/MT-2 祈祷__END.wiki",
+   "why": "潘格尼尼捡来养大的制铳学徒，不擅说话，帮过能天使",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "歧法",
+   "aka": [
+    "牧首"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "育婴圣堂",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，育婴圣堂",
+   "place_quote": "女士，我叫歧法，拉特兰育婴圣堂的牧首，唔，也就是负责人。",
+   "place_src": "story2/MT-2 祈祷__BEG.wiki",
+   "why": "拉特兰最初的圣徒，灾异中重现，要给所有人戴上光环",
+   "note": "本人早已去世，灾异里出现的是律法程序中的一段代码",
+   "checked": true
+  },
+  {
+   "name": "潘格尼尼",
+   "aka": [
+    "潘",
+    "潘大师"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "铳械工坊",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，法柏尔区的铳械工坊",
+   "place_quote": "这是法柏尔区五家铳械工坊的接收文件，这家的老板潘格尼尼已经签了字。",
+   "place_src": "story2/MT-2 祈祷__END.wiki",
+   "why": "造铳的黎博利匠人，和帕特里奇昂闹翻几十年的旧友",
+   "note": "工坊关停只发生在幻梦里",
+   "checked": true
+  },
+  {
+   "name": "福尔图娜",
+   "aka": [
+    "小福"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院；后来住进萨卡兹的新定居点",
+   "place_quote": "福尔图娜那家伙，竟然真的跟着那帮萨卡兹展开新生活了",
+   "place_src": "ops2/空构.wiki",
+   "why": "修道院的萨科塔女孩，铳走火害死好友而堕天，跟萨卡兹走了",
+   "note": "空构定期去探望，也算监视她",
+   "checked": true
+  },
+  {
+   "name": "维韦塔",
+   "aka": [
+    "姨妈"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写（葬礼在拉特兰城的安魂殡仪堂办）",
+   "place_quote": "",
+   "place_src": "",
+   "why": "裘里奥的姨妈，灾异后用守护铳自尽，殡仪堂为她办第一场葬礼",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "罗塞菈",
+   "aka": [
+    "愉快的小贩",
+    "棉花糖姐姐"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "寻路者（已解散）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "追随安多恩潜入圣城的萨卡兹，教塞茜莉亚唱母亲那首歌",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "翎羽",
+   "aka": [
+    "蕾亚"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "戍卫队（已离开）",
+   "tier": 3,
+   "avatar": "头像_翎羽.png",
+   "place": "拉特兰城",
+   "place_quote": "守卫拉特兰城确实是我职责的一部分。",
+   "place_src": "story2/翎羽__干员密录__1.wiki",
+   "why": "黎博利卫兵，坏了规矩被戍卫队开除，说自己不后悔",
+   "note": "坏的是哪条规矩没明写；从“生死面前，规矩应该退让”和她提起逆火猜，和感染者有关。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "艾伦戴尔和艾丝塔拉",
+   "aka": [
+    "双胞胎",
+    "萨拉"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "安布罗修修道院",
+   "place_quote": "被偷偷领到这间破破烂烂的小屋",
+   "place_src": "story2/HE-5 主在圣殿中__END.wiki",
+   "why": "流落荒野的黎博利双胞胎，被萨卡兹赫曼偷偷收养",
+   "note": "国别没写，按修道院最后回拉特兰推断",
+   "group": true,
+   "checked": true
+  },
+  {
+   "name": "芳汀",
+   "aka": [
+    "兰道尔",
+    "兰道尔·霍夫斯塔特"
+   ],
+   "op": true,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "头像_芳汀.png",
+   "place": "拉特兰城；后来在莱塔尼亚求学",
+   "place_quote": "感染矿石病，遭到拉特兰的驱逐。在离开拉特兰后，前往莱塔尼亚求学。",
+   "place_src": "ops2/芳汀.wiki",
+   "why": "铳械学者的独子，染上矿石病被驱逐，远赴莱塔尼亚求学",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "薇尔丽芙",
+   "aka": [
+    "薇尔"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "教皇厅（原掌第七厅）",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，七厅办公区",
+   "place_quote": "你们在七厅办公区域蹑手蹑脚、东张西望，有什么企图？",
+   "place_src": "story2/菲亚梅塔__干员密录__2.wiki",
+   "why": "教皇厅枢机，原掌第七厅，经办万国峰会，奥伦的上司",
+   "note": "第七厅枢机后来由蕾缪安接任",
+   "checked": true
+  },
+  {
+   "name": "裘里奥",
+   "aka": [],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "安魂殡仪堂",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城圣马尔索区；多年住在哥伦比亚",
+   "place_quote": "圣马尔索区的小孩基本都是读这间学校吧？我小时候就住这里啊。",
+   "place_src": "story2/SR-ST-1 月落__NBT.wiki",
+   "why": "灾异后从哥伦比亚回来的派对设计师，在姨妈葬礼上自杀未遂",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "裘里奥的父亲",
+   "aka": [
+    "爸爸"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "哥伦比亚（离开拉特兰之后）",
+   "place_quote": "在哥伦比亚，能共感的对象只有我爸爸。他是个忧心忡忡的人……",
+   "place_src": "story2/SR-6 月蚀__BEG.wiki",
+   "why": "带儿子离开拉特兰、住到哥伦比亚的萨科塔，灾异后病逝",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "贝托尼",
+   "aka": [
+    "执行者贝托尼"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "公证所",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，中庭公证所；死在玻利瓦尔边境",
+   "place_quote": "脱离玻利瓦尔边境当天，执行者贝托尼确认死亡。",
+   "place_src": "story2/送葬人__干员密录__1.wiki",
+   "why": "送葬人早年的搭档，在玻利瓦尔重伤不治，被他背了回来",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "费莉亚",
+   "aka": [
+    "病重的母亲",
+    "费莉亚·拉珀尔塔"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，司提望区瑟法斯街7-265号",
+   "place_quote": "司提望区瑟法斯街7-265号户主费莉亚·拉珀尔塔，今天上午病逝于家中，遗体已收容至安魂教堂。",
+   "place_src": "story2/GA-3 混血儿__BEG.wiki",
+   "why": "塞茜莉亚的母亲，和萨卡兹相爱，把女儿藏在家中八年",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "迪伦马特",
+   "aka": [
+    "老猎人"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "叙拉古的森林（离开拉特兰之后）",
+   "place_quote": "在叙拉古的森林之中，我遇到了一位独臂的沃尔珀少女。",
+   "place_src": "story2/SW-ST4 存续公正__NBT.wiki",
+   "why": "逃避公证所多年的拉特兰机械师，救下红云，把遗产都留给她",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿摩斯",
+   "aka": [],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "教皇厅第七厅",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城，第七厅",
+   "place_quote": "我是第七厅调查员阿摩斯，今后将担任您的枢机辅佐官。",
+   "place_src": "story2/MT-1 圣秩__END.wiki",
+   "why": "蕾缪安的辅佐官，奥罗拉的丈夫，守住街口掩护她撤离而死",
+   "note": "中弹发生在幻梦里，现实中也确已身亡",
+   "checked": true
+  },
+  {
+   "name": "霍夫斯塔特夫妇",
+   "aka": [
+    "芳汀的父母"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰",
+   "place_quote": "亲爱的兰道尔，自你离开拉特兰之后，我和你的父亲还未曾与你通信。",
+   "place_src": "story2/芳汀__干员密录__1.wiki",
+   "why": "研究拉特兰铳的学者，芳汀的父母，因有人窃取技术而遇害",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "马切洛",
+   "aka": [
+    "疲惫的声音",
+    "马切洛叔叔"
+   ],
+   "op": false,
+   "nation": "拉特兰",
+   "branch": "吉亚洛家",
+   "tier": 3,
+   "avatar": "",
+   "place": "拉特兰城的家中",
+   "place_quote": "这四年来，无论外面的阳光有多灿烂，马切洛叔叔都不愿意拉开窗帘。",
+   "place_src": "story2/送葬人__干员密录__2.wiki",
+   "why": "塑心的父亲，神经外科医生，收留过年幼的送葬人",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "伊斯",
+   "aka": [],
+   "op": false,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门",
+   "place_quote": "那么，你是刚回来龙门？对今晚的事情知道多少？",
+   "place_src": "story2/CB-6 10_26P.M.__END.wiki",
+   "why": "企鹅物流里自称劳碌命的后勤，替莫斯提马保管和修理法杖",
+   "note": "来历没写明，叫莫斯提马法杖里的存在“老朋友”。",
+   "checked": true
+  },
+  {
+   "name": "伊维格娜德",
+   "aka": [
+    "双子女皇之一",
+    "永恒恩典",
+    "莉泽洛特"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "双子女皇",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，双子女皇塔",
+   "place_quote": "我来到崔林特尔梅觐见女皇。伊维格娜德不喜欢我的演奏、我的谨慎，或者说我所代表的鲁珀坎……是赫琳玛特救了我",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "金色的女皇，“永恒恩典”，赫琳玛特留在荒域后独自掌权",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "克伦妮",
+   "aka": [
+    "克伦妮·“雅仕”·曼提尔"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔，城市出口旁的仓库",
+   "place_quote": "从前的卡兹戴尔忘记了我，所以我回来了，用一个新身份回到了这里",
+   "place_src": "story2/KR-ST4 未完成的态度__NBT.wiki",
+   "why": "被赶出卡兹戴尔又回来的时装设计师，拿几个月饭钱买布料",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "博士",
+   "aka": [
+    "Dr.",
+    "义人",
+    "兜帽人",
+    "学者",
+    "巴别塔的恶灵",
+    "恶灵",
+    "罗德岛的博士",
+    "预言家"
+   ],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰",
+   "place_quote": "他可是罗德岛的指挥官与创始人之一，我见过的每个干员都很尊敬他",
+   "place_src": "story2/BW-ST5 一次重逢__NBT.wiki",
+   "why": "罗德岛的指挥官，从切尔诺伯格的石棺里救出来时失去了记忆",
+   "note": "失忆前是巴别塔的指挥官，被叫作“巴别塔的恶灵”；前文明时代叫“预言家”。",
+   "checked": true
+  },
+  {
+   "name": "叙拉古边境教堂的老修士",
+   "aka": [
+    "小镇教堂的老修士",
+    "教堂的老头",
+    "边境教堂的老修士"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "叙拉古边境的小镇，没写名字",
+   "place_quote": "有一座凋零破败的小教堂，那里仅有一位萨科塔老修士坐镇",
+   "place_src": "ops2/隐现.wiki",
+   "why": "守着破败小教堂的萨科塔，给隐现和街头孩子一处落脚",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塞茜莉亚的父亲",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔",
+   "place_quote": "在这里，在爸爸的家乡，艾泽尔哥哥会面临很多危险",
+   "place_src": "story2/MT-ST-1 “堕天”__NBT.wiki",
+   "why": "没有名字的萨卡兹，塞茜莉亚离开拉特兰就是为了找他",
+   "note": "只在塞茜莉亚的回忆里，还没有找到。",
+   "checked": true
+  },
+  {
+   "name": "大帝",
+   "aka": [],
+   "op": false,
+   "nation": "炎",
+   "branch": "企鹅物流",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门，“大地的尽头”酒吧",
+   "place_quote": "这个名字的由来已经不可考了，现在算是老板的私人财产，也是据点之一",
+   "place_src": "story2/CB-ST1 晚风轻拂__NBT.wiki",
+   "why": "企鹅物流的老板，说唱歌手，被鼠王刺死当晚又照样开派对",
+   "note": "自称活了三千年，狼之主扎罗叫他“同胞”。酒吧后来卖给了欧厄尔，他还当酒保。",
+   "checked": true
+  },
+  {
+   "name": "奥卢斯",
+   "aka": [
+    "奥卢斯主教",
+    "导师",
+    "温和的教士"
+   ],
+   "op": false,
+   "nation": "阿戈尔",
+   "branch": "深海教会",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写在阿戈尔哪里；后来在雷亚-伊比利亚",
+   "place_quote": "他在百年以前就来到了伊比利亚，还参与过雷亚-伊比利亚的设计。",
+   "place_src": "story2/YW-5 三岔路口__END.wiki",
+   "why": "棘刺的老师，百年前到伊比利亚的炼金术师，后来成了深海主教",
+   "note": "自称阿戈尔人。最后受了不会愈合的伤，被克莱门莎放走，要他回深海教会牵制海嗣。",
+   "checked": true
+  },
+  {
+   "name": "尤利娅",
+   "aka": [
+    "尤利娅·许勒尔"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，金盏花小巷",
+   "place_quote": "我唯一熟悉的只有脚下这条金盏花小巷，街口是钢琴教室，街尾是画廊，正中间是我的咖啡馆……",
+   "place_src": "story2/ZT-8 夜歌“未见的高塔”__BEG.wiki",
+   "why": "扬的姐姐，开咖啡馆，撞见残党行动丧命，洛里斯追查了十五年",
+   "note": "人早已死去，意识留在荒域，后来随荒域震荡消散。",
+   "checked": true
+  },
+  {
+   "name": "巫王",
+   "aka": [
+    "奥托·迪特马尔·古斯塔夫·冯·乌提卡",
+    "赫尔昏佐伦"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "乌提卡家",
+   "tier": 3,
+   "avatar": "",
+   "place": "乌提卡领；后来在崔林特尔梅（旧名维杜尼亚）的巫王塔",
+   "place_quote": "乌提卡的伯爵塔过于矮小，所以我在维杜尼亚建起始源之塔",
+   "place_src": "story2/ZT-9 幻想曲“赠答”__BEG.wiki",
+   "why": "莱塔尼亚的前代君王，二十三年前被两位女皇推翻，黑键的远亲",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "希曼夫人",
+   "aka": [
+    "弗里达·希曼"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅博登区，金盏花小巷",
+   "place_quote": "画展上的死者弗里达·希曼长期居住在此。",
+   "place_src": "story2/ZT-1 清唱“晴空之歌”__END.wiki",
+   "why": "巫王死那夜就在塔里的画家，画《巫王之死》时力竭而死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "弗莱蒙特",
+   "aka": [
+    "倔老头子",
+    "暴躁的老者"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "巫妖王庭",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，路德维格大学；后来回到卡兹戴尔",
+   "place_quote": "告诉他们，知识圣殿的看守人，准备回家了",
+   "place_src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki",
+   "why": "巫妖之主，在莱塔尼亚住了几百年，后来带巫妖回卡兹戴尔",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "杰拉尔德",
+   "aka": [
+    "杰拉尔德老大",
+    "霍斯特·蒂芬达尔"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔；后来在安布罗修修道院",
+   "place_quote": "我把愿意离开的人带出卡兹戴尔，就会对他们负起责任",
+   "place_src": "story2/HE-ST-2 在花园里__NBT.wiki",
+   "why": "隐居十年的萨卡兹雇佣兵，献出自己的头换族人生路",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "林舸瑞",
+   "aka": [
+    "林先生",
+    "林叔",
+    "灰色的林",
+    "鼠王"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "贫民区（鼠王）",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门贫民窟",
+   "place_quote": "鼠王是贫民窟的话事人，他的爪牙自然无处不在。",
+   "place_src": "story2/CB-10 1_11A.M.__BEG.wiki",
+   "why": "龙门贫民窟的鼠王，魏彦吾的老友，后来把位子交给女儿",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "格哈德",
+   "aka": [
+    "哀伤的青年",
+    "格哈德·霍夫曼"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "巫王残党",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，路德维格大学",
+   "place_quote": "学者意识到，自己又站在了路德维格大学最高的地方。",
+   "place_src": "story2/ZT-5 奏鸣曲“秋日”__END.wiki",
+   "why": "路德维格大学的老师，当年反叛巫王，后来悔恨，想借黑键唤回他",
+   "note": "死在奏鸣塔顶。“哀伤的青年”也是他，凭他对黑键说的“我们不久前刚见过面”认出。",
+   "checked": true
+  },
+  {
+   "name": "梅",
+   "aka": [
+    "梅缇丝",
+    "梅缇丝·杰拉尔丁"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "头像_梅.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "侦探世家的后人，冒充“皇家侦探”上罗德岛，其实在查企鹅物流",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "欧厄尔·彼得斯",
+   "aka": [
+    "欧厄尔",
+    "欧厄尔先生"
+   ],
+   "op": false,
+   "nation": "炎",
+   "branch": "峯驰物流",
+   "tier": 3,
+   "avatar": "",
+   "place": "龙门，峯驰物流",
+   "place_quote": "峯驰物流只是一家远在龙门的私人企业",
+   "place_src": "story2/TC-ST5 和而不同__NBT.wiki",
+   "why": "峯驰物流的董事长，做着龙门七成的信使生意，拜松的父亲",
+   "note": "从米诺斯来龙门创业。",
+   "checked": true
+  },
+  {
+   "name": "沃尔纳",
+   "aka": [
+    "施彤领选帝侯",
+    "沃尔纳·冯·霍赫贝格"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "霍赫贝格家",
+   "tier": 3,
+   "avatar": "",
+   "place": "施彤领",
+   "place_quote": "二十三年前，沃尔纳选帝侯从崔林特尔梅回到施彤领",
+   "place_src": "story2/ZT-4 狂想曲“望想”__BEG.wiki",
+   "why": "施彤领选帝侯，薇薇安娜不能公开相认的父亲，因金律乐章副本遇害",
+   "note": "薇薇安娜赶回来时他刚死。",
+   "checked": true
+  },
+  {
+   "name": "洛里斯",
+   "aka": [
+    "洛里斯·博尔丁"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "帝国宪兵队",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，博登区",
+   "place_quote": "这些年我收集了一些线索，都在博登区的房子里。",
+   "place_src": "story2/ZT-2 序曲“哨兵”__BEG.wiki",
+   "why": "从拉特兰来的宪兵队长，当年第一个冲进巫王塔，为救黑键战死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "添头",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在拉特兰的育婴圣堂待产",
+   "place_quote": "圣堂已经安排了专门的保育员负责全程照顾添头女士",
+   "place_src": "story2/MT-3 礼拜__BEG.wiki",
+   "why": "一直在荒野流浪的萨卡兹孕妇，在圣堂学会祈祷，孩子生来有光环",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "珂拉",
+   "aka": [
+    "洛文斯坦女士",
+    "珂拉·洛文斯坦",
+    "首席"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "皇家乐团；巫王残党的“首席”",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，巴赫区",
+   "place_quote": "我在巴赫区有个小院子，前一阵刚刷过墙。",
+   "place_src": "story2/ZT-6 华尔兹“假面”__BEG.wiki",
+   "why": "皇家乐团调音师，送薇薇安娜出国又接她回来，暗中是残党“首席”",
+   "note": "奉女皇之命当“首席”引残党入局，又想借机改写金律乐章；死在薇薇安娜剑下。",
+   "checked": true
+  },
+  {
+   "name": "白垩",
+   "aka": [
+    "那个孩子"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "维谢海姆，夕照区",
+   "place_quote": "几乎就是白垩来到夕照区的同时，一部分感染者的指标就开始缓缓变好了",
+   "place_src": "story2/LE-4 惊愕__BEG.wiki",
+   "why": "和黑键同被植入尘世之音的大提琴手，为清除它付出了生命",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "艾曼纽",
+   "aka": [
+    "艾曼纽老师",
+    "艾曼纽阁下"
+   ],
+   "op": false,
+   "nation": "莱塔尼亚",
+   "branch": "皇家乐团（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "崔林特尔梅，巫王塔下的皇家乐团",
+   "place_quote": "他作为皇家乐团的大提琴手，站在塔下，为莱塔尼亚唯一的君主奏响乐章",
+   "place_src": "story2/ZT-6 华尔兹“假面”__END.wiki",
+   "why": "巫王时代的宫廷大提琴手，塑心的老师，巫王死后郁郁而终",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莱蒙德",
+   "aka": [],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；在安布罗修修道院长大，后来住在荒野",
+   "place_quote": "他来到这儿时还太小，记不住太多事",
+   "place_src": "story2/HE-2 生命运河__END.wiki",
+   "why": "认杰拉尔德当老大的年轻萨卡兹，在他死后带族人另找出路",
+   "note": "杰拉尔德一处说他小时候才来，一处说他生在这里。",
+   "checked": true
+  },
+  {
+   "name": "赫曼",
+   "aka": [
+    "扭曲的怪物"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "安布罗修修道院（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写；住在安布罗修修道院",
+   "place_quote": "妮娜大婶和赫曼一起，用从拉特兰带来的配方，加上萨卡兹栽培的香草，做出了大家都喜欢的、独属于修道院的甜点",
+   "place_src": "story2/HE-ST-2 在花园里__NBT.wiki",
+   "why": "瞒着众人收养两个弃儿的萨卡兹女子，后来变成了怪物",
+   "note": "跟深海主教奥卢斯走了。",
+   "checked": true
+  },
+  {
+   "name": "逆火",
+   "aka": [],
+   "op": false,
+   "nation": "没写",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "老家没写；后来在罗德岛",
+   "place_quote": "前两天她陪着逆火来医疗部的时候",
+   "place_src": "story2/翎羽__干员密录__1.wiki",
+   "why": "翎羽在拉特兰时破了规矩去保全的感染者",
+   "note": "翎羽说“在生死面前，规矩应该退让一步”，接着就说起逆火还活着。",
+   "checked": true
+  },
+  {
+   "name": "锁与匙里的存在",
+   "aka": [
+    "它",
+    "杖里的老家伙"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡兹戴尔附近，后来跟着莫斯提马",
+   "place_quote": "它在来到我手上之前，一直在卡兹戴尔附近。",
+   "place_src": "story2/莫斯提马__干员密录__1.wiki",
+   "why": "住在莫斯提马法杖里的古老存在，她为守住它开铳堕天",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿格尼尔",
+   "aka": [
+    "剧院里的老萨科塔",
+    "神父"
+   ],
+   "op": false,
+   "nation": "叙拉古",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "蒙特卢佩",
+   "place_quote": "我陪您一起返回蒙特卢佩吧，有些事情，或许我应该亲自向西西里夫人说明。",
+   "place_src": "story2/PV-ST-4 《管理法修正案》__NBT.wiki",
+   "why": "跟西西里夫人离开拉特兰的神父，在叙拉古住了近七十年",
+   "note": "",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "能天使",
+   "b": "德克萨斯",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "德克萨斯带她入行，她后来追到叙拉古帮忙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空",
+     "q": "德克萨斯教给了能天使许多这一行里的规矩，该做的事和不该做的事，等等等等。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "我和德克萨斯很少认真讨论一些什么，只是不知道什么时候开始，我们就成了好搭档了。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "能天使，我来突围，背后就交给你了。",
+     "src": "story2/IS-9 文明的谎言__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "莫斯提马",
+   "kind": "追寻的旧识",
+   "strength": 1,
+   "summary": "为问清姐姐重伤的事，从拉特兰追到龙门",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "就是因为想问清楚当时到底发生了什么，我才会追着莫斯提马一路从拉特兰跑到龙门",
+     "src": "story2/能天使__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "为了知晓蕾缪安身受重伤的真相，她尾随莫斯提马离开圣城。",
+     "src": "ops_new/新约能天使.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "聆音",
+   "b": "奥罗拉",
+   "kind": "挚友",
+   "strength": 1,
+   "summary": "把杀人的事交给她代劳，一起守了十年修道院",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "努艾达",
+     "q": "正因为你杀人的时候眼都不会眨一下，我才能放心地让你代劳所有那些残忍的事。",
+     "src": "story2/聆音__干员密录__1.wiki"
+    },
+    {
+     "who": "努艾达",
+     "q": "十年前，你一声不吭地来到我的修道院，帮我把地块从那帮贵族手里保下来",
+     "src": "story2/MT-5 共融__BEG.wiki"
+    },
+    {
+     "who": "努艾达",
+     "q": "嘘……奥罗拉，你像圣光庇护着拉特兰一样庇护着这里",
+     "src": "story2/MT-ST-1 “堕天”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "玻利瓦尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "崖心",
+   "b": "薇尔丽芙",
+   "kind": "枢机和客人",
+   "strength": 1,
+   "summary": "她劝薇尔丽芙放下铳，自请去了解拉特兰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇尔丽芙",
+     "q": "既然恩希亚小姐提出了更好的方案，那我自然愿意遵从。",
+     "src": "story2/崖心__干员密录__2.wiki"
+    },
+    {
+     "who": "崖心",
+     "q": "枢机姐姐，你其实是为了我而来的，对吧？",
+     "src": "story2/崖心__干员密录__2.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "那么，我代表拉特兰欢迎你，恩希亚小姐。",
+     "src": "story2/崖心__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kjerag-1-14"
+   ],
+   "checked": true,
+   "cross": [
+    "谢拉格",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "安多恩",
+   "kind": "前队长、仇人",
+   "strength": 1,
+   "summary": "她信任的队长打伤战友，她说永不原谅",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "菲亚梅塔",
+     "q": "安多恩，你辜负了信任你的人。",
+     "src": "story2/GA-8 影与灰__BEG.wiki"
+    },
+    {
+     "who": "菲亚梅塔",
+     "q": "蕾缪安，他的源石技艺，把你伤成这样，在病床上昏迷了五年",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "菲亚梅塔",
+     "q": "但你记住，我不会原谅你，永远不会。",
+     "src": "story2/MT-9 解经__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "莫斯提马",
+   "kind": "监管人和搭档",
+   "strength": 1,
+   "summary": "自告奋勇当她的监管人，一路跟着护她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "让你当年自告奋勇接下监视我的任务，很多事没法知道，还要跟着我跑东跑西，给自己找罪受。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    },
+    {
+     "who": "菲亚梅塔",
+     "q": "我一路跟着你到维多利亚，到莱塔尼亚，到萨尔贡，到炎国……",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "菲亚梅塔",
+     "q": "我的职责是监视莫斯提马，在这里我也会和她一起行动，没问题吧。",
+     "src": "ops2/菲亚梅塔__语音记录.wiki"
+    }
+   ],
+   "note": "后来莫斯提马不再当信使，监管结束，菲亚梅塔送她一把新伞道别。",
+   "src_parts": [
+    "recheck",
+    "laterano-2-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "蕾缪安",
+   "kind": "战友",
+   "strength": 1,
+   "summary": "气蕾缪安不恨安多恩，后来被她抱住道歉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "菲亚梅塔",
+     "q": "蕾缪安，他的源石技艺，把你伤成这样，在病床上昏迷了五年……你也无所谓吗？",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "我向你道歉，菲亚梅塔。",
+     "src": "story2/GA-6 安魂曲__END.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "那也不是你的责任啊，菲亚梅塔。",
+     "src": "story2/GA-1 灯下黑__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莫斯提马",
+   "b": "蕾缪安",
+   "kind": "旧友、战友",
+   "strength": 1,
+   "summary": "夺下锁与匙后，带着重伤的蕾缪安离开",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "并在夺取锁与匙后，带着蕾缪安离开。",
+     "src": "story2/莫斯提马__干员密录__2.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "跑不掉的哦，莫斯提马。你要归我直管了。",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "莫斯提马，我也是会为你担心的……",
+     "src": "ops2/蕾缪安.wiki"
+    }
+   ],
+   "note": "后来蕾缪安进第七厅，成了她的上司。",
+   "src_parts": [
+    "recheck",
+    "laterano-2-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莫斯提马",
+   "b": "安多恩",
+   "kind": "前队友",
+   "strength": 1,
+   "summary": "为夺下锁与匙，她向队长开铳，因此堕天",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "为了阻止安多恩，她最终只能使用守护铳，将锁与匙从他手中打落",
+     "src": "story2/莫斯提马__干员密录__2.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "堕天。理所当然，你用铳对我射击。",
+     "src": "story2/GA-5 葬礼__END.wiki"
+    },
+    {
+     "who": "莫斯提马",
+     "q": "我知道你要说什么，不用谢。再见了，“队长”。",
+     "src": "story2/MT-9 解经__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "安多恩",
+   "kind": "前队友",
+   "strength": 1,
+   "summary": "他失控重伤了她，十年后两人当面道别",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "当她赶到现场的时候，看到的是狂乱的安多恩重伤了蕾缪安。",
+     "src": "story2/莫斯提马__干员密录__2.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "十年前，那是你在特勤队的最后一次任务。即使什么都没有发生，你也是会离开的。",
+     "src": "story2/MT-9 解经__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "你可能会死，我们也可能会死，安多恩。",
+     "src": "story2/MT-9 解经__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "能天使",
+   "kind": "姐妹（没有血缘）",
+   "strength": 1,
+   "summary": "受伤的真相没告诉她，后来在天台放走了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "等之后老姐恢复意识，也完全不告诉我当时到底发生了什么……",
+     "src": "story2/能天使__干员密录__1.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "你才刚当上第七厅的枢机，要是被人发现你放走了重要嫌犯，没法交差吧？",
+     "src": "story2/MT-6 告解__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "我们的相处、我们的共感、我们的了解、我们的联系……让我相信我的妹妹，相信她的判断和选择是正确的。",
+     "src": "story2/MT-6 告解__BEG.wiki"
+    }
+   ],
+   "note": "天台放人在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "安多恩",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "安多恩质问潮石镇的毁灭，两人互相开枪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安多恩",
+     "q": "告诉我，背负历史的、保护乐园的、伟大的、光荣的伊万杰利斯塔十一世。",
+     "src": "story2/GA-7 光与影__END.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "……潮石镇为什么只配得毁灭？",
+     "src": "story2/GA-7 光与影__END.wiki"
+    },
+    {
+     "who": "伊万杰利斯塔十一世",
+     "q": "你我都平安无事，这真是稀奇。不过值得庆贺。",
+     "src": "story2/GA-7 光与影__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "莫斯提马",
+   "kind": "教宗和信使",
+   "strength": 1,
+   "summary": "她硬闯教皇厅查真相，他把锁与匙交她保管",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "这显然是那位白胡子老头有意为之。不然的话，他也不会将锁与匙交给她来保管。",
+     "src": "story2/莫斯提马__干员密录__2.wiki"
+    },
+    {
+     "who": "教宗",
+     "q": "彼时彼刻，你不愿让我替你做选择，此时此刻，你又何必要替菲亚梅塔做选择呢？",
+     "src": "story2/GA-3 混血儿__END.wiki"
+    },
+    {
+     "who": "莫斯提马",
+     "q": "伊万杰利斯塔十一世为保护律法隐秘所做的布置已经完成了使命，这十年以来，我真正的工作……已经结束了。",
+     "src": "story2/菲亚梅塔__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "送葬人",
+   "kind": "教宗和圣徒",
+   "strength": 1,
+   "summary": "封他当圣徒，是历任教宗之外的头一个",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊万杰利斯塔十一世",
+     "q": "拉特兰城建立千年以来，历任教宗外的首位受选者——圣徒，费德里科·吉亚洛。",
+     "src": "story2/HE-ST-1 奉上冠冕__NBT.wiki"
+    },
+    {
+     "who": "伊万杰利斯塔十一世",
+     "q": "费德里科，我希望你能代替我走一趟。",
+     "src": "story2/HE-ST-1 奉上冠冕__NBT.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "所以我们拒绝了祂，这是我们共同的决定，教宗阁下。",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "安多恩",
+   "kind": "执行者和嫌犯",
+   "strength": 1,
+   "summary": "本来要查办他，后来两人一起炸掉了律法",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "公证所执行者，费德里科。安多恩·雅迦坦哲罗思，我看过你的卷宗。",
+     "src": "story2/MT-8 朝圣__END.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "安多恩，我们需要设法纠正律法，或是终止律法——如果祂无法被纠正。",
+     "src": "story2/MT-10 降生__END.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "祂向我和安多恩下达了摧毁祂的指令，并将祂最脆弱的结构暴露给了我们。",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "薇尔丽芙",
+   "b": "奥伦",
+   "kind": "上司和部下",
+   "strength": 1,
+   "summary": "撤了奥伦的信使职务，仍留他做部下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇尔丽芙",
+     "q": "叛徒奥伦的处置接下来移交第七厅",
+     "src": "story2/GA-7 光与影__BEG.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "你很好运，奥伦，因为我确实用得着你。",
+     "src": "story2/GA-7 光与影__BEG.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "但你仍然是我的部下。",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "信仰搅拌机",
+   "kind": "养孙女和爷爷",
+   "strength": 1,
+   "summary": "他领养她、教她打靶，盼她当铳骑，她不肯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "帕特里奇昂在菲亚梅塔七岁时将这名戍卫队遗孤领回家中，立誓要完成战友的遗愿",
+     "src": "ops2/信仰搅拌机.wiki"
+    },
+    {
+     "who": "帕特里奇昂",
+     "q": "毕竟，你可是我最亲爱的学徒，是第一个有可能成为教宗骑士的黎博利。",
+     "src": "story2/菲亚梅塔__干员密录__1.wiki"
+    },
+    {
+     "who": "菲亚梅塔",
+     "q": "但我不想当什么铳骑，阁下。",
+     "src": "story2/菲亚梅塔__干员密录__1.wiki"
+    }
+   ],
+   "note": "多年后她自己改了主意，开始接受铳骑训练。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "见行者",
+   "b": "塞茜莉亚",
+   "kind": "照顾她的执行者",
+   "strength": 1,
+   "summary": "答应帮她找妈妈，一路陪她去卡兹戴尔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾泽尔",
+     "q": "塞茜莉亚，是真的，我答应你了。",
+     "src": "story2/GA-2 散步时光__BEG.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "我答应了塞茜莉亚，会带她去卡兹戴尔找她的父亲。我不能食言。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    },
+    {
+     "who": "塞茜莉亚",
+     "q": "妈妈离开后，艾泽尔哥哥一直在帮我。你甚至放弃了自己在公证所的工作，一路陪着我从拉特兰来到卡兹戴尔。",
+     "src": "story2/MT-ST-1 “堕天”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塞茜莉亚",
+   "b": "安多恩",
+   "kind": "引路人",
+   "strength": 1,
+   "summary": "他本要接她走，办完葬礼让她自己选路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安多恩",
+     "q": "现在才来迎接塞茜莉亚，只为了孩子能在母亲身边成长。",
+     "src": "story2/GA-4 安魂教堂__BEG.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "首先要完成的，是塞茜莉亚母亲的葬礼。",
+     "src": "story2/GA-4 安魂教堂__BEG.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "我无法决定她的命运。这是塞茜莉亚自己的决定……帕蒂亚。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "费莉亚",
+   "b": "塞茜莉亚",
+   "kind": "母女",
+   "strength": 1,
+   "summary": "把她藏在家里养大，临终叫她逃出拉特兰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "病重的母亲",
+     "q": "塞茜莉亚，我的塞茜莉亚，躲起来，不要被发现……",
+     "src": "story2/GA-ST-1 风云际会__NBT.wiki"
+    },
+    {
+     "who": "病重的母亲",
+     "q": "逃走吧……离开拉特兰……",
+     "src": "story2/GA-ST-1 风云际会__NBT.wiki"
+    },
+    {
+     "who": "塞茜莉亚",
+     "q": "对不起，艾泽尔哥哥，妈妈带我出门都是晚上，街上不太一样……",
+     "src": "story2/GA-2 散步时光__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安多恩",
+   "b": "帕蒂亚",
+   "kind": "先导和追随者",
+   "strength": 1,
+   "summary": "被他扔下，仍赶去圣堂把重伤的他救出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕蒂亚",
+     "q": "那么，安多恩，你为什么扔下寻路者？",
+     "src": "story2/MT-8 朝圣__END.wiki"
+    },
+    {
+     "who": "帕蒂亚",
+     "q": "我们赶到育婴圣堂的时候，你已身负重伤，我们只来得及带出你，和这些正在找你的孩子。",
+     "src": "story2/MT-8 朝圣__END.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "这许多年来，谢谢你，帕蒂亚。",
+     "src": "story2/MT-8 朝圣__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安多恩",
+   "b": "见行者",
+   "kind": "点拨他的人",
+   "strength": 1,
+   "summary": "告诉他塞茜莉亚去了钟楼，去不去由他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安多恩",
+     "q": "放心吧，艾泽尔兄弟，她比我们都了不起。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "塞茜莉亚去了老钟楼。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "塑心",
+   "kind": "远房姐弟、追捕",
+   "strength": 1,
+   "summary": "入行头一案就是抓她，追了多年带她回国",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "亲爱的弟弟，你真的要用铳指着我吗？",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "那不如就像住在我家里的那些年一样……叫我一声姐姐？",
+     "src": "story2/HE-8 愿跟随主__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "七年之前阿尔图罗的罪行最初被发掘，以致她不得不离开拉特兰这件事，就是当时还是新人的费德里科最先找到相关的线索",
+     "src": "ops_new/圣约送葬人.wiki"
+    }
+   ],
+   "note": "拉特兰灾变时两人联手查真相，之后教宗赦免了她。",
+   "src_parts": [
+    "recheck",
+    "laterano-4-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "奥伦",
+   "kind": "追捕",
+   "strength": 1,
+   "summary": "查阿尔图罗查到他头上，满城追捕他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "奥伦·亚吉奥拉斯，你的身份已经确认，第七厅已解除你的万国信使职位。请放弃抵抗，随我往第一厅归案。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "……费德里科，你和阿尔图罗是什么关系？",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "奥伦，你私下调动了他们，那么就由你来负责约束。让他们后退一公里待命。",
+     "src": "story2/HE-7 以爱相连__END.wiki"
+    }
+   ],
+   "note": "奥伦后来仍给拉特兰当信使，还告诉他三年前在莱塔尼亚见过阿尔图罗。",
+   "src_parts": [
+    "recheck",
+    "laterano-4-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空构",
+   "b": "蕾缪安",
+   "kind": "学姐学妹",
+   "strength": 1,
+   "summary": "被她蹲守一学年抓去上课，后来站她这边",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斯普莉雅",
+     "q": "读书的时候学姐可是蹲守了我一整个学年，就为了抓我去学校上课欸！",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    },
+    {
+     "who": "斯普莉雅",
+     "q": "技术要为人所用，这是学姐曾经和我说过的话。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    },
+    {
+     "who": "斯普莉雅",
+     "q": "我拒绝。你没看见学姐的表情那么严肃吗？",
+     "src": "story2/HE-7 以爱相连__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空构",
+   "b": "福尔图娜",
+   "kind": "愧疚、监护",
+   "strength": 1,
+   "summary": "替她修的铳走火杀了人，从此做她监管人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斯普莉雅",
+     "q": "如果当时，我没帮你修那把铳",
+     "src": "story2/HE-4 我曾舍命为你__BEG.wiki"
+    },
+    {
+     "who": "斯普莉雅",
+     "q": "然后呢，我依然是你的监管人。无论你接下来要去哪里定居，只要你还活着，就要和我保持联络。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "但我们也通过多方渠道了解到，她是去探望福尔图娜小姐，履行她的“监视义务”。",
+     "src": "ops2/空构.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "克莱芒",
+   "kind": "没救下的人",
+   "strength": 1,
+   "summary": "没杀他也没拦住他求死，留着那朵焦花",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克莱芒",
+     "q": "费德里科先生，想救我的是拉特兰的律法……还是你自己？",
+     "src": "story2/HE-8 愿跟随主__BEG.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "但我是为了克莱芒得到应有的处置而前往圣堂。",
+     "src": "story2/HE-8 愿跟随主__END.wiki"
+    },
+    {
+     "who": "克莱芒",
+     "q": "就像您发现的那朵花，费德里科先生。",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "杰拉尔德",
+   "kind": "托付",
+   "strength": 1,
+   "summary": "识破他的身份，他献头求放过族人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "杰拉尔德，你的身份已经不是秘密。",
+     "src": "story2/HE-6 夜半歌声__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "在你能得出结论，说服你自己之前，别动手。",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    },
+    {
+     "who": "克莱芒",
+     "q": "他请求你，求你带走通缉犯霍斯特的头颅和武器",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-31"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "卢恰娜",
+   "kind": "母女",
+   "strength": 1,
+   "summary": "母亲听了她的琴声离家，死后她重走母亲的路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "“谢谢阿尔图罗。是她的琴声解开了我身上的束缚。”",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "是啊。我很想看看妈妈离开拉特兰后都去了哪里，于是我重新走了她走过的路，找到了她曾经帮过的人。",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "如果有什么令我感到悔恨的话，那就是我那时候没能更好地帮助妈妈",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塑心",
+   "b": "珂拉",
+   "kind": "挚友，同谋",
+   "strength": 1,
+   "summary": "听她吐露遗憾，为她演奏到生命尽头",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "几乎没有人主动邀请我演奏他们的心声，他们甚至避之不及。你却愿意像这样对我袒露内心……我很高兴，也很感激。",
+     "src": "story2/ZT-6 华尔兹“假面”__END.wiki"
+    },
+    {
+     "who": "“珂拉”",
+     "q": "我的全部情感与记忆都留给你了。你找到想要的了吗？",
+     "src": "story2/ZT-7 协奏曲“复活”__BEG.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "珂拉·洛文斯坦，我温柔又偏执的朋友……这段旅途有你相伴，我真的很高兴。",
+     "src": "story2/ZT-7 协奏曲“复活”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-28"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "教宗",
+   "kind": "圣徒人选和教宗",
+   "strength": 1,
+   "summary": "到罗德岛告诉她被选为圣徒，后来赦免了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊万杰利斯塔十一世",
+     "q": "我在此代表拉特兰，宣布你，阿尔图罗·吉亚洛……",
+     "src": "story2/塑心__干员密录__1.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "关于我是否愿意成为所谓的“圣徒”，在罗德岛的时候，我们已经有过深入的交流",
+     "src": "story2/MT-6 告解__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "即日起，封存阿尔图罗·吉亚洛的相关卷宗，恢复其拉特兰一至十三项公民权益之适用。",
+     "src": "ops2/塑心.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐现",
+   "b": "叙拉古边境教堂的老修士",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "老修士给他容身处，托人带他回拉特兰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "那里仅有一位萨科塔老修士坐镇，平日里无人问津，但也正因有这样的一处避风港，隐现与其他一些浪迹街头的孩子才有机会顺利长大",
+     "src": "ops2/隐现.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "教堂的负责人和我们介绍过你，他拜托我们归程时顺道把你带上",
+     "src": "ops2/隐现.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-06"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "斯特凡诺",
+   "b": "杰拉尔德",
+   "kind": "旧友、收留",
+   "strength": 1,
+   "summary": "主教收留他的族人十多年，他临死托人道谢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "修道院主教",
+     "q": "在十余年前，杰拉尔德带着一小群萨卡兹来到修道院附近，他们那时候已经弹尽粮绝，在荒野上迷失了方向。",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "斯特凡诺，我说过，我们可以接受那个条件。",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "替我向斯特凡诺说一句——谢谢，我很抱歉。",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-27"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "杰拉尔德",
+   "b": "克莱芒",
+   "kind": "兄弟",
+   "strength": 1,
+   "summary": "救过克莱芒，死前托他献上自己的头颅",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克莱芒",
+     "q": "当初如果不是你和爱琳救了我，我早就被那群强盗丢进峡谷了。",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "以后要多保重，兄弟。",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    },
+    {
+     "who": "克莱芒",
+     "q": "费德里科先生，他、杰拉尔德他在临走前要我对你说",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-18"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "福尔图娜",
+   "b": "德尔菲娜",
+   "kind": "挚友",
+   "strength": 1,
+   "summary": "争抢守护铳时走火，打死了德尔菲娜",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "福尔图娜",
+     "q": "我们只是、只是吵了一架，菲娜要我的守护铳，我该给她的，我为什么不给她？",
+     "src": "story2/HE-3 岂可空手回天府？__BEG.wiki"
+    },
+    {
+     "who": "福尔图娜",
+     "q": "菲娜她、她被我杀死了！是不是意外有区别吗？！",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    },
+    {
+     "who": "德尔菲娜",
+     "q": "小福，你的那把铳，是那个叫蕾缪安的拉特兰人帮你修好的吗？",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "福尔图娜",
+   "b": "莱蒙德",
+   "kind": "发小",
+   "strength": 1,
+   "summary": "她堕天被看管，他溜来带走，最后一同离开",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱蒙德",
+     "q": "你别害怕，跟我走就好，我们都会帮你",
+     "src": "story2/HE-6 夜半歌声__END.wiki"
+    },
+    {
+     "who": "莱蒙德",
+     "q": "不，福尔图娜，我只是想说，你在我心里的样子从来都没有变过。",
+     "src": "story2/HE-7 以爱相连__BEG.wiki"
+    },
+    {
+     "who": "莱蒙德",
+     "q": "福尔图娜，到时候你躲好，我来交易。",
+     "src": "story2/空构__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-33"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "赫曼",
+   "b": "艾伦戴尔和艾丝塔拉",
+   "kind": "养母",
+   "strength": 1,
+   "summary": "省口粮养他们，变成怪物还回来盖毯子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杰拉尔德",
+     "q": "赫曼收养了他们。每天从自己那份口粮里省一部分",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    },
+    {
+     "who": "艾伦戴尔",
+     "q": "哇！这是妈妈给我们的新毯子吗？但是破破的",
+     "src": "story2/HE-ST-2 在花园里__NBT.wiki"
+    },
+    {
+     "who": "赫曼",
+     "q": "那些拉特兰人，他们会善待那两个孩子吗",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "裘里奥",
+   "b": "吉阿达",
+   "kind": "吵架的搭档",
+   "strength": 1,
+   "summary": "办葬礼吵了一路，他想自尽，她劝了回来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "裘里奥",
+     "q": "吉阿达，你要把维韦塔的葬礼变成你的一场试验或者宣告吗？",
+     "src": "story2/SR-6 月蚀__END.wiki"
+    },
+    {
+     "who": "裘里奥",
+     "q": "……吉阿达，咳咳……你也要救我吗？",
+     "src": "story2/SR-8 月满__END.wiki"
+    },
+    {
+     "who": "吉阿达",
+     "q": "但葬礼还没有结束，陪你休息一会儿之后，你还要和我一起回到葬礼上。",
+     "src": "story2/SR-8 月满__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "裘里奥",
+   "b": "维韦塔",
+   "kind": "远房姨妈",
+   "strength": 1,
+   "summary": "她随口立嘱要他在葬礼上开派对，他当了真",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "维韦塔",
+     "q": "那等我老死了，你帮我在我的葬礼上开一场超级大派对吧。",
+     "src": "story2/SR-8 月满__BEG.wiki"
+    },
+    {
+     "who": "菲利切",
+     "q": "毕竟那天维韦塔牵着你来立遗嘱，就是我给你们见证的嘛。",
+     "src": "story2/SR-8 月满__BEG.wiki"
+    },
+    {
+     "who": "裘里奥",
+     "q": "律法在上，在姨妈的葬礼上办好这场派对就是我人生中最重要的事！",
+     "src": "story2/SR-ST-1 月落__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "裘里奥",
+   "b": "裘里奥的父亲",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "父亲临终要带他同死，他胆怯了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "最后一次我们闲聊，爸爸问我，杀过同胞的人，死后会去哪里？",
+     "src": "story2/SR-8 月满__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "父亲让我低下头，他紧紧捂住了我的眼睛，我的眼球都在发疼。",
+     "src": "story2/SR-8 月满__BEG.wiki"
+    },
+    {
+     "who": "裘里奥",
+     "q": "我确实应该……和父亲一起走的……但是我……胆怯了……",
+     "src": "story2/SR-8 月满__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "潘格尼尼",
+   "kind": "决裂的旧友",
+   "strength": 1,
+   "summary": "潘格尼尼恨他赶走吉雅，后来却替他挡了一枪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕特里奇昂",
+     "q": "我当时只觉得自己是你天生的搭档。你、我、吉雅，从小学到大学，我们一直都是最好的朋友。",
+     "src": "story2/MT-7 丧礼__BEG.wiki"
+    },
+    {
+     "who": "潘格尼尼",
+     "q": "吉雅被你赶出拉特兰后，你到如今还敢用着我做的这把铳，我为什么要改行？",
+     "src": "story2/MT-4 求道__END.wiki"
+    },
+    {
+     "who": "努艾达",
+     "q": "可最后满身是血被送进医院的，却是潘格尼尼先生。",
+     "src": "story2/聆音__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "奥罗拉",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "亲手驱逐了爱徒，多年后她回来开枪打他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕特里奇昂",
+     "q": "毕竟，当年可是我亲手把奥罗拉驱逐出了拉特兰。",
+     "src": "story2/MT-6 告解__END.wiki"
+    },
+    {
+     "who": "奥罗拉",
+     "q": "在那间移动修道院，你亲手将我打伤，亲口宣读教皇厅对我的驱逐令……你剥夺了我的一切。",
+     "src": "story2/MT-10 降生__BEG.wiki"
+    },
+    {
+     "who": "潘格尼尼",
+     "q": "那个狙击手，是你曾经的学生吧？",
+     "src": "story2/MT-10 降生__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "奥罗拉",
+   "b": "阿摩斯",
+   "kind": "夫妻",
+   "strength": 1,
+   "summary": "吵架成了永别，他临死还想跟她道歉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿摩斯",
+     "q": "帕特里奇昂阁下，我甚至没能见到她最后一面……",
+     "src": "story2/MT-6 告解__END.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "当年，你在和阿摩斯先生大吵一架后离开了拉特兰，他对此始终抱有遗憾……我想知道，你们为何争吵？",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    },
+    {
+     "who": "奥罗拉",
+     "q": "但如果你连这都不敢……你可真是个懦夫，阿摩斯。",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    }
+   ],
+   "note": "他说想道歉时，人在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "潘格尼尼",
+   "b": "梵里妮",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "捡到不会说话的她，用弹壳教她交流",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "梵里妮",
+     "q": "老师说他是在一间安魂教堂的花圃里发现我的，然后把我带回了这座工坊。",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "在那之后，老师一个词一个词地，用小小的弹壳为她拼成了一套完整的语言。",
+     "src": "story2/MT-6 告解__END.wiki"
+    },
+    {
+     "who": "潘格尼尼",
+     "q": "怎么，只许你收养黎博利，不许我收养萨科塔？",
+     "src": "story2/MT-4 求道__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安多恩",
+   "b": "歧法",
+   "kind": "保育员和牧首",
+   "strength": 1,
+   "summary": "一起建起第一间育婴室，后来他亲手炸了它",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安多恩",
+     "q": "牧首……我追随您，是因为我为了那样一个未来苦寻已久，而您恰巧知晓道路。",
+     "src": "story2/MT-5 共融__END.wiki"
+    },
+    {
+     "who": "牧首",
+     "q": "你我来到拉特兰后，为了安置这孩子的母亲，临时建了这间屋子，后来它成了整座圣堂的第一间育婴室。",
+     "src": "story2/MT-5 共融__END.wiki"
+    },
+    {
+     "who": "安多恩",
+     "q": "那么，歧法，我会撕碎我的信仰。",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    }
+   ],
+   "note": "相遇和建圣堂都在梦里；帕蒂亚猜他现实中没遇见过她，他没有否认。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "能天使",
+   "b": "歧法",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "能天使把她拽出梦境，最后用子弹抹掉了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "能天使紧紧地扣住了牧首，天旋地转，两人同时跌倒在地。",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "要不是这样的场合，其实我们可以做朋友的。一个幽灵、一串代码、最初的萨科塔……没有比你更酷的朋友了！",
+     "src": "story2/MT-10 降生__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "守护铳再一次发出吼叫，巨大的冲击力终于让能天使脱离了“圣徒”的掌控……",
+     "src": "story2/MT-10 降生__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "能天使",
+   "b": "梵里妮",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "能天使小时候拉她一起挑铳，后来她来劫狱",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "潘格尼尼",
+     "q": "你跟那个叫蕾缪乐的孩子一起选了把铳就好了？",
+     "src": "story2/MT-6 告解__END.wiki"
+    },
+    {
+     "who": "梵里妮",
+     "q": "小乐姐，能听到吗？我来救你了！",
+     "src": "story2/MT-6 告解__BEG.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "但有了梵妮的帮助，我们造出的炸弹现在至少能一次炸断三根柱子了！",
+     "src": "story2/MT-3 礼拜__BEG.wiki"
+    }
+   ],
+   "note": "小时候挑铳是真事，造炸弹和劫狱在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "能天使",
+   "b": "博士",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "博士在梦里是辆告解车，闯第七厅把她接走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "你真是拉！风！爆！了！老板，义人，博士！",
+     "src": "story2/MT-6 告解__BEG.wiki"
+    },
+    {
+     "who": "戍卫队成员C",
+     "q": "警告，警告，一辆告解车向我们发起了攻击，并试图救援嫌犯蕾缪乐。",
+     "src": "story2/MT-6 告解__BEG.wiki"
+    },
+    {
+     "who": "Mon3tr",
+     "q": "（和这孩子一起，应该能暂时避开追我们的人。博士，必须抓紧时间和能天使取得联系。）",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    }
+   ],
+   "note": "劫走她这件事发生在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-11"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "蕾缪安",
+   "b": "阿摩斯",
+   "kind": "枢机和辅佐官",
+   "strength": 1,
+   "summary": "他守住街口掩护她撤离，把命留在那里",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿摩斯",
+     "q": "我会守住这个街口，趁他们还没有彻底围住您所在的那栋楼，赶紧撤吧……",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "阿摩斯先生，起码，你是个很好的调查员。",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "是的。我听见了阿摩斯先生的遗言。也因此，我复原了邮箱的历史记录。",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    }
+   ],
+   "note": "共事和掩护都在全城共同的梦里，但他真的死了。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "梵里妮",
+   "kind": "铳骑和制铳学徒",
+   "strength": 1,
+   "summary": "把她的铳口对准自己，让她开枪脱离队伍",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "片刻后，老铳骑握住制铳师学徒的铳管，将它对准了自己。",
+     "src": "story2/MT-10 降生__END.wiki"
+    },
+    {
+     "who": "帕特里奇昂",
+     "q": "梵里妮，好孩子，不要惧怕堕入地狱。",
+     "src": "story2/MT-10 降生__END.wiki"
+    },
+    {
+     "who": "潘格尼尼",
+     "q": "梵妮，当时，你确实冲那个家伙开火了对吧？",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "吉雅",
+   "kind": "从小的好友",
+   "strength": 1,
+   "summary": "当上铳骑的头一项任务，就是把她驱逐出城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕特里奇昂",
+     "q": "可我正式成为铳骑的第一项任务，却是把吉雅驱逐出拉特兰……",
+     "src": "story2/MT-7 丧礼__BEG.wiki"
+    },
+    {
+     "who": "潘格尼尼",
+     "q": "要是当初我有光环，是不是就能知道你把吉雅赶出拉特兰的时候，你那铁皮脑袋底下是什么心情了？",
+     "src": "story2/MT-7 丧礼__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "……吉雅。我今天正式退休了。我当了五十多年铳骑……也够了，足足够了。",
+     "src": "ops2/信仰搅拌机.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红云",
+   "b": "送葬人",
+   "kind": "遗嘱执行人",
+   "strength": 1,
+   "summary": "按遗嘱闯进陷阱林，带她去罗德岛治病",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "送葬人",
+     "q": "“红云”，你是被委托的对象。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "红云",
+     "q": "子弹……？不，你的意思是要陪着我回到荒漠！？",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "将红云引领至罗德岛的正是拉特兰中庭公证所的某位公民",
+     "src": "ops2/红云.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-39"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "薇薇安娜",
+   "b": "塑心",
+   "kind": "父亲的旧友",
+   "strength": 1,
+   "summary": "假传密令去牢里见她，问清父亲为何而死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "循规蹈矩的女皇之声，独自面见危险的重罪犯，甚至伪造了女皇的密令……您来找我，一定下了很大的决心。",
+     "src": "story2/ZT-6 华尔兹“假面”__BEG.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "薇薇安娜小姐，沃尔纳选帝侯是我的朋友。",
+     "src": "story2/ZT-6 华尔兹“假面”__BEG.wiki"
+    },
+    {
+     "who": "薇薇安娜",
+     "q": "再见了，阿尔图罗小姐。感谢您……给我的答案。",
+     "src": "story2/ZT-6 华尔兹“假面”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-31"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "巫王",
+   "kind": "求证的对象",
+   "strength": 1,
+   "summary": "闯进他死后的行宫求证，被说离答案最远",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "巫王",
+     "q": "你甚至早于弗莱蒙特，第一个闯入我的“帕维永”。",
+     "src": "story2/ZT-9 幻想曲“赠答”__END.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "我想向您，已知最强大的心灵求证——一种未来。",
+     "src": "story2/ZT-9 幻想曲“赠答”__END.wiki"
+    },
+    {
+     "who": "巫王",
+     "q": "不过，你恰恰是离答案最远的人。",
+     "src": "story2/ZT-10 弥撒“君王”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-22"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "拜松",
+   "kind": "考官和后辈",
+   "strength": 1,
+   "summary": "她受托带他见世面，成了他理想中的信使",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "有人付了一大笔钱委托我，委托内容是“带拜松见见世面”",
+     "src": "story2/CB-ST1 晚风轻拂__NBT.wiki"
+    },
+    {
+     "who": "拜松",
+     "q": "我理想中的信使——我坚持这份职业的理由，目的，她似乎都做到了。",
+     "src": "story2/CB-8 11_41P.M.__END.wiki"
+    },
+    {
+     "who": "欧厄尔",
+     "q": "毕竟自从和莫斯提马有过接触以后，他眼里的“信使”这个概念，也就不再那么狭隘了",
+     "src": "story2/BH-ST4 信仰号街车__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-31"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "红云",
+   "b": "迪伦马特",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "给她装上铁臂，临终把一切留给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红云",
+     "q": "……你救过我，你不是个坏人。为了报仇，我很需要一只胳膊，谢谢。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "所以我想把我的一切赠送给她，尽管我几乎一无所有，只剩那么点可悲的遗物。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "红云",
+     "q": "那位拉特兰老爷爷已经去世了，但罗德岛还在这里。",
+     "src": "ops2/红云__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-38"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "守林人",
+   "b": "翎羽",
+   "kind": "外勤搭档",
+   "strength": 2,
+   "summary": "翎羽把敌人引到守林人弩前，被夸勇敢聪明",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "守林人",
+     "q": "不是将袭击者引开，而是引向我蹲伏的地点。",
+     "src": "story2/翎羽__干员密录__1.wiki"
+    },
+    {
+     "who": "守林人",
+     "q": "不，我很高兴那一刻你相信我，相信我的个人能力值得你小小地赌一把。",
+     "src": "story2/翎羽__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-02"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "红豆",
+   "b": "见行者",
+   "kind": "教他萨卡兹习俗",
+   "strength": 2,
+   "summary": "怕他带着孩子死在去卡兹戴尔的路上",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "见行者",
+     "q": "红豆小姐愿意教我那些萨卡兹的习俗，就已经是帮了大忙了。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    },
+    {
+     "who": "红豆",
+     "q": "像你现在这样，我真怕你们都走不到卡兹戴尔，路上就要被人宰了。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-11"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "豆苗",
+   "b": "安比尔",
+   "kind": "委托人",
+   "strength": 2,
+   "summary": "请她找回跑丢的磐蟹，拿八音盒谢她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "豆苗得到了她心心念念的小磐蟹们，安比尔得到了美得让人只敢小心翼翼触碰的精致八音盒。",
+     "src": "ops2/安比尔.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-07"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "安比尔",
+   "kind": "同队队友",
+   "strength": 2,
+   "summary": "包里备着解毒剂，还是吃了她两块蛋糕",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安比尔",
+     "q": "这些解毒剂是我之前就开好的，毕竟过几天我们要一起出外勤嘛……",
+     "src": "story2/蓝毒__干员密录__1.wiki"
+    },
+    {
+     "who": "安比尔",
+     "q": "以前听古米说起过蓝毒的手艺，没想到比我想象的还好吃",
+     "src": "story2/蓝毒__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-24"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "克伦妮",
+   "kind": "老主顾",
+   "strength": 2,
+   "summary": "冒险到卡兹戴尔城外，给她送三匹布料",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "你订购的货物——三匹大炎特等柔光绸，送到了，验一下货吧。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    },
+    {
+     "who": "克伦妮",
+     "q": "多谢，莫斯提马，一路过来辛苦了。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-14"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "妮芙",
+   "kind": "萍水相逢",
+   "strength": 2,
+   "summary": "城外相遇，拿糖果换了她的烤面团",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "你好啊，小笞心魔，今天天气不错呢。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    },
+    {
+     "who": "妮芙",
+     "q": "毕竟你没用铳对着我扫射，也没有把我的角掰下来挂在腰间当战利品。",
+     "src": "story2/KR-ST4 未完成的态度__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-15"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "魔王",
+   "b": "教宗",
+   "kind": "河边偶遇",
+   "strength": 2,
+   "summary": "河边遇见当信使的他，谈起和平与仇恨",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特蕾西娅",
+     "q": "……他在河边取水，我和他搭话。我们聊了许多事情，关于历史，关于和平，关于仇恨。",
+     "src": "story2/BB-1 宏伟愿景__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "于河畔偶遇的年轻信使，教堂窗前的平和老者……她记得他，岁月亦无法干扰她的判断。",
+     "src": "story2/EG-6 慈悲遗愿__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-37"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "炎客",
+   "b": "见行者",
+   "kind": "放过他的刀术师",
+   "strength": 2,
+   "summary": "一刀逼他到墙边，问他还有没有自由",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "炎客",
+     "q": "你以为我这把刀下有多少萨科塔的亡魂？",
+     "src": "story2/见行者__干员密录__1.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "那位炎客先生并没有真的对我动手……呃，至少没有直接杀掉我。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-09"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "泥岩",
+   "b": "见行者",
+   "kind": "求助",
+   "strength": 2,
+   "summary": "他提出扮成她的俘虏进卡兹戴尔，她说可行",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泥岩",
+     "q": "你说的这个计划，是合理的，可以尝试。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "泥岩小姐……这件事，可以拜托你吗？",
+     "src": "story2/见行者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-08"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "空",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "空想找她的破绽，找来找去成了好朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空",
+     "q": "说来好笑，我后来真的花了一段时间想要去找出她的破绽揭穿她。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    },
+    {
+     "who": "空",
+     "q": "不知道从什么时候开始，我也成了她的好朋友。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-10"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "大帝",
+   "kind": "老板和员工",
+   "strength": 2,
+   "summary": "追人追到龙门，进了他的企鹅物流",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "所以咯，就是因为想问清楚当时到底发生了什么，我才会追着莫斯提马一路从拉特兰跑到龙门，然后才遇到老板。",
+     "src": "story2/能天使__干员密录__1.wiki"
+    },
+    {
+     "who": "大帝",
+     "q": "当然是纪念能天使的姐姐写信给她了！",
+     "src": "story2/能天使__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "德克萨斯",
+   "kind": "同事，交过手",
+   "strength": 2,
+   "summary": "德克萨斯为能天使动过杀心，谈过后作罢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德克萨斯",
+     "q": "有一点。我希望让你无声无息地死在她不知道的角落。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    },
+    {
+     "who": "德克萨斯",
+     "q": "如果今天你只是像一个长辈一样，因为心情好就弯下腰想要聆听晚辈的生活，我会让你后悔。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-07"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "大帝",
+   "kind": "老板和外派员工",
+   "strength": 2,
+   "summary": "旅途中认识大帝，后来因他进了企鹅物流",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "半年前在旅途中遇到过一个叫大帝的家伙，他也在龙门，可以去拜访他一下。",
+     "src": "story2/莫斯提马__干员密录__2.wiki"
+    },
+    {
+     "who": "莫斯提马",
+     "q": "虽然我是因为你和大帝才加入企鹅物流，不过在加入之后，我们很少好好聊过。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-30"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "教宗",
+   "b": "塞茜莉亚",
+   "kind": "准她离开的人",
+   "strength": 2,
+   "summary": "请她吃点心，准她带着母亲的铳离开",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞茜莉亚",
+     "q": "教宗阁下，如果我……想要离开拉特兰，您会同意吗？",
+     "src": "story2/GA-8 影与灰__BEG.wiki"
+    },
+    {
+     "who": "教宗",
+     "q": "塞茜莉亚只是个想要出门看看的小姑娘，对不对？",
+     "src": "story2/GA-8 影与灰__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "见行者",
+   "kind": "托付",
+   "strength": 2,
+   "summary": "准他陪塞茜莉亚上路，算他的长期外勤",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "教宗",
+     "q": "艾泽尔，陪着她一起吧，算你的长期外勤任务。",
+     "src": "story2/GA-8 影与灰__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "薇尔丽芙",
+   "kind": "教宗和枢机",
+   "strength": 2,
+   "summary": "嫌他太心软，把奥伦留作另一手准备",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇尔丽芙",
+     "q": "……教宗阁下，您太心软了。",
+     "src": "story2/GA-8 影与灰__BEG.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "教宗阁下也许有不方便做的事。但于我而言，做两手准备没有坏处。",
+     "src": "story2/GA-7 光与影__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "奥伦",
+   "kind": "理念分歧",
+   "strength": 2,
+   "summary": "奥伦自称最支持他，却背着他私调特勤队",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥伦",
+     "q": "我可是最支持教宗阁下理想的人。",
+     "src": "story2/GA-7 光与影__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "回到拉特兰后，我会领受教宗阁下的责罚……虽然我不觉得自己所做的事情应该被惩处。",
+     "src": "story2/HE-7 以爱相连__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "薇尔丽芙",
+   "b": "莫斯提马",
+   "kind": "旧怨",
+   "strength": 2,
+   "summary": "莫斯提马当面翻旧账：当年差点被她杀了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "毕竟那时候我没死在那家伙手上，却差点被你杀了呢。",
+     "src": "story2/GA-3 混血儿__END.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "我的态度也许是有一点特别……莫斯提马，你以为自己就不是个怪胎吗？",
+     "src": "story2/GA-3 混血儿__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "薇尔丽芙",
+   "b": "蕾缪安",
+   "kind": "前辈和后辈",
+   "strength": 2,
+   "summary": "看重她的本事，把她请进了第七厅",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇尔丽芙",
+     "q": "那我就不多问了。你能答应，我已经很高兴了。",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "我很欣赏你的能力和办事手段，“噤声的蕾缪安”，不过我也清楚你那些美好的品质一般在什么时候最能得到体现",
+     "src": "story2/MT-5 共融__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "薇尔丽芙",
+   "b": "安多恩",
+   "kind": "敌视",
+   "strength": 2,
+   "summary": "嫌他是伊比利亚人，当面要他请辞队长",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇尔丽芙",
+     "q": "第二，我并未针对你们小队，我对你们队寄予厚望。我针对的是这个伊比利亚人。",
+     "src": "story2/菲亚梅塔__干员密录__2.wiki"
+    },
+    {
+     "who": "菲亚梅塔",
+     "q": "薇尔丽芙就是看你不爽，想要蕾缪安做我们队长、把你踹下去而已！",
+     "src": "story2/菲亚梅塔__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "薇尔丽芙",
+   "kind": "互相看重的同僚",
+   "strength": 2,
+   "summary": "信得过她，问她安多恩值不值得信任",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇尔丽芙",
+     "q": "菲亚梅塔，你信任你身边的这个人……你信任这名“队长”吗？",
+     "src": "story2/菲亚梅塔__干员密录__2.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "菲亚梅塔，请原谅，我没有指责你的意思。当年你给我的答案，不是一个坏答案。",
+     "src": "story2/菲亚梅塔__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "帕蒂亚",
+   "kind": "前后辈、对手",
+   "strength": 2,
+   "summary": "帕蒂亚质问她真算拉特兰人吗，后被她打倒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕蒂亚",
+     "q": "菲亚梅塔，你当真认为拉特兰黎博利是拉特兰的一员吗？",
+     "src": "story2/GA-2 散步时光__END.wiki"
+    },
+    {
+     "who": "帕蒂亚",
+     "q": "那么惊讶干嘛？我们之前不是打过几架，要忘记你的战斗方式可不容易。",
+     "src": "story2/MT-10 降生__BEG.wiki"
+    }
+   ],
+   "note": "后来拉特兰灾异中，两人并肩作战。",
+   "src_parts": [
+    "recheck",
+    "laterano-2-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塞茜莉亚",
+   "b": "塞茜莉亚的父亲",
+   "kind": "父女",
+   "strength": 2,
+   "summary": "从前夜里在城外树林见面，如今她去找他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞茜莉亚",
+     "q": "我回头，就会看到爸爸站在高高的树下面，一直看着我们，走了很远很远，他还站在那里……",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "我答应了塞茜莉亚，会带她去卡兹戴尔找她的父亲。我不能食言。",
+     "src": "story2/见行者__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "费莉亚",
+   "b": "塞茜莉亚的父亲",
+   "kind": "恋人",
+   "strength": 2,
+   "summary": "夜里带着女儿出城，到树林里和他见面",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞茜莉亚",
+     "q": "每次要见爸爸的时候，妈妈就会准备很久，带着我在晚上出门，走很远很远……走到树林里。",
+     "src": "story2/GA-4 安魂教堂__END.wiki"
+    },
+    {
+     "who": "病重的母亲",
+     "q": "等你见到爸爸，替妈妈告诉他，妈妈也很想他。",
+     "src": "story2/GA-ST-1 风云际会__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-07"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "费莉亚",
+   "b": "奥伦",
+   "kind": "旧友",
+   "strength": 2,
+   "summary": "奥伦帮老友费莉亚出门，因此露了行迹",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥伦",
+     "q": "费莉亚和我是朋友，虽然是很久以前了……",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "没想到竟然是因为好心帮费莉亚的这一点小忙……",
+     "src": "story2/GA-7 光与影__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "奥伦",
+   "b": "塞茜莉亚",
+   "kind": "想利用她的人",
+   "strength": 2,
+   "summary": "拦着不让她去钟楼，要留她当交易筹码",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥伦",
+     "q": "大教堂？不，不，塞茜莉亚，我不能让你去大教堂。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "像你这么珍贵的筹码，我实在不希望你受到一点点威胁……让筹码失效的威胁。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "罗塞菈",
+   "b": "塞茜莉亚",
+   "kind": "陪她的萨卡兹",
+   "strength": 2,
+   "summary": "哼的歌正是她妈妈教的，陪她备葬礼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞茜莉亚",
+     "q": "这是……那首歌，妈妈教给我的，罗塞菈姐姐教给我的歌……",
+     "src": "story2/GA-5 葬礼__END.wiki"
+    },
+    {
+     "who": "塞茜莉亚",
+     "q": "罗塞菈姐姐和我说了好多有意思的事情……我们一起为葬礼做准备",
+     "src": "story2/GA-5 葬礼__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塞茜莉亚",
+   "b": "帕蒂亚",
+   "kind": "要带她走的人",
+   "strength": 2,
+   "summary": "在医院硬要带她走，没带成",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕蒂亚",
+     "q": "抱歉，塞茜莉亚，不管你现在愿不愿意，我都要带你走。",
+     "src": "story2/GA-1 灯下黑__END.wiki"
+    },
+    {
+     "who": "帕蒂亚",
+     "q": "塞茜莉亚应该留在寻路者中间，不光是为了我们，也是为了她。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安多恩",
+   "b": "罗塞菈",
+   "kind": "先导和追随者",
+   "strength": 2,
+   "summary": "罗塞菈被追捕时，他出手掩护她逃走",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "菲亚梅塔",
+     "q": "我追到法柏尔区边缘……萨卡兹，被安多恩的源石技艺掩护，逃走了。",
+     "src": "story2/GA-4 安魂教堂__BEG.wiki"
+    },
+    {
+     "who": "罗塞菈",
+     "q": "先导，我们该出发了，得赶在太阳落山之前。",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    }
+   ],
+   "note": "被追的萨卡兹是卖棉花糖时露了角的小贩，第二天塞茜莉亚叫她“棉花糖姐姐”，她自称罗塞菈。",
+   "src_parts": [
+    "recheck",
+    "laterano-2-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安多恩",
+   "b": "奥伦",
+   "kind": "同路合作",
+   "strength": 2,
+   "summary": "奥伦带来塞茜莉亚的消息，又炸梁放走他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥伦",
+     "q": "我带着小塞茜莉亚的消息来见安多恩时，就已经做出选择了。",
+     "src": "story2/GA-5 葬礼__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "（安多恩，你先走吧，我之后找你。）",
+     "src": "story2/GA-8 影与灰__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "见行者",
+   "kind": "前后辈",
+   "strength": 2,
+   "summary": "临时征调他一起抓奥伦，后来荐他去罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "见习执行者艾泽尔·帕斯托莱，你被临时征调，休假中止，请辅助我开展缉捕行动。",
+     "src": "story2/GA-6 安魂曲__BEG.wiki"
+    },
+    {
+     "who": "见行者",
+     "q": "只是没有想到，送葬人前辈会推荐我到这里来……",
+     "src": "ops2/见行者__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "隐现",
+   "kind": "公证所同事",
+   "strength": 2,
+   "summary": "替他查费莉亚的行踪，在修道院替他圆场",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "里凯莱·科伦波，我需要你为我调阅费莉亚·拉珀尔塔的出行记录。",
+     "src": "story2/GA-2 散步时光__BEG.wiki"
+    },
+    {
+     "who": "里凯莱",
+     "q": "好了，也不必这样挑衅对方，费德里科！虽然我清楚你大概没那个意思。",
+     "src": "story2/HE-1 我有一个荣美家乡__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐现",
+   "b": "奥伦",
+   "kind": "老同学",
+   "strength": 2,
+   "summary": "费德里科查到奥伦，他悄悄给老同学报信",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "里凯莱",
+     "q": "奥伦，别怪我，我可拦不住费德里科。",
+     "src": "story2/GA-3 混血儿__BEG.wiki"
+    },
+    {
+     "who": "薇尔丽芙",
+     "q": "他一定会说自己“被老同学蒙在鼓里”，对吧，奥伦？",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐现",
+   "b": "见行者",
+   "kind": "前后辈",
+   "strength": 2,
+   "summary": "替他向菲亚梅塔辩解，又帮着办离城手续",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "里凯莱",
+     "q": "您不会真的在怀疑艾泽尔吧？这点我还是相信他的……",
+     "src": "story2/GA-2 散步时光__BEG.wiki"
+    },
+    {
+     "who": "里凯莱",
+     "q": "各种手续都办好了，她现在可以自由离开拉特兰了。",
+     "src": "story2/GA-ST-2 鸢尾花__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "贝托尼",
+   "kind": "殉职的搭档",
+   "strength": 2,
+   "summary": "把他背回拉特兰，把他的玩笑当遗嘱去办",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "执行者贝托尼在我们尝试脱围时，已经基本失去行动能力，因此之后的安排中由我背负其行动。",
+     "src": "story2/送葬人__干员密录__1.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "“要是运气差回不去，那就委托费德里科你帮我吃他个一百球吧！”",
+     "src": "story2/送葬人__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "马切洛",
+   "kind": "收留他的叔叔",
+   "strength": 2,
+   "summary": "父母殉职后住进他家，多年后仍常去看他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "疲惫的声音",
+     "q": "你爸妈过世后不久，你来到我家，当时卢恰娜还在，你和阿尔图罗还是两个可爱的孩子，我们聚在一起打水铳……",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "马切洛叔叔，最近阿尔图罗有回来过吗？",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塑心",
+   "b": "马切洛",
+   "kind": "父女",
+   "strength": 2,
+   "summary": "她在母亲葬礼上奏琴，父亲后来把她送走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "疲惫的声音",
+     "q": "我把她送去了莱塔尼亚。反正她有那么多老师，每一个都很欣赏她的“天赋”。",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    },
+    {
+     "who": "疲惫的声音",
+     "q": "我在想，如果我没有送走阿尔图罗……如果在得知卢恰娜死讯的时候，我没有拒绝与她共感……",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空弦",
+   "b": "欧厄尔·彼得斯",
+   "kind": "生意伙伴",
+   "strength": 2,
+   "summary": "替要倒闭的修道院，和他谈成通商合作",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "席德佳",
+     "q": "……兰登修道院能与贵司合作，将会是一次宝贵的经验。",
+     "src": "story2/BH-ST4 信仰号街车__NBT.wiki"
+    },
+    {
+     "who": "欧厄尔",
+     "q": "没有的事，放轻松些，席德佳修士，我们的企业文化不喜欢过于拘谨的会面。",
+     "src": "story2/BH-ST4 信仰号街车__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-13"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "空弦",
+   "b": "大帝",
+   "kind": "指路",
+   "strength": 2,
+   "summary": "大帝夜里来搭话，托欧厄尔递来罗德岛地址",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大帝",
+     "q": "没事，我看你挺顺眼的，毕竟保罗·兰登是个好小伙子，我喜欢他放下铳拿起笔的样子！",
+     "src": "story2/BH-ST4 信仰号街车__NBT.wiki"
+    },
+    {
+     "who": "欧厄尔",
+     "q": "……对了，大帝让我把这个交给你。",
+     "src": "story2/BH-ST4 信仰号街车__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-12"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "送葬人",
+   "b": "莱蒙德",
+   "kind": "约定",
+   "strength": 2,
+   "summary": "替他保管杰拉尔德的匕首，等他来取",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱蒙德",
+     "q": "等到那时候，我才有资格接下它。我会再回来找你。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "在那之前，我会替你保管。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-38"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "送葬人",
+   "b": "艾伦戴尔和艾丝塔拉",
+   "kind": "承诺",
+   "strength": 2,
+   "summary": "答应替他们找妈妈，找到了却已成怪物",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "是的。我会找到你们的母亲。",
+     "src": "story2/HE-5 主在圣殿中__BEG.wiki"
+    },
+    {
+     "who": "杰拉尔德",
+     "q": "他们对发生了什么一无所知，期待你能够找到他们的母亲。",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "蕾缪安",
+   "kind": "同僚",
+   "strength": 2,
+   "summary": "她请他追怪物，又劝他信直觉去查琴声",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蕾缪安",
+     "q": "我需要你的协助，执行者费德里科。",
+     "src": "story2/HE-4 我曾舍命为你__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "一个小小的忠告——或许有的时候，你得学会相信你的直觉。",
+     "src": "story2/HE-4 我曾舍命为你__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "吉亚洛夫妇",
+   "kind": "儿子和父母",
+   "strength": 2,
+   "summary": "教他用图形认感情，殉职时他就在场",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "不，是我的双亲教会我使用这种方法。",
+     "src": "story2/送葬人__干员密录__1.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "令我能够理解情感是他们遗嘱的一部分，我目睹他们的死亡，并在那时首次尝试解读。",
+     "src": "story2/送葬人__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "马切洛",
+   "b": "卢恰娜",
+   "kind": "夫妻",
+   "strength": 2,
+   "summary": "妻子自己要离开他，去了战地，后来死去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "平静的声音",
+     "q": "他宁愿恨我，也不愿意承认，离开他是妈妈自己的想法。",
+     "src": "story2/送葬人__干员密录__2.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "马切洛，也谢谢你，谢谢你这些年给予我的幸福生活。我想我们不会分别太久。",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塑心",
+   "b": "斯特凡诺",
+   "kind": "收留、旁观",
+   "strength": 2,
+   "summary": "他留她住下，在她琴声中松手摔了圣餐盘",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "修道院主教",
+     "q": "我允许你在此处停留，只因这里不拒绝任何不怀恶意之人。",
+     "src": "story2/HE-ST-1 奉上冠冕__NBT.wiki"
+    },
+    {
+     "who": "修道院主教",
+     "q": "我不懂音乐，阿尔图罗。就像我无法理解你。",
+     "src": "story2/HE-8 愿跟随主__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "塑心",
+   "b": "克莱芒",
+   "kind": "琴师和听众",
+   "strength": 2,
+   "summary": "他不要她帮忙，她把他的赴死奏成曲子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克莱芒",
+     "q": "您帮不了我，阿尔图罗小姐。",
+     "src": "story2/HE-3 岂可空手回天府？__END.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "克莱芒·杜波瓦将被世人铭记。",
+     "src": "story2/HE-8 愿跟随主__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空构",
+   "b": "奥伦",
+   "kind": "合谋又反水",
+   "strength": 2,
+   "summary": "暗中替他接应，临了不肯帮他拦蕾缪安",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥伦",
+     "q": "说到工作，你那边应该已经准备好了吧，斯普莉雅？",
+     "src": "story2/HE-6 夜半歌声__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "斯普莉雅，拦住她，我出去接应。",
+     "src": "story2/HE-7 以爱相连__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐现",
+   "b": "斯特凡诺",
+   "kind": "敬重、对峙",
+   "strength": 2,
+   "summary": "深夜劝他让步被拒，清早堵门备好了铳",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "修道院主教",
+     "q": "拉特兰的使者，拉特兰之于你，正如此处之于我。",
+     "src": "story2/HE-5 主在圣殿中__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "隔得远远的，祷告台上年迈的主教抬头看向门外，里凯莱有种和对方对视了的错觉。",
+     "src": "story2/HE-7 以爱相连__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "奥伦",
+   "kind": "同行特使、对手",
+   "strength": 2,
+   "summary": "拦着他清剿萨卡兹，吵到拿铳管捅他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蕾缪安",
+     "q": "你一开始的计划，便是不放任何一个萨卡兹离开这里，为此甚至私下调动了特勤部队",
+     "src": "story2/HE-7 以爱相连__BEG.wiki"
+    },
+    {
+     "who": "奥伦",
+     "q": "除非你真正对着我的脑袋给我一颗子弹，不然这样的偷袭不会成功第二次了，蕾缪安。",
+     "src": "story2/HE-7 以爱相连__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "斯特凡诺",
+   "kind": "谈判、和解",
+   "strength": 2,
+   "summary": "她不收萨卡兹谈不拢，临别借他一本手记",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "修道院主教",
+     "q": "只是，就算是愿意给出最大程度让步的蕾缪安特使，也提出了一个绝不容动摇的条件",
+     "src": "story2/HE-2 生命运河__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "我想，现在我该把这个借给您，斯特凡诺阁下。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "奥卢斯",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "他拦她追怪物，她撑着站起开枪逼他让路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥卢斯",
+     "q": "我很抱歉，女士，我不能为您让开这条路。",
+     "src": "story2/HE-5 主在圣殿中__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "——从那里让开，教士。",
+     "src": "story2/HE-5 主在圣殿中__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-35"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "安多恩",
+   "b": "斯特凡诺",
+   "kind": "借住的修士",
+   "strength": 2,
+   "summary": "借住时提的地方太远，主教愧疚地回绝了",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "拒绝我的无理请求，主教阁下看起来比我更愧疚难堪。",
+     "src": "story2/HE-1 我有一个荣美家乡__BEG.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "只是一个曾经在此借住过的修士的笔记，但是我想，或许您会想要看看。",
+     "src": "story2/HE-ST-3 慈光引导__NBT.wiki"
+    }
+   ],
+   "note": "手记没署名。推断是安多恩：蕾缪安认得字迹，帕蒂亚也说过他们离开安布罗修修道院。",
+   "src_parts": [
+    "recheck",
+    "laterano-4-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "安多恩",
+   "b": "吉阿达",
+   "kind": "没留名的戍卫",
+   "strength": 2,
+   "summary": "带她回到奶奶的葬礼，牵她的手放上棺材",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "吉阿达",
+     "q": "他说了声抱歉，牵起我的手放在了棺材上。我只记得棺材竟然不是很凉。",
+     "src": "story2/SR-7 月悬__END.wiki"
+    },
+    {
+     "who": "吉阿达",
+     "q": "其他修士说，我看见的可能是之前来暂时代理工作的主祭，现在已经离开了。",
+     "src": "story2/SR-7 月悬__END.wiki"
+    }
+   ],
+   "note": "原文没点名，吉阿达也不敢认。那人当年是戍卫队员、有同伴，后来代理过安魂教堂主祭又离开，和安多恩的经历相合。",
+   "src_parts": [
+    "recheck",
+    "laterano-3-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斯特凡诺",
+   "b": "克莱芒",
+   "kind": "主教和花匠",
+   "strength": 2,
+   "summary": "克莱芒无意听到他的计划，自己吃下那份圣餐",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克莱芒",
+     "q": "昨夜，我本想去告解，结果无意中听到主教阁下的计划",
+     "src": "story2/HE-8 愿跟随主__END.wiki"
+    },
+    {
+     "who": "克莱芒",
+     "q": "所有人都尊敬他、爱戴他，当然会这样，因为我们都在主教阁下的庇护之下",
+     "src": "story2/HE-8 愿跟随主__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斯特凡诺",
+   "b": "福尔图娜",
+   "kind": "爷爷辈的主教",
+   "strength": 2,
+   "summary": "她走火后来求救，他信不过拉特兰的处置",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "福尔图娜",
+     "q": "是我、是我弄伤了她……斯特凡诺爷爷，救救菲娜！",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    },
+    {
+     "who": "修道院主教",
+     "q": "你要将这孩子带回拉特兰，可我从未在拉特兰城中见过头生双角的萨科塔，从未！",
+     "src": "story2/HE-3 岂可空手回天府？__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斯特凡诺",
+   "b": "奥卢斯",
+   "kind": "拉拢他的旧识",
+   "strength": 2,
+   "summary": "给他怪物血肉，他掺进面包又锁了起来",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "奥卢斯",
+     "q": "那么我会欢迎你，斯特凡诺，我新的同胞。",
+     "src": "story2/HE-4 我曾舍命为你__BEG.wiki"
+    },
+    {
+     "who": "修道院主教",
+     "q": "如今奥卢斯已经离开，你们担忧的东西不会继续滋生。",
+     "src": "story2/HE-8 愿跟随主__BEG.wiki"
+    }
+   ],
+   "note": "奥卢斯答应备好“你需要的东西”，斯特凡诺事后说血肉是深海教会的赠予",
+   "src_parts": [
+    "recheck",
+    "aegir-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "吉阿达",
+   "b": "翎羽",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "吉阿达躲进教堂，翎羽劝她别放弃葬礼",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "修士",
+     "q": "吉阿达，别再消沉了，这不像你。成为葬礼经纪的时候，你不是说要改变拉特兰的葬礼吗？放弃的话，谁会替你做这件事？",
+     "src": "story2/SR-7 月悬__END.wiki"
+    },
+    {
+     "who": "吉阿达",
+     "q": "蕾亚，我是不是没有和你讲过，为什么我会经常来这间安魂教堂帮忙。",
+     "src": "story2/SR-7 月悬__END.wiki"
+    }
+   ],
+   "note": "戏里的修士名叫蕾亚，还穿着戍卫队的旧制服；翎羽密录里别人也叫她蕾亚。",
+   "src_parts": [
+    "recheck",
+    "laterano-4-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "奥罗拉",
+   "kind": "枢机和被逐者",
+   "strength": 2,
+   "summary": "不撤驱逐令，却想雇她替圣城干脏活",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蕾缪安",
+     "q": "对你的驱逐令没有撤销，我们不会允许你回归圣城。不过，教皇厅正在考虑向你提供一份雇佣合同。",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    },
+    {
+     "who": "蕾缪安",
+     "q": "奥罗拉女士，你看过终端里的文件。我在想，或许阿摩斯先生当时没有说完的话只是……",
+     "src": "story2/MT-ST-3 重逢__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "歧法",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "降生仪式当天，在天台上狙击她，一枪命中",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蕾缪安",
+     "q": "育婴圣堂牧首歧法——已命中。",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    },
+    {
+     "who": "牧首",
+     "q": "蕾缪安枢机，我听到了你和薇尔丽芙的谈话……但请原谅我此刻无法思绪平静地与你交谈。",
+     "src": "story2/MT-3 礼拜__END.wiki"
+    }
+   ],
+   "note": "发生在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "阿摩斯",
+   "kind": "上下级",
+   "strength": 2,
+   "summary": "放逐了他妻子，后来又让他代理枢机",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿摩斯",
+     "q": "那位铳骑正是我的妻子，而率队赶去善后，最后将她放逐的，正是帕特里奇昂阁下。",
+     "src": "story2/MT-1 圣秩__END.wiki"
+    },
+    {
+     "who": "帕特里奇昂",
+     "q": "阿摩斯枢机，灾异当前，拉特兰需要讲求效率。",
+     "src": "story2/MT-6 告解__END.wiki"
+    }
+   ],
+   "note": "代理枢机是全城共同的梦里的事，放逐是真事。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "歧法",
+   "kind": "铳骑和牧首",
+   "strength": 2,
+   "summary": "替她护送队伍去大教堂，最后关头带人脱离",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "牧首",
+     "q": "降生仪式必须顺利举行，帕特里奇昂。",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    },
+    {
+     "who": "帕特里奇昂",
+     "q": "确保圣徒能够抵达大教堂，这样，她被迫中断的“降生仪式”还能够继续。",
+     "src": "story2/MT-9 解经__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "信仰搅拌机",
+   "b": "教宗",
+   "kind": "共事几十年的熟人",
+   "strength": 2,
+   "summary": "奥罗拉出事后他想辞职，被教宗驳回",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "教宗骑士帕特里奇昂·波佐：我以拉特兰教宗的身份，拒绝你的辞职申请。奥罗拉的事不该完全归咎于你",
+     "src": "ops2/信仰搅拌机.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "觐见伊万杰利斯塔十一世，汇报拉特兰的防卫事宜，探讨拉特兰的律法，并与其分食仙人掌挞",
+     "src": "ops2/信仰搅拌机.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空弦",
+   "b": "塑心",
+   "kind": "看守和囚徒",
+   "strength": 2,
+   "summary": "好心借书给她，她折成纸蜻蜓越了狱",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "席德佳",
+     "q": "您对这个监狱的尊重，也让我越来越喜欢您了，阿尔图罗小姐。",
+     "src": "story2/MT-1 圣秩__END.wiki"
+    },
+    {
+     "who": "席德佳",
+     "q": "实话说，我并不讨厌，甚至有些喜欢你。但如果你让兰登修道院受到损害，我、我不会放过你的。",
+     "src": "story2/MT-4 求道__END.wiki"
+    }
+   ],
+   "note": "都发生在全城共同的梦里，修道院当监狱也是梦里的设定。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "奥罗拉",
+   "b": "潘格尼尼",
+   "kind": "误伤",
+   "strength": 2,
+   "summary": "朝老师开的那一枪，被他挡下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "努艾达",
+     "q": "误伤了潘格尼尼先生，你其实根本不觉得愧疚吧？你也说了，他是个不值得同情的蠢货。",
+     "src": "story2/聆音__干员密录__1.wiki"
+    },
+    {
+     "who": "奥罗拉",
+     "q": "一个甘愿为别人挡子弹的蠢货。",
+     "src": "story2/聆音__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "歧法",
+   "b": "添头",
+   "kind": "牧首和孕妇",
+   "strength": 2,
+   "summary": "劝怀孕的添头留下，又陪她学会了祷告",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "添头",
+     "q": "是，你们这有床有饭，你们的头头……那个“牧首”，也说了不会把我怎么样。",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "牧首在她背后，微微俯身，轻柔地陪她一同祷告。",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    }
+   ],
+   "note": "相处在梦里；现实中添头生产时还在祷告，孩子头戴光环。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-28"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "空弦",
+   "b": "送葬人",
+   "kind": "临时搭档",
+   "strength": 2,
+   "summary": "不让她上报，只好答应她跟着一起追人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "席德佳",
+     "q": "执行者先生，如果你不让我上报，那我必须跟着你一起，将阿尔图罗小姐追回。",
+     "src": "story2/MT-3 礼拜__BEG.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "修女，你的申请合乎执行者操作手册的规定。执行者判断，同意你协助追查受监者。走吧。",
+     "src": "story2/MT-3 礼拜__BEG.wiki"
+    }
+   ],
+   "note": "发生在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "奥罗拉",
+   "kind": "执行者和被逐者",
+   "strength": 2,
+   "summary": "先把她拦在城外，后来她答应进城帮忙打架",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥罗拉",
+     "q": "而拉特兰，却只是派出一个执行者将我们挡在城外？！",
+     "src": "story2/MT-7 丧礼__END.wiki"
+    },
+    {
+     "who": "奥罗拉",
+     "q": "别着急，执行者。那支队伍里姑且还有我想杀的人，我答应帮你打的架，不论如何都要打。",
+     "src": "story2/MT-8 朝圣__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "博士",
+   "kind": "信得过的合作者",
+   "strength": 2,
+   "summary": "把一朵烧焦的花交给博士，说那是一个疑问",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "送葬人",
+     "q": "如你所见，这是一朵烧焦了的花。我已尽力维持它的状态，以便能完整地把它交到你手上。",
+     "src": "ops_new/圣约送葬人__语音记录.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "目前我们还能寻求合作的对象只有博士。",
+     "src": "story2/MT-6 告解__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-12"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "博士",
+   "kind": "演奏者和听众",
+   "strength": 2,
+   "summary": "拉特兰出事时，用琴声把博士引来碰头",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "那么费迪，我会用琴声为博士引路。",
+     "src": "story2/MT-6 告解__END.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "放心吧，我已经见到了博士……我来找你，自然也是博士的意思。",
+     "src": "story2/MT-7 丧礼__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-10"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "潘格尼尼",
+   "b": "能天使",
+   "kind": "制铳师和客人",
+   "strength": 2,
+   "summary": "帮她装好第一把守护铳，后来拒绝帮她搞爆炸",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "我选好了所有的组件，潘大师帮我拼装完成，我握住它的瞬间，想到了很多事情……",
+     "src": "story2/MT-2 祈祷__END.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "拜托，你可是“铳械工坊之王”潘大师！谁都能对爆炸不感兴趣，但那也不能是你啊！",
+     "src": "story2/MT-2 祈祷__BEG.wiki"
+    }
+   ],
+   "note": "求他搞爆炸那次在全城共同的梦里。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "潘格尼尼",
+   "b": "蕾缪安",
+   "kind": "制铳师和客人",
+   "strength": 2,
+   "summary": "提醒她选狙击铳就不能犹豫，她照样选了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蕾缪安",
+     "q": "潘大师，就它了。辛苦您带我去挑其他的配件吧。",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    },
+    {
+     "who": "蕾缪乐",
+     "q": "潘大师，其实您根本不用担心这把铳没多少开火的机会。这么大的铳托也可以打人，我老姐的力气可大了！",
+     "src": "story2/MT-8 朝圣__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "潘格尼尼",
+   "b": "吉雅",
+   "kind": "从小的好友",
+   "strength": 2,
+   "summary": "她被赶出城后，他辞了铳骑专属制铳师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "潘格尼尼",
+     "q": "但直到吉雅的背影消失在荒野尽头，你就那么从我旁边转身回拉特兰的时候，我才意识到……",
+     "src": "story2/MT-7 丧礼__BEG.wiki"
+    },
+    {
+     "who": "潘格尼尼",
+     "q": "但这话你自己信吗？你想想吉雅是怎么一个人死在外面的",
+     "src": "story2/MT-7 丧礼__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "薇尔丽芙",
+   "b": "信仰搅拌机",
+   "kind": "共事的枢机和铳骑",
+   "strength": 2,
+   "summary": "梦里商量防着蕾缪安，梦醒后一起护送队伍",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕特里奇昂",
+     "q": "蕾缪安的事情，我会处理。你就回到育婴圣堂，专心准备明天的仪式吧。",
+     "src": "story2/MT-4 求道__BEG.wiki"
+    },
+    {
+     "who": "帕特里奇昂",
+     "q": "队伍不能停下，薇尔丽芙。专心做你的事情，这里我自己处理就好。",
+     "src": "story2/MT-10 降生__BEG.wiki"
+    }
+   ],
+   "note": "商量那次在全城共同的梦里，护送是梦醒后的事。",
+   "src_parts": [
+    "recheck",
+    "laterano-1-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "教宗",
+   "b": "伊维格娜德",
+   "kind": "隔国相商的君主",
+   "strength": 2,
+   "summary": "通话警示灾难将至，邀她联手，她没给准话",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊万杰利斯塔十一世",
+     "q": "与伊维格娜德的特殊通信结束了。我分享了拉特兰的警示，再一次提出希望与莱塔尼亚携手并进。",
+     "src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki"
+    },
+    {
+     "who": "伊万杰利斯塔十一世",
+     "q": "伊维格娜德，如今莱塔尼亚唯一能够发声的女皇……她的措辞足够得体，态度足够模糊。",
+     "src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-19"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "CONFESS-47",
+   "kind": "改良者和车",
+   "strength": 2,
+   "summary": "她参与改良这批告解车，又把它送上罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "CONFESS-47向我们展示了它车身某处的“印花”，那是能天使的签名，可以在该批次的每一辆告解车上找到",
+     "src": "ops_new/新约能天使.wiki"
+    },
+    {
+     "who": "CONFESS-47",
+     "q": "事到如今，这里只有修习过信仰辅助器械设计的能天使小姐可以帮我",
+     "src": "ops2/CONFESS-47__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "送葬人",
+   "b": "洛里斯",
+   "kind": "替他了结旧案",
+   "strength": 2,
+   "summary": "写过二十七封信求合作，他死后替他查完旧案",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "洛里斯·博尔丁，我不认为那个曾经的“英雄”已经死去。",
+     "src": "story2/ZT-2 序曲“哨兵”__BEG.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "既然阿尔图罗的案件暂时告一段落，完成洛里斯·博尔丁的嘱托会成为我的下一个任务目标。",
+     "src": "story2/ZT-ST-2 间奏“未竟赋格”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-34"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "送葬人",
+   "b": "深律",
+   "kind": "同行的搭档",
+   "strength": 2,
+   "summary": "结伴追查阿尔图罗，临别叫他随时来找自己",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米夏",
+     "q": "我们的目标是一致的。我也急着找到阿尔图罗，这足够了吗？",
+     "src": "story2/ZT-2 序曲“哨兵”__END.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "米夏埃尔，无论我在拉特兰还是在罗德岛，你都可以来找我。",
+     "src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-35"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "艾曼纽",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "想为老师演奏心声被拒，后来在他葬礼上拉琴",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "在他生前，我曾经主动提出过为他演奏。他拒绝了我。",
+     "src": "story2/ZT-6 华尔兹“假面”__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "可惜，就算是艾曼纽，与命运对抗依然是这种下场。",
+     "src": "ops2/塑心.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-30"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "黑键",
+   "kind": "亡友的老师",
+   "strength": 2,
+   "summary": "教过他的亡友拉琴，他想找她当面问清",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "黑键",
+     "q": "她是萨科塔吗？一个头发很长，穿得很素净的萨科塔？",
+     "src": "story2/ZT-5 奏鸣曲“秋日”__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "黑键突然意识到，他还没来得及找到那名拉大提琴的萨科塔，但他已经得到了答案。",
+     "src": "story2/ZT-10 弥撒“君王”__END.wiki"
+    }
+   ],
+   "note": "亡友指白垩，原文没点名：黑键听出塑心新学生的拉法和亡友一样，说的长相也和白垩形容的老师相符。",
+   "src_parts": [
+    "recheck",
+    "laterano-3-32"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "白垩",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "教他拉琴，送过他琴，后来听了他最后的演奏",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "白垩",
+     "q": "老师是个头发很长的萨科塔大姐姐，穿的衣服很素净，嘴上总是有笑意……",
+     "src": "story2/LE-3 自由射手__BEG.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "但我有幸听过他最后的演奏。他发出的呐喊……并不比那位与他同姓的大音乐家逊色多少。",
+     "src": "story2/ZT-4 狂想曲“望想”__BEG.wiki"
+    }
+   ],
+   "note": "两边都没点名：白垩说老师是长发、素净的萨科塔；塑心说那学生和巫王同姓、已经不在；黑键听出她新学生的拉法和亡友一样。",
+   "src_parts": [
+    "recheck",
+    "laterano-3-29"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "洛里斯",
+   "kind": "被她演奏的人",
+   "strength": 2,
+   "summary": "琴声唤起他的勇气，他战死后为他奏哀曲",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "你说得对，阿尔图罗是故意把我引开的。她想找的人是洛里斯·博尔丁。",
+     "src": "story2/ZT-2 序曲“哨兵”__BEG.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "这首曲子，献给归来的英雄，洛里斯·博尔丁。",
+     "src": "story2/ZT-2 序曲“哨兵”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-27"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "阿米娅",
+   "b": "塑心",
+   "kind": "听懂琴声的人",
+   "strength": 2,
+   "summary": "循琴声找到离舰的她，看见她守在母亲墓前",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿米娅",
+     "q": "你很悲伤，阿尔图罗小姐。你看，我也用了很久的时间，遇见了很多人，才能在想起爸爸妈妈的时候，不那么难过。",
+     "src": "story2/塑心__干员密录__1.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "您的演奏也很有趣……仅仅是那么短的时间，我却觉得我们已经有了相当程度的了解。",
+     "src": "story2/塑心__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "林舸瑞",
+   "kind": "老相识",
+   "strength": 2,
+   "summary": "安魂夜和他打了一场，拖到同伴赶来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "搞什么，原来一直在手下留情的人其实是你吗？",
+     "src": "story2/CB-10 1_11A.M.__END.wiki"
+    },
+    {
+     "who": "鼠王",
+     "q": "有些事情的确不该过度深究，特别是和信使莫斯提马扯上关系的时候。",
+     "src": "story2/CB-10 1_11A.M.__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "伊斯",
+   "kind": "替她保管法杖",
+   "strength": 2,
+   "summary": "安魂夜把法杖交他保管，后来又托他修锁",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊斯",
+     "q": "莫斯提马正作为企鹅物流的一员完成着她的委托。而我也只是帮她代为保管这把法杖。",
+     "src": "story2/CB-8 11_41P.M.__END.wiki"
+    },
+    {
+     "who": "伊斯",
+     "q": "啊，安魂夜你交给我保管的时候我就觉得锁有些古旧了，说不定会有些小问题。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-29"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "莫斯提马",
+   "b": "锁与匙里的存在",
+   "kind": "持有者与寄居者",
+   "strength": 2,
+   "summary": "背着它四处走，问过它想不想出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫斯提马",
+     "q": "对了，还有句话要带给你。锁与匙里的那家伙让我告诉你——",
+     "src": "story2/GA-5 葬礼__END.wiki"
+    },
+    {
+     "who": "莫斯提马",
+     "q": "其实我也问过它，有没有想过出来。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-14"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "可颂",
+   "b": "莫斯提马",
+   "kind": "替同事讨说法",
+   "strength": 2,
+   "summary": "替她瞒过能天使，再劝她给人一个说法",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "可颂",
+     "q": "是你一直在找的那个莫斯提马吧，她往那边跑了。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    },
+    {
+     "who": "可颂",
+     "q": "只是，毕竟也过了这么久了，你总得给她一个说法吧。",
+     "src": "story2/能天使__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-38"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "隐现",
+   "b": "安比尔",
+   "kind": "互相帮过忙",
+   "strength": 2,
+   "summary": "帮他抓到逃犯，他作见证让她合法炸墙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "里凯莱",
+     "q": "没什么，刚才也多亏了你，我才能抓到这家伙。",
+     "src": "story2/安比尔__干员密录__1.wiki"
+    },
+    {
+     "who": "爽朗的执行者",
+     "q": "已在公证所执行者里凯莱的见证下执行完毕。",
+     "src": "story2/安比尔__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "芳汀",
+   "b": "霍夫斯塔特夫妇",
+   "kind": "父母与独子",
+   "strength": 2,
+   "summary": "他染病后父母送他远走，死后遗嘱招来麻烦",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "几年前芳汀感染矿石病后，父母二人并没有努力试图将他留在身边，而选择将其远远送往莱塔尼亚，尽量使独生子远离危险",
+     "src": "ops2/芳汀.wiki"
+    },
+    {
+     "who": "芳汀",
+     "q": "父母的遗嘱里给我留了点小麻烦，费了我不少功夫去解决。",
+     "src": "ops2/芳汀__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "芳汀",
+   "b": "安德切尔",
+   "kind": "同在外的萨科塔",
+   "strength": 2,
+   "summary": "请他检查法杖，聊起两人都回不去的拉特兰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安德切尔",
+     "q": "拉特兰的土地不接纳感染者，你在感染后，也没再回去过吧？",
+     "src": "story2/FA-ST2 域外同族__NBT.wiki"
+    },
+    {
+     "who": "芳汀",
+     "q": "你是个地地道道的拉特兰萨科塔。",
+     "src": "story2/FA-ST2 域外同族__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-40"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "翎羽",
+   "b": "逆火",
+   "kind": "为她破过规矩",
+   "strength": 2,
+   "summary": "为她破了规矩，因此被戍卫队开除",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "翎羽",
+     "q": "看到现在逆火小姐还清醒地活着，还能参加训练，和过去一样精神奕奕地对总队长发表演讲……我觉得很高兴。",
+     "src": "story2/翎羽__干员密录__1.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "前两天她陪着逆火来医疗部的时候，嘴里还念叨着什么“相位”“天顶”之类的",
+     "src": "story2/翎羽__干员密录__1.wiki"
+    }
+   ],
+   "note": "经过没写。靠翎羽的话连起来：被开除不后悔，“在生死面前，规矩应该退让一步”，接着说看到逆火还活着很高兴。",
+   "src_parts": [
+    "recheck",
+    "laterano-3-12"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "没写"
+   ]
+  },
+  {
+   "a": "薇薇安娜",
+   "b": "送葬人",
+   "kind": "合作者",
+   "strength": 2,
+   "summary": "一起闯庆典，想拦下金律乐章",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "薇薇安娜·霍赫贝格女士，我希望我们能够达成合作，前去阻止她。",
+     "src": "story2/ZT-ST-2 间奏“未竟赋格”__NBT.wiki"
+    },
+    {
+     "who": "薇薇安娜",
+     "q": "敌人正在一个接着一个地冒出来，我和费德里科先生会尽量挡住他们。",
+     "src": "story2/ZT-6 华尔兹“假面”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-36"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "伊维格娜德",
+   "kind": "女皇与阶下囚",
+   "strength": 2,
+   "summary": "命她重奏女皇落泪那刻，她说做不到",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊维格娜德",
+     "q": "为我演奏当时的旋律吧，萨科塔。",
+     "src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "我记录不了一滴泪划过脸颊的瞬间。",
+     "src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-18"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "沃尔纳",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "应他的请求，用琴声让他再见家人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "薇薇安娜小姐，沃尔纳选帝侯是我的朋友。",
+     "src": "story2/ZT-6 华尔兹“假面”__BEG.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "在那时候，他已经知道自己时日无多，所求的不过是能在我的琴声中……再见见自己心爱的人。",
+     "src": "story2/ZT-6 华尔兹“假面”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-26"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "弗莱蒙特",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "他要放逐她，她攀着丝线闯进荒域",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "弗莱蒙特",
+     "q": "阿尔图罗，你不愿意放弃，那就死在这里。",
+     "src": "story2/ZT-7 协奏曲“复活”__BEG.wiki"
+    },
+    {
+     "who": "弗莱蒙特",
+     "q": "呵呵，倒是你，竟然敢攀着巫妖的丝线主动被“放逐”……真是给了我不少惊喜。",
+     "src": "story2/ZT-7 协奏曲“复活”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-24"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "尤利娅",
+   "kind": "荒域里的恩人",
+   "strength": 2,
+   "summary": "在荒域救下她，激活管线让她走到巫王跟前",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "尤利娅",
+     "q": "你受伤了……别乱跑，先在这里躲一会儿。",
+     "src": "story2/ZT-7 协奏曲“复活”__END.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "感谢尤利娅，我得以初窥它的形貌。",
+     "src": "story2/ZT-9 幻想曲“赠答”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-21"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "希曼夫人",
+   "kind": "为她奏挽歌",
+   "strength": 2,
+   "summary": "拉琴陪她画巫王，画家画到力竭而死",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "她内心深处的情感，曾与我的旋律共鸣。我走进了她的灵魂深处，听见了她的呼救声。",
+     "src": "story2/ZT-1 清唱“晴空之歌”__BEG.wiki"
+    },
+    {
+     "who": "洛里斯",
+     "q": "法医检查过了，希曼夫人确实是死于过度疲劳。",
+     "src": "story2/ZT-1 清唱“晴空之歌”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-23"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "送葬人",
+   "b": "尤利娅",
+   "kind": "替死者带话",
+   "strength": 2,
+   "summary": "背出洛里斯写给她的信，回头她已消散",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "费德里科",
+     "q": "失踪案的真相已经解开，且不再具有追究的可能……但我在他的住所，发现了一封留给你的信件。",
+     "src": "story2/ZT-10 弥撒“君王”__BEG.wiki"
+    },
+    {
+     "who": "费德里科",
+     "q": "意外再一次摧毁了尤利娅·许勒尔的生活，但在最后一刻，她依然没能做出任何反应。",
+     "src": "story2/ZT-10 弥撒“君王”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-33"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "塑心",
+   "b": "格哈德",
+   "kind": "送终",
+   "strength": 2,
+   "summary": "专程来等他，用琴声陪他走完最后一段路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿尔图罗",
+     "q": "是的。我来到这所学校，就是为了您。",
+     "src": "story2/ZT-5 奏鸣曲“秋日”__END.wiki"
+    },
+    {
+     "who": "阿尔图罗",
+     "q": "请问……当您即将抵达生命的终点时，您是否愿意让我的旋律，陪您走完最后一段路？",
+     "src": "story2/ZT-5 奏鸣曲“秋日”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-25"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "拉普兰德",
+   "b": "能天使",
+   "kind": "临时并肩",
+   "strength": 2,
+   "summary": "一起挡着打上门的人，等德克萨斯想明白",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉普兰德",
+     "q": "我只是和你一样，都在等待一个答案罢了。",
+     "src": "story2/IS-ST-3 剜刺__NBT.wiki"
+    },
+    {
+     "who": "卡彭",
+     "q": "但你毕竟是萨卢佐的人，你真的有必要派甘比诺去跟着那个萨科塔，还要自己在这里帮她们看家吗？",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-38"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "斥罪",
+   "kind": "外乡人和法官",
+   "strength": 2,
+   "summary": "街头救人时认识了她，后来自愿帮她占塔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉维妮娅",
+     "q": "能天使，你们现在回龙门的话，还来得及。",
+     "src": "story2/IS-ST-1 沉疴__NBT.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "我也是自愿的！作为报酬，你可以之后告诉我，哪里的披萨比较好吃。",
+     "src": "story2/IS-10 “狼之主”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-39"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "阿格尼尔",
+   "kind": "异乡的同族",
+   "strength": 2,
+   "summary": "请教他怎么和没共感的人相处，他说靠岁月",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "那您是怎么跟西西里夫人相处了几十年的？",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    },
+    {
+     "who": "阿格尼尔",
+     "q": "岁月会填平绝大多数的鸿沟，也会牢牢地将人绑在一起，无论他们对此作何想法。",
+     "src": "story2/IS-8 危如累卵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-1-40"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "送葬人",
+   "b": "迪伦马特",
+   "kind": "委托",
+   "strength": 2,
+   "summary": "替他办遗嘱，也照他的意思瞒下过去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "不要告诉她关于我的过去，随便编个借口吧，比如，我死在了手术台上？",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    },
+    {
+     "who": "送葬人",
+     "q": "迪伦马特先生死在手术台上，并不安详。他身患一种无法治愈的疾病。",
+     "src": "story2/SW-ST4 存续公正__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-3-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "推进之王",
+   "b": "奥伦",
+   "kind": "议长与教宗信使",
+   "strength": 2,
+   "summary": "他替教宗请她赴万国峰会，她当面回绝",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "奥伦",
+     "q": "但您和议会当下在处理流窜萨卡兹问题上的果断，的确让我看到了这座城市复苏的希望。",
+     "src": "story2/GO-5 废铁与铆钉__END.wiki"
+    },
+    {
+     "who": "维娜",
+     "q": "以及，把我的话传给招待你的那位大公爵——我不会以任何身份前往拉特兰。",
+     "src": "story2/GO-5 废铁与铆钉__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-41"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "能天使",
+   "b": "可颂",
+   "kind": "企鹅物流同事",
+   "strength": 2,
+   "summary": "陪她卖保养油，又一起替德克萨斯找出路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "能天使",
+     "q": "可颂，你有考虑过去演艺圈发展事业吗？",
+     "src": "story2/可颂__干员密录__1.wiki"
+    },
+    {
+     "who": "能天使",
+     "q": "可颂，你在想德克萨斯的事，对吧。",
+     "src": "story2/IS-8 危如累卵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-2-37"
+   ],
+   "checked": true,
+   "cross": [
+    "拉特兰",
+    "炎"
+   ]
+  },
+  {
+   "a": "聆音",
+   "b": "信仰搅拌机",
+   "kind": "推荐人",
+   "strength": 3,
+   "summary": "他推荐她进了罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "来自玻利瓦尔的修女，经干员信仰搅拌机推荐加入罗德岛",
+     "src": "ops2/聆音.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-10"
+   ],
+   "checked": true,
+   "cross": [
+    "玻利瓦尔",
+    "拉特兰"
+   ]
+  },
+  {
+   "a": "菲亚梅塔",
+   "b": "能天使",
+   "kind": "瞒着她的熟人",
+   "strength": 3,
+   "summary": "不让莫斯提马把旧案告诉她，又觉得不公平",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "独臂电锯侠",
+     "q": "很遗憾，这是最高机密，你不能告诉她。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    },
+    {
+     "who": "独臂电锯侠",
+     "q": "虽然我想这么说，但是从我个人角度出发，这对她并不公平，即使我没有资格这么说。",
+     "src": "story2/莫斯提马__干员密录__1.wiki"
+    }
+   ],
+   "note": "“独臂电锯侠”是菲亚梅塔被轮换的职务代号，她是莫斯提马的监管人；话里的“她”是两人正在看的能天使。",
+   "src_parts": [
+    "recheck",
+    "laterano-3-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空弦",
+   "b": "能天使",
+   "kind": "怕她的同乡",
+   "strength": 3,
+   "summary": "想借她的人脉重建修道院，怕被炸又作罢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空弦",
+     "q": "能、能天使？咳咳！没想到传说中三年内炸毁母校十七次的传奇就在罗德岛……",
+     "src": "ops2/空弦__语音记录.wiki"
+    },
+    {
+     "who": "空弦",
+     "q": "虽然她的身边似乎有几位手腕了得的商业能手，但冒着被炸的风险重建修道院……还是算了吧。",
+     "src": "ops2/空弦__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蕾缪安",
+   "b": "福尔图娜",
+   "kind": "送饭的女孩",
+   "strength": 3,
+   "summary": "福尔图娜给她送饭，想劝她带上萨卡兹",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "福尔图娜",
+     "q": "今天这么晚才送吃的过去，蕾缪安小姐大概要饿坏了吧",
+     "src": "story2/HE-1 我有一个荣美家乡__END.wiki"
+    },
+    {
+     "who": "德尔菲娜",
+     "q": "这就是你总愿意和那个蕾缪安说话的原因？你觉得自己在替其他人充当说客？",
+     "src": "story2/HE-2 生命运河__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "隐现",
+   "b": "芳汀",
+   "kind": "旧相识",
+   "strength": 3,
+   "summary": "认得这臭小子，惊讶他在罗德岛听话了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "隐现",
+     "q": "那是芳汀那臭小子？他什么时候变得听话了……都是博士你教的？嚯，真是了不起！",
+     "src": "ops2/隐现__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "梅",
+   "b": "能天使",
+   "kind": "调查",
+   "strength": 3,
+   "summary": "打听企鹅物流，被她塞了一堆玩笑情报",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "梅小姐似乎对企鹅物流十分在意，总会试图接近能天使等企鹅物流的派遣干员，询问一些企鹅物流的内部问题。",
+     "src": "ops2/梅.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "不过她倒的确从热心的干员能天使处得到了不少“珍贵情报”",
+     "src": "ops2/梅.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "laterano-4-08"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "拉特兰"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "note": "lungmen 推近用的副本，由 art/near/_push/new.py 从 art/near/yan/ 复制。镜头在 view_1.json 起的几份里",
+ "id": "yan",
+ "name": "炎",
+ "color": "#ea4a38",
+ "world": "c",
+ "world_note": "炎国定稿用的是 C 版地形，只有炎国能写这一条；别国不写，默认 D 版",
+ "camera": {
+  "target": [
+   1014,
+   266
+  ],
+  "dist": 288,
+  "fov": 46.5
+ },
+ "crop": [
+  822,
+  56,
+  1210,
+  420
+ ],
+ "res": 0.15,
+ "hero": "baizao",
+ "cities": {
+  "baizao": {
+   "name": "百灶",
+   "at": [
+    1051,
+    272
+   ],
+   "r": 35,
+   "sit": 97
+  },
+  "yumen": {
+   "name": "玉门",
+   "at": [
+    934,
+    252
+   ],
+   "r": 14.5,
+   "rot": 6
+  },
+  "dahuang": {
+   "name": "大荒城",
+   "at": [
+    979,
+    249
+   ],
+   "r": 18,
+   "rot": 8
+  },
+  "shangshu": {
+   "name": "尚蜀",
+   "at": [
+    992,
+    309
+   ],
+   "r": 19.5,
+   "hz": 0.9
+  },
+  "longmen": {
+   "name": "龙门",
+   "at": [
+    906,
+    211
+   ],
+   "r": 15.5,
+   "zh": 0.6
+  }
+ },
+ "hamlets": {
+  "shuixiang": {
+   "at": [
+    1077,
+    327
+   ],
+   "r": 8.5
+  },
+  "mangshan": {
+   "at": [
+    1011,
+    285
+   ],
+   "r": 5.5
+  }
+ },
+ "gain": {
+  "baizao": 4.2,
+  "yumen": 2.1,
+  "dahuang": 2.1,
+  "shangshu": 2.6,
+  "longmen": 2.4
+ },
+ "glow": {
+  "baizao": "#e8a24a",
+  "yumen": "#d5ad84",
+  "dahuang": "#8fb09a",
+  "shangshu": "#6f93bd",
+  "longmen": "#7a74d0"
+ },
+ "marks": {
+  "suiling": [
+   1028.3,
+   299.2
+  ]
+ },
+ "keep": [],
+ "title": null,
+ "people": {},
+ "home": {},
+ "ties": [],
+ "out": [],
+ "curve": {},
+ "labels": {
+  "baizao": [
+   -0.137,
+   -0.007
+  ],
+  "yumen": [
+   0.04,
+   0.0
+  ],
+  "dahuang": [
+   -0.001,
+   0.068
+  ],
+  "shangshu": [
+   0.001,
+   0.054
+  ],
+  "longmen": [
+   -0.017,
+   0.122
+  ]
+ },
+ "fixed": [],
+ "seat_box": [
+  608,
+  150,
+  1240,
+  390
+ ],
+ "outside_ok": [
+  [
+   0,
+   228,
+   962,
+   312
+  ]
+ ],
+ "rim": {
+  "glow": "#c98f4c",
+  "line": "#f4d09a"
+ },
+ "scale": 1.0
+}

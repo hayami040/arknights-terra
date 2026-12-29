@@ -1,0 +1,345 @@
+{
+ "id": "furnace",
+ "name": "卡兹戴尔城",
+ "place": "kazdel",
+ "city": "卡兹戴尔城",
+ "branch": null,
+ "colour": [
+  0.969,
+  0.765,
+  0.416
+ ],
+ "badge": {
+  "file": "orgs/furnace/badge.svg"
+ },
+ "note": "这一圈是历来属于这座城的人，不是某一天的合影。seats：in 坐在火边，如今还在城里；out 退到外圈冷铁上，死了的、在别处的；fire 在火里，只有熔炉里的死魂灵。extra 是他身后那行小字，依据在 stateNotes。死魂灵长者的归属是死魂灵，座位在 W 旁边（elder）。五组里军事委员会、巴别塔、王庭、死魂灵是原文有的名字，“城里人”是普通说法；没有哪组写头领。座次由 docs/次级势力/卡兹戴尔城/_tmp/seat.mjs 排，不代表地位。没有干员头像的 15 位用角炉徽记。colour 是推进最后化成的火色。",
+ "sections": {
+  "council": {
+   "name": "军事委员会",
+   "head": null,
+   "kind": "arc",
+   "note": "书 5_239：战争议会改组为卡兹戴尔军事委员会，特雷西斯是最高领袖。曼弗雷德是现任领袖（ops2/赫德雷），厄尔苏拉是军令长（story2/14-5 END）。"
+  },
+  "babel": {
+   "name": "巴别塔",
+   "head": null,
+   "kind": "arc",
+   "note": "书 5_239：特蕾西娅麾下的独立军事机构“巴别塔”与军事委员会分庭抗礼。W、赫德雷、伊内丝、奥达的干员资料“所属组织”或档案写巴别塔；战后仍有巴别塔议长（ops_new/维什戴尔）。据点在罗德岛本舰，这里只画站在卡兹戴尔的五位。"
+  },
+  "courts": {
+   "name": "王庭",
+   "head": null,
+   "kind": "arc",
+   "note": "书 5_228“诸王庭”、4_029“十王庭”。各人是哪一支见关系文件 branch 和资料.md。"
+  },
+  "city": {
+   "name": "城里人",
+   "head": null,
+   "kind": "arc",
+   "note": "不是编制，是普通说法：原文写明在城里住、做工或办报的人。"
+  },
+  "souls": {
+   "name": "死魂灵",
+   "head": null,
+   "kind": "fire",
+   "note": "KR-ST1：熔炉靠燃烧死魂灵供能；死魂灵长者当年开启了它。在炉心里，不另写组名。"
+  }
+ },
+ "members": {
+  "魔王": "babel",
+  "赫德雷": "babel",
+  "伊内丝": "babel",
+  "W": "babel",
+  "奥达": "babel",
+  "镜匠": "city",
+  "渡桥": "city",
+  "莉丝": "city",
+  "明椒": "city",
+  "克伦妮": "city",
+  "妮芙": "city",
+  "棍子": "city",
+  "泥岩": "city",
+  "卡莱莎": "city",
+  "孽茨雷": "courts",
+  "菈玛莲": "courts",
+  "逻各斯": "courts",
+  "变形者": "courts",
+  "埃芒加德": "courts",
+  "弗莱蒙特": "courts",
+  "血魔大君": "courts",
+  "厄尔苏拉": "council",
+  "曼弗雷德": "council",
+  "特雷西斯": "council",
+  "死魂灵长者": "souls",
+  "熔炉里的死魂灵": "souls"
+ },
+ "guestOrder": [
+  "赫德雷",
+  "伊内丝",
+  "W",
+  "奥达",
+  "魔王",
+  "死魂灵长者",
+  "镜匠",
+  "明椒",
+  "克伦妮",
+  "莉丝",
+  "棍子",
+  "泥岩",
+  "妮芙",
+  "渡桥",
+  "卡莱莎",
+  "埃芒加德",
+  "弗莱蒙特",
+  "孽茨雷",
+  "菈玛莲",
+  "变形者",
+  "逻各斯",
+  "血魔大君",
+  "曼弗雷德",
+  "厄尔苏拉",
+  "特雷西斯",
+  "熔炉里的死魂灵"
+ ],
+ "seats": {
+  "babel": {
+   "in": [
+    "赫德雷",
+    "伊内丝",
+    "W",
+    "奥达"
+   ],
+   "out": [
+    "魔王"
+   ]
+  },
+  "elder": {
+   "in": [
+    "死魂灵长者"
+   ]
+  },
+  "city": {
+   "in": [
+    "镜匠",
+    "明椒",
+    "克伦妮",
+    "莉丝",
+    "棍子",
+    "泥岩",
+    "妮芙"
+   ],
+   "out": [
+    "渡桥",
+    "卡莱莎"
+   ]
+  },
+  "courts": {
+   "in": [
+    "埃芒加德",
+    "弗莱蒙特"
+   ],
+   "out": [
+    "孽茨雷",
+    "菈玛莲",
+    "变形者",
+    "逻各斯",
+    "血魔大君"
+   ]
+  },
+  "council": {
+   "in": [
+    "曼弗雷德"
+   ],
+   "out": [
+    "厄尔苏拉",
+    "特雷西斯"
+   ]
+  },
+  "souls": {
+   "fire": [
+    "熔炉里的死魂灵"
+   ]
+  }
+ },
+ "palette": {
+  "ground": "#0c090a",
+  "iron": "#241d1f",
+  "fire": "#ffc65c",
+  "spark": "#d9651e",
+  "paper": "#d9cfc0"
+ },
+ "extra": {
+  "赫德雷": {
+   "seat": "babel",
+   "ring": "in",
+   "place": 0
+  },
+  "伊内丝": {
+   "seat": "babel",
+   "ring": "in",
+   "place": 1
+  },
+  "W": {
+   "seat": "babel",
+   "ring": "in",
+   "place": 2,
+   "real": "维什戴尔"
+  },
+  "奥达": {
+   "seat": "babel",
+   "ring": "in",
+   "place": 3
+  },
+  "魔王": {
+   "seat": "babel",
+   "ring": "out",
+   "place": 0,
+   "state": "dead",
+   "where": "终又远去",
+   "real": "特蕾西娅"
+  },
+  "死魂灵长者": {
+   "seat": "elder",
+   "ring": "in",
+   "place": 0,
+   "state": "here",
+   "where": "在维什戴尔的武器里"
+  },
+  "镜匠": {
+   "seat": "city",
+   "ring": "in",
+   "place": 0,
+   "real": "卡莱朵"
+  },
+  "明椒": {
+   "seat": "city",
+   "ring": "in",
+   "place": 1
+  },
+  "克伦妮": {
+   "seat": "city",
+   "ring": "in",
+   "place": 2,
+   "real": "克伦妮·“雅仕”·曼提尔"
+  },
+  "莉丝": {
+   "seat": "city",
+   "ring": "in",
+   "place": 3
+  },
+  "棍子": {
+   "seat": "city",
+   "ring": "in",
+   "place": 4
+  },
+  "泥岩": {
+   "seat": "city",
+   "ring": "in",
+   "place": 5
+  },
+  "妮芙": {
+   "seat": "city",
+   "ring": "in",
+   "place": 6
+  },
+  "渡桥": {
+   "seat": "city",
+   "ring": "out",
+   "place": 0,
+   "state": "away",
+   "where": "离城游历",
+   "real": "珀耳"
+  },
+  "卡莱莎": {
+   "seat": "city",
+   "ring": "out",
+   "place": 1,
+   "state": "away",
+   "where": "已离开"
+  },
+  "埃芒加德": {
+   "seat": "courts",
+   "ring": "in",
+   "place": 0
+  },
+  "弗莱蒙特": {
+   "seat": "courts",
+   "ring": "in",
+   "place": 1
+  },
+  "孽茨雷": {
+   "seat": "courts",
+   "ring": "out",
+   "place": 0,
+   "state": "dead",
+   "where": "死在伦蒂尼姆"
+  },
+  "菈玛莲": {
+   "seat": "courts",
+   "ring": "out",
+   "place": 1,
+   "state": "away",
+   "where": "在女妖河谷"
+  },
+  "变形者": {
+   "seat": "courts",
+   "ring": "out",
+   "place": 2,
+   "state": "dead",
+   "where": "已经不复存在"
+  },
+  "逻各斯": {
+   "seat": "courts",
+   "ring": "out",
+   "place": 3,
+   "state": "away",
+   "where": "在罗德岛",
+   "real": "哀珐尼尔"
+  },
+  "血魔大君": {
+   "seat": "courts",
+   "ring": "out",
+   "place": 4,
+   "state": "away",
+   "where": "坠落于未知之地",
+   "real": "杜卡雷"
+  },
+  "曼弗雷德": {
+   "seat": "council",
+   "ring": "in",
+   "place": 0
+  },
+  "厄尔苏拉": {
+   "seat": "council",
+   "ring": "out",
+   "place": 0,
+   "state": "away",
+   "where": "战后被关押"
+  },
+  "特雷西斯": {
+   "seat": "council",
+   "ring": "out",
+   "place": 1,
+   "state": "dead",
+   "where": "死在伦蒂尼姆"
+  },
+  "熔炉里的死魂灵": {
+   "seat": "souls",
+   "ring": "fire",
+   "place": 0
+  }
+ },
+ "stateNotes": {
+  "魔王": "关系文件的介绍“遇刺后被复活，终又远去”；story2/14-22 END“特蕾西娅小姐……她离开了。”",
+  "特雷西斯": "story2/15-2 END：在圣王会西部大堂地下王座上“放任最后一缕意识溃散”；关系文件 note。维多利亚官方记载写的是“下落不明”",
+  "孽茨雷": "关系文件 note“死在圣王会西部大堂前的决战里”；story2/15-2 END“食腐者之王已经消逝”",
+  "变形者": "story2/12-20 END 凯尔希“亘古统一的变形者已经不复存在”，“两位初生的变形者，出现在了这个世间”",
+  "血魔大君": "story2/13-22 Logos 原话；没写死活",
+  "菈玛莲": "story2/UR-ST-1：在河谷和锡人说话；ops2/逻各斯：带王庭迁往河谷",
+  "逻各斯": "ops2/逻各斯：罗德岛精英干员",
+  "厄尔苏拉": "story2/SE-ST6“盯着被关押的厄尔苏拉”；之后没写",
+  "渡桥": "story2/渡桥__干员密录__2：跟商队出城",
+  "卡莱莎": "story2/渡桥__干员密录__2“卡莱莎女士离开前留给我的草药茶包”；去了哪里没写",
+  "死魂灵长者": "ops_new/维什戴尔：寄宿在新武器里；KR-ST1“被放进了萨科塔的铳里”"
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "kjerag",
+ "name": "谢拉格",
+ "color": "#cfd9de",
+ "camera": {
+  "target": [
+   472,
+   364
+  ],
+  "dist": 80,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 35
+ },
+ "hero": "shengshan",
+ "cities": {
+  "shengshan": {
+   "name": "喀兰圣山",
+   "at": [
+    473.8,
+    367.2
+   ],
+   "r": 6.9,
+   "sit": 50,
+   "zh": 0.22
+  },
+  "huxin": {
+   "name": "银心湖",
+   "at": [
+    460.2,
+    363.4
+   ],
+   "r": 3.0,
+   "sit": 50,
+   "zh": 0.98
+  },
+  "tulikam": {
+   "name": "图里卡姆",
+   "at": [
+    463.5,
+    382.2
+   ],
+   "r": 5.2,
+   "sit": 60,
+   "zh": 0.12
+  },
+  "hubian": {
+   "name": "湖边镇子",
+   "at": [
+    472,
+    351
+   ],
+   "r": 3.5,
+   "label": false,
+   "zh": 0.2
+  },
+  "gudi": {
+   "name": "谷地镇子",
+   "at": [
+    495.4,
+    367.6
+   ],
+   "r": 4.3,
+   "label": false,
+   "zh": 0.12
+  },
+  "kuangqu": {
+   "name": "矿区",
+   "at": [
+    496.4,
+    357.0
+   ],
+   "r": 4.6,
+   "label": false,
+   "zh": 0.16
+  }
+ },
+ "hamlets": {
+  "shiwu": {
+   "at": [
+    468,
+    335.4
+   ],
+   "r": 2,
+   "hook": true
+  },
+  "muwu": {
+   "at": [
+    446.6,
+    339.6
+   ],
+   "r": 2,
+   "hook": true
+  }
+ },
+ "gain": {
+  "shengshan": 3.4,
+  "tulikam": 2.1,
+  "huxin": 2.1,
+  "gudi": 2.1,
+  "hubian": 2.1,
+  "kuangqu": 2.0,
+  "shiwu": 2.0,
+  "muwu": 2.0
+ },
+ "glow": {},
+ "marks": {
+  "shan": [
+   481.2,
+   358
+  ],
+  "hu1": [
+   460.2,
+   363.4
+  ],
+  "hu2": [
+   458.8,
+   369
+  ],
+  "hu3": [
+   460.2,
+   374
+  ]
+ },
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "relief": 2.1,
+ "rim": false,
+ "outside_cost": 0,
+ "line_shadow": "#2d4b6b",
+ "people": {},
+ "curve": {},
+ "labels": {
+  "shengshan": [
+   -0.156,
+   -0.017
+  ],
+  "huxin": [
+   -0.436,
+   1.117
+  ],
+  "tulikam": [
+   -0.023,
+   0.3
+  ]
+ },
+ "note": "council 推近用的副本，由 art/near/_push/new.py 从 art/near/kjerag/ 复制。镜头在 view_1.json 起的几份里",
+ "vic": 11,
+ "city_tint": [
+  0.99,
+  1.0,
+  1.05
+ ],
+ "hero_foot": "#26346f",
+ "scale": 0.27777777777777773
+}

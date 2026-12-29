@@ -1,0 +1,72 @@
+# 这里列的不放进仓库。每一类为什么不放，见 docs/开源/进度.md（那份文件只在本机）。
+
+# ── 系统和工具自己长出来的 ──
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+
+# ── 临时文件、旧版备份、运行记录 ──
+_tmp*/
+versions/
+*.log
+*.done
+/waveletNoiseTile.bin
+
+# ── 只在自己电脑上用的：进度记录、派活说明、验收记录 ──
+PROJECT_STATE.md
+docs/*
+!docs/images/
+
+# ── 渲染数据和成品大图：一百多 GB，网页要用的已经转成小图放在 site/ ──
+out/
+定稿/
+粗样/
+
+# ── 原始素材：官方图、设定集、游戏原文，版权归鹰角网络，不成批转载 ──
+references/
+research/raw/
+research/buildings/
+research/factions/parts/
+research/factions/fixes/
+research/factions/review/
+
+# ── research/ 里只在本机用的分工和进度 ──
+research/factions/进度.md
+research/factions/分工.md
+research/factions/代表名单_待用户看.md
+
+# ── art/ 只放脚本和数据：图、渲染中间数据、下载的字体都不放 ──
+art/**/out/
+art/**/参考/
+art/**/*.png
+art/**/*.jpg
+art/**/*.jpeg
+art/**/*.webp
+art/**/*.avif
+art/**/*.hdr
+art/**/*.exr
+art/**/*.npz
+art/**/*.npy
+art/**/*.bin
+art/**/*.blend
+art/**/*.blend1
+art/**/*.otf
+art/**/*.ttf
+art/**/*.mp4
+art/**/_下载/
+
+# ── tools/ 里烤图用的中间数据 ──
+tools/**/*.npz
+tools/**/*.npy
+
+# ── tools/ 里重出得来的图 ──
+tools/**/*.png
+
+# ── 写给帮手的制作说明：只在自己电脑上用 ──
+art/**/*.md
+art/**/*.txt
+!art/orgs/lungmen/fonts/LICENSE.txt
+research/brief*.md
+research/factions/brief*.md
+research/factions/给远景的建议.md

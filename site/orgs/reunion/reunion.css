@@ -1,0 +1,138 @@
+/* 整合运动。旗、名条的布、针脚是画布画的，这里管字、六边形和名册 */
+.org.reunion { overflow: hidden; background: #0f141e; color: #1b1b1d; font: 400 15px/1.5 "PingFang SC", "Hiragino Sans GB", sans-serif; perspective: none; }
+.org.reunion:lang(zh) { text-autospace: normal; text-spacing-trim: trim-start; }
+.reunion a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.reunion i, .reunion em { font-style: normal; }
+.reunion .flag { position: absolute; top: 0; left: 0; pointer-events: none; }
+/* 四个字缝在旗上（在图里），这里的字透明，给读屏和键盘 */
+.reunion .brand { position: absolute; margin: 0; color: transparent; font-size: 20px; line-height: 1; overflow: hidden; white-space: nowrap; outline: none; pointer-events: none; }
+.reunion .brand:focus-visible { outline: 2px solid #fff6ea; outline-offset: 4px; }
+
+.reunion .ways { position: absolute; z-index: 6; left: calc(var(--u) * 56px); bottom: calc(var(--u) * 46px); display: grid; justify-items: start; gap: 8px; }
+.reunion .leave { color: #fff6ea; font-size: max(14px, calc(var(--u) * 15px)); }
+
+/* ---------- 名条 ---------- */
+
+.reunion .folk { position: absolute; inset: 0; pointer-events: none; }
+.reunion .tag { position: absolute; top: 0; left: 0; pointer-events: auto; outline: none; will-change: transform; }
+.reunion .folk[inert] .tag { pointer-events: none; }
+/* 白布名条和旗一起由显卡画；没有显卡画布时才用这两层纯色的 */
+.reunion.plain .tag::before, .reunion.plain .tag::after { content: ""; position: absolute; inset: 0 0 0 calc(var(--hex) - 1px); background: #ece7de; opacity: var(--light, 1); }
+.reunion.plain .tag::after { background: #1b1b1d; opacity: var(--dark, 0); }
+.reunion.plain .words, .reunion.plain .tag .hex { z-index: 1; }
+.reunion .tag .hex { position: absolute; left: 0; top: 50%; width: var(--hex); height: calc(var(--hex) * 1.1547); margin-top: calc(var(--hex) * -.57735); filter: drop-shadow(0 calc(var(--u) * 2px) calc(var(--u) * 2px) rgb(70 20 4 / var(--shade, .4))); }
+.reunion .words { position: absolute; left: calc(var(--hex) + var(--u) * 9px); right: 0; top: 0; bottom: 0; }
+.reunion .words b, .reunion .words i, .reunion .words em { position: absolute; left: 0; white-space: nowrap; }
+.reunion .words b { top: 50%; margin-top: calc(var(--name) * -.62); font-size: var(--name); font-weight: 600; line-height: 1.24; --name: max(14px, calc(var(--u) * 20px)); }
+.reunion .words b:has(+ i:not(:empty)) { margin-top: calc(var(--name) * -1.05); }
+.reunion .words i, .reunion .words em { top: 50%; margin-top: max(4px, calc(var(--u) * 5px)); font-size: max(12px, calc(var(--u) * 13px)); line-height: 1.25; }
+.reunion .words em { display: flex; align-items: center; gap: 5px; color: #fff6ea; opacity: 0; }
+.reunion .tag.lead .words b { --name: max(18px, calc(var(--u) * 28px)); }
+.reunion .tag.lead .words i, .reunion .tag.lead .words em { font-size: max(12px, calc(var(--u) * 15px)); }
+.reunion .go { flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.reunion .tag:focus-visible::after { content: ""; position: absolute; inset: calc(var(--u) * -6px) calc(var(--u) * -4px); border: 2px solid #fff; box-shadow: 0 0 0 2px #1b1b1d; pointer-events: none; }
+.reunion .tag:active .hex { transform: scale(.985); }
+
+.reunion .hex { overflow: visible; }
+.reunion .hex .rim { fill: #f1efec; }
+.reunion .hex .ember { fill: #6e3009; }
+.reunion .hex .dark { fill: #1b1b1d; }
+.reunion .hex .blank { fill: #ccd6d8; stroke: #a9b6b9; stroke-width: 3; }
+.reunion .hex .edge { fill: none; stroke: #c0483c; stroke-width: 9; }          /* 干员头像：乌萨斯的颜色 */
+.reunion .hex .edge.foe { stroke: #1b1b1d; }                                     /* 霜星、爱国者是官方敌人头像，边框和干员分开 */
+
+/* ---------- 线 ---------- */
+
+.reunion .bonds { position: absolute; inset: 0; pointer-events: none; }
+.reunion .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.reunion .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.reunion .hit { fill: none; stroke: transparent; stroke-width: 20; pointer-events: stroke; }
+.reunion .bonds[inert] .hit { pointer-events: none; }
+.reunion .bond:focus-visible .hit { stroke: rgb(27 27 29 / .34); stroke-linecap: round; }
+
+.reunion .say { position: absolute; z-index: 5; top: 0; left: 0; display: flex; align-items: stretch; width: max-content; max-width: min(480px, calc(100vw - 32px)); margin: 0; box-shadow: 0 6px 18px rgb(50 14 2 / .4); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.reunion .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.reunion .say b { flex: none; display: grid; align-content: center; padding: 8px 12px; background: #1b1b1d; color: #f1efec; font-size: 14px; font-weight: 600; line-height: 24px; white-space: nowrap; }
+.reunion .say span { padding: 8px 12px; background: #f6f3ee; font-size: 16px; line-height: 24px; text-wrap: pretty; }
+.reunion[data-mode="tall"] .say { display: block; }
+.reunion[data-mode="tall"] .say b { display: inline-block; padding: 2px 12px; }
+.reunion[data-mode="tall"] .say span { display: block; }
+
+/* ---------- 名册 ---------- */
+
+.reunion .file { position: absolute; z-index: 4; perspective: calc(var(--u) * 2600px); visibility: hidden; will-change: transform; }
+.reunion .under { position: absolute; inset: 0; box-shadow: 0 14px 40px rgb(50 14 2 / .5); clip-path: inset(-60px -60px -80px calc(50% - var(--spread, 1) * (50% + 60px))); }
+/* 封面的硬板比纸大一圈：图四周各多 14（设计稿像素，纸是 1050×800） */
+.reunion .under::after { content: ""; position: absolute; inset: -1.75% -1.333%; background: url(img/book.webp) center / 100% 100%; }
+.reunion .leaf { position: absolute; top: 0; bottom: 0; left: 50%; right: 0; transform-origin: 0 50%; transform-style: preserve-3d; visibility: hidden; pointer-events: none; }
+.reunion .leaf > div { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+[data-mode="wide"].reunion .leaf:not(.paper) > div { inset: -.94% -1.43% -.94% 0; }
+.reunion .leaf .recto { background: url(img/cover.webp) center / 100% 100%; }
+.reunion .leaf .verso { transform: rotateY(180deg); background: url(img/paper.webp) 0 0 / 200% 100%; }
+[data-mode="wide"].reunion .leaf:not(.paper) .recto { box-shadow: 0 14px 40px rgb(50 14 2 / .5); }
+[data-mode="wide"].reunion .leaf:not(.paper) .verso { border: solid #a5410f; border-width: calc(var(--u) * 7px) 0 calc(var(--u) * 7px) calc(var(--u) * 7px); background-clip: padding-box; }          /* 封面的里子：硬板的边 */
+.reunion .leaf.paper .recto { background: url(img/paper.webp) 100% 0 / 200% 100%; }
+.reunion .leaf > div::after { content: ""; position: absolute; inset: 0; background: #16202a; opacity: var(--dim, 0); }
+.reunion .pages { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.reunion .page { position: relative; min-width: 0; min-height: 0; }
+.reunion .page .list { position: absolute; inset: calc(var(--u) * 24px) max(16px, calc(var(--u) * 24px)) calc(var(--u) * 20px); overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.reunion .page .list::-webkit-scrollbar { display: none; }
+.reunion .page .list[data-more-above] { --above: 40px; }
+.reunion .page .list[data-more-below] { --below: 56px; }
+.reunion .page.empty::after { content: ""; position: absolute; left: 50%; top: 50%; width: 22%; aspect-ratio: 202 / 480; transform: translate(-50%, -50%); background: url(mark-dark.svg) center / contain no-repeat; opacity: .07; }          /* 右页没人：只有纸背透过来的一枚标志 */
+
+.reunion .who { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: calc(var(--u) * 48px); align-items: center; padding: calc(var(--u) * 6px) 0 calc(var(--u) * 24px) 4px; }
+.reunion .portrait { position: relative; width: max(124px, calc(var(--u) * 148px)); aspect-ratio: 148 / 160; }
+.reunion .photo { position: absolute; inset: 0; display: grid; place-items: center; background: url(img/photo.webp) center / 100% 100%; box-shadow: 0 1px 1px rgb(40 60 66 / .35), 0 7px 14px rgb(40 60 66 / .30); transform: rotate(-1.6deg); }
+.reunion .hex.large { width: 80%; }
+.reunion .hex.large .edge { stroke-width: 6; }
+.reunion .card { position: absolute; left: 86%; top: 42%; width: 34%; aspect-ratio: 50 / 74; background: url(img/photo.webp) 100% 0 / 220% 160%; border-bottom: calc(var(--u) * 5px) solid #dd5a20; box-shadow: 0 3px 8px rgb(40 60 66 / .28); }
+.reunion .card img { position: absolute; right: 9%; top: 12%; height: 70%; width: auto; }
+.reunion .title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; }
+.reunion .title span { color: #465355; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.6; white-space: nowrap; }
+.reunion .about h2 { margin: 0; font-size: max(22px, calc(var(--u) * 28px)); font-weight: 600; line-height: 1.3; letter-spacing: .01em; white-space: nowrap; outline: none; }
+.reunion .place { display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 4px 0 8px; font-size: max(13px, calc(var(--u) * 14px)); font-weight: 600; line-height: 1.6; }
+.reunion .place span { padding: 0 8px; background: #1b1b1d; color: #f1efec; white-space: nowrap; }
+.reunion .about p { margin: 0; font-size: max(14px, calc(var(--u) * 15px)); line-height: 1.6; text-wrap: pretty; }
+
+.reunion .page ul { list-style: none; margin: 0; padding: 0; }
+.reunion .page li { text-wrap: pretty; }
+.reunion .page li a, .reunion .else { display: flex; align-items: center; gap: 8px; height: var(--row); border-bottom: .5px solid #8b999b; font-size: var(--text); line-height: 1.3; white-space: nowrap; outline: 2px solid transparent; outline-offset: -2px; }
+.reunion .page li.first a { border-top: 1.5px solid #2b3335; }
+.reunion .page .hex:not(.large) { flex: none; width: calc(min(var(--row), 34px) * .72); height: calc(min(var(--row), 34px) * .83); }
+.reunion .page .hex:not(.large) .edge { stroke-width: 12; }
+.reunion .page li b { flex: none; min-width: 5em; font-weight: 400; }
+.reunion .page li .strong b { font-weight: 600; }
+.reunion .page li span, .reunion .else span { flex: 1; min-width: 0; }
+.reunion .page li i, .reunion .else i { flex: none; font-size: max(12px, calc(var(--u) * 13px)); color: #465355; }
+.reunion .page li i.quiet { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* 最长的那几行：名字栏、间隔收一点 */
+.reunion .snug .page li a { gap: 5px; }
+.reunion .snug .page li b { min-width: 4.4em; }
+.reunion .page .go { color: #6b797b; }
+.reunion .page a[href]:hover { background: rgb(255 255 255 / .55); }
+.reunion .page a[href]:hover .go { color: #b9410c; }
+.reunion .page a:focus-visible { outline-color: #1b1b1d; }
+.reunion .single .beyond, .reunion .single .else { margin-top: 24px; }
+
+.reunion .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fbfafa; color: #1b1b1d; box-shadow: 0 4px 12px rgb(40 60 66 / .35); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.reunion .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.reunion .more.up { top: 12px; }
+.reunion .more.down { bottom: 12px; }
+.reunion .list[data-more-above] ~ .up, .reunion .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+/* ---------- 竖窗：册子单页，从下边进来，封面往上掀开 ---------- */
+
+.reunion[data-mode="tall"] .ways { left: calc(50% - var(--u) * 354px); bottom: calc(50% - var(--u) * 552px); grid-auto-flow: column; }
+.reunion[data-mode="tall"] .pages { grid-template-columns: minmax(0, 1fr); }
+.reunion[data-mode="tall"] .under { clip-path: none; }
+.reunion[data-mode="tall"] .under::after { inset: 0; background: url(img/paper.webp) 100% 0 / 200% 100%; }
+.reunion[data-mode="tall"] .leaf { left: 0; transform-origin: 50% 0; }
+.reunion[data-mode="tall"] .page .list { inset: calc(var(--u) * 24px) calc(var(--u) * 28px); }
+
+@supports (hanging-punctuation: first) { .reunion :is(.about p, .page li, .say span) { text-wrap: wrap; } }
+@media (prefers-reduced-motion: reduce) { .reunion .say, .reunion .say.shown, .reunion .more { transition: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .reunion .leave { transition: opacity .18s; }
+  @starting-style { .reunion .leave { opacity: 0; } }
+}

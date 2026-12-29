@@ -1,0 +1,69 @@
+"""档案的画面：林子里挂着他那一族的旗，树叶的影子落在布上，右边是虚掉的暗林子（照 references/near/sargon/Avg_bg_bg_jungle_1.png）。单位米。
+用法：banner.sh 输出.exr <代号> [--w 宽] [--spp 采样] [--only flag|bg|leaves] [--view tall]
+flag 只有旗和杆，四周透明，框是画面左上 700×812；bg 只有林子；leaves 是贴着镜头的几丛虚叶子，开场拨开用。bg 在竖窗里另取一个框"""
+import bpy, sys, math, pathlib, numpy as np, random
+HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[3]; sys.path.insert(0, str(HERE)); import plants; from kit import N, G, lin; from mathutils import Vector
+A = sys.argv[sys.argv.index('--') + 1:]; opt = lambda k, d=None: A[A.index(k) + 1] if k in A else d; OUT, KEY = A[:2]; WIDE, SPP = int(opt('--w', 1440)), int(opt('--spp', 48)); FF, D, ONLY, TALL = 1247.0765814, 6.0, opt('--only'), 'tall' in A
+S = bpy.context.scene; [bpy.data.objects.remove(o) for o in list(bpy.data.objects)]; C = S.collection; P2 = lambda X, Y, d=D: ((X - 720) * d / FF, d, (450 - Y) * d / FF)
+def mesh(name, v, q, mats, tone=None, mat=None, smooth=False):
+    k = q.shape[1]; me = bpy.data.meshes.new(name); me.vertices.add(len(v)); me.vertices.foreach_set('co', v.reshape(-1).astype(np.float32)); me.loops.add(q.size); me.loops.foreach_set('vertex_index', q.reshape(-1).astype(np.int32)); me.polygons.add(len(q)); me.polygons.foreach_set('loop_start', np.arange(0, q.size, k, dtype=np.int32)); me.update(calc_edges=True); me.polygons.foreach_set('use_smooth', np.full(len(q), smooth))
+    if mat is not None: me.polygons.foreach_set('material_index', mat)
+    if tone is not None: me.attributes.new('tone', 'FLOAT', 'POINT').data.foreach_set('value', tone.astype(np.float32))
+    [me.materials.append(m) for m in mats]; return me
+def leafy(name, a, b, c):
+    n = N(name); t = n.new('ShaderNodeAttribute', attribute_name='tone').outputs['Fac']; q = n.ramp(t, (0., a), (.5, b), (1., c)); n.done(q, .45, spec=.4); tr = n.new('ShaderNodeBsdfTranslucent'); n.set(tr.inputs[0], n.mix(.5, q, '#b4d83c')); m = n.new('ShaderNodeMixShader'); m.inputs[0].default_value = .4; n.t.links.new(n.b.outputs[0], m.inputs[1]); n.t.links.new(tr.outputs[0], m.inputs[2]); o = next(e for e in n.t.nodes if e.type == 'OUTPUT_MATERIAL'); n.t.links.new(m.outputs[0], o.inputs[0]); return n.m
+LEAF = leafy('叶', '#0b2318', '#2b6a30', '#79ad3c'); n = N('芯'); CORE = n.done('#08170f', .95); n = N('皮'); q = n.noise(.10, 6, .65, k=(1, 1, .18)); TRUNK = n.done(n.mix(n.ramp(n.noise(.6, 5), (.45, 0.), (.62, .85)), n.ramp(q, (.3, '#2c241b'), (.7, '#7d6b50')), '#4a6a2c'), .9, n.bump(q, .03, .9)); n = N('土'); q = n.noise(.5, 6, .65); SOIL = n.done(n.ramp(q, (.35, '#1f2414'), (.6, '#4a4b26'), (.8, '#6d6a36')), .95, n.bump(q, .08, .8))
+MATS = [LEAF, CORE, TRUNK]; r = random.Random(8); FLOOR = -2.6
+def put(M, x, y, z, s, a, cache={}):
+    k = id(M[0]); me = cache.get(k) or cache.setdefault(k, mesh('叶丛', M[0], M[1], MATS, M[2], M[3])); o = bpy.data.objects.new('叶丛', me); C.objects.link(o); o.location = (x, y, z); o.scale = (s,) * 3; o.rotation_euler = (0, 0, a); return o
+# ── 林子 ──
+g = np.meshgrid(np.linspace(-40, 40, 160), np.linspace(1, 70, 140)); gz = FLOOR + .5 * np.sin(g[0] * .35) * np.cos(g[1] * .3) + .04 * np.maximum(g[1] - 12, 0); I = np.arange(gz.size).reshape(gz.shape); C.objects.link(bpy.data.objects.new('地', mesh('地', np.stack([g[0], g[1], gz], -1).reshape(-1, 3), np.stack([I[:-1, :-1], I[:-1, 1:], I[1:, 1:], I[1:, :-1]], -1).reshape(-1, 4), [SOIL], smooth=True)))
+ferns, bushes, big = [plants.fern_fine(i) for i in range(4)], [plants.shrub(i + 20) for i in range(3)], [plants.broad(i + 5) for i in range(4)]; vines = [plants.vine(i) for i in range(4)]; low = lambda y: FLOOR + .04 * max(0, y - 12)
+for i in range(330):
+    y = 7.6 + 32 * r.random() ** 1.6; x = r.uniform(-.75, .85) * y; near = y < 11 and x < 2.2
+    k = r.random(); put(r.choice(ferns if k < .52 else bushes if k < .84 else big), x, y, low(y) - .15, r.uniform(.6, 1.15) * (.62 if near else 1 + y / 45), r.uniform(0, 6.3))
+for x, y, s_, a in ((2.9, 8.2, 1.15, .4), (4.3, 8.8, 1.3, 2.2), (5.6, 9.6, 1.4, 4.0), (1.9, 10.5, 1.1, 1.1), (7.0, 11.5, 1.6, 3.1), (-4.6, 9.0, 1.2, .2)): put(r.choice(big), x, y, low(y) - .1, s_, a)
+gg = G(); TR = [(3.9, 9.5, .42), (6.6, 12, .55), (1.2, 15, .5), (5.4, 18, .7), (9.8, 17, .6), (-5.2, 12.5, .5), (-1.8, 20, .6), (2.9, 26, .7), (8.0, 27, .8), (13.5, 26, .9), (-7.5, 22, .7), (-3.8, 31, .7), (12, 36, 1.0), (5.6, 38, .9), (.4, 36, .8)]
+for x, y, w in TR:
+    lean = r.uniform(-.10, .10); a0 = r.uniform(0, 6); gg.tube('t', [(x + lean * h + .18 * math.sin(h * .5 + a0), y, FLOOR - .4 + h) for h in np.linspace(0, 17, 15)], [w * (1 + 1.1 * math.exp(-h * 1.1)) * (1 - .02 * h) for h in np.linspace(0, 17, 15)], 16)
+    for j in range(5): b = j * 1.26 + a0; gg.tube('t', [(x + w * .7 * math.cos(b), y + w * .7 * math.sin(b), FLOOR + 1.5), (x + w * 1.6 * math.cos(b), y + w * 1.6 * math.sin(b), FLOOR + .4), (x + w * 2.8 * math.cos(b), y + w * 2.8 * math.sin(b), FLOOR - .3)], [w * .22, w * .26, w * .14], 8)
+    for j in range(3): put(r.choice(vines), x + r.uniform(-w, w), y - w * 1.1, r.uniform(1., 6.), r.uniform(.5, 1.), r.uniform(-.4, .4))
+for i in range(9): x0, y0 = r.uniform(-3, 10), r.uniform(9, 24); x1 = x0 + r.uniform(2, 5); gg.tube('t', [(x0 + (x1 - x0) * t, y0 + .4 * t, 6 - r.uniform(3.2, 3.6) * 4 * t * (1 - t) + 1.5 * t) for t in np.linspace(0, 1, 18)], .035, 6)
+[setattr(p, 'use_smooth', True) for o in gg.put({'t': TRUNK}, '树干') for p in o.data.polygons]
+for i in range(26): y = r.uniform(9, 30); put(r.choice(bushes), r.uniform(-.7, .8) * y, y, r.uniform(.42, .62) * y + r.uniform(0, 1.4), r.uniform(1., 2.2), r.uniform(0, 6.3))                                       # 头顶的枝叶
+for X, Y, d, s, a in ((1440, 1010, 2.6, .62, 1.2), (1270, 1090, 3.0, .72, 4.1), (20, 1120, 3.0, .62, .4), (1500, 640, 2.6, .5, 2.6)): x, y, z = P2(X, Y, d); put(big[int(X) % 4], x, y, z, s, a)            # 画框边上虚掉的近叶
+# ── 旗：真的挂起来落下去 ──
+W_, H_ = 576 * D / FF, 740 * D / FF; x0, _, z0 = P2(64 + 288, 58); nu, nv = 116, 150; u, v = np.meshgrid(np.linspace(0, 1, nu), np.linspace(0, 1, nv)); ties = 8; sag = .030 * W_ * (1 - np.abs(np.cos(u * math.pi * ties)))
+co = np.stack([x0 + (u - .5) * W_ * .90, D + .050 * np.sin(u * math.pi * ties * 1.0 + .6) * (1 - .4 * v) + .030 * np.sin(u * 13 + v * 2.2), z0 - v * H_ - sag * np.exp(-v * 9)], -1).reshape(-1, 3); I = np.arange(nu * nv).reshape(nv, nu); me = mesh('旗', co, np.stack([I[:-1, :-1], I[1:, :-1], I[1:, 1:], I[:-1, 1:]], -1).reshape(-1, 4), [], smooth=True); uv = me.uv_layers.new(name='uv'); L = np.empty(len(me.loops), np.int32); me.loops.foreach_get('vertex_index', L); uv.data.foreach_set('uv', np.stack([u.reshape(-1)[L], 1 - v.reshape(-1)[L]], 1).reshape(-1).astype(np.float32)); flag = bpy.data.objects.new('旗', me); C.objects.link(flag)
+vg = flag.vertex_groups.new(name='钉'); pins = [int(I[0, j]) for j in {round(k / ties * (nu - 1)) + e for k in range(ties + 1) for e in (-1, 0, 1)} if 0 <= j < nu]; vg.add(pins, 1., 'REPLACE'); m = flag.modifiers.new('布', 'CLOTH'); s = m.settings; s.quality = 8; s.mass = .35; s.tension_stiffness = s.compression_stiffness = 22; s.shear_stiffness = 8; s.bending_stiffness = .25; s.vertex_group_mass = '钉'; s.air_damping = 2.2; m.point_cache.frame_end = 70
+bpy.ops.object.effector_add(type='WIND', location=(x0 - 1.5, D + 3, 0), rotation=(math.pi / 2, 0, -.35)); w = bpy.context.object; w.field.strength = 60; w.field.flow = .4; w.field.noise = 4.; w.field.seed = 4; S.frame_end = 70
+for f in range(1, 58): S.frame_set(f)
+sub = flag.modifiers.new('细', 'SUBSURF'); sub.levels = sub.render_levels = 2
+n = N('旗面'); im = n.new('ShaderNodeTexImage'); im.image = bpy.data.images.load(str(ROOT / f'out/orgs/acahualla/forest/card_{KEY}.png')); uvn = n.new('ShaderNodeUVMap', uv_map='uv'); n.t.links.new(uvn.outputs[0], im.inputs[0]); x, y, _ = n.split(uvn.outputs[0]); th = n.add(n.noise(1, 2, vec=n.join(n.mul(x, 420), n.mul(y, 22))), n.noise(1, 2, vec=n.join(n.mul(x, 22), n.mul(y, 540)))); n.done(im.outputs[0], .88, n.bump(th, .0035, .9), spec=.12); t = n.new('ShaderNodeBsdfTranslucent'); n.set(t.inputs[0], im.outputs[0]); m = n.new('ShaderNodeMixShader'); m.inputs[0].default_value = .30; n.t.links.new(n.b.outputs[0], m.inputs[1]); n.t.links.new(t.outputs[0], m.inputs[2]); tr = n.new('ShaderNodeBsdfTransparent'); m2 = n.new('ShaderNodeMixShader'); n.set(m2.inputs[0], im.outputs[1]); n.t.links.new(tr.outputs[0], m2.inputs[1]); n.t.links.new(m.outputs[0], m2.inputs[2]); o = next(e for e in n.t.nodes if e.type == 'OUTPUT_MATERIAL'); n.t.links.new(m2.outputs[0], o.inputs[0]); flag.data.materials.append(n.m); flag.pass_index = 1
+# ── 横杆、绳、吊绳 ──
+n = N('杆'); x, y, z = n.split(n.pos); q = n.noise(.035, 6, .65, vec=n.join(n.mul(x, .10), y, z)); POLE = n.done(n.ramp(q, (.3, '#4e3a26'), (.7, '#b08e60')), .75, n.bump(q, .010, .9)); n = N('绳'); q = n.noise(.012, 4); ROPE = n.done(n.ramp(q, (.3, '#7a6744'), (.7, '#d6c498')), .95, n.bump(q, .004, 1)); gg = G(); zp = z0 + .085; hw = W_ / 2 + .20
+gg.tube('杆', [(x0 - hw + 2 * hw * t, D, zp + .020 * math.sin(t * 7) - .03 * math.sin(math.pi * t)) for t in np.linspace(0, 1, 24)], [.046 + .008 * math.sin(t * 19) + (.012 if i in (0, 23) else 0) for i, t in enumerate(np.linspace(0, 1, 24))], 18); pz = lambda x: zp + .020 * math.sin((x - x0 + hw) / (2 * hw) * 7) - .03 * math.sin(math.pi * (x - x0 + hw) / (2 * hw))
+for k in range(ties + 1):
+    x = x0 + (k / ties - .5) * W_ * .90 * .985
+    for e in (-.018, 0, .018): gg.tube('绳', [(x + e + .012 * math.cos(b * .5), D + .060 * math.cos(b), pz(x) + .060 * math.sin(b) - .020 * (1 - math.sin(b))) for b in np.linspace(0, 2 * math.pi, 20)], .0085, 8)
+    gg.tube('绳', [(x + .01, D - .055, pz(x) - .05), (x + .03, D - .07, pz(x) - .15), (x + .015 + .02 * math.sin(k), D - .06, pz(x) - .25 - .05 * (k % 3))], [.008, .007, .005], 6)
+for e in (-.82, .82): x = x0 + e * hw; [gg.tube('绳', [(x + d_ + .05 * math.cos(b) * 0, D + .056 * math.cos(b), pz(x) + .056 * math.sin(b)) for b in np.linspace(0, 2 * math.pi, 18)], .010, 8) for d_ in (-.03, -.01, .01, .03)]; gg.tube('绳', [(x, D, pz(x) + .05), (x + e * .1, D + .3, pz(x) + 1.0), (x + e * .3, D + .8, pz(x) + 3)], .013, 8)
+[setattr(p, 'use_smooth', True) for o in gg.put({'杆': POLE, '绳': ROPE}, '杆绳') for p in o.data.polygons]
+# ── 光：太阳从左上前方穿过树冠，叶子的影子落在布上 ──
+sd = Vector((-.95, -.50, .72)).normalized(); sun = bpy.data.objects.new('太阳', bpy.data.lights.new('太阳', 'SUN')); C.objects.link(sun); sun.data.energy = 7.5; sun.data.angle = .018; sun.data.color = (1, .91, .74); sun.rotation_euler = (-sd).to_track_quat('-Z', 'Y').to_euler(); t1, t2 = sd.cross(Vector((0, 0, 1))).normalized(), None; t2 = sd.cross(t1); c0 = Vector((x0, D, 0)); rr = random.Random(21)
+for i in range(60):
+    a, b = rr.uniform(-2.6, 2.6), rr.uniform(-2.8, 2.8); 
+    if rr.random() < .55 * math.exp(-((a - .2) ** 2 + (b + .1) ** 2) / 1.6): continue
+    p = c0 + sd * rr.uniform(4.2, 7.5) + t1 * a + t2 * b; o = put(rr.choice(ferns), *p, rr.uniform(.45, .85), rr.uniform(0, 6.3)); o.rotation_euler = (rr.uniform(-1, 1), rr.uniform(-1, 1), rr.uniform(0, 6)); o.visible_camera = False
+back = bpy.data.objects.new('背光', bpy.data.lights.new('背光', 'AREA')); C.objects.link(back); back.location = (-1.0, 17, 5.0); back.rotation_euler = (Vector((x0, D, 0)) - back.location).to_track_quat('-Z', 'Y').to_euler(); back.data.energy = 2600; back.data.size = 6; back.data.color = (.96, 1., .88)
+wd = bpy.data.worlds.new('天'); S.world = wd; wd.use_nodes = True; bg = wd.node_tree.nodes['Background']; bg.inputs[0].default_value = (*lin('#b4c4bc'), 1); bg.inputs[1].default_value = .40
+if ONLY:                                                                                     # 分层出图：不要的东西照样挡光、反光，只是镜头里看不见
+    keep = ('旗', '杆绳'); [setattr(q, 'visible_camera', False) for q in bpy.data.objects if q.type == 'MESH' and q.name.startswith(keep) != (ONLY == 'flag')]
+    if ONLY == 'leaves':
+        rl = random.Random(5)
+        for i in range(30): a_ = i / 30 * 2 * math.pi + rl.uniform(-.1, .1); X, Y_ = 720 + 900 * math.cos(a_) * rl.uniform(.80, 1.1), 450 + 640 * math.sin(a_) * rl.uniform(.80, 1.1); q = put(big[i % 4] if i % 3 else ferns[i % 4], *P2(X, Y_, 2.7), rl.uniform(.42, .70), rl.uniform(0, 6.3)); q.rotation_euler = (rl.uniform(-.9, .9), rl.uniform(-.9, .9), a_); q.name = '近叶'
+        [setattr(q, 'visible_camera', q.name.startswith('近叶')) for q in bpy.data.objects if q.type == 'MESH']
+cam = bpy.data.objects.new('镜头', bpy.data.cameras.new('镜头')); C.objects.link(cam); S.camera = cam; cam.rotation_euler = (math.pi / 2, 0, 0); c = cam.data; c.sensor_width = 36; X0, Y0, OW, OH = {'flag': (0, 0, 700, 812), 'bg': (120, -140, 960, 1300) if TALL else (-160, -130, 1760, 1160)}.get(ONLY, (0, 0, 1440, 900)); mx = max(OW, OH); c.lens = 36 * FF / mx; c.shift_x = (X0 + OW / 2 - 720) / mx; c.shift_y = -(Y0 + OH / 2 - 450) / mx; c.clip_start = .1; c.dof.use_dof = True; c.dof.focus_distance = D; c.dof.aperture_fstop = (36 * FF / 1440) / 1000 / (2 * .085); c.dof.aperture_blades = 0
+R = S.render; R.engine = 'CYCLES'; R.resolution_x, R.resolution_y = WIDE, round(WIDE * OH / OW); R.film_transparent = True; Y = S.cycles; Y.samples = SPP; Y.use_adaptive_sampling = True; Y.adaptive_threshold = .015; Y.max_bounces = 6; Y.transparent_max_bounces = 16; Y.caustics_reflective = Y.caustics_refractive = False; Y.sample_clamp_indirect = 5; Y.use_denoising = True; Y.denoiser = 'OPENIMAGEDENOISE'
+P = bpy.context.preferences.addons['cycles'].preferences; P.compute_device_type = 'METAL'; P.get_devices(); [setattr(d, 'use', d.type == 'METAL') for d in P.devices]; Y.device = 'GPU'; V0 = bpy.context.view_layer; V0.use_pass_mist = True; V0.use_pass_object_index = True; wd.mist_settings.start = 7; wd.mist_settings.depth = 42; wd.mist_settings.falloff = 'LINEAR'
+ims = R.image_settings; ims.media_type = 'MULTI_LAYER_IMAGE'; ims.file_format = 'OPEN_EXR_MULTILAYER'; ims.color_depth = '32'; R.filepath = str(pathlib.Path(OUT).resolve()); bpy.ops.render.render(write_still=True); print('出图', OUT)

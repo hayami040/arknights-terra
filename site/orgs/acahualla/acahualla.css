@@ -1,0 +1,96 @@
+/* 阿卡胡拉。画面是 forest.js 用显卡画的，这里只管字、头像、名单。为什么这样画见 docs/次级势力/阿卡胡拉诸部族和际崖城/打磨方案.md */
+.org.acahualla {
+  --red: #e0261a; --ring: #a9608c; --soft: 0 0 2px rgb(4 22 20 / .95), 0 1px 5px rgb(4 22 20 / .85), 0 0 16px rgb(4 22 20 / .6);
+  overflow: auto hidden; scrollbar-width: none; background: #495139; color: #fff;
+  font: 400 15px/1.5 "PingFang SC", sans-serif;
+}
+.org.acahualla::-webkit-scrollbar { display: none; }
+.acahualla a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.acahualla i, .acahualla em { font-style: normal; }
+.acahualla h1, .acahualla h2, .acahualla p { margin: 0; }
+.acahualla h1, .acahualla h2 { text-wrap: balance; }
+.acahualla .stage { position: relative; overflow: hidden; }
+.acahualla .forest, .acahualla .still, .acahualla .still i, .acahualla .camera, .acahualla .bonds { position: absolute; inset: 0; }
+.acahualla .forest { width: 100%; height: 100%; }
+.acahualla .still, .acahualla .still i { background-size: 100% 100%; }
+.acahualla .camera { transform-origin: 0 0; pointer-events: none; }
+.acahualla .still .banner { position: absolute; inset: auto; background-size: 100% 100%; }
+
+/* ---------- 部族名、人 ---------- */
+.acahualla .tribe { position: absolute; translate: -50% 0; font-size: max(14px, calc(var(--s) * 16px)); line-height: 1.25; font-weight: 700; letter-spacing: .04em; text-align: center; white-space: nowrap; text-shadow: var(--soft); }
+.acahualla .tribe span { display: block; font-size: max(12px, calc(var(--s) * 12px)); line-height: 1.4; font-weight: 400; letter-spacing: 0; }
+.acahualla .face { position: absolute; width: 0; height: 0; pointer-events: auto; outline: none; text-align: center; contain: layout style; will-change: opacity; }
+.acahualla .hex { display: block; overflow: visible; }
+.acahualla .face .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); filter: drop-shadow(0 3px 6px rgb(4 20 18 / .55)); }
+.acahualla .face :is(b, i) { position: relative; display: flex; justify-content: center; align-items: center; gap: 4px; width: max-content; translate: -50% 0; white-space: nowrap; text-shadow: var(--soft); }
+.acahualla .face b { padding-top: calc(var(--r) + 5px); font-size: max(14px, calc(var(--s) * 15px)); line-height: 1.27; font-weight: 600; }
+.acahualla .face i { font-size: max(12px, calc(var(--s) * 12px)); line-height: 1.35; color: #eef6ee; }
+.acahualla .face.chosen i { font-weight: 600; color: #fff; }
+.acahualla .face.off .hex { filter: saturate(.35) brightness(.7); }
+.acahualla .hex .edge { fill: none; stroke: var(--ring); stroke-width: 9; }
+.acahualla .hex .unknown { fill: #2a3630; }
+.acahualla .hex .chosen { fill: none; stroke: var(--red); stroke-width: 9; opacity: 0; }
+.acahualla .hex .focus { fill: none; stroke: #fff; stroke-width: 5; opacity: 0; }
+.acahualla .face:focus-visible .focus { opacity: 1; }
+.acahualla .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.acahualla .face .arrow { width: 6px; height: 9px; }
+@media (hover: hover) { .acahualla .face:hover .edge { stroke: #fff; } }
+
+/* ---------- 关系线：画在画布上，这里只留指得到、按得到的那一条 ---------- */
+.acahualla .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; cursor: default; }
+.acahualla .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.acahualla .bond path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.acahualla .bond .line { stroke: #e8331a; stroke-width: 3px; visibility: hidden; }
+.acahualla .bond.s1 .line { stroke-width: 6px; }
+.acahualla[data-plain] .bond .line { visibility: inherit; }
+.acahualla .bond .hit { stroke: transparent; stroke-width: 18px; }
+.acahualla .bond.on .hit { pointer-events: stroke; }
+.acahualla .bond:focus-visible .hit { stroke: rgb(255 255 255 / .35); }
+.acahualla .say { position: absolute; left: 0; top: 0; z-index: 2; display: flex; gap: 12px; width: max-content; max-width: calc(100vw - 32px); padding: 5px 14px; background: #f6f3e6; color: #1a211c; font-size: max(14px, calc(var(--s) * 15px)); line-height: 1.5; white-space: nowrap; box-shadow: 0 6px 20px rgb(0 16 14 / .45); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.acahualla .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.acahualla .say b { font-weight: 600; }
+
+/* ---------- 标题和退回 ---------- */
+.acahualla .brand { position: absolute; left: calc(var(--s) * 44px); top: calc(var(--s) * 34px); font-size: max(28px, calc(var(--s) * 34px)); line-height: 1.15; font-weight: 700; text-shadow: 0 1px 3px rgb(8 36 80 / .5), 0 2px 18px rgb(8 36 80 / .5); outline: none; }
+.acahualla .ways { position: absolute; z-index: 3; left: calc(var(--s) * 36px); display: grid; gap: 4px; justify-items: start; }
+
+.acahualla .stage.tall .ways { grid-auto-flow: column; gap: 20px; }
+.acahualla .leave { --ink: #fff; --leave-shade: var(--soft); font-size: 14px; }
+
+/* ---------- 档案 ---------- */
+.acahualla .mug { position: absolute; left: 0; top: 0; transform-origin: 0 0; visibility: hidden; pointer-events: none; }
+.acahualla .mug .hex { width: 100%; }
+.acahualla .mug .edge { stroke-width: 7; }
+.acahualla .file { position: absolute; inset: 0; visibility: hidden; }
+.acahualla .who, .acahualla .why { position: absolute; }
+.acahualla .who h2 { font-size: max(26px, calc(var(--u) * 36px)); line-height: 1.2; font-weight: 700; white-space: nowrap; outline: none; }
+.acahualla .post { display: grid; font-size: 14px; font-size: max(14px, calc(var(--u) * 14.5px)); line-height: 1.5; white-space: nowrap; }
+.acahualla .why { font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.6; font-weight: 500; text-wrap: pretty; }
+.acahualla .why span { display: inline-block; }
+.acahualla .stage:not(.tall) .file.senran :is(.who, .why) { color: #171104; }
+.acahualla .stage:not(.tall) .file:not(.senran) :is(.who, .why) { color: #fbf8e8; text-shadow: 0 1px 4px rgb(0 0 0 / .45); }
+.acahualla .stage.tall :is(.who, .why) { color: #f4f8ec; text-shadow: 0 1px 6px rgb(0 14 8 / .8); }
+.acahualla .scroll { position: absolute; }
+.acahualla .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; display: grid; align-content: start; grid-template-columns: max(26px, calc(var(--u) * 28px)) minmax(calc(var(--u) * 96px), max-content) minmax(0, 1fr) auto 8px; column-gap: 12px; text-shadow: 0 1px 6px rgb(0 14 8 / .8); mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.acahualla .list::-webkit-scrollbar { display: none; }
+.acahualla .list[data-more-above] { --above: 40px; }
+.acahualla .list[data-more-below] { --below: 56px; }
+.acahualla .list ul, .acahualla .list li, .acahualla .list a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; column-gap: 12px; }
+.acahualla .list ul { margin: 0; padding: 0; list-style: none; }
+.acahualla .list .beyond { margin-top: calc(var(--u) * 26px); }
+.acahualla .list li { border-top: .5px solid rgb(236 246 226 / .30); }
+.acahualla .list li:last-child { border-bottom: .5px solid rgb(236 246 226 / .30); }
+.acahualla .list a { align-items: center; min-height: var(--row); outline: 2px solid transparent; outline-offset: -2px; }
+.acahualla .list .hex { width: 100%; }
+.acahualla .list .edge { stroke-width: 9; }
+.acahualla .list b { font-size: max(14px, calc(var(--u) * 15px)); font-weight: 400; white-space: nowrap; }
+.acahualla .list .strong b { font-weight: 700; }
+.acahualla .list span { font-size: max(14px, calc(var(--u) * 15px)); line-height: 1.4; text-wrap: pretty; }
+.acahualla .list i { font-size: max(12px, calc(var(--u) * 13px)); color: #c3cfbd; white-space: nowrap; }
+.acahualla .list .arrow { grid-column: 5; color: #c3cfbd; }
+@media (hover: hover) { .acahualla .list a:hover { background: rgb(236 246 226 / .10); } .acahualla .list a:hover .arrow { color: #fff; } }
+.acahualla .list a:focus-visible { outline-color: #fff; }
+.acahualla .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #f6f3e6; color: #1a211c; opacity: 0; visibility: hidden; }
+.acahualla .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.acahualla .more.up { top: 0; } .acahualla .more.down { bottom: 0; }
+.acahualla .list[data-more-above] ~ .up, .acahualla .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; }

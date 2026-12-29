@@ -1,0 +1,15 @@
+{
+ "near": "laterano",
+ "city": "laterano",
+ "end": {
+  "at": [
+   705.33,
+   473.21,
+   4.86
+  ],
+  "h": 0.4
+ },
+ "levels": 5,
+ "last": 3.29,
+ "smooth": []
+}

@@ -1,0 +1,124 @@
+/* 三族议会。暗的是大殿，亮的是雪；颜色取自哪张官方图，见 docs/次级势力/三族议会/设计卡.md 第 6 节 */
+.org.council {
+  --dark: #1b1a19;
+  --pale: #efe6d8;
+  --ice: #9ccbee;
+  --ring: #cfd9de;
+  --ink: #1d2633;
+  --soft: #4c5a6d;
+  overflow: hidden;
+  background: #f7f7fa;
+  color: var(--pale);
+  font: 400 calc(var(--u) * 16px)/1.5 "PingFang SC", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.org.council:lang(zh) { text-autospace: normal; font-synthesis-style: none; }
+.council a { color: inherit; text-decoration: none; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; }
+.council i, .council em { font-style: normal; }
+.council p { margin: 0; }
+.council svg.arrow, .council svg.home, .council .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.council .scene { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.org.council.bare { background: var(--dark); }            /* 大殿的图取不到：暗底，字照样读得清 */
+.org.council.bare.filing { background: #eef1f6; }
+.council canvas.scene { opacity: 0; }            /* 图还没取到时先是一片白，不是黑的 */
+.council .plain img { position: absolute; max-width: none; }
+.council .motes { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.council .snow { position: absolute; inset: 0; background: #eef1f6; }
+.council .sign { fill: currentColor; }
+.council .snow img + img { mask-image: linear-gradient(to right, #000 93%, transparent), linear-gradient(to bottom, #000 93%, transparent); mask-composite: intersect; }
+.council .titles, .council .bonds, .council .faces { position: absolute; inset: 0; pointer-events: none; }
+
+/* ---------- 家名 ---------- */
+
+.council .title { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: calc(var(--u) * 10px); font-size: max(14px, calc(var(--u) * 20px)); font-weight: 600; line-height: 1.3; white-space: nowrap; text-shadow: 0 1px 6px rgb(12 11 10 / .8); }
+.council .title[data-side="right"] { flex-direction: row-reverse; }
+.council .crest { width: calc(var(--u) * 44px); height: calc(var(--u) * 44px); fill: currentColor; overflow: visible; }
+.council .crest.silverash, .council .sign.silverash { stroke: currentColor; stroke-width: .9; }
+
+/* ---------- 人 ---------- */
+
+.council .face { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: auto; outline: none; }
+.council .faces[inert] .face { pointer-events: none; }
+.council .face .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
+.council .hex .ground { fill: #2a2622; }
+.council .face .ground { fill: #221f1c; }
+.council .hex .edge { fill: none; stroke: var(--ring); stroke-width: 6.5; }
+.council .face .hex image { opacity: var(--inside, 1); }
+.council .face.head .edge { stroke-width: 5; }
+.council .halo { fill: none; stroke: var(--ice); stroke-width: 4.5; opacity: var(--lit, 0); }
+.council .face.chosen .edge { stroke: var(--ice); }
+.council .face:focus-visible .halo { opacity: 1; stroke: #fff; }
+.council .face.chosen:focus-visible .halo { stroke: var(--ice); }
+.council .face > span { position: absolute; top: calc(var(--r) + 4px); left: 0; transform: translateX(-50%); display: block; text-align: center; font-size: max(12px, calc(var(--u) * 14px)); line-height: 1.3; white-space: nowrap; text-shadow: 0 0 2px rgb(12 11 10 / .9), 0 1px 7px rgb(12 11 10 / .9); }
+.council .face.head > span { font-size: max(14px, calc(var(--u) * 18px)); font-weight: 600; }
+.council .face.chosen > span { top: calc(var(--r) + var(--u) * 10px); }
+/* 选中的人名字后面露出“档案”：再点一下就打开 */
+.council .face em { position: absolute; left: 100%; bottom: 0; margin-left: 6px; padding-right: 4px; display: flex; align-items: center; font-size: max(12px, calc(var(--u) * 14px)); font-weight: 400; line-height: 1.5; opacity: 0; color: var(--ice); }
+.council .face em svg { width: 12px; height: 12px; }
+.council .face.chosen em { opacity: 1; }
+@media (hover: hover) {
+  .council .face:hover .edge { stroke: #fff; }
+  .council .face.chosen:hover .edge { stroke: var(--ice); }
+}
+
+/* ---------- 关系线 ---------- */
+
+.council .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.council .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.council .bond path { fill: none; stroke-linecap: round; }
+.council .bond .under { stroke: rgb(12 11 10 / .55); }
+.council .bond .core { stroke: var(--ice); }
+.council .bond .end { fill: var(--ice); }
+.council .bond .hit { stroke: transparent; stroke-width: 18px; pointer-events: stroke; }
+.council .bond:focus-visible .core { stroke: #fff; }
+
+.council .say { position: absolute; z-index: 7; left: 0; top: 0; display: grid; width: max-content; max-width: calc(100vw - 32px); padding: 8px 12px; background: #1b1a19; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .16s, visibility 0s .16s; }
+.council .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.council .say b { font-size: 14px; font-weight: 600; line-height: 20px; color: var(--ice); }
+.council .say span { font-size: 16px; line-height: 24px; text-wrap: pretty; }
+
+/* ---------- 左上角的名字、左下角回去的路 ---------- */
+
+.council .brand { position: absolute; left: 40px; top: calc(max(.8, var(--u)) * 28px); margin: 0; font-size: max(20px, calc(var(--u) * 28px)); font-weight: 600; line-height: 1.3; outline: none; text-wrap: balance; }
+.council .ways { position: absolute; z-index: 6; left: 40px; bottom: 32px; display: grid; justify-items: start; gap: 8px; }
+.council[data-mode="tall"] .brand, .council[data-mode="tall"] .ways { left: 28px; }
+.council .leave { font-size: 14px; transition: color .25s; }
+.council.filing .leave { --leave-shade: none; --leave-arrow-shade: none; color: var(--ink); }
+
+/* ---------- 档案：字直接写在雪上 ---------- */
+
+.council .file { position: absolute; inset: 0; z-index: 4; visibility: hidden; color: var(--ink); }
+.council .who { position: absolute; }
+.council .file h2 { margin: 0; font-size: max(20px, calc(var(--u) * 28px)); font-weight: 600; line-height: 1.3; outline: none; text-wrap: balance; }
+.council .known { display: flex; flex-wrap: wrap; gap: 0 calc(var(--u) * 16px); margin-top: calc(var(--u) * 4px); font-size: max(14px, calc(var(--u) * 16px)); }
+.council .why { margin-top: calc(var(--u) * 12px); font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.65; text-wrap: pretty; }
+.council .fate { margin-top: calc(var(--u) * 8px); font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.65; color: var(--soft); text-wrap: pretty; }
+.council .scroll { position: absolute; }
+.council .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; display: grid; align-content: start; grid-template-columns: max(24px, calc(var(--u) * 26px)) max-content minmax(0, 1fr) max-content 16px; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.council .list::-webkit-scrollbar { display: none; }
+.council .list[data-more-above] { --above: 40px; }
+.council .list[data-more-below] { --below: 56px; }
+/* 几列对着整张单子排，名字长短不一也不错位 */
+.council .list ul, .council .list li, .council .list a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.council .list, .council .list ul, .council .list li, .council .list a { column-gap: calc(var(--u) * 14px); }
+.council .list ul { list-style: none; margin: 0; padding: 0; }
+.council .list .beyond { margin-top: calc(var(--u) * 24px); }
+.council .list li { text-wrap: pretty; }
+.council .list a { align-items: center; min-height: max(32px, calc(var(--u) * 37px)); padding: 0 8px; margin: 0 -8px; outline: 2px solid transparent; outline-offset: -2px; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.4; }
+.council .list { padding: 0 8px; }
+.council .list .hex { width: 100%; height: auto; }
+.council .list .edge { stroke: #8c99a8; stroke-width: 8; }
+.council .list .unknown { fill: #ccd4de; }
+.council .list b { font-weight: 400; white-space: nowrap; }
+.council .list .strong b { font-weight: 600; }
+.council .list i { font-size: max(12px, calc(var(--u) * 14px)); color: var(--soft); white-space: nowrap; }
+.council .list .arrow { grid-column: 5; color: var(--soft); }
+.council .list a:hover { background: rgb(255 255 255 / .75); }
+.council .list a:hover .arrow { color: var(--ink); }
+.council .list a:focus-visible { outline-color: var(--ink); }
+
+.council .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--ink); box-shadow: 0 4px 12px rgb(60 74 96 / .24); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.council .more.up { top: 0; }
+.council .more.down { bottom: 0; }
+.council .list[data-more-above] ~ .up, .council .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+@media (prefers-reduced-motion: reduce) { .council .say, .council .more, .council .leave { transition: none; } }

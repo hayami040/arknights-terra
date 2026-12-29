@@ -1,0 +1,197 @@
+{
+ "id": "rim-billiton",
+ "name": "雷姆必拓",
+ "color": "#e87a4a",
+ "camera": {
+  "target": [
+   908,
+   505
+  ],
+  "dist": 236,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 55
+ },
+ "hero": "tietun",
+ "cities": {
+  "tietun": {
+   "name": "终极大铁屯",
+   "at": [
+    901,
+    497
+   ],
+   "r": 30,
+   "rot": -8,
+   "sit": 85,
+   "zh": 0.52
+  },
+  "dayongquan": {
+   "name": "大涌泉镇",
+   "at": [
+    825.5,
+    434
+   ],
+   "r": 18.5,
+   "zh": 0.3
+  },
+  "taiyanggu": {
+   "name": "太阳谷",
+   "at": [
+    854,
+    470
+   ],
+   "r": 16,
+   "sit": 75,
+   "zh": 0.56
+  },
+  "xiuzhazi": {
+   "name": "锈渣子镇",
+   "at": [
+    843,
+    501
+   ],
+   "r": 13.5,
+   "zh": 0.26
+  },
+  "pingtai": {
+   "name": "采矿平台",
+   "at": [
+    819,
+    487
+   ],
+   "r": 10.5,
+   "label": false,
+   "zh": 0.4
+  }
+ },
+ "hamlets": {
+  "gangtie": {
+   "at": [
+    877.5,
+    524.5
+   ],
+   "r": 6.5
+  },
+  "yangcong": {
+   "at": [
+    810.5,
+    461.5
+   ],
+   "r": 5.5
+  },
+  "wenmi": {
+   "at": [
+    863,
+    501
+   ],
+   "r": 3.5
+  },
+  "jing": {
+   "at": [
+    975,
+    493
+   ],
+   "r": 7,
+   "hook": true
+  },
+  "works": {
+   "at": [
+    972,
+    504
+   ],
+   "r": 5,
+   "hook": true
+  },
+  "trees": {
+   "at": [
+    936,
+    556
+   ],
+   "r": 8,
+   "hook": true
+  },
+  "pingtai2": {
+   "at": [
+    990,
+    517
+   ],
+   "r": 8.5,
+   "rot": -14,
+   "pad": 2.2
+  },
+  "bing": {
+   "at": [
+    966,
+    549
+   ],
+   "r": 5,
+   "hook": true
+  }
+ },
+ "gain": {
+  "tietun": 2.7,
+  "dayongquan": 2.2,
+  "taiyanggu": 2.2,
+  "xiuzhazi": 1.85,
+  "pingtai": 2.1,
+  "pingtai2": 1.9,
+  "trees": 1.15,
+  "works": 1.5,
+  "jing": 1.9,
+  "yangcong": 1.7,
+  "wenmi": 1.3,
+  "gangtie": 1.7,
+  "bing": 1.6
+ },
+ "glow": {},
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "line_shadow": "#512d22",
+ "curve": {},
+ "labels": {
+  "tietun": [
+   -0.02,
+   0.05
+  ],
+  "dayongquan": [
+   0.02,
+   0.02
+  ],
+  "taiyanggu": [
+   0.141,
+   -0.012
+  ],
+  "xiuzhazi": [
+   -0.054,
+   0.015
+  ]
+ },
+ "out_len": 120,
+ "note": "routezero 推近用的副本，由 art/near/_push/new.py 从 art/near/rim-billiton/ 复制。镜头在 view_1.json 起的几份里",
+ "outside_ok": [
+  [
+   842,
+   424,
+   862,
+   446
+  ],
+  [
+   930,
+   472,
+   950,
+   494
+  ]
+ ],
+ "out_note": "阿米娅在远景里站在 (886,567)，落在本国画面里面，照写的话线会在画面中间淡没。方向不变，把点沿同一方向往外延长到 (920,626)，线才出得了画",
+ "exposure": 1.8,
+ "rim": false,
+ "hero_foot": "#3b2723",
+ "scale": 0.8194444444444444
+}

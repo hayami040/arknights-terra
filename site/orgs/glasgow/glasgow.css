@@ -1,0 +1,117 @@
+/* 格拉斯哥帮的界面：桌上摊开的回忆录。所有选择器都写在 .glasgow 底下 */
+/* 手写体用 Mac 自带的手札体，指名粗细两副，网页和翻页的画布才用得到同一副；没有就退回苹方 */
+@font-face { font-family: "Glasgow Hand"; src: local("HannotateSC-W5"), local("Hannotate SC"); }
+@font-face { font-family: "Glasgow Bold"; src: local("HannotateSC-W7"), local("Hannotate SC Bold"); }
+.org.glasgow {
+  --ink: #231a12;
+  --soft: #4a3617;
+  --slip: #f3e4bd;
+  overflow: hidden;
+  background: #1c110b;
+  color: var(--ink);
+  font: 400 15px/1.5 "Glasgow Hand", "Hannotate SC", "PingFang SC", sans-serif;
+}
+.glasgow a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.glasgow i, .glasgow em { font-style: normal; }
+.glasgow img { user-select: none; -webkit-user-drag: none; }
+.glasgow .layer { position: absolute; max-width: none; pointer-events: none; }
+.glasgow .layer[hidden] { display: none; }
+.glasgow .defs { position: absolute; }
+.glasgow .veil { position: absolute; inset: 0; background: #b87c52; pointer-events: none; visibility: hidden; }
+.glasgow .dark { position: absolute; inset: 0; z-index: 4; background: #120b07; opacity: 0; pointer-events: none; }
+.glasgow .leaf { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; visibility: hidden; }
+.glasgow .leaf.above { z-index: 3; }
+.glasgow .ways { z-index: 2; }
+
+/* 窗光里的灰 */
+.glasgow .dust { position: absolute; pointer-events: none; }
+.glasgow .dust i { position: absolute; border-radius: 50%; background: radial-gradient(#fff3cf 20%, rgb(255 236 186 / .5) 45%, transparent 72%); opacity: 0; animation: glasgow-mote linear infinite; }
+@keyframes glasgow-mote { 0% { opacity: 0; transform: translate(0, 0); } 22% { opacity: var(--lit); } 70% { opacity: var(--lit); } 100% { opacity: 0; transform: translate(var(--x), var(--y)); } }
+
+/* 梁那一页 */
+.glasgow .sky { position: absolute; overflow: hidden; pointer-events: none; }
+.glasgow .sky img { display: block; width: 100%; height: 300%; will-change: transform; }
+.glasgow .home { position: absolute; inset: 0; pointer-events: none; }
+.glasgow .brand { position: absolute; margin: 0; font-family: "Glasgow Bold", "Hannotate SC", "PingFang SC", sans-serif; font-weight: 400; line-height: 1.2; white-space: nowrap; outline: none; }
+.glasgow .sitters, .glasgow .bonds { position: absolute; inset: 0; }
+.glasgow .bonds { isolation: isolate; }          /* 线之间有先后，整层还是压在头像和胶带底下 */
+.glasgow .sitter { position: absolute; display: block; pointer-events: auto; outline: none; }
+.glasgow .home[inert] .sitter { pointer-events: none; }
+.glasgow .sitter .cut { position: absolute; background-repeat: no-repeat; pointer-events: none; transition: rotate .28s cubic-bezier(.3, .7, .3, 1); }
+.glasgow .sitter .frame { position: absolute; top: 0; left: 0; width: 100%; overflow: visible; fill: none; stroke: var(--ink); stroke-width: 5; stroke-linejoin: round; visibility: hidden; pointer-events: none; }
+.glasgow .sitter:not(.chosen):focus-visible .frame { visibility: inherit; }          /* 选中的已经有红圈，名字底下的线说明焦点在这 */
+@media (hover: hover) { .glasgow .sitter:not(.chosen):hover .cut { rotate: 1.2deg; } }          /* 胶带粘着顶上，下半截让鼠标碰得歪一点 */
+.glasgow .sitter .circle { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.glasgow .sitter span, .glasgow .sitter em { position: absolute; left: 50%; translate: -50% 0; white-space: nowrap; }
+.glasgow .sitter span { rotate: var(--tilt); font-size: var(--name); font-family: "Glasgow Bold", "Hannotate SC", "PingFang SC", sans-serif; font-weight: 400; line-height: 1.3; }
+.glasgow .sitter em { display: flex; align-items: center; gap: 4px; visibility: hidden; font-size: max(13px, calc(15px * var(--u))); line-height: 1.5; }
+.glasgow .ring { fill: none; stroke: url(#glasgow-full); stroke-width: calc(4.6px * var(--u)); stroke-linecap: round; }
+.glasgow .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.glasgow .hex { display: block; overflow: visible; --edge-width: 7; }
+.glasgow .hex .fill { fill: #4b4238; }
+.glasgow .hex[data-kind="sign"] .fill { fill: #c0975a; }
+.glasgow .hex .sign { fill: #241a14; }
+.glasgow .hex .edge { fill: none; stroke: #ec9440; stroke-width: var(--edge-width); }
+.glasgow .hex[data-kind="none"] .fill { fill: #d3bc8a; }
+.glasgow .hex[data-kind="none"] .edge { stroke: #a4875a; stroke-width: 9; }
+.glasgow .sitter:focus-visible span { text-decoration: underline; text-underline-offset: .25em; text-decoration-thickness: 2px; }
+
+.glasgow .bond { position: absolute; inset: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.glasgow .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.glasgow .bond path { fill: none; stroke-linecap: round; }
+.glasgow .bond .core { stroke: url(#glasgow-full); }
+.glasgow .bond .loose { stroke: url(#glasgow-loose); }
+.glasgow .bond .hit { stroke: transparent; stroke-width: 18; pointer-events: stroke; }
+.glasgow .home[inert] .hit { pointer-events: none; }
+
+.glasgow .say { position: absolute; top: 0; left: 0; margin: 0; padding: 6px 14px; background: var(--slip); font-size: max(15px, calc(17px * var(--u))); line-height: 1.4; white-space: nowrap; opacity: 0; visibility: hidden; transition: opacity .16s, visibility 0s .16s; pointer-events: none; box-shadow: 0 1px 3px rgb(50 30 10 / .35); }
+.glasgow .say b { margin-right: 10px; font-family: "Glasgow Bold", "Hannotate SC", "PingFang SC", sans-serif; font-weight: 400; }
+.glasgow .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+
+/* 某个人那一页 */
+.glasgow .file { position: absolute; inset: 0; visibility: hidden; pointer-events: none; }
+.glasgow .file.held { visibility: visible; }
+.glasgow .who { position: absolute; left: var(--who-x); top: var(--who-y); width: var(--who-w); }
+.glasgow h2 { margin: 0; font-size: max(34px, calc(52px * var(--u))); font-family: "Glasgow Bold", "Hannotate SC", "PingFang SC", sans-serif; font-weight: 400; line-height: 1.2; white-space: nowrap; outline: none; }
+.glasgow h2:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.glasgow .from { display: grid; margin-top: calc(6px * var(--u)); color: var(--soft); font-size: var(--text); line-height: 1.5; }
+.glasgow .who p { margin: calc(14px * var(--u)) 0 0; font-size: calc(var(--text) + 2px); line-height: 1.55; text-wrap: pretty; }
+@supports (hanging-punctuation: first) { .glasgow .who p { text-wrap: wrap; } }
+
+.glasgow .scroll { position: absolute; left: var(--list-x); top: var(--list-y); width: var(--list-w); height: var(--list-h); }
+.glasgow .list { height: 100%; overflow: hidden auto; scrollbar-width: none; outline: none; overscroll-behavior: contain; pointer-events: auto; }
+.glasgow .list::-webkit-scrollbar { display: none; }
+.glasgow .file[inert] .list { pointer-events: none; }
+.glasgow .list[data-more-below] { mask-image: linear-gradient(#000 calc(100% - 56px), transparent calc(100% - 8px)); }
+.glasgow .list[data-more-above] { mask-image: linear-gradient(transparent 8px, #000 40px); }
+.glasgow .list[data-more-above][data-more-below] { mask-image: linear-gradient(transparent 8px, #000 40px, #000 calc(100% - 56px), transparent calc(100% - 8px)); }
+.glasgow .list ul { margin: 0; padding: 0; list-style: none; }
+.glasgow .list .beyond { margin-top: 24px; }
+.glasgow .list li + li, .glasgow .list .beyond li { border-top: .5px solid #a58a5b; }
+.glasgow .list a { display: flex; align-items: center; gap: max(5px, calc(8px * var(--u))); height: var(--row); font-size: var(--text); white-space: nowrap; outline: none; }
+.glasgow .list .hex { flex: none; width: calc(var(--row) * .72); --edge-width: 9; }
+.glasgow .list b { flex: none; font-weight: 400; }
+.glasgow .list.set b { width: var(--names); }
+.glasgow .list a.strong b { font-family: "Glasgow Bold", "Hannotate SC", "PingFang SC", sans-serif; font-weight: 400; }
+.glasgow .list i { margin-left: auto; color: var(--soft); font-size: 12px; }
+.glasgow .list span { flex: 0 1 auto; min-width: 0; }
+.glasgow .list ul:first-child .arrow { margin-left: auto; }
+.glasgow[data-folded] .list a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-rows: 20px 20px; align-content: center; column-gap: 8px; align-items: center; line-height: 20px; }
+.glasgow[data-folded] .list .hex { grid-row: span 2; width: 30px; }
+.glasgow[data-folded] .list.set b { width: auto; }
+.glasgow[data-folded] .list span { grid-area: 2 / 2 / 3 / 4; }
+.glasgow[data-folded] .list i { grid-area: 1 / 3; }
+.glasgow[data-folded] .list .arrow { grid-area: 1 / 4 / 3 / 5; }
+.glasgow .list a:hover, .glasgow .list a:focus-visible { background: rgb(255 246 214 / .5); }
+.glasgow .list a:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
+.glasgow .more { position: absolute; left: 50%; display: grid; place-items: center; width: 30px; height: 30px; margin-left: -15px; padding: 0; border: 0; border-radius: 50%; background: var(--slip); color: var(--ink); box-shadow: 0 3px 10px rgb(35 26 18 / .28); opacity: 0; visibility: hidden; cursor: pointer; pointer-events: auto; transition: opacity .16s; }
+.glasgow .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.glasgow .more.up { top: -4px; }
+.glasgow .more.down { bottom: -4px; }
+.glasgow .list[data-more-above] ~ .more.up, .glasgow .list[data-more-below] ~ .more.down { opacity: 1; visibility: inherit; }
+
+.glasgow .ways { position: absolute; left: 20px; bottom: 16px; display: flex; flex-direction: row; gap: 12px; font: 400 15px/24px "PingFang SC", sans-serif; }
+.glasgow .ways .leave { color: var(--slip); }
+.glasgow .ways .leave:focus-visible { outline: 2px solid var(--slip); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .glasgow .say, .glasgow .more, .glasgow .sitter .cut { transition: none; } .glasgow .dust { display: none; } }

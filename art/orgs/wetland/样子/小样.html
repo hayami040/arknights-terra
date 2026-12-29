@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>小样</title><style>
+*{box-sizing:border-box;margin:0}body{width:1440px;height:900px;overflow:hidden;position:relative;background:#2f3b44;color:#f6eedd;font:700 16px/1.25 "Songti SC",serif;text-autospace:normal}
+.bg{position:absolute;left:-80px;top:0;width:1600px;height:900px}svg.l{position:absolute;inset:0}
+.p{position:absolute;width:180px;text-align:center;white-space:nowrap;text-shadow:0 0 2px #0a1014,0 0 7px #0a1014e6,0 1px 14px #0a1014cc}.p i{display:block;font-style:normal;margin-top:6px}.p u{display:block;text-decoration:none;font-size:13px;color:#c9d3d6}.p.off{opacity:.3}.open{color:#f3c98e}
+.brand{position:absolute;left:48px;top:36px;display:flex;gap:12px;align-items:center;font-size:28px;text-shadow:0 0 14px #0a1014}.brand img{width:40px}
+.cap{position:absolute;left:315px;top:118px;font-size:16px;text-shadow:0 0 2px #0a1014,0 0 8px #0a1014,0 0 20px #0a1014}.cap b{color:#f3c98e;margin-right:10px}
+</style><body><script>
+const Q=new URLSearchParams(location.search),sel=Q.get('p'),bg=Q.get('bg')||'a';
+const P={远山:[225,440,104,'霜槭部族（已离开）'],提丰:[420,440,104,''],麦哲伦:[615,440,104,'莱茵生命'],拉瑟:[1100,384,92,'霜槭部族'],寒檀:[850,196,92,'亡寒部族（已离开）'],埃克提尔尼尔:[1235,166,92,'树痕部族']};
+const C={'远山拉瑟':[600,205,1],'远山麦哲伦':[420,272,2],'远山寒檀':[440,180,2],'寒檀麦哲伦':[715,235,1],'寒檀提丰':[600,225,1],'寒檀埃克提尔尼尔':[1042,150,2],'提丰麦哲伦':[518,440,1],'远山提丰':[322,440,2]};
+const face=n=>['拉瑟','埃克提尔尼尔'].includes(n)?null:`../../../../references/people/avatar/头像_${n}.png`,badge='../../../../site/orgs/wetland/badge.svg';
+const near=new Set(Object.keys(P));let L='';if(sel){near.clear();near.add(sel)}
+const hx=(x,y,w,k=1)=>{const r=w/2*k,h=w*.57735*k;return`M${x} ${y-h}L${x+r} ${y-h/2}V${y+h/2}L${x} ${y+h}L${x-r} ${y+h/2}V${y-h/2}Z`};
+for(const k in C){const n=Object.keys(P).filter(a=>k.includes(a)&&k.replace(a,'')in P),[cx,cy,s]=C[k];if(sel&&!n.includes(sel))continue;n.forEach(a=>near.add(a));const e=q=>{const d=Math.hypot(cx-q[0],cy-q[1]),r=q[2]*.6;return[q[0]+(cx-q[0])/d*r,q[1]+(cy-q[1])/d*r]},A=e(P[n[0]]),Z=e(P[n[1]]),hot=sel&&Q.get('h')&&n.includes(Q.get('h')),w=hot?6:s===1?3.5:2,d=`M${A}Q${cx} ${cy} ${Z}`;
+ L+=`<path d="${d}" fill="none" stroke="#0a1014" stroke-opacity=".55" stroke-width="${w+2.5}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#f3c98e" stroke-width="${w}" stroke-linecap="round" stroke-opacity="${sel?(Q.get('h')&&!hot?.65:1):s===1?.78:.62}"/>`}
+let D='<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#ffc98a" stop-opacity="0"/><stop offset="1" stop-color="#ffc98a" stop-opacity=".62"/></linearGradient><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#b9e2f4" stop-opacity="0"/><stop offset="1" stop-color="#b9e2f4" stop-opacity=".42"/></linearGradient><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3 9"/></filter></defs>',H='',R='',T='';
+for(const n in P){const[x,y,w,s]=P[n],on=near.has(n),h=w*1.1547,id='m'+x;D+=`<clipPath id="${id}"><path d="${hx(x,y,w,.95)}"/></clipPath>`;const cold=n==='寒檀'||n==='埃克提尔尼尔';
+ const pic=face(n)?`<image href="${face(n)}" x="${x-h/2}" y="${y-h/2}" width="${h}" height="${h}" clip-path="url(#${id})"/>`:`<image href="${badge}" x="${x-w*.31}" y="${y-w*.31}" width="${w*.62}" height="${w*.62}"/>`;
+ const g=`<path d="${hx(x,y,w)}" fill="#a4bfd8"/><path d="${hx(x,y,w,.95)}" fill="${face(n)?'#3a434d':'#10171d'}"/>${pic}`;
+ if(n==='寒檀'){const m=352;R+=`<g transform="translate(0 ${2*m}) scale(1 -1)" filter="url(#b)" opacity="${on?.26:.08}">${g}</g>`}
+ H+=`<g opacity="${on?1:.3}"><path d="${hx(x,y,w,1.0)}" fill="#0a1014" opacity=".55" transform="translate(0 3)" filter="url(#b)"/>${g}<path d="${hx(x,y,w)}" fill="url(#${cold?'c':'g'})" style="mix-blend-mode:${'screen'}"/></g>`;
+ T+=`<div class="p ${on?'':'off'}" style="left:${x-90}px;top:${y+h/2}px"><i>${n}</i><u>${n===sel?'<span class="open">档案 ›</span>':s}</u></div>`}
+document.body.innerHTML=`<img class="bg" src="../_tmp/${bg}.png"><svg class="l" width="1440" height="900">${D}${R}${L}${H}</svg>${T}<div class="brand"><img src="${badge}">泽地部族</div>${Q.get('h')?'<div class="cap"><b>寒檀和提丰</b>提丰放箭、她封冰，联手挡沼泽里的邪魔</div>':''}`;
+</script></html>

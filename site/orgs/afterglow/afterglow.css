@@ -1,0 +1,127 @@
+/* 夕照区。颜色取自活动首页和 PV，见 docs/次级势力/夕照区/设计卡.md 第 6 节。所有选择器都写在 .afterglow 底下 */
+.org.afterglow { --ink: #efe3d2; --soft: #d9c6b0; --copper: #f39a4e; --copper-soft: #f7b77c; --rim: #bdb6d6; --night: #0b0608; overflow: hidden; background: var(--night); color: var(--ink); font: 400 var(--font, 16px)/1.45 "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif; -webkit-font-smoothing: antialiased; }
+.org.afterglow:lang(zh) { text-autospace: normal; font-synthesis-style: none; }
+.afterglow .scene { position: absolute; inset: 0; overflow: hidden; }
+.afterglow a { color: inherit; text-decoration: none; -webkit-user-drag: none; }
+.afterglow :is(i, em) { font-style: normal; }
+.afterglow .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- 舞台 ---------- */
+.afterglow .stage { position: absolute; pointer-events: none; }
+.afterglow .stage > div { position: absolute; background-size: 100% 100%; }
+.afterglow :is(.lit, .dark, .flash) { inset: 0; }
+.afterglow .flash { background: radial-gradient(60% 70% at 50% 36%, rgb(255 226 184 / .9), rgb(255 196 150 / .3) 55%, transparent); }
+.afterglow .stage > .beam { background-image: url(img/beam.webp); }
+.afterglow :is(.motes, .flame) { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.afterglow .strings { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.afterglow .red { position: absolute; inset: 0; background: rgb(202 64 42); pointer-events: none; }
+
+/* ---------- 人 ---------- */
+.afterglow .faces { position: absolute; inset: 0; pointer-events: none; }
+.afterglow .face { position: absolute; left: 0; top: 0; width: 0; height: 0; outline: none; pointer-events: auto; }
+.afterglow .faces[inert] .face { pointer-events: none; }
+.afterglow .face .hex { position: absolute; left: calc(var(--r) * -.849); top: calc(var(--r) * -.98); width: calc(var(--r) * 1.698); height: calc(var(--r) * 1.96); overflow: visible; }
+.afterglow .hex .back { fill: #1d1216; }
+.afterglow .hex .rim { fill: none; stroke: color-mix(in srgb, var(--rim), var(--copper) calc(var(--chosen, 0) * 100%)); stroke-width: calc(3px + var(--chosen, 0) * 1.6px); }
+.afterglow .hex .unknown { fill: none; stroke: #a08e84; stroke-width: 4; }
+.afterglow .ground { fill: #2a0b0d; }
+.afterglow .metal { fill: #86211f; }
+.afterglow .cast { fill: #4a1512; }
+.afterglow .light { fill: #e9c784; }
+/* 谱架的托：平时就是图里那一条，选中时亮成铜橙 */
+.afterglow .ledge { position: absolute; left: calc(var(--r) * -1.12); top: calc(var(--r) * 1); width: calc(var(--r) * 2.24); height: max(3px, calc(var(--r) * .075)); background: var(--copper); opacity: var(--chosen, 0); }
+.afterglow .face span, .afterglow .face em { position: absolute; top: calc(var(--r) * 1.12); white-space: nowrap; line-height: 1.45; font-weight: 700; text-shadow: 0 0 2px var(--night), 0 0 5px var(--night), 0 0 10px var(--night); }
+.afterglow .face span { left: 0; padding: 0 4px; transform: translateX(-50%); opacity: var(--named, 1); }
+.afterglow .face em { display: flex; align-items: center; gap: 5px; left: calc(var(--half, 0px) + 10px); font-size: max(13px, calc(var(--font) * .84)); line-height: calc(var(--font) * 1.45); color: var(--copper-soft); opacity: calc(var(--chosen, 0) * var(--named, 1)); text-shadow: 0 0 2px #000, 0 0 4px #000, 0 0 8px #000, 0 0 14px var(--night); }
+.afterglow .arrow { flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.afterglow .face:not(.chosen):hover .rim { stroke: #f0dcb4; }
+.afterglow .face:focus-visible .rim { stroke: #fff; stroke-width: 6; }
+
+/* ---------- 弦上点得到的地方、那一句话 ---------- */
+.afterglow .bonds { position: absolute; inset: 0; pointer-events: none; }
+.afterglow .bond { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: none; outline: none; pointer-events: none; }
+.afterglow .bond[hidden] { display: none; }
+.afterglow .bond svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.afterglow .hit { fill: none; stroke: transparent; stroke-width: 18; stroke-linecap: butt; pointer-events: stroke; cursor: default; }
+.afterglow .bond:focus-visible .hit { stroke: rgb(255 255 255 / .22); }
+.afterglow .say { position: absolute; left: 0; top: 0; display: grid; width: max-content; max-width: 360px; margin: 0; font-size: max(14px, var(--font)); line-height: 1.5; opacity: 0; visibility: hidden; pointer-events: none; text-shadow: 0 0 2px #000, 0 0 5px #000, 0 0 10px #000, 0 0 16px #000; transition: opacity .16s, visibility 0s .16s; }
+.afterglow .say.shown { opacity: 1; visibility: visible; transition: opacity .16s; }
+.afterglow .say b { color: var(--copper-soft); font-weight: 900; }
+.afterglow .say span { font-weight: 700; text-wrap: pretty; }
+
+/* ---------- 名字标、按钮 ---------- */
+.afterglow .brand { position: absolute; left: calc(clamp(.85, var(--u), 1.2) * 40px); top: calc(clamp(.85, var(--u), 1.2) * 28px); margin: 0; display: flex; align-items: center; gap: 12px; outline: none; font-size: 28px; text-wrap: balance; }
+.afterglow .emblem { width: calc(clamp(.85, var(--u), 1.2) * 38px); height: auto; overflow: visible; }
+.afterglow .wordmark { height: calc(clamp(.85, var(--u), 1.2) * 34px); width: auto; fill: #e9e2da; filter: drop-shadow(0 1px 3px rgb(11 6 8 / .8)); }
+.afterglow .ways { position: absolute; left: calc(clamp(.85, var(--u), 1.2) * 40px); bottom: calc(clamp(.85, var(--u), 1.2) * 28px); display: grid; justify-items: start; gap: 8px; }
+.afterglow .leave { font-size: max(14px, calc(var(--u) * 15px)); font-weight: 700; }
+
+/* ---------- 烧开 ---------- */
+.afterglow .fire { position: absolute; inset: 0; visibility: hidden; pointer-events: none; overflow: hidden; }
+.afterglow .char { position: absolute; inset: 0; background: #070405; }
+.afterglow .crack, .afterglow .page { position: absolute; inset: 0; }
+.afterglow .page { background: #3a0f0e url(img/page.webp) center / cover; }
+.afterglow .heat { position: absolute; inset: 0; background: radial-gradient(70% 80% at 50% 45%, #b02c1c, #a8441c 70%, #7c2c14); }
+.afterglow .shade { position: absolute; background: no-repeat center / contain; }
+.afterglow .edge { position: absolute; left: 0; top: -1%; height: 102%; background: url(img/edge.webp) 0 0 / 100% 100%; will-change: transform; }
+.afterglow .corner { position: absolute; left: 0; bottom: 0; background: url(img/corner.webp) 0 0 / 100% 100%; }
+
+/* ---------- 人物页 ---------- */
+.afterglow .file { position: absolute; visibility: hidden; }
+.afterglow .staff { position: absolute; left: 0; right: 0; top: calc(var(--staff) - var(--gauge) * 2); height: calc(var(--gauge) * 4); }
+/* 五线谱：官方那几条是断断续续的 */
+.afterglow .lines { position: absolute; inset: 0 8px; --line: rgb(217 207 198 / .5); background:
+  linear-gradient(90deg, transparent, #000) 0 0 / 0 0,
+  repeating-linear-gradient(90deg, var(--line) 0 41%, transparent 0 42%, var(--line) 0 78%, transparent 0 78.6%, var(--line) 0 100%) 0 0 / 100% 1px no-repeat,
+  repeating-linear-gradient(90deg, var(--line) 0 56%, transparent 0 57.2%, var(--line) 0 100%) 0 25% / 100% 1px no-repeat,
+  repeating-linear-gradient(90deg, var(--line) 0 33%, transparent 0 33.6%, var(--line) 0 66%, transparent 0 67.6%, var(--line) 0 100%) 0 50% / 100% 1px no-repeat,
+  repeating-linear-gradient(90deg, var(--line) 0 71%, transparent 0 72%, var(--line) 0 100%) 0 75% / 100% 1px no-repeat,
+  repeating-linear-gradient(90deg, var(--line) 0 48%, transparent 0 49.4%, var(--line) 0 88%, transparent 0 88.8%, var(--line) 0 100%) 0 100% / 100% 1px no-repeat; }
+.afterglow .repeat { position: absolute; top: -3%; height: 106%; width: auto; fill: #d9cfc6; }
+.afterglow .repeat.first { left: 0; transform: scaleX(-1); }
+.afterglow .repeat.last { right: 0; }
+.afterglow .file h2 { position: absolute; left: calc(var(--gauge) * 2.7); top: calc(var(--staff) - var(--name) * .72); margin: 0; font-size: var(--name); line-height: 1.4; font-weight: 900; white-space: nowrap; text-wrap-style: balance; outline: none; color: color-mix(in srgb, #c8341f, #ece6df calc(var(--cool, 1) * 100%)); text-shadow: 0 2px 10px rgb(24 4 5 / .7); }
+.afterglow .file h2:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+.afterglow .file small { margin-left: .5em; font-size: max(15px, .34em); font-weight: 700; color: color-mix(in srgb, #c8341f, var(--soft) calc(var(--cool, 1) * 100%)); }
+.afterglow .who p { position: absolute; left: var(--text); top: var(--why); margin: 0; font-size: clamp(15px, calc(var(--u) * 16px), 16px); line-height: 1.5; text-wrap: pretty; max-width: calc(var(--px) - var(--r) - var(--text)); }
+.afterglow .who p.fate { top: calc(var(--why) + 26px); color: var(--soft); }
+.afterglow[data-mode="tall"] .who p { max-width: none; }
+.afterglow .portrait { position: absolute; left: calc(var(--px) - var(--r) * .866); top: calc(var(--py) - var(--r)); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); transform-origin: center; will-change: transform; }
+.afterglow .portrait .hex { width: 100%; height: 100%; overflow: visible; }
+.afterglow .portrait .rim { stroke-width: 2.4; }
+
+.afterglow .scroll { position: absolute; }
+.afterglow .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); display: grid; grid-template-columns: 28px max-content minmax(0, 1fr) auto 12px; align-content: start; column-gap: 14px; }
+.afterglow .list::-webkit-scrollbar { display: none; }
+.afterglow .list[data-more-above] { --above: 40px; }
+.afterglow .list[data-more-below] { --below: 56px; }
+.afterglow .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.afterglow .list ul { margin: 0; padding: 0; list-style: none; }
+.afterglow .list .beyond { margin-top: var(--gap); }
+.afterglow .list li { border-bottom: .5px solid rgb(239 227 210 / .24); }
+.afterglow .list a { align-items: center; min-height: var(--row); outline: 2px solid transparent; outline-offset: -2px; }
+.afterglow .list .hex { width: 26px; height: 30px; overflow: visible; }
+.afterglow .list .rim { stroke-width: 5; }
+.afterglow .list b { min-width: 5em; font-size: max(14px, calc(var(--u) * 16px)); font-weight: 400; white-space: nowrap; }
+.afterglow .list .strong b { font-weight: 900; }
+.afterglow .list span { font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.4; text-wrap: pretty; }
+.afterglow .list i { grid-column: 4; font-size: max(13px, calc(var(--u) * 14px)); color: var(--soft); white-space: nowrap; }
+.afterglow .list .arrow { grid-column: 5; color: rgb(239 227 210 / .6); }
+.afterglow [data-few] .list :is(b, span) { font-size: max(16px, calc(var(--u) * 18px)); }
+.afterglow .list a:hover { background: rgb(20 4 5 / .42); }
+.afterglow .list a:hover .arrow { color: var(--copper-soft); }
+.afterglow .list a:focus-visible { outline-color: var(--ink); }
+
+.afterglow .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #1a0809; color: var(--ink); box-shadow: 0 3px 10px rgb(0 0 0 / .45); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.afterglow .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.afterglow .more.up { top: 0; }
+.afterglow .more.down { bottom: 0; }
+.afterglow .list[data-more-above] ~ .up, .afterglow .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+
+/* Safari 的 pretty 会把中文每一行都排短，退回普通折行（和 site/style.css 里同一条） */
+@supports (hanging-punctuation: first) { .afterglow :is(.who p, .list span, .say span) { text-wrap: wrap; } }
+@media (prefers-reduced-motion: reduce) { .afterglow :is(.say, .say.shown, .more) { transition: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .afterglow .leave { transition: opacity .18s; }
+  @starting-style { .afterglow .leave { opacity: 0; } }
+}

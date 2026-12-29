@@ -1,0 +1,134 @@
+{
+ "id": "aegir",
+ "name": "阿戈尔",
+ "color": "#4f8fb0",
+ "camera": {
+  "target": [
+   737,
+   708
+  ],
+  "dist": 156,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 17,
+  "energy": 0.7,
+  "color": [
+   0.55,
+   0.85,
+   1.0
+  ],
+  "note": "只剩从海面透下来的一丝；城自己的光在 scene_hook.py"
+ },
+ "hero": "milliarium",
+ "cities": {
+  "milliarium": {
+   "name": "弥利亚留姆",
+   "at": [
+    742,
+    696.5
+   ],
+   "r": 20,
+   "sit": 50
+  }
+ },
+ "hamlets": {
+  "can_n": {
+   "at": [
+    737.5,
+    668.2
+   ],
+   "r": 5.0,
+   "sit": 45
+  },
+  "can_s": {
+   "at": [
+    757.8,
+    729.6
+   ],
+   "r": 4.7,
+   "sit": 45
+  },
+  "can_w": {
+   "at": [
+    679.6,
+    678.0
+   ],
+   "r": 5.0,
+   "sit": 50
+  }
+ },
+ "gain": {
+  "milliarium": 2.75,
+  "can_n": 2.0,
+  "can_s": 2.0,
+  "can_w": 2.0
+ },
+ "glow": {},
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "sea": false,
+ "territory": {
+  "poly": [
+   [
+    656,
+    670
+   ],
+   [
+    752,
+    670
+   ],
+   [
+    764,
+    682
+   ],
+   [
+    766,
+    704
+   ],
+   [
+    780,
+    716
+   ],
+   [
+    806,
+    728
+   ],
+   [
+    806,
+    760
+   ],
+   [
+    656,
+    760
+   ]
+  ]
+ },
+ "sky": "#2f6474",
+ "sky_energy": 0.12,
+ "city_tint": [
+  0.98,
+  1.0,
+  0.99
+ ],
+ "hero_foot": "#0c232b",
+ "rim": false,
+ "outside_cost": 0,
+ "people": {},
+ "out_len": 230,
+ "curve": {},
+ "labels": {
+  "milliarium": [
+   0.02,
+   0.42
+  ]
+ },
+ "exposure": 2.8,
+ "scale": 0.5416666666666666,
+ "note": "milliarium 推近用的副本，由 art/near/_push/new.py 从 art/near/aegir/ 复制。镜头在 view_1.json 起的几份里"
+}

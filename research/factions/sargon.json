@@ -1,0 +1,6269 @@
+{
+ "nation": "萨尔贡",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "佩佩",
+   "aka": [
+    "哈特谢普苏特",
+    "帕夏之女",
+    "珠娜佩卡佩-萨琪特-哈特谢普苏特"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "史官家族",
+   "tier": 1,
+   "avatar": "头像_佩佩.png",
+   "place": "米纳特哈玛仪；家在父亲的领地，地名没写",
+   "place_quote": "哈特谢普苏特，陛下希望您亲临黄金之城，为他讲述您在米纳特哈玛仪的经历。",
+   "place_src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki",
+   "why": "帕夏的长女，出身史官家族的考古学家，唤醒了沙阿之子祖拜尔",
+   "note": "米奥说的“沙阿的后人”应该是她：祖拜尔的姐姐当了史官，额饰和她的一样。",
+   "nominated": 2,
+   "checked": true,
+   "lonely": "国内代表里只连着缇缇、娜仁图亚；国内还连着莎草、塞尼德、祖拜尔、路加萨尔古斯"
+  },
+  {
+   "name": "嘉维尔",
+   "aka": [
+    "嘉维尔医生",
+    "百炼嘉维尔"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "荒野意志部族（已离开）",
+   "tier": 1,
+   "avatar": "头像_嘉维尔.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "嘉维尔的故乡——阿卡胡拉中某部族的族长",
+   "place_src": "ops2/森蚺.wiki",
+   "why": "离乡当医生的战士，说动几十万杜林人搬上地面避难",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "娜仁图亚",
+   "aka": [
+    "古怪的女人",
+    "娜仁图亚·卡普丹",
+    "娜娜"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "梦魇部族（已离开）",
+   "tier": 1,
+   "avatar": "头像_娜仁图亚.png",
+   "place": "没有定居的地方；故事在米纳特哈玛仪",
+   "place_quote": "我当初说准备来米纳特哈玛仪的时候，要是以前的手下真的那么支持我，那该多好啊！",
+   "place_src": "story2/AS-8 黄沙尽头__BEG.wiki",
+   "why": "前沙盗头目，哈兰杜汗的后人，拿沙阿的金山堵住了流沙",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "国内代表里只连着佩佩；牵向外国的有摆渡人（米诺斯）"
+  },
+  {
+   "name": "异客",
+   "aka": [
+    "“沙卒”",
+    "沙卒",
+    "祖祖",
+    "艾利奥特",
+    "艾利奥特·格罗夫"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "沁礁黑市（已离开）",
+   "tier": 1,
+   "avatar": "头像_异客.png",
+   "place": "伊巴特地区，沁礁黑市",
+   "place_quote": "沁礁黑市的头号情报贩子，伊巴特绝大部分武装冲突的幕后黑手",
+   "place_src": "story2/WD-1 赤角小镇之围__BEG.wiki",
+   "why": "哥伦比亚来的少年助手，用二十年当上黑市之主，报完仇就走",
+   "note": "",
+   "nominated": 1,
+   "checked": true,
+   "lonely": "国内代表里只连着慑砂；牵向外国的有凯尔希（罗德岛）"
+  },
+  {
+   "name": "慑砂",
+   "aka": [
+    "桥"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "地下武器交易所（已离开）",
+   "tier": 1,
+   "avatar": "头像_慑砂.png",
+   "place": "伊巴特地区，地下武器市场",
+   "place_quote": "拜你所赐，我不得不终止了在伊巴特地区的调查。",
+   "place_src": "story2/WD-5 沁礁之地__BEG.wiki",
+   "why": "在黑市改铳的天才，暗查哥哥在哥伦比亚的死因",
+   "note": "出身哪座城没写。",
+   "nominated": 0,
+   "checked": true,
+   "lonely": "国内代表里只连着异客；牵向外国的有杜林（罗德岛）、暴雨（罗德岛）"
+  },
+  {
+   "name": "森蚺",
+   "aka": [
+    "祖玛玛"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "森蚺部族",
+   "tier": 1,
+   "avatar": "头像_森蚺.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "嘉维尔的故乡——阿卡胡拉中某部族的族长",
+   "place_src": "ops2/森蚺.wiki",
+   "why": "森蚺部族的族长，一心造大机器，和嘉维尔争过大酋长",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "缇缇",
+   "aka": [
+    "异邦人（戏中角色）",
+    "梅捷缇克缇",
+    "梅捷缇克缇-娜苏图-玛夏耶尔"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "法尔贾万达巴德博物馆",
+   "tier": 1,
+   "avatar": "头像_缇缇.png",
+   "place": "米纳特哈玛仪",
+   "place_quote": "她的父亲是米纳特哈玛仪的贵族阶层中有名的“废物”",
+   "place_src": "ops2/缇缇.wiki",
+   "why": "博物馆馆长，出使米诺斯，带回记着萨尔贡罪证的手记办展",
+   "note": "",
+   "nominated": 2,
+   "checked": true,
+   "lonely": "国内代表里只连着佩佩；牵向外国的有帕拉斯（米诺斯）、摆渡人（米诺斯）"
+  },
+  {
+   "name": "至简",
+   "aka": [
+    "小杜林",
+    "斯第奇",
+    "斯第奇·画布"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "际崖城",
+   "tier": 1,
+   "avatar": "头像_至简.png",
+   "place": "阿卡胡拉地下的际崖城；后来搬到地上",
+   "place_quote": "至简在之前从未想过自己有一天会离开际崖城",
+   "place_src": "ops2/至简.wiki",
+   "why": "杜林设计师，给毁灭前的际崖城修好穹顶，又画出新城",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "鸿雪",
+   "aka": [
+    "阿芙朵嘉",
+    "阿芙朵嘉·尼古拉耶芙娜·伊万诺娃",
+    "阿芙朵嘉·锐笔"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "际崖城",
+   "tier": 1,
+   "avatar": "头像_鸿雪.png",
+   "place": "阿卡胡拉地下的际崖城；后来搬到地上",
+   "place_quote": "阿芙朵嘉·锐笔，际崖城的文学代表，在说服杜林人前往阿卡胡拉避难的过程中发挥了重要作用",
+   "place_src": "ops2/鸿雪.wiki",
+   "why": "家人死于阴谋的乌萨斯贵族女儿，逃进际崖城当上文学代表",
+   "note": "老家在乌萨斯，哪座城没写。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "哈蒂娅",
+   "aka": [
+    "哈蒂娅·宾特·塔伦"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "剑角部族",
+   "tier": 2,
+   "avatar": "头像_哈蒂娅.png",
+   "place": "哥伦比亚一座移动城市的五十七街；如今在萨尔贡荒野",
+   "place_quote": "我从小就在五十七街长大。",
+   "place_src": "story2/哈蒂娅__干员密录__1.wiki",
+   "why": "在哥伦比亚长大的移民后代，回萨尔贡重建传说中的部族",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "图耶",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "丰蹄商旅家族",
+   "tier": 2,
+   "avatar": "头像_图耶.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "沙漠商旅世家出身，冒沙暴救同事时染上矿石病",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "泡泡",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "塞拉托部族",
+   "tier": 2,
+   "avatar": "头像_泡泡.png",
+   "place": "草原上的塞拉托部族，没写地名",
+   "place_quote": "她是生活在萨尔贡广大土地上的孩童，习惯了面对荒野，在望不着边际的宽广草原上奔跑",
+   "place_src": "ops2/泡泡.wiki",
+   "why": "塞拉托部族勇士的小女儿，被爸爸哄来罗德岛治矿石病",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "燧石",
+   "aka": [
+    "克玛尔",
+    "小个子"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "燧石部族",
+   "tier": 2,
+   "avatar": "头像_燧石.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "真不能交换？我还有不少好东西，要是能换我就带你去我住的地方拿，那里是我们阿卡胡拉最热闹的地方了！",
+   "place_src": "story2/燧石__干员密录__1.wiki",
+   "why": "雨林黎博利部族里最高最壮的战士，认准了煌，跟她出来",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "特米米",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "“嘉维尔意志”部族（已离开）",
+   "tier": 2,
+   "avatar": "头像_特米米.png",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "特米米，萨尔贡阿卡胡拉地区的阿达克利斯人",
+   "place_src": "ops2/特米米.wiki",
+   "why": "“嘉维尔意志”部族的前首领，为追嘉维尔上了罗德岛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "狮蝎",
+   "aka": [
+    "惊慌的曼提柯女孩"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_狮蝎.png",
+   "place": "萨尔贡沙漠，没写哪座城",
+   "place_quote": "她昏倒在安全屋附近，奄奄一息，身上盖着一层沙尘",
+   "place_src": "story2/狮蝎__干员密录__1.wiki",
+   "why": "会隐形的前暗杀者，来历查不出",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "稀音",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_稀音.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "四国风景摄影冠军拿得最多的摄影师，几乎不开口说话",
+   "note": "只写了出身萨尔贡的显贵家庭。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "红隼",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "阿尔萨兰的部落（已覆灭）",
+   "tier": 2,
+   "avatar": "头像_红隼.png",
+   "place": "舒巴特-阿尔萨兰",
+   "place_quote": "红隼，萨尔贡人，舒巴特-阿尔萨兰地区前部落战士",
+   "place_src": "ops2/红隼.wiki",
+   "why": "部落只剩她一个，在旧址收留流民，放火吓退来抢地的王酋",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "艾丝黛尔",
+   "aka": [
+    "实验体75号"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "罗伊德·罗塞特生物实验室（已离开）",
+   "tier": 2,
+   "avatar": "头像_艾丝黛尔.png",
+   "place": "软石区一带的荒野，没写在哪国",
+   "place_quote": "就连生物实验室都已在软石区搁浅。",
+   "place_src": "ops2/艾丝黛尔.wiki",
+   "why": "实验室造“战神”的失败品，流落荒野，头上长出双角",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "莎草",
+   "aka": [
+    "代理馆长",
+    "阿娜特",
+    "阿娜特·艾尔-艾伊丁"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "法尔贾万达巴德博物馆（已离开）",
+   "tier": 2,
+   "avatar": "头像_莎草.png",
+   "place": "米纳特哈玛仪；后来出门游历",
+   "place_quote": "在这次决心出门游历之前，我甚至只离开过一次米纳特哈玛仪，我从小生活的城市。",
+   "place_src": "story2/莎草__干员密录__1.wiki",
+   "why": "博物馆的代理馆长，和佩佩、缇缇一起长大，后来辞职游历",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "菲莱",
+   "aka": [],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "“生命之河”神庙",
+   "tier": 2,
+   "avatar": "头像_菲莱.png",
+   "place": "“生命之河”边的神庙聚落，没写地名",
+   "place_quote": "干员菲莱来自萨尔贡的沙漠，曾朝夕守卫一座供奉着“生命之河”的神庙。",
+   "place_src": "ops2/菲莱.wiki",
+   "why": "会让东西枯萎的萨卡兹守庙人，洪水前带大家逃上了山",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "蜜蜡",
+   "aka": [
+    "安克赫娜"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "沙漠深处的卡普里尼部族",
+   "tier": 2,
+   "avatar": "头像_蜜蜡.png",
+   "place": "沙漠深处的部族，没写地名",
+   "place_quote": "干员蜜蜡，来自萨尔贡沙漠深处的古老部族",
+   "place_src": "ops2/蜜蜡.wiki",
+   "why": "沙漠部族的司祭，出来找姐姐卡涅利安，顺便过成年试炼",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "衡沙",
+   "aka": [
+    "拉恕尔",
+    "监管人"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "宝石交易所（已离开）",
+   "tier": 2,
+   "avatar": "头像_衡沙.png",
+   "place": "米纳特哈玛仪大巴扎；后来去了一座新城镇",
+   "place_quote": "衡沙，原米纳特哈玛仪宝石交易所监管人",
+   "place_src": "ops2/衡沙.wiki",
+   "why": "宝石交易所监管人，替祖先还清了三百年前欠下的宝石",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "铅踝",
+   "aka": [
+    "“智者”",
+    "托特尔"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "雇佣兵团（已离开）",
+   "tier": 2,
+   "avatar": "头像_铅踝.png",
+   "place": "萨尔贡的雨林部落，没写名字；后来住在维多利亚北部林地",
+   "place_quote": "他出生在萨尔贡的一个小型雨林部落，地处偏僻，远离现代文明",
+   "place_src": "ops2/铅踝.wiki",
+   "why": "雨林猎人出身的老狙击手，受雇闯过伦蒂尼姆的王陵",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "Lancet-2",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "医疗部",
+   "tier": 2,
+   "avatar": "头像_Lancet-2.png",
+   "place": "罗德岛医疗部",
+   "place_quote": "我是一个医疗机器人，我存在的意义就是尽一切努力让罗德岛的大家都健健康康。",
+   "place_src": "story2/Lancet-2__干员密录__1.wiki",
+   "why": "爱唠叨的医疗小车，总催博士少喝咖啡多睡觉，森蚺认她当大姐",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "伊芙利特",
+   "aka": [
+    "伊芙芙"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 2,
+   "avatar": "头像_伊芙利特.png",
+   "place": "特里蒙；后来在罗德岛",
+   "place_quote": "她先返回特里蒙将塞雷娅与伊芙利特安顿好，在那之后，雅拉联络了她。",
+   "place_src": "ops_new/淬羽赫默.wiki",
+   "why": "炎魔实验的受试者，被赫默带到罗德岛的孩子",
+   "note": "官方档案的出身地写“未公开”。",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "克洛丝",
+   "aka": [
+    "寒芒克洛丝"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A1",
+   "tier": 2,
+   "avatar": "头像_克洛丝.png",
+   "place": "没写城名；老家有能躲天灾的屯堡",
+   "place_quote": "老家的叔叔阿姨还说要请我们去家里吃饭呢",
+   "place_src": "story2/米格鲁__干员密录__1.wiki",
+   "why": "A1小队的狙击手，带同伴投奔罗德岛，在家乡打过一仗后再难睡稳",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "凯尔希",
+   "aka": [
+    "AMa-10",
+    "Kal-tsit",
+    "凯尔希·思衡托",
+    "凯尔希修士",
+    "凯尔希勋爵",
+    "凯尔希医生",
+    "凯尔希女勋爵",
+    "凯尔希女士",
+    "凯尔希所长",
+    "勋爵",
+    "女勋爵",
+    "所长"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_凯尔希.png",
+   "place": "罗德岛本舰；后来在新基地",
+   "place_quote": "凯尔希，我的回答是，我希望这艘罗德岛能成为你的家。",
+   "place_src": "ops2/凯尔希.wiki",
+   "why": "罗德岛创立者之一，活了上万年，为护住博士和阿米娅而死，又复生",
+   "note": "15-17 死于普瑞赛斯之手；17-19 在乌萨斯泽尔格勒的石棺旁复生，从此会生病、会衰老。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "刻俄柏",
+   "aka": [
+    "佩洛小姐",
+    "小刻"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_刻俄柏.png",
+   "place": "玻利瓦尔，哪座城没写；后来四处流浪",
+   "place_quote": "根据莱塔尼亚分会收集到的资料，她从玻利瓦尔出发，一路走到东方三国交界处",
+   "place_src": "story2/SA-ST4 流浪者的归宿__NBT.wiki",
+   "why": "背着斧头找米诺斯的流浪儿，火神替她读出了斧头上的名字",
+   "note": "",
+   "nominated": 0,
+   "home": "玻利瓦尔",
+   "checked": true
+  },
+  {
+   "name": "华法琳",
+   "aka": [
+    "怪医",
+    "血先生",
+    "邪恶的血魔"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "医疗部",
+   "tier": 2,
+   "avatar": "头像_华法琳.png",
+   "place": "罗德岛医疗部，血库",
+   "place_quote": "罗德岛血库的建造者与管理人",
+   "place_src": "ops2/华法琳.wiki",
+   "why": "建起罗德岛血库的血魔医生，厌倦战争，上船后头一个病人是阿米娅",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "卡涅利安",
+   "aka": [
+    "异人侍从"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "霍恩洛厄伯爵的侍从",
+   "tier": 2,
+   "avatar": "头像_卡涅利安.png",
+   "place": "霍恩洛厄伯爵的高塔；家乡在萨尔贡沙漠深处",
+   "place_quote": "因接受莱塔尼亚霍恩洛厄伯爵的雇佣，作为其侍从长期停留于莱塔尼亚地区。",
+   "place_src": "ops2/卡涅利安.wiki",
+   "why": "萨尔贡来的游学人，撞破小伯爵是感染者，留下来保护他",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "可露希尔",
+   "aka": [
+    "Closure",
+    "LeaderOne",
+    "卡兹戴尔百强青年"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "巴别塔，后来是罗德岛",
+   "tier": 2,
+   "avatar": "头像_可露希尔.png",
+   "place": "卡兹戴尔，自家的阁楼；后来在罗德岛本舰",
+   "place_quote": "你知道最早我在卡兹戴尔，他们来找我时的情形吗？",
+   "place_src": "story2/VI-ST6 我与最后的赌注__NBT.wiki",
+   "why": "被特蕾西娅从阁楼里请出来的血魔，罗德岛的总工程师",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "埃拉托",
+   "aka": [
+    "吟游诗人"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "抗萨尔贡游击队（已离开）",
+   "tier": 2,
+   "avatar": "头像_埃拉托.png",
+   "place": "米诺斯南部的村庄，名字没写",
+   "place_quote": "埃拉托，出身于米诺斯南部某村庄。精于弓术与琴艺",
+   "place_src": "ops2/埃拉托.wiki",
+   "why": "打退过萨尔贡人的弓手诗人，一路找到罗德岛来见“胜利女神”",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "安赛尔",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A4",
+   "tier": 2,
+   "avatar": "头像_安赛尔.png",
+   "place": "铁腕城",
+   "place_quote": "我是铁腕城出身的。",
+   "place_src": "story2/FA-ST5 四月的歌__NBT.wiki",
+   "why": "矿城出来的医生，没接大伯的班；回乡时老友的矿石病已拖到晚期",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "宴",
+   "aka": [
+    "粉红武士刀"
+   ],
+   "op": true,
+   "nation": "东",
+   "branch": "鵺切家",
+   "tier": 2,
+   "avatar": "头像_宴.png",
+   "place": "东国乡下的鵺切家老宅",
+   "place_quote": "毕竟我在东国的老家也是乡下呢。",
+   "place_src": "story2/RI-5 各有所长__END.wiki",
+   "why": "暗杀世家鵺切家的下任当家人选，只想当女高中生",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "布洛卡",
+   "aka": [],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "贾维团伙",
+   "tier": 2,
+   "avatar": "头像_布洛卡.png",
+   "place": "怀特城",
+   "place_quote": "奥斯塔，布洛卡，我们这下可要在怀特城扬名立万了",
+   "place_src": "story2/贾维__干员密录__1.wiki",
+   "why": "被原来的家族出卖，贾维和奥斯塔救下他，三人一起逃出怀特城",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "帕拉斯",
+   "aka": [
+    "胜利女神"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "雅赛努斯，十二英雄神殿（已离开）",
+   "tier": 2,
+   "avatar": "头像_帕拉斯.png",
+   "place": "雅赛努斯；后来在边境的阿克罗蒂村",
+   "place_quote": "在离开雅赛努斯城邦去往阿克罗蒂村任职期间，带领当地民众进行了对萨尔贡周边部落长年侵扰的反抗",
+   "place_src": "ops2/帕拉斯.wiki",
+   "why": "带边境村民打退萨尔贡部落的感染者祭司，倡议重建第一神殿",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "摆渡人",
+   "aka": [
+    "赞索斯"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "雅赛努斯渡口（已离开）",
+   "tier": 2,
+   "avatar": "头像_摆渡人.png",
+   "place": "雅赛努斯，特尔斐运河渡口；故乡是南部边境的沼地村",
+   "place_quote": "移动城市雅赛努斯中特尔斐运河的前任渡口管理者，河流的摆渡人",
+   "place_src": "ops2/摆渡人.wiki",
+   "why": "打过萨尔贡的游击队员，雅赛努斯的摆渡人，当众质问全城忘了仇",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "斑点",
+   "aka": [
+    "伯克依·博尔努"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A6",
+   "tier": 2,
+   "avatar": "头像_斑点.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "军人世家的儿子，受不了军队逃出来的漫画迷",
+   "note": "本名伯克依·博尔努出自他画自己经历的漫画。",
+   "nominated": 0,
+   "home": "萨尔贡",
+   "checked": true
+  },
+  {
+   "name": "星极",
+   "aka": [
+    "希娅",
+    "阿丝忒希娅",
+    "阿丝忒希娅·乌比卡"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "乌比卡家",
+   "tier": 2,
+   "avatar": "头像_星极.png",
+   "place": "老家在哥伦比亚南部；后来在特里蒙",
+   "place_quote": "选择移民至哥伦比亚南部并在当地扎根，无意间避开了高卢亡国带来的影响，现如今已成为了拥有相当社会地位的庞大家族。星极与星源便是这个家族新生代中的一员。",
+   "place_src": "ops2/星源.wiki",
+   "why": "乌比卡家的占星师，星源的孪生姐姐，莱茵生命的文献学顾问",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "暴雨",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "王酋军（已离开）",
+   "tier": 2,
+   "avatar": "头像_暴雨.png",
+   "place": "没写哪座城；逃出来时倒在米诺斯边境",
+   "place_quote": "你自萨尔贡的领土而来，倒在我们米诺斯的领土边界里",
+   "place_src": "story2/PL-ST2 烁烁星火__NBT.wiki",
+   "why": "被最信任的好友出卖的王酋军士兵，在边境被帕拉斯救下",
+   "note": "",
+   "nominated": 0,
+   "home": "萨尔贡",
+   "checked": true
+  },
+  {
+   "name": "杜林",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动组A4",
+   "tier": 2,
+   "avatar": "头像_杜林.png",
+   "place": "罗德岛本舰，A4 行动组",
+   "place_quote": "罗德岛A4行动组所属干员",
+   "place_src": "ops2/杜林.wiki",
+   "why": "嗜睡的杜林族术师，睡觉时来了灵感，出门逛一圈捡回了桃金娘",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "极境",
+   "aka": [
+    "小红毛"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛特殊行动第三小队",
+   "tier": 2,
+   "avatar": "头像_极境.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "为救一镇人染上矿石病，后来给真言当通讯员",
+   "note": "老家是座阿戈尔人很少的城，没写名字；愚人号事件前在格兰法洛等了一个月。",
+   "nominated": 1,
+   "home": "伊比利亚",
+   "checked": true
+  },
+  {
+   "name": "梅尔",
+   "aka": [
+    "梅尔·斯托尼"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "莱茵生命",
+   "tier": 2,
+   "avatar": "头像_梅尔.png",
+   "place": "特里蒙，莱茵生命总部；后来在罗德岛",
+   "place_quote": "在莱茵生命总部工作的时候，梅尔时常能够见到赫默。",
+   "place_src": "ops2/梅尔.wiki",
+   "why": "莱茵工程科的机械师，“咪波”的发明者，替赫默装过实验装置",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "泡普卡",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "行动预备组A6",
+   "tier": 2,
+   "avatar": "头像_泡普卡.png",
+   "place": "没写哪座城；只记得矿场和一座钢铁城市",
+   "place_quote": "矿场里哐哧哐哧的声音，比罗德岛大好多的钢铁城市，还有许多人围着的塔。",
+   "place_src": "story2/泡普卡__干员密录__1.wiki",
+   "why": "凯尔希带回来的孩子，力气大得吓人，不记得父母，把A6小队当家",
+   "note": "",
+   "nominated": 0,
+   "home": "雷姆必拓",
+   "checked": true
+  },
+  {
+   "name": "煌",
+   "aka": [
+    "烛煌",
+    "顾烛煌"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛精英干员",
+   "tier": 2,
+   "avatar": "头像_煌.png",
+   "place": "百灶（生在这里）；在维多利亚长大",
+   "place_quote": "我好不容易回到了百灶，就在我爸他以前生活过的地方",
+   "place_src": "story_text/OR-1 一清二白__END.wiki",
+   "why": "太师遗孤，婴儿时被顾筌带去维多利亚，如今是罗德岛精英干员",
+   "note": "",
+   "nominated": 0,
+   "home": "炎",
+   "checked": true
+  },
+  {
+   "name": "真理",
+   "aka": [
+    "安娜·莫罗佐娃",
+    "安娜主席"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "学生自治团",
+   "tier": 2,
+   "avatar": "头像_真理.png",
+   "place": "切尔诺伯格；后来在圣骏堡",
+   "place_quote": "真理出生于乌萨斯帝国切尔诺伯格市，其父母均在本地机关任职。",
+   "place_src": "ops2/真理.wiki",
+   "why": "提议组建自治团的军师，一度主持学生联合大会",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "真言",
+   "aka": [
+    "Mantra",
+    "扬克拉什",
+    "沉默的女士"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛精英干员",
+   "tier": 2,
+   "avatar": "头像_真言.png",
+   "place": "萨尔贡的边境行省，名字没写",
+   "place_quote": "从前有一位萨尔贡边境行省的帕夏，天生无法言语",
+   "place_src": "ops2/真言.wiki",
+   "why": "离开故乡的哑帕夏，在乌萨斯被凯尔希救下，后来当上精英干员",
+   "note": "她就是传说里的帕夏“扬克拉什”，是从档案四的批注和她的语音推出来的。",
+   "nominated": 1,
+   "home": "萨尔贡",
+   "checked": true
+  },
+  {
+   "name": "蓝毒",
+   "aka": [],
+   "op": true,
+   "nation": "伊比利亚",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_蓝毒.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "祖上被当成实验品卖到伊比利亚的安努拉人，总怕自己的毒伤到同伴",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "调香师",
+   "aka": [
+    "莱娜",
+    "莱娜·阿苏普欧洛"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "罗德岛雅赛努斯办事处",
+   "tier": 2,
+   "avatar": "头像_调香师.png",
+   "place": "雅赛努斯",
+   "place_quote": "担任新建立的雅赛努斯办事处的负责人，为当地建立感染者医疗体系",
+   "place_src": "ops_new/撷英调香师.wiki",
+   "why": "雅赛努斯名门的女儿，感染后离家，多年后回乡给感染者建医疗",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "谬因",
+   "aka": [
+    "托妮",
+    "托妮·洛伦茨",
+    "洛伦茨",
+    "洛伦茨小姐"
+   ],
+   "op": true,
+   "nation": "哥伦比亚",
+   "branch": "卢米内斯大学拉乌尼达分校（已离开）",
+   "tier": 2,
+   "avatar": "头像_谬因.png",
+   "place": "长在玻利瓦尔的特科马，本国哪座城没写",
+   "place_quote": "你出生在哥伦比亚，但因为我年轻时干的一些蠢事……也出于我的私心，你被悄悄地带到了特科马。",
+   "place_src": "ops2/谬因.wiki",
+   "why": "特科马长大的源石学家，捞回米格鲁的意识，治好兽主卡德霍",
+   "note": "剧情里只叫洛伦茨；模组写那孩子在特科马长大、父亲是罗伯特，父亲的信又叫她托妮，对得上。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "达格达",
+   "aka": [
+    "伊莎",
+    "伊莎贝尔",
+    "伊莎贝尔·孟塔古"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "格拉斯哥帮；塔楼骑士（已离开）",
+   "tier": 2,
+   "avatar": "头像_达格达.png",
+   "place": "伦蒂尼姆，王宫前的塔楼；后来在诺伯特区",
+   "place_quote": "达格达，原伦蒂尼姆塔楼骑士，现格拉斯哥帮成员。",
+   "place_src": "ops2/达格达.wiki",
+   "why": "最后一名塔楼骑士，冲出重围找到王储维娜，战后放下骑士身份",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "重岳",
+   "aka": [
+    "大哥",
+    "宗师",
+    "朔"
+   ],
+   "op": true,
+   "nation": "炎",
+   "branch": "岁家",
+   "tier": 2,
+   "avatar": "头像_重岳.png",
+   "place": "玉门（已卸任，如今四处走）",
+   "place_quote": "此前担任移动城市玉门的武术教官，已卸任",
+   "place_src": "ops2/重岳.wiki",
+   "why": "岁家长兄，军中称宗师，守玉门百年后卸任",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "铸铁",
+   "aka": [],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "科林尼亚（已离开）",
+   "tier": 2,
+   "avatar": "头像_铸铁.png",
+   "place": "科林尼亚",
+   "place_quote": "铸铁出生于米诺斯的科林尼亚城邦，该邦以贸易闻名",
+   "place_src": "ops2/铸铁.wiki",
+   "why": "讨厌母邦唯利是图，一成年就离家当佣兵，后来被罗德岛签下",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "青枳",
+   "aka": [
+    "安麦尔",
+    "安麦尔·安蒂萝丝"
+   ],
+   "op": true,
+   "nation": "汐斯塔",
+   "branch": "安蒂萝丝施工队",
+   "tier": 2,
+   "avatar": "头像_青枳.png",
+   "place": "新汐斯塔风情街",
+   "place_quote": "青枳小姐绝大多数时间都留在了那座“重获新生”的城市",
+   "place_src": "ops2/青枳.wiki",
+   "why": "在哥伦比亚长大的汐斯塔建筑师，回乡改建风情街、盖治疗中心",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "黑",
+   "aka": [
+    "黑女士",
+    "黑小姐"
+   ],
+   "op": true,
+   "nation": "汐斯塔",
+   "branch": "市长家",
+   "tier": 2,
+   "avatar": "头像_黑.png",
+   "place": "汐斯塔；后来在罗德岛",
+   "place_quote": "前汐斯塔市市长SP兼城市治安局局长，随干员锡兰共同加入罗德岛。",
+   "place_src": "ops2/黑.wiki",
+   "why": "来暗杀市长却被他折服的杀手，后来当锡兰的保镖、治安局局长",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "伊巴特王酋",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "伊巴特地区",
+   "place_quote": "伊巴特地区的王酋——曾惨死在火灾之中。",
+   "place_src": "story2/WD-5 沁礁之地__BEG.wiki",
+   "why": "当年卷进害死异客老师的阴谋，后来被异客设局烧死在旅途中",
+   "note": "已死，由儿子接位。",
+   "checked": true
+  },
+  {
+   "name": "何昔安",
+   "aka": [
+    "何昔安（萨尔贡打扮的游客）"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写在萨尔贡哪里；现在客居玉门",
+   "place_quote": "何昔安，你又来了。炎国话都没学利索，你看得懂拍的是什么吗？",
+   "place_src": "story_text/WB-ST-1 忽梦少年事__NBT.wiki",
+   "why": "在萨尔贡跟重岳学过一招刀的游客，玉门遇袭时帮着守城",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "佩佩的父亲",
+   "aka": [
+    "帕夏"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "史官家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "自己的领地（没写地名）",
+   "place_quote": "在两个月前，我去你父亲的领地出差，在那里我见到黄金之城的使者已经抵达。",
+   "place_src": "story2/AS-ST-2 苏醒的城市__NBT.wiki",
+   "why": "萨尔贡的帕夏，瞒着佩佩提前把儿子送进黄金之城",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "依娜姆",
+   "aka": [
+    "依娜姆大姐",
+    "大酋长",
+    "王酋"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "阿卡胡拉",
+   "tier": 3,
+   "avatar": "",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "由我这个一直留在阿卡胡拉的人来做王酋更加合适",
+   "place_src": "story2/IC-6 战逃反应__END.wiki",
+   "why": "雨林的官方信使，被推为大酋长，后来当上阿卡胡拉的王酋",
+   "note": "先当大酋长，后当王酋；用杜林人的酒打消了帕夏的疑心。",
+   "checked": true
+  },
+  {
+   "name": "克罗绮·砖石",
+   "aka": [
+    "克罗绮"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "际崖城（杜林人）",
+   "tier": 3,
+   "avatar": "",
+   "place": "际崖城；后来随全城迁到阿卡胡拉",
+   "place_quote": "经际崖城商业代表克罗绮·砖石介绍来罗德岛考察",
+   "place_src": "ops2/鸿雪.wiki",
+   "why": "际崖城的商业代表，和依娜姆约好到地面上做生意",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "博尔努准将",
+   "aka": [
+    "斑点的父亲"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "萨尔贡军队",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "斑点的父亲，军中准将，安排儿子参军又看不起他",
+   "note": "军衔和训话的场面见于斑点自己画的漫画。",
+   "checked": true
+  },
+  {
+   "name": "卡奇·叙光",
+   "aka": [
+    "卡奇"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "际崖城（杜林人）",
+   "tier": 3,
+   "avatar": "",
+   "place": "际崖城；后来离开去找芬奇",
+   "place_quote": "我们的代理设计代表，卡奇·叙光，在得知了际崖城即将毁灭的消息后，决定辞去现在的职务",
+   "place_src": "story2/IC-9 穹顶之上__END.wiki",
+   "why": "际崖城的代理设计代表，至简的对手，辞职把位子让给至简",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塞尼德",
+   "aka": [
+    "佩佩的弟弟"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "史官家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "黄金之城（沙尔-阿加德）",
+   "place_quote": "我也有弟弟，他在黄金之城担任史官。",
+   "place_src": "story2/AS-9 向过去告别__BEG.wiki",
+   "why": "佩佩的弟弟，不愿姐姐困在黄金之城，自己进城当了史官",
+   "note": "剧情里只叫“弟弟”，名字见佩佩的档案。史官进城后终身不能离开。",
+   "checked": true
+  },
+  {
+   "name": "大祭司",
+   "aka": [
+    "大祭司爷爷"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "森蚺的部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "大丑就是在这里造出来的。后来小姑娘决定离开阿卡胡拉，这里也就用不着了。",
+   "place_src": "story2/森蚺__干员密录__1.wiki",
+   "why": "和森蚺一起造大丑、开大丑的羽兽，来去无踪，和大帝是老相识",
+   "note": "他和大帝谈起狼主们时说“谁让我们是‘同胞’呢”，应是同一类古老的存在（推断）。",
+   "checked": true
+  },
+  {
+   "name": "尤塔",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "森蚺的部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "阿卡胡拉雨林",
+   "place_quote": "这下别说阿卡胡拉了，整个萨尔贡都不会忘记哥哥的",
+   "place_src": "story2/IC-ST-1 旅行前夕__NBT.wiki",
+   "why": "替森蚺多采矿，闯进深处染上矿石病，被嘉维尔救下一命",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "帕夏的侍女",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨尔贡的一个边境行省，没写名字",
+   "place_quote": "从前有一位萨尔贡边境行省的帕夏，天生无法言语",
+   "place_src": "ops2/真言.wiki",
+   "why": "哑巴帕夏第一个用法术回应的人，被王酋们带来当“邪术”的证据",
+   "note": "出自真言档案里的传说，批注说有幻想成分；帕夏是真言本人，按批注“可以直接来问我”推断。",
+   "checked": true
+  },
+  {
+   "name": "德鲁奇",
+   "aka": [
+    "德鲁奇·图拉"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "图拉家族（已被逐出）",
+   "tier": 3,
+   "avatar": "",
+   "place": "长泉镇",
+   "place_quote": "德鲁奇，你袭击领主卫队，攻占领主府邸，这是在谋反！",
+   "place_src": "story2/OD-6 领主宅邸攻防战__BEG.wiki",
+   "why": "被赶出家门的领主之子，拿哥伦比亚公司的钱雇兵回来夺位",
+   "note": "后来被自己供养的科学家关进笼子，又挨了灰烬一顿打，下场没写。",
+   "checked": true
+  },
+  {
+   "name": "慑砂的兄长",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "慑砂追赶的哥哥，主持哥伦比亚军工巨头的实验室，死于爆炸",
+   "note": "没有名字。",
+   "checked": true
+  },
+  {
+   "name": "戴白面罩的队长",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "暗杀队",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "用止痛药招走走投无路的狮蝎，让她抽纸条去杀人",
+   "note": "没有名字。面罩下的声音换过，可能不止一个人。",
+   "checked": true
+  },
+  {
+   "name": "智者侍从",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨尔贡雨林里的村子，没写地名",
+   "place_quote": "雨林这么大，我们肯定能找到一处平静的居所供你休憩，你没必要离开的。",
+   "place_src": "story2/铅踝__干员密录__2.wiki",
+   "why": "铅踝的发小，编出一位“智者”让他来演，靠游客替村里挣钱",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "沃奥",
+   "aka": [
+    "黑色循兽"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "兽主",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪",
+   "place_quote": "但我还是会留下来，因为现在这座城市活着。",
+   "place_src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki",
+   "why": "循兽模样的兽主，和米奥做伴，替祖拜尔确认娜仁图亚的血脉",
+   "note": "结局：留在米纳特哈玛仪。",
+   "checked": true
+  },
+  {
+   "name": "泡泡爸爸",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨尔贡草原上的部族，没写地名",
+   "place_quote": "她是生活在萨尔贡广大土地上的孩童，习惯了面对荒野，在望不着边际的宽广草原上奔跑。",
+   "place_src": "ops2/泡泡.wiki",
+   "why": "塞拉托部族的勇士，借口特训把感染的女儿送到罗德岛治病",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "现任万王之王",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "黄金之城宫廷",
+   "tier": 3,
+   "avatar": "",
+   "place": "黄金之城（沙尔-阿加德）",
+   "place_quote": "哈特谢普苏特，陛下希望您亲临黄金之城，为他讲述您在米纳特哈玛仪的经历。",
+   "place_src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki",
+   "why": "深居黄金之城的萨尔贡君主，先后召佩佩和缇缇进城",
+   "note": "没有出场，只有使者来过。",
+   "checked": true
+  },
+  {
+   "name": "皮加尔",
+   "aka": [
+    "皮加尔·图拉"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "图拉家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "长泉镇",
+   "place_quote": "我是长泉镇卫兵队长，长泉镇领主之女皮加尔·图拉。",
+   "place_src": "story2/OD-5 物资回收计划__END.wiki",
+   "why": "长泉镇新领主，家被德鲁奇攻下，事后守着幸存者想重建镇子",
+   "note": "德鲁奇叫她妹妹，她却也叫过德鲁奇“弟弟”，原文前后不一。",
+   "checked": true
+  },
+  {
+   "name": "矿场的孩子们",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "采矿场，没写地名",
+   "place_quote": "被奴役于采矿场期间，她曾经收留过同样沦为矿工的孩子",
+   "place_src": "ops2/红隼.wiki",
+   "why": "跟红隼学刀的小矿工，为亲人报仇时全部死在行动里",
+   "note": "",
+   "group": true,
+   "checked": true
+  },
+  {
+   "name": "祖拜尔",
+   "aka": [
+    "失落的路人？",
+    "无名古尸",
+    "祖巴伊达姆-亚努尔-阿尤苏"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "沙阿之子；宝库守护者",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪地下的沙阿宝库",
+   "place_quote": "沙阿宝库的本体，就在这座城市的地底。",
+   "place_src": "story2/AS-6 过往云烟__BEG.wiki",
+   "why": "万王之王的儿子，舍了肉身替父亲看守宝库，等了近千年",
+   "note": "结局：胸口宝石被佩佩击碎，装回情感宝石后融进河水。中间曾被王酋军打败，封入黄沙三百年。",
+   "checked": true
+  },
+  {
+   "name": "祖拜尔的姐姐",
+   "aka": [
+    "温柔的女人",
+    "温柔的女孩",
+    "温柔的少女",
+    "路加萨尔古斯的小女儿"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "史官家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "黄金之城",
+   "place_quote": "一如当年，我与姐姐漫步在黄金之城的街巷中，那里的一砖一瓦，她都清楚它们的来由。",
+   "place_src": "story2/AS-6 过往云烟__BEG.wiki",
+   "why": "沙阿的小女儿，史官家族的先祖，动手编史书，被王兄割了舌头",
+   "note": "名字没写。佩佩的额饰和她头上的一模一样。",
+   "checked": true
+  },
+  {
+   "name": "米亚罗",
+   "aka": [
+    "米亚罗医生"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "长泉镇的感染者社区",
+   "place_quote": "我是感染者社区的米亚罗医生！你以前见过我！",
+   "place_src": "story2/OD-5 物资回收计划__END.wiki",
+   "why": "长泉镇的感染者医生，没读完医科，为救皮加尔和黑引爆源石而死",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "米奥",
+   "aka": [
+    "小云兽"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "兽主",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪的大巴扎；后来跟着缇缇四处走",
+   "place_quote": "我当初离开大巴扎，就是想找个有钱人养老才挑中了你",
+   "place_src": "story2/ME-1 工作与时日__BEG.wiki",
+   "why": "云兽模样的兽主，陪过衡沙，后来挑中了缇缇",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "红隼的首领",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "红隼原来的部落（没写名字）",
+   "tier": 3,
+   "avatar": "",
+   "place": "舒巴特-阿尔萨兰",
+   "place_quote": "红隼，萨尔贡人，舒巴特-阿尔萨兰地区前部落战士",
+   "place_src": "ops2/红隼.wiki",
+   "why": "捡回红隼、教她刀法的部落首领，死在和王酋军的战争里",
+   "note": "没有名字。",
+   "checked": true
+  },
+  {
+   "name": "缇缇的父亲",
+   "aka": [
+    "凯尼-娜苏图-玛夏耶尔",
+    "玛夏耶尔",
+    "萨尔贡守卫"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "玛夏耶尔家",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪",
+   "place_quote": "她的父亲是米纳特哈玛仪的贵族阶层中有名的“废物”",
+   "place_src": "ops2/缇缇.wiki",
+   "why": "没落贵族，被征去米诺斯时借审讯记下当地的英雄故事",
+   "note": "已病逝。名字见缇缇档案里的书摘。",
+   "checked": true
+  },
+  {
+   "name": "老伊辛",
+   "aka": [
+    "伊辛"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "沁礁黑市",
+   "tier": 3,
+   "avatar": "",
+   "place": "伊巴特的沁礁镇",
+   "place_quote": "老伊辛在这里有个家，古老的家",
+   "place_src": "story2/WD-7 家园__END.wiki",
+   "why": "沁礁旧城帕夏的老臣，活过一百多年，照看异客十几年",
+   "note": "后来独自走进沙漠找那座旧城，再没回来。",
+   "checked": true
+  },
+  {
+   "name": "耶奇·地心",
+   "aka": [
+    "耶奇大师",
+    "耶奇长老"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "际崖城（杜林人）",
+   "tier": 3,
+   "avatar": "",
+   "place": "际崖城；后来随全城迁到阿卡胡拉",
+   "place_quote": "耶奇·地心长老和际崖城的其他人他们也去找过。",
+   "place_src": "story2/百炼嘉维尔__干员密录__1.wiki",
+   "why": "际崖城的长老，追着至简想办法修漏水的穹顶",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "芬奇·画布",
+   "aka": [
+    "芬奇大师"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "际崖城（杜林人）",
+   "tier": 3,
+   "avatar": "",
+   "place": "际崖城；后来离开，去向不明",
+   "place_quote": "芬奇·画布，是际崖城上一任的设计代表。",
+   "place_src": "story2/IC-8 金属气味__BEG.wiki",
+   "why": "至简的老师，际崖城穹顶的设计者，为逼徒弟独立不告而别",
+   "note": "没有出场，只留下一封给至简的信。",
+   "checked": true
+  },
+  {
+   "name": "莎草的父亲",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪（推断）",
+   "place_quote": "我从记事起就一直透过窗户看着这座城市",
+   "place_src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki",
+   "why": "莎草的父亲，从小管束她，替她安排好升学和工作",
+   "note": "莎草说从记事起就透过窗户看着米纳特哈玛仪，她小时候由父亲关在家里读书。",
+   "checked": true
+  },
+  {
+   "name": "菲莱的神官长",
+   "aka": [
+    "神官长"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "“生命之河”神庙",
+   "tier": 3,
+   "avatar": "",
+   "place": "“生命之河”边的神庙聚落，没写地名",
+   "place_quote": "神官长把我带回聚落时，我只觉得头脑昏沉，没有一丁点力气。",
+   "place_src": "ops2/菲莱.wiki",
+   "why": "力排众议收留菲莱、给她起名的神官长",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "蒂拉拉",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写名字的小镇；后来跟着红隼在荒野上走",
+   "place_quote": "我就是一个在镇子里安安稳稳长大的孩子，之前那些亲兵我都是第一次见。",
+   "place_src": "story2/红隼__干员密录__1.wiki",
+   "why": "家里开店的镇上姑娘，拜红隼为师学画“齿痕”",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "贝赫努",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "出使米诺斯的使节团",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪",
+   "place_quote": "在我主管米纳特哈玛仪文化事业的三十年里",
+   "place_src": "story2/ME-5 汇流__BEG.wiki",
+   "why": "使节团副使，架空缇缇，逼里底娅把摆渡人师徒打进死牢",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "路加萨尔古斯",
+   "aka": [
+    "万王之王（古）",
+    "沙阿",
+    "过去与未来之王"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "万王之王",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪地下，他的宝库和衣冠冢",
+   "place_quote": "父亲离去后，我将他的衣冠冢修建在他的宝库最深处，这间宝库亦是他的陵寝。",
+   "place_src": "story2/AS-8 黄沙尽头__END.wiki",
+   "why": "近千年前的万王之王，和哈兰杜汗南下后失踪，佩佩的先祖",
+   "note": "剧情里只以影像出场。",
+   "checked": true
+  },
+  {
+   "name": "钼铅",
+   "aka": [
+    "穆丽儿"
+   ],
+   "op": true,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "头像_钼铅.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "哥伦比亚网络上拍探险视频的矿石收藏家",
+   "note": "出身地写萨尔贡，她自我介绍说来自哥伦比亚；小时候进过帕夏的宝库，城名没写。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "钼铅认识的帕夏",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "钼铅交上的朋友，带兵护送巨大的钼铅矿到罗德岛参展",
+   "note": "没有名字。",
+   "checked": true
+  },
+  {
+   "name": "镜头",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "萨尔贡，稀音家里；后来在罗德岛",
+   "place_quote": "早在萨尔贡时，稀音的家庭就为她从雷神工业订制了一整支辅助机器人小队",
+   "place_src": "ops2/稀音.wiki",
+   "why": "雷神工业造的摄影机器人，稀音当它是家人，由它替自己说话",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿依莎",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "祖林边的村子，没写地名",
+   "place_quote": "祖林是大家的信仰，给村子带来水源和食物。",
+   "place_src": "story2/菲莱__干员密录__1.wiki",
+   "why": "守着祖林不肯搬走的村里女孩，把路过的菲莱领回村子",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿卜大叔",
+   "aka": [
+    "老队长"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "王酋军",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "受暴雨母亲托付的老队长，兵变被围时自尽，把兵牌交给暴雨",
+   "note": "已死。",
+   "checked": true
+  },
+  {
+   "name": "阿蜜",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "红隼的部落",
+   "tier": 3,
+   "avatar": "",
+   "place": "舒巴特-阿尔萨兰一带的沙漠，部落四处搬家",
+   "place_quote": "红隼，萨尔贡人，舒巴特-阿尔萨兰地区前部落战士",
+   "place_src": "ops2/红隼.wiki",
+   "why": "先嫌红隼来路不明打了一架，后来和她一起搭喷泉、一起逃亡",
+   "note": "她和红隼同一个部落，地区按红隼的档案写。部落被王酋军打垮后只剩红隼一人。",
+   "checked": true
+  },
+  {
+   "name": "阿诺",
+   "aka": [],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "王酋的军队",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "暴雨在军中认作朋友的新兵，为活命倒向亲兵，把暴雨绑了起来",
+   "note": "档案写背叛者杀光同伴叛逃，没写名字；密录里绑暴雨的是阿诺，两处细节不同。",
+   "checked": true
+  },
+  {
+   "name": "阿雅吉",
+   "aka": [
+    "乱转的员工",
+    "吉雅阿",
+    "左边的耳机"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "娜仁图亚的手下",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪，博物馆",
+   "place_quote": "但是为了全勤奖，我们必须在博物馆努力工作。",
+   "place_src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki",
+   "why": "娜仁图亚从沙盗手里抢出来的手下，分不清左右，在博物馆上班",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿雅妮",
+   "aka": [
+    "右边的耳机",
+    "妮雅阿"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "娜仁图亚的手下",
+   "tier": 3,
+   "avatar": "",
+   "place": "米纳特哈玛仪，博物馆",
+   "place_quote": "当然是回博物馆打工！多搬一个小时箱子就能多拿不少钱呢！",
+   "place_src": "story2/AS-3 相约大巴扎__BEG.wiki",
+   "why": "娜仁图亚从沙盗手里抢出来的手下，混进博物馆后成了正式员工",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "黛柯绮·银币",
+   "aka": [
+    "黛柯绮"
+   ],
+   "op": false,
+   "nation": "萨尔贡",
+   "branch": "际崖城杜林",
+   "tier": 3,
+   "avatar": "",
+   "place": "际崖城；后来随全城搬到地上的阿卡胡拉",
+   "place_quote": "你好，自我介绍一下，我叫黛柯绮·银币，是际崖城的工业代表。",
+   "place_src": "story2/IC-3 奇谈怪论__END.wiki",
+   "why": "际崖城的工业代表，造机器人也管机器人，派它们护着斯第奇",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "Basalt_Moon",
+   "aka": [
+    "BM"
+   ],
+   "op": false,
+   "nation": "没写",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "钼铅的网友，也患矿石病，和她结伴走“最后一次探险”",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "Stormeye",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "精英干员",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰",
+   "place_quote": "要是你死在了那个叫罗德岛的地方，我不会为你流泪的",
+   "place_src": "story2/15-11 一段长梦将醒__END.wiki",
+   "why": "罗德岛的神射手，救过巡林者一行，狮蝎也是跟踪他来的",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "丹尼·奇普",
+   "aka": [],
+   "op": false,
+   "nation": "没写",
+   "branch": "罗伊德·罗塞特生物实验室",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗伊德·罗塞特生物实验室，在哪国没写",
+   "place_quote": "这名罗伊德·罗塞特生物实验室的保育员过去常在轻微的酒精作用下",
+   "place_src": "ops2/艾丝黛尔.wiki",
+   "why": "实验室保育员，赶在销毁实验体之前把艾丝黛尔送了出去",
+   "note": "实验室公示他死于事故。",
+   "checked": true
+  },
+  {
+   "name": "卡珊卓拉",
+   "aka": [],
+   "op": false,
+   "nation": "米诺斯",
+   "branch": "恩底弥翁神殿",
+   "tier": 3,
+   "avatar": "",
+   "place": "雅赛努斯，恩底弥翁神殿",
+   "place_quote": "您是米诺斯众英雄的代言者，也是雅赛努斯城中唯一能区分普通梦境与神谕的祭司。",
+   "place_src": "story2/ME-1 工作与时日__BEG.wiki",
+   "why": "解读神谕的祭司，帕拉斯的同窗，守着克瑞斯拉的真竖琴",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卡蒂姆",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "驻萨尔贡办事处",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛驻萨尔贡的办事处，没写在哪",
+   "place_quote": "罗德岛驻萨尔贡某办事处",
+   "place_src": "story2/蜜蜡__干员密录__1.wiki",
+   "why": "驻萨尔贡办事处的负责人，托蜜蜡把病故干员的遗物送回乡",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "哈兰杜汗",
+   "aka": [
+    "来自东方的库兰塔"
+   ],
+   "op": false,
+   "nation": "没写",
+   "branch": "梦魇可汗",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写故地；最后消失在焚风热土",
+   "place_quote": "再到与哈兰杜汗一同消失在焚风热土",
+   "place_src": "ops2/佩佩.wiki",
+   "why": "千年前的梦魇可汗，和万王之王大战过，娜仁图亚的先祖",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "哈蒂娅的父亲",
+   "aka": [],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "剑角部族",
+   "tier": 3,
+   "avatar": "",
+   "place": "五十七街，没写哪座城",
+   "place_quote": "我是哥伦比亚人，我住在五十七街，从小到大我都在那一块生活。",
+   "place_src": "story2/哈蒂娅__干员密录__1.wiki",
+   "why": "移民到哥伦比亚的剑角后人，盼女儿回萨尔贡重建部族",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "埃里克森",
+   "aka": [
+    "E.E.埃里克森",
+    "埃里克森博士"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "维多利亚学者，《大地巡旅》作者；莎草学他出门游历，他写信鼓励",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "塞尔玛",
+   "aka": [],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "五十七街，没写哪座城",
+   "place_quote": "留在五十七街，真的也没什么不好。",
+   "place_src": "story2/哈蒂娅__干员密录__1.wiki",
+   "why": "哈蒂娅的发小，劝她留下，等她去了萨尔贡就一直写信",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "墨格斯",
+   "aka": [
+    "颓丧的男人"
+   ],
+   "op": false,
+   "nation": "米诺斯",
+   "branch": "游击队（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "雅赛努斯",
+   "place_quote": "这是您这个月第三次拜访恩底弥翁神殿，找我解读梦境，墨格斯先生。",
+   "place_src": "story2/ME-1 工作与时日__BEG.wiki",
+   "why": "打过萨尔贡的游击队老兵，投票会上当众说没法和缇缇共事",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "夜魔",
+   "aka": [
+    "瑞贝尔·帕斯贝莱蒂·葛罗莉亚",
+    "葛罗莉亚"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "头像_夜魔.png",
+   "place": "没写，只说是一座充满艺术气息的小城",
+   "place_quote": "",
+   "place_src": "",
+   "why": "学医的大学生，感染矿石病后多出一个好战的人格“夜魔”",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "安",
+   "aka": [],
+   "op": false,
+   "nation": "没写",
+   "branch": "铅踝当年的雇佣兵团",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "铅踝当年的队友，在他脚伤后随队离开，把他留在雪境边上",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "帕萨多",
+   "aka": [],
+   "op": false,
+   "nation": "玻利瓦尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "战争里失去一切的玻利瓦尔摄影师，在国外拍稀音的纪录片",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "熔泉",
+   "aka": [
+    "布洛德韦德",
+    "阿丽安罗特"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "",
+   "tier": 3,
+   "avatar": "头像_熔泉.png",
+   "place": "没写，只说家在一座工业城市",
+   "place_quote": "",
+   "place_src": "",
+   "why": "萨尔贡移民的第三代，为了学攻城武器跟教官闹翻，退出军校",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "索恩教授",
+   "aka": [
+    "索恩"
+   ],
+   "op": false,
+   "nation": "哥伦比亚",
+   "branch": "布莱恩创生科技研究所",
+   "tier": 3,
+   "avatar": "",
+   "place": "布莱恩创生科技研究所，没写哪座城",
+   "place_quote": "布莱恩创生科技研究所的首席研究员。",
+   "place_src": "story2/WD-1 赤角小镇之围__BEG.wiki",
+   "why": "异客的老师，随科研队去萨尔贡，死在赤角小镇",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "纳吉尔",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "和图耶去萨尔贡沙漠找水的外勤干员，埋下宝石引镇长挖出泉眼",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "里底娅",
+   "aka": [
+    "莱娜的妹妹"
+   ],
+   "op": false,
+   "nation": "米诺斯",
+   "branch": "雅赛努斯理事官",
+   "tier": 3,
+   "avatar": "",
+   "place": "雅赛努斯",
+   "place_quote": "雅赛努斯历史上第一个全民公投选出的理事官",
+   "place_src": "story2/ME-1 工作与时日__END.wiki",
+   "why": "全民公投选出的理事官，要绕开祭司和议事厅办事；调香师的养妹",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿勒黛",
+   "aka": [
+    "坎伯兰女士",
+    "坎伯兰小姐",
+    "铣痕",
+    "阿勒黛·坎伯兰"
+   ],
+   "op": false,
+   "nation": "维多利亚",
+   "branch": "坎伯兰公爵府；自救军（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "伦蒂尼姆奥克特里格区，坎伯兰公爵府",
+   "place_quote": "伦蒂尼姆市民自救军在奥克特里格区——也就是大家所说的中央区的负责人。",
+   "place_src": "story2/10-18 理想的倒影__NBT.wiki",
+   "why": "坎伯兰公爵之女；为维娜断后，死里逃生，化名“铣痕”混迹地下",
+   "note": "以“铣痕”之名遭议会通缉，仍在暗中帮维娜，救走了黛安",
+   "checked": true
+  },
+  {
+   "name": "阿斯帕齐娅",
+   "aka": [
+    "米诺斯游客",
+    "赫里亚的阿斯帕齐娅"
+   ],
+   "op": false,
+   "nation": "米诺斯",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "赫里亚",
+   "place_quote": "名字，赫里亚的阿斯帕齐娅。请用米诺斯语的拼写法，不要用萨尔贡语转写。",
+   "place_src": "story2/AS-ST-1 辉煌之城__NBT.wiki",
+   "why": "到萨尔贡寻回家族金杯的米诺斯人，最后带着一对金杯回国",
+   "note": "",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "卡涅利安",
+   "b": "蜜蜡",
+   "kind": "姐妹",
+   "strength": 1,
+   "summary": "一手带大她，瞒着自己在莱塔尼亚做的事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "或许是因为从小将妹妹带大，惯于和孩子打交道的缘故",
+     "src": "ops2/卡涅利安.wiki"
+    },
+    {
+     "who": "卡涅利安",
+     "q": "只是，这些麻烦事我不打算告诉蜜蜡那孩子，这太危险",
+     "src": "ops2/卡涅利安__语音记录.wiki"
+    },
+    {
+     "who": "蜜蜡",
+     "q": "总是做危险的事情还不让我知道的姐姐是大笨蛋！",
+     "src": "story2/卡涅利安__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-27"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "帕拉斯",
+   "b": "缇缇",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "和萨尔贡使节交上朋友，同台演克瑞斯拉与异邦人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕拉斯",
+     "q": "只要你刚刚的回答是出自真心，而不是出于人身安全考虑准备的说辞，那我们就能成为朋友。",
+     "src": "story2/ME-2 命定的终点__BEG.wiki"
+    },
+    {
+     "who": "卡珊卓拉",
+     "q": "你早就认定她是神殿建设负责人的最佳人选，我会尊重你的眼光。",
+     "src": "story2/ME-3 无解的谜题__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "这出戏必须完成，她所能做的也只有相信，相信自己的朋友，相信米诺斯人的英雄气概。",
+     "src": "story2/ME-8 神谕示显__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-25"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "异客",
+   "kind": "救命恩人",
+   "strength": 1,
+   "summary": "凯尔希从伏击里救下他，他没跟她走，留下复仇",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "我不希望最后一个知道实情的年轻人无缘无故地死在我的面前。",
+     "src": "story2/WD-1 赤角小镇之围__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "异客曾说，凯尔希医生是他的救命恩人。",
+     "src": "ops2/异客.wiki"
+    },
+    {
+     "who": "艾利奥特",
+     "q": "因为我也恨你，凯尔希……",
+     "src": "story2/WD-7 家园__END.wiki"
+    }
+   ],
+   "note": "二十多年后他主动找来罗德岛，成了她手下的干员。",
+   "src_parts": [
+    "recheck",
+    "sargon-3-36"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "Lancet-2",
+   "b": "森蚺",
+   "kind": "认的姐妹",
+   "strength": 1,
+   "summary": "森蚺见她会说话才去罗德岛，认她当大姐",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大祭司",
+     "q": "一台能自己行动，还会自己说话的机器对她的冲击，比那还要大！",
+     "src": "story2/RI-9 走出密林__END.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "嘉维尔，你们那里能造出这样的机器吗？",
+     "src": "story2/RI-9 走出密林__END.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "她是机器？不，我们已经是姐妹了，她是大姐，我是小妹。",
+     "src": "ops2/森蚺__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-23"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "森蚺",
+   "b": "可露希尔",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "可露希尔收她为徒，给重造的大丑起名暴躁铁皮",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森蚺",
+     "q": "可露希尔师父已经答应我教给我最厉害的机器知识了。",
+     "src": "ops2/森蚺__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "同时现在也被森蚺叫做师父的可露希尔并没有阻止自己“傻徒弟”的这种行为",
+     "src": "ops2/森蚺.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "不过以重生的“大丑”被可露希尔命名为“暴躁铁皮”为契机，她也将自己的代号更改为自己部族的名字",
+     "src": "ops2/森蚺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazdel-4-18"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "皮加尔",
+   "b": "德鲁奇",
+   "kind": "兄妹反目",
+   "strength": 1,
+   "summary": "哥哥带雇佣兵夺领主府，要把她变成感染者",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "皮加尔",
+     "q": "德鲁奇，你袭击领主卫队，攻占领主府邸，这是在谋反！",
+     "src": "story2/OD-6 领主宅邸攻防战__BEG.wiki"
+    },
+    {
+     "who": "德鲁奇",
+     "q": "我们有多久没见面了，我亲爱的妹妹？",
+     "src": "story2/OD-6 领主宅邸攻防战__BEG.wiki"
+    },
+    {
+     "who": "皮加尔",
+     "q": "你在出卖你的家族，出卖这片土地！我诅咒你，德鲁奇，你不得好死！",
+     "src": "story2/OD-6 领主宅邸攻防战__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "摆渡人",
+   "b": "缇缇",
+   "kind": "从对头到敬重",
+   "strength": 1,
+   "summary": "他盗走她带来的竖琴，决斗之后亲自送她渡河",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "缇缇",
+     "q": "赞索斯先生，您让您的学生撞毁旅店后厨，引发火灾，自己趁乱进入旅店想要偷走涉及两国外交的文物……这并不明智。",
+     "src": "story2/ME-4 失手__END.wiki"
+    },
+    {
+     "who": "缇缇",
+     "q": "来吧，这是我作为萨尔贡人欠您的一场战斗。",
+     "src": "story2/ME-8 神谕示显__BEG.wiki"
+    },
+    {
+     "who": "赞索斯",
+     "q": "我已了解你对米诺斯的心意，但你毕竟是萨尔贡人，梅捷缇克缇小姐。",
+     "src": "story2/ME-ST-3 无法再一次踏入的河__NBT.wiki"
+    }
+   ],
+   "note": "起初互为对头，在幻象里一同看见她父亲的往事后转为敬重；他对萨尔贡的恨没有放下。",
+   "src_parts": [
+    "recheck",
+    "minos-2-28"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "阿斯帕齐娅",
+   "b": "娜仁图亚",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "接住坠楼的前沙盗，临别收下她偷来的金杯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "娜仁图亚",
+     "q": "哎呀，要是死了是这种感觉，那真可怕！幸好你救了我！",
+     "src": "story2/AS-3 相约大巴扎__END.wiki"
+    },
+    {
+     "who": "阿斯帕齐娅",
+     "q": "我对你只有真心的感谢，娜仁图亚。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    },
+    {
+     "who": "娜仁图亚",
+     "q": "你只要说声谢谢，然后带着赃物火速离开就好。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "娜仁图亚拿她的宝石设局绑架别人，两人为此闹翻分开；城里大乱时重逢和好。",
+   "src_parts": [
+    "recheck",
+    "minos-1-02"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "缇缇",
+   "b": "缇缇的父亲",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "当兵时从俘虏口中记下英雄故事，讲给她听",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "缇缇",
+     "q": "我不知道……我从小在他膝头听的那些米诺斯英雄故事都是这样来的。",
+     "src": "story2/ME-8 神谕示显__END.wiki"
+    },
+    {
+     "who": "赞索斯",
+     "q": "他把英雄的种子埋在了你的心里。",
+     "src": "story2/ME-8 神谕示显__END.wiki"
+    },
+    {
+     "who": "缇缇",
+     "q": "还好吧，就当是替我父亲做一点他做不到的事了。",
+     "src": "story2/ME-ST-3 无法再一次踏入的河__NBT.wiki"
+    }
+   ],
+   "note": "父亲当守卫的这段往事，是她在神殿舞台的幻象里看到的。",
+   "src_parts": [
+    "recheck",
+    "sargon-3-43"
+   ],
+   "checked": true
+  },
+  {
+   "a": "缇缇",
+   "b": "米奥",
+   "kind": "旅伴",
+   "strength": 1,
+   "summary": "米奥嘴上嫌她麻烦，半夜替她造出“神迹”",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米奥",
+     "q": "唉，我怎么就挑中了你这么个又脆弱，又会到处惹麻烦的小东西，还要我来安慰。",
+     "src": "story2/ME-3 无解的谜题__END.wiki"
+    },
+    {
+     "who": "米奥",
+     "q": "就让我来帮小丫头一把，也算是这些天蹭吃蹭喝的回报吧。",
+     "src": "story2/ME-ST-2 一个无声的夜晚__NBT.wiki"
+    },
+    {
+     "who": "米奥",
+     "q": "现在你已经被我指定为饲养员，明白了吗？",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "卡珊卓拉",
+   "b": "缇缇",
+   "kind": "托琴给她",
+   "strength": 1,
+   "summary": "起初信不过她，后来带她看真竖琴、让她试弹",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡珊卓拉",
+     "q": "仅凭这些，还不足以证明她是值得信任的人。",
+     "src": "story2/ME-3 无解的谜题__END.wiki"
+    },
+    {
+     "who": "卡珊卓拉",
+     "q": "先试试给这把琴唱些英雄的赞歌吧，试试弹奏它，将你的心交给它，与它对话。",
+     "src": "story2/ME-ST-2 一个无声的夜晚__NBT.wiki"
+    },
+    {
+     "who": "卡珊卓拉",
+     "q": "正因为是你，而不是你那位同胞，我才能期待竖琴能与你的精神发生共鸣。",
+     "src": "story2/ME-ST-2 一个无声的夜晚__NBT.wiki"
+    }
+   ],
+   "note": "起初提防缇缇的萨尔贡身份，听她说愿意带假琴逃亡、替盗琴的师徒开脱后才带她去看真琴。",
+   "src_parts": [
+    "recheck",
+    "minos-2-16"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "嘉维尔",
+   "b": "华法琳",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "用自己的血换孩子，误会解开后拜她学医",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "邪恶的血魔",
+     "q": "没错，你来代替她接受抽血，这样，我就放过她，怎么样？",
+     "src": "story2/嘉维尔__干员密录__1.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "华法琳医生，不，华法琳大师，我一直在寻找你这样的，能教授我真正的医术的医生！",
+     "src": "story2/嘉维尔__干员密录__1.wiki"
+    },
+    {
+     "who": "华法琳",
+     "q": "没错！我刚要和嘉维尔开始旅行！",
+     "src": "story2/嘉维尔__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-41"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "嘉维尔",
+   "b": "特米米",
+   "kind": "救命恩人",
+   "strength": 1,
+   "summary": "进矿场救她染病，她一路追到罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嘉维尔",
+     "q": "当时特米米这孩子还小，有一次溜进矿场深处，我去救她，回来之后就得了病。",
+     "src": "story2/RI-ST-1 悍将之心__NBT.wiki"
+    },
+    {
+     "who": "特米米",
+     "q": "嘉维尔是我的救命恩人，我最喜欢嘉维尔了！",
+     "src": "story2/RI-9 走出密林__BEG.wiki"
+    },
+    {
+     "who": "特米米",
+     "q": "本来我就是打算夺得大酋长的位置然后再把你留下来的",
+     "src": "story2/RI-9 走出密林__BEG.wiki"
+    }
+   ],
+   "note": "她用火箭筒打下飞行器、办祭典想留住嘉维尔，没成才改成跟着走。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嘉维尔",
+   "b": "森蚺",
+   "kind": "从小的对手",
+   "strength": 1,
+   "summary": "小时候总打架，后来替她造了把斧子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "嘉维尔",
+     "q": "台上那个女孩叫祖玛玛，我们不是一个部族，不过以前离得比较近，年纪又差不多，算是一起长大的。",
+     "src": "story2/RI-4 机兽咆哮__BEG.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "但是，我依然决心打败你，嘉维尔，用这大丑的力量。",
+     "src": "story2/RI-8 嘉维尔之拳__BEG.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "我制造的机器，会用来帮助嘉维尔。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    }
+   ],
+   "note": "先造大丑和她争大酋长，输了以后，改说自己的机器都用来帮她。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嘉维尔",
+   "b": "凯尔希",
+   "kind": "上下级",
+   "strength": 1,
+   "summary": "接华法琳时看中她的记录，收她进罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "凯尔希",
+     "q": "但是光凭这份记录，你已经至少可以为自己赢得一份文职的工作。",
+     "src": "story2/嘉维尔__干员密录__1.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "既然华法琳要回去，那我可以跟你们一起去吗，我也想加入罗德岛！",
+     "src": "story2/嘉维尔__干员密录__1.wiki"
+    },
+    {
+     "who": "凯尔希",
+     "q": "因为我认为你有留在家乡的可能性。",
+     "src": "story2/RI-9 走出密林__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-25"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "嘉维尔",
+   "b": "依娜姆",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "她夹在行医和家乡之间，依娜姆接下王酋",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "依娜姆",
+     "q": "嘉维尔，你来担任阿卡胡拉的王酋是最合适的，只有你才能镇住所有提亚卡乌。",
+     "src": "story2/IC-4 “大水坑”__END.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "我来做这阿卡胡拉的王酋。",
+     "src": "story2/IC-6 战逃反应__END.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "嘉维尔，我觉得，我们应该能成为好朋友，对吧？",
+     "src": "story2/IC-6 战逃反应__END.wiki"
+    }
+   ],
+   "note": "依娜姆先前劝嘉维尔当王酋，后来改成自己来当。",
+   "src_parts": [
+    "recheck",
+    "sargon-3-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嘉维尔",
+   "b": "鸿雪",
+   "kind": "先对头后盟友",
+   "strength": 1,
+   "summary": "鸿雪先要赶她走，后来帮她说服全城上地面",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿芙朵嘉",
+     "q": "这座城市并没有你们想要的资源，离开吧，如果你们真的不想让血污染这座平和的小城。",
+     "src": "story2/IC-3 奇谈怪论__BEG.wiki"
+    },
+    {
+     "who": "阿芙朵嘉",
+     "q": "所以，嘉维尔，如果你真的能解决这个问题，我甚至愿意帮助你去说服杜林人。",
+     "src": "story2/IC-6 战逃反应__END.wiki"
+    },
+    {
+     "who": "阿芙朵嘉",
+     "q": "我从没见过嘉维尔那样的人，无论是我作为乌萨斯人的一面，还是我作为杜林人的一面，都拿她有些……没有办法。",
+     "src": "story2/IC-7 生活之道__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嘉维尔",
+   "b": "至简",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "砸开他的门，逼他面对穹顶",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斯第奇·画布",
+     "q": "那你为什么要砸穿我的门！",
+     "src": "story2/IC-8 金属气味__BEG.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "现在是你没有放过你自己啊，斯第奇。",
+     "src": "story2/IC-8 金属气味__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在看到这幅景象后，至简苦笑着被嘉维尔说动，决定先前往罗德岛治疗矿石病。",
+     "src": "ops2/至简.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "特米米",
+   "b": "艾丝黛尔",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "当场认她做朋友，夸她有0.7个嘉维尔好",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特米米",
+     "q": "虽然没达到嘉维尔那么好，但也有0.7个嘉维尔那么好了。",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "特米米",
+     "q": "嘉维尔，我今天交到了一个朋友！",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "艾丝黛尔",
+     "q": "我很高兴有了一个朋友。也很高兴自己能帮上同事的忙。",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "森蚺",
+   "b": "大祭司",
+   "kind": "造机器的搭档",
+   "strength": 1,
+   "summary": "一起造大丑，请他来开这台机器",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森蚺",
+     "q": "然后我遇到了大祭司，我们两个人开始一起制造大丑。",
+     "src": "story2/RI-8 嘉维尔之拳__BEG.wiki"
+    },
+    {
+     "who": "大祭司",
+     "q": "“大祭司，等我们造出这台机器后，你来驾驶它，好不好？”",
+     "src": "story2/森蚺__干员密录__1.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "我们住隔壁，这样你想什么时候来看我都可以。",
+     "src": "story2/森蚺__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "燧石",
+   "b": "煌",
+   "kind": "追随",
+   "strength": 1,
+   "summary": "打输了请她指导，跟她上了罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "燧石",
+     "q": "我在她身上感受到了连我在祖玛玛身上都没感受过的更纯粹的强大。",
+     "src": "story2/RI-6 邂逅__END.wiki"
+    },
+    {
+     "who": "煌",
+     "q": "哦，行啊。她还挺能打的，当干员应该没啥问题。",
+     "src": "story2/RI-9 走出密林__END.wiki"
+    },
+    {
+     "who": "燧石",
+     "q": "你知道在哪儿能找到煌大头目吗？",
+     "src": "ops2/燧石__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-31"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "鸿雪",
+   "b": "至简",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "陪他回阿卡胡拉，问出他藏着的体检单",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "鸿雪",
+     "q": "斯第奇，如果真有什么事情，你该跟我们说。",
+     "src": "story2/至简__干员密录__1.wiki"
+    },
+    {
+     "who": "鸿雪",
+     "q": "体细胞与源石融合率——怎么会这么高？！",
+     "src": "story2/至简__干员密录__1.wiki"
+    },
+    {
+     "who": "至简",
+     "q": "毕竟你才是那个放弃原先的生活，围着我们几个打转的人",
+     "src": "ops2/鸿雪.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "至简",
+   "b": "芬奇·画布",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "老师收留无家可归的他，又留下穹顶难题离开",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斯第奇·画布",
+     "q": "八年前，我侥幸在一场活性源石矿脉的爆发中幸存下来，是老师将无家可归的我带在了身边。",
+     "src": "story2/IC-8 金属气味__BEG.wiki"
+    },
+    {
+     "who": "斯第奇·画布",
+     "q": "他虽然没有告诉其他人，但他给我留下了一个课题。",
+     "src": "story2/IC-8 金属气味__BEG.wiki"
+    },
+    {
+     "who": "至简",
+     "q": "只是我和我的老师已经好几年没有见面了，现在的我，会不会是他所期望的样子？",
+     "src": "ops2/至简__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "至简",
+   "b": "卡奇·叙光",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "两人争穹顶多年，卡奇辞职让位逼他出手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡奇·叙光",
+     "q": "我们年轻的时候，为了把对方比下去，可是没少打交道。我和他在好几个项目上竞过标，有的我胜，有的他胜。",
+     "src": "story2/IC-2 下坠__BEG.wiki"
+    },
+    {
+     "who": "卡奇·叙光",
+     "q": "而我走后，最适合接替这个位置的，显然就是身为芬奇大师弟子的你了。",
+     "src": "story2/IC-9 穹顶之上__END.wiki"
+    },
+    {
+     "who": "卡奇·叙光",
+     "q": "虽然一开始确实是为了刺激斯第奇做出的决定，但是，我也是真心想要找到芬奇大师的踪迹的。",
+     "src": "story2/IC-ST-2 失乐园__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "莎草",
+   "kind": "发小",
+   "strength": 1,
+   "summary": "知道她弟弟已被送走却不忍说，仍借她古尸",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿娜特",
+     "q": "佩佩，你知道我为何一开始不愿将祖拜尔借给你研究吗？其实收到你的来信后，我就想告诉你了",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "在两个月前，我去你父亲的领地出差，在那里我见到黄金之城的使者已经抵达。",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "……好，我可以代表博物馆出借这件文物，以及……另外一颗宝石。",
+     "src": "story2/AS-2 馆中特别行动__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "缇缇",
+   "kind": "发小",
+   "strength": 1,
+   "summary": "缇缇借她通行证，又往自己身上倒酒替她圆谎",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "梅捷缇克缇",
+     "q": "……这是我的通行证，拿去吧。",
+     "src": "story2/AS-ST-1 辉煌之城__NBT.wiki"
+    },
+    {
+     "who": "佩佩",
+     "q": "来得及，缇缇！只要你愿意帮我！阿娜特要我等到夏天结束，才能将那具尸体借给我研究。",
+     "src": "story2/AS-ST-1 辉煌之城__NBT.wiki"
+    },
+    {
+     "who": "米奥",
+     "q": "为了帮佩佩那个丫头解围，你往自己身上倒了整整一瓶葡萄酒。",
+     "src": "story2/ME-6 旧日诗篇__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莎草",
+   "b": "缇缇",
+   "kind": "发小",
+   "strength": 1,
+   "summary": "替她揉耳朵壮胆，城要塌时两人都没走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "梅捷缇克缇",
+     "q": "记得以前你要去面试，紧张得不得了，我和佩佩就这样捏着你的耳朵揉了一整天",
+     "src": "story2/AS-1 节前热身__BEG.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "缇缇，代理馆长的机会来之不易，我真的不想惹上什么麻烦。",
+     "src": "story2/AS-4 家传金拖鞋__BEG.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "但你应该知道，我和你留在这里的原因一样。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    }
+   ],
+   "note": "中间为要不要重开特展吵过一架；莎草走后，缇缇当了馆长。",
+   "src_parts": [
+    "recheck",
+    "sargon-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "塞尼德",
+   "kind": "姐弟",
+   "strength": 1,
+   "summary": "争当史官，都不愿对方独自留在黄金之城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佩佩",
+     "q": "因为他不想我去黄金之城。",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "佩佩",
+     "q": "我也不想他一个人留在那里。",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在佩佩外出进行考古研究时，将塞尼德送入了黄金之城",
+     "src": "ops2/佩佩.wiki"
+    }
+   ],
+   "note": "弟弟先被送走；半年后佩佩也被召去，姐弟见没见到没写。",
+   "src_parts": [
+    "recheck",
+    "sargon-1-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "祖拜尔",
+   "kind": "先祖与后人",
+   "strength": 1,
+   "summary": "用宝石唤醒他，为保住城又打裂他胸口的宝石",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "祖拜尔",
+     "q": "她追寻着沙阿离去的足迹，找到了我流失在外的宝石，没有她我无法苏醒。",
+     "src": "story2/AS-6 过往云烟__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "而自己的锤子则抵在祖拜尔的胸前，他胸腔的宝石上蔓延出了细长的裂纹。",
+     "src": "story2/AS-9 向过去告别__END.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "佩佩，看在我是你祖宗的分上，帮个忙好吗？",
+     "src": "story2/AS-9 向过去告别__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "娜仁图亚",
+   "kind": "绑匪变恩人",
+   "strength": 1,
+   "summary": "本想绑她换赎金，最后把溺水的她捞上来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "娜仁图亚",
+     "q": "很好，她是帕夏的女儿，此次绑架要是做得不够干净，后面可是一屁股的麻烦。",
+     "src": "story2/AS-1 节前热身__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "可就在娜仁图亚扬起手准备将针剂刺向女孩的瞬间，她的手突然被人捉住",
+     "src": "story2/AS-2 馆中特别行动__END.wiki"
+    },
+    {
+     "who": "娜仁图亚",
+     "q": "要不是我向外游的时候遇上了她，她估计就交待在里面了。",
+     "src": "story2/AS-9 向过去告别__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "娜仁图亚",
+   "b": "祖拜尔",
+   "kind": "守约人和梦魇",
+   "strength": 1,
+   "summary": "他等了近千年的梦魇后人，把他卖了换金条",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "祖拜尔",
+     "q": "……她应该看懂我的暗示了吧？娜仁图亚，如果她真的是梦魇后人……",
+     "src": "story2/AS-5 文物也上班__END.wiki"
+    },
+    {
+     "who": "娜仁图亚",
+     "q": "近期正在博物馆展出的古尸……沙阿时代的无名将领。",
+     "src": "story2/AS-5 文物也上班__END.wiki"
+    },
+    {
+     "who": "娜仁图亚",
+     "q": "那个老东西还想指使我给他跑腿？抱歉，永别了！",
+     "src": "story2/AS-5 文物也上班__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "娜仁图亚",
+   "b": "阿雅妮",
+   "kind": "首领与手下",
+   "strength": 1,
+   "summary": "救下她收作手下，临走托博物馆多关照她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "阿雅妮凑近说：“这个老大能吓走一群裂兽欸，将来肯定有出息。”",
+     "src": "ops2/娜仁图亚.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "娜仁图亚女士，您说希望把“优待阿雅吉和阿雅妮”写进馆规",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    },
+    {
+     "who": "阿雅妮",
+     "q": "嘿，娜仁图亚，特别特别想你的时候，我们会往河里丢金币的。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "娜仁图亚",
+   "b": "阿雅吉",
+   "kind": "首领与手下",
+   "strength": 1,
+   "summary": "从沙盗手里救下她，她却迷路误了绑架",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "那个红头发疯子把我们从沙盗手里抢出来，就是为了再卖给其他沙盗！",
+     "src": "ops2/娜仁图亚.wiki"
+    },
+    {
+     "who": "娜仁图亚",
+     "q": "阿雅吉，我已经到了，为什么我没在门前看到你？",
+     "src": "story2/AS-2 馆中特别行动__BEG.wiki"
+    },
+    {
+     "who": "娜仁图亚",
+     "q": "我可没丢下她们，只是那两个最傻的小孩也终于找到去处了。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "祖拜尔",
+   "b": "衡沙",
+   "kind": "赎罪",
+   "strength": 1,
+   "summary": "归还宝石，替带路害他被剖胸的祖先赎罪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "拉恕尔",
+     "q": "一位失去双手的宝石工匠主动找上王酋军，提出要为他们引路。",
+     "src": "story2/AS-6 过往云烟__BEG.wiki"
+    },
+    {
+     "who": "拉恕尔",
+     "q": "祖拜尔先生，我想知道这些全部加起来，能否比一个罪人的灵魂更沉？",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "感谢你归还的宝石，让我回忆起更多往事。",
+     "src": "story2/AS-6 过往云烟__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "祖拜尔",
+   "b": "祖拜尔的姐姐",
+   "kind": "姐弟",
+   "strength": 1,
+   "summary": "她只愿他快乐，他去守宝库，没见上最后一面",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "温柔的女人",
+     "q": "祖拜尔，我只想你能快乐，除此外，别无所求。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "直到离世，她都没有等到，而我，也没来得及去见她最后一面。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "姐姐死后，只有父亲的虚影陪同我继续走下去。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "祖拜尔",
+   "b": "路加萨尔古斯",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "受父亲所托守宝库近千年，等梦魇来取",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安静的青年",
+     "q": "父亲在离开前，将那座藏满世间珍奇的宝库地址告诉了我，他让我等待梦魇的后裔",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "父亲离去后，我将他的衣冠冢修建在他的宝库最深处，这间宝库亦是他的陵寝。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "路加萨尔古斯",
+   "b": "哈兰杜汗",
+   "kind": "对手变同路",
+   "strength": 1,
+   "summary": "大战一场后邀他南下，两人一同失踪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安静的青年",
+     "q": "那位梦魇……当父亲与他战斗的时候，兵器相接，所击出的火花点燃了父亲瞳孔中的火焰。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "温柔的女人",
+     "q": "父亲他打算邀请哈兰杜汗一同挥师南下，去挑战那里的无形之敌。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "从出生到即位，再到与哈兰杜汗一同消失在焚风热土",
+     "src": "ops2/佩佩.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-16"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "没写"
+   ]
+  },
+  {
+   "a": "路加萨尔古斯",
+   "b": "祖拜尔的姐姐",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "用笔记下他的言行，到死也没等到他回来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "温柔的少女",
+     "q": "父亲认可了我的想法，他承诺会为我提供帮助。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "安静的青年",
+     "q": "姐姐，你选择了用笔记下父亲的一言一行来缅怀他的离去，而我选择守护他留下的一切。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "姐姐一直坚信，父亲终究有天会回来。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "衡沙",
+   "b": "米奥",
+   "kind": "兽主和小人类",
+   "strength": 1,
+   "summary": "挑中他当“宠物”陪聊，分别时舍不得他走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "米奥称，它住进交易所，只是因为想养一个宠物陪自己聊天，然后挑中了我。",
+     "src": "ops2/衡沙.wiki"
+    },
+    {
+     "who": "米奥",
+     "q": "拉恕尔呀，你都要走了，真的不能让我表演一次吗？",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    },
+    {
+     "who": "沃奥",
+     "q": "它只是舍不得你，拉恕尔。你不用被它拖延脚步。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莎草",
+   "b": "莎草的父亲",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "从小替她安排一切，她最后辞职去远行",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莎草",
+     "q": "从升学到工作，我一直都顺从着父亲的安排，不曾想过离开家乡。",
+     "src": "ops2/莎草__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当莎草犯错的时候，她的父亲就会一言不发地将其带进那间只有书的禁闭室。",
+     "src": "ops2/莎草.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "哈哈，父亲不会喜欢我这个决定的。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "艾丝黛尔",
+   "b": "丹尼·奇普",
+   "kind": "保育员和实验体",
+   "strength": 1,
+   "summary": "偷偷放走她，她以为自己被扔掉",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "丹尼·奇普",
+     "q": "如果有人带着这样的女孩上门找你，帮我照顾她。",
+     "src": "ops2/艾丝黛尔.wiki"
+    },
+    {
+     "who": "艾丝黛尔",
+     "q": "丹尼·奇普，是他把我扔出去的。明明之前，每天早上都隔着玻璃对我说“早上好，我的公主”",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当晚，丹尼来到锈笼的酒馆，把实验体75号的照片交给了他。",
+     "src": "ops2/艾丝黛尔.wiki"
+    }
+   ],
+   "note": "实验体要被销毁那晚，他把她的照片托给酒馆老板；说他是故意放走她，由此推出。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-35"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "没写"
+   ]
+  },
+  {
+   "a": "泡泡",
+   "b": "泡泡爸爸",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "骗她来特训，其实是送来治病",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "泡泡的父亲用“进行特训”的借口将泡泡带到罗德岛",
+     "src": "ops2/泡泡.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "“至少在这里，她以后能活得更开心。”当她父亲说出这样的话语时",
+     "src": "ops2/泡泡.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "塞拉托部族的勇士侧过脖子，给自己的小女儿看他新纹上的纹身。",
+     "src": "story2/泡泡__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斑点",
+   "b": "博尔努准将",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "被父亲安排去当兵，他临阵逃走，离开了家",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斑点",
+     "q": "那支部队其实蠢透了，当年我乖乖听老头子安排去那里受罪",
+     "src": "story2/斑点__干员密录__1.wiki"
+    },
+    {
+     "who": "斑点",
+     "q": "要是当时没跑，说不定老头子会对我刮目相看的。",
+     "src": "story2/斑点__干员密录__1.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "不愿服从的他因此逐渐封闭了自己的内心，说话变得具有攻击性，并最终逃离了那个家。",
+     "src": "ops2/斑点.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-42"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "暴雨",
+   "b": "阿诺",
+   "kind": "军中朋友",
+   "strength": 1,
+   "summary": "被她下令绑住，挣脱后仍拿盾护她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿诺",
+     "q": "我把它给你，你保护我不被欺负，可以吗？",
+     "src": "story2/暴雨__干员密录__1.wiki"
+    },
+    {
+     "who": "暴雨",
+     "q": "那我愿意为了阿诺……承担一切的后果。",
+     "src": "story2/暴雨__干员密录__1.wiki"
+    },
+    {
+     "who": "暴雨",
+     "q": "但是阿诺是我的朋友，所以",
+     "src": "story2/暴雨__干员密录__1.wiki"
+    }
+   ],
+   "note": "档案写她后来被唯一的好友出卖，没写名字，多半就是阿诺。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-15"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "暴雨",
+   "b": "阿卜大叔",
+   "kind": "长辈",
+   "strength": 1,
+   "summary": "倒转刀身自尽，托她带兵牌回家",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老队长",
+     "q": "当初你妈妈把你交给我的时候，我就劝过她。",
+     "src": "story2/暴雨__干员密录__1.wiki"
+    },
+    {
+     "who": "阿卜大叔",
+     "q": "你保护战友，在乎朋友，还记挂着我这个没用的老家伙。",
+     "src": "story2/暴雨__干员密录__1.wiki"
+    },
+    {
+     "who": "阿卜大叔",
+     "q": "不要有负担，我们总得留个人回去带个信。",
+     "src": "story2/暴雨__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-14"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "异客",
+   "b": "慑砂",
+   "kind": "复仇者之间",
+   "strength": 1,
+   "summary": "递线索引他去查，逼问他能为复仇做到哪步",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "慑砂",
+     "q": "送上一份情报，看着我在你的引诱下，一次次忙得四处乱转，最后落得一场空。",
+     "src": "story2/慑砂__干员密录__1.wiki"
+    },
+    {
+     "who": "慑砂",
+     "q": "但我和你的选择……不会一样。",
+     "src": "story2/慑砂__干员密录__1.wiki"
+    },
+    {
+     "who": "异客",
+     "q": "慑砂还是个年轻人。当然，我也只比他虚长几岁，但他的隐忍稍显笨拙，他的怨恨也不够坚决",
+     "src": "ops2/异客__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "异客",
+   "b": "老伊辛",
+   "kind": "长辈",
+   "strength": 1,
+   "summary": "老伊辛在黑市照应他十多年，后来消失在黄沙里",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾利奥特",
+     "q": "我不是个忘恩负义的人，你是我的长辈，这十多年来，我靠你才能活下来。",
+     "src": "story2/WD-ST-2 异乡来客__NBT.wiki"
+    },
+    {
+     "who": "老伊辛",
+     "q": "去吧，孩子，去点一把火，去完成你的复仇。",
+     "src": "story2/WD-ST-2 异乡来客__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "凯尔希给了我这个机会，老伊辛赐予了我这个能力",
+     "src": "ops2/异客.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "异客",
+   "b": "索恩教授",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "背着老师的尸体逃命，多年后烧镇当作火葬",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "他想，他连为恩师的遗体进行一场火葬的力量都没有，这令他陷入刹那哀思。",
+     "src": "story2/WD-1 赤角小镇之围__BEG.wiki"
+    },
+    {
+     "who": "“沙卒”",
+     "q": "只是一场迟到的火葬。",
+     "src": "story2/WD-5 沁礁之地__BEG.wiki"
+    },
+    {
+     "who": "异客",
+     "q": "艾利奥特，父母早逝，唯一敬爱的恩师死在了萨尔贡",
+     "src": "ops2/异客__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-38"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "异客",
+   "b": "伊巴特王酋",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "把他当最后一个猎物，烧死在赤角小镇",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“沙卒”",
+     "q": "伊巴特王酋会在下周途经赤角小镇，呵，多么幽默的命运。",
+     "src": "story2/WD-ST-2 异乡来客__NBT.wiki"
+    },
+    {
+     "who": "“沙卒”",
+     "q": "除了你们和我，没有人知道王酋的死和我有关。",
+     "src": "story2/WD-5 沁礁之地__BEG.wiki"
+    },
+    {
+     "who": "慑砂",
+     "q": "三年前，伊巴特王酋在旅途中死于一场大火，那场大火烧光了整座城镇",
+     "src": "story2/WD-5 沁礁之地__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "慑砂",
+   "b": "慑砂的兄长",
+   "kind": "手足",
+   "strength": 1,
+   "summary": "哥哥死在实验室，他隐姓埋名追查",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "他只想追寻着自己那优秀的兄长不断前进",
+     "src": "ops2/慑砂.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "某次实验事故引起的爆炸却让兄弟二人天人永隔。",
+     "src": "ops2/慑砂.wiki"
+    },
+    {
+     "who": "慑砂",
+     "q": "那我也要……得知真相。何况这也不是那些人踩着我兄长的死往上升官的理由吧？",
+     "src": "story2/WD-5 沁礁之地__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "狮蝎",
+   "b": "戴白面罩的队长",
+   "kind": "招揽的人",
+   "strength": 1,
+   "summary": "拿止痛药劝走投无路的她加入队伍",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "戴白色面罩的人",
+     "q": "你的矿石病都发展到现在的地步了，你还觉得自己能正常地在市集上打工，从别人手里换来食物？",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    },
+    {
+     "who": "戴白色面罩的人",
+     "q": "我的队伍恰好可以接纳你这样的怪物。",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    },
+    {
+     "who": "惊慌的曼提柯女孩",
+     "q": "明明早就知道……队长，是在说谎",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "达格达",
+   "b": "铅踝",
+   "kind": "翻脸又并肩",
+   "strength": 1,
+   "summary": "拍肩安慰哭着的她，转身又制住她替人夺剑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "年长的雇佣兵轻轻地拍了拍达格达的肩膀。",
+     "src": "story2/11-16 荣光猎场__END.wiki"
+    },
+    {
+     "who": "达格达",
+     "q": "雇佣兵，我们刚刚一起哀悼了死于背叛的英雄。",
+     "src": "story2/11-17 回答我__END.wiki"
+    },
+    {
+     "who": "铅踝",
+     "q": "而且，我们和达格达小姐她们在那个墓穴里并肩作战了。",
+     "src": "story2/11-21 不可避免__NBT.wiki"
+    }
+   ],
+   "note": "蒸汽骑士醒来后他取消任务，和她们一起突围，又觉得欠了人情，留下来帮自救军。",
+   "src_parts": [
+    "recheck",
+    "sargon-3-12"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "铅踝",
+   "b": "安",
+   "kind": "旧佣兵同伴",
+   "strength": 1,
+   "summary": "他脚伤走不动，她说队伍不会为他放慢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铅踝",
+     "q": "安，告诉我，你也是这么想的吗？",
+     "src": "story2/铅踝__干员密录__1.wiki"
+    },
+    {
+     "who": "冷静的女声",
+     "q": "别这样，你也清楚不是吗？队伍不可能为了你放慢脚步，我们都有任务需要完成。",
+     "src": "story2/铅踝__干员密录__1.wiki"
+    },
+    {
+     "who": "冷静的女声",
+     "q": "谁都料不到未来的事……托特尔。来年春天，或许我们会返回，或许那时情况又会不一样，别太丧气。",
+     "src": "story2/铅踝__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-05"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "没写"
+   ]
+  },
+  {
+   "a": "红隼",
+   "b": "红隼的首领",
+   "kind": "养育",
+   "strength": 1,
+   "summary": "首领捡回她、教她用刀，灭族时血滴在她额上",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "首领在路上救下了四处流浪的红隼，之后又教导她如何成为一位勇敢、强壮的战士。",
+     "src": "ops2/红隼.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "并亲手给红隼刻上了象征“守护”的“齿痕”。",
+     "src": "ops2/红隼.wiki"
+    },
+    {
+     "who": "红隼",
+     "q": "那场战争夺走了几乎所有族人的命，战友用脊背挡住攻击，首领的血滴在我的额头上",
+     "src": "ops2/红隼__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红隼",
+   "b": "蒂拉拉",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "教她画齿痕，为护她背上挨了一刀",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红隼",
+     "q": "蒂拉拉不是跟班，是我的学徒。",
+     "src": "story2/红隼__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她转头面向蒂拉拉的时候，这个人举刀砍向了她的后背。",
+     "src": "story2/红隼__干员密录__1.wiki"
+    },
+    {
+     "who": "蒂拉拉",
+     "q": "不，红隼姐，我的意思是，我想画出我们看到的一切。",
+     "src": "story2/红隼__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "哈蒂娅",
+   "b": "哈蒂娅的父亲",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "盼她回萨尔贡重建部族，她碰壁后真去了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "哈蒂娅的父亲",
+     "q": "哈蒂娅，我还是希望有一天你能回到萨尔贡去。",
+     "src": "story2/哈蒂娅__干员密录__1.wiki"
+    },
+    {
+     "who": "哈蒂娅",
+     "q": "就算这么说，我们也已经离开萨尔贡太久了，爸爸。",
+     "src": "story2/哈蒂娅__干员密录__1.wiki"
+    },
+    {
+     "who": "哈蒂娅",
+     "q": "在行动前不要怀疑最后能否成功，爸爸，你曾经这么跟我说过。",
+     "src": "story2/哈蒂娅__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-44"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "菲莱",
+   "b": "菲莱的神官长",
+   "kind": "养育",
+   "strength": 1,
+   "summary": "神官长在沙漠捡回她，力排众议收留，起名菲莱",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "但神官长还是力排众议收留了她，并为她起名“菲莱”——在古老的经文里，这个词语意为“永不消退的绿洲”。",
+     "src": "ops2/菲莱.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她独自一人艰难地行走在黄沙中，在干渴让她觉得大地与天空都变得颠倒模糊时，是神庙的神官长发现了她。",
+     "src": "ops2/菲莱.wiki"
+    },
+    {
+     "who": "神官长",
+     "q": "你也一样呀，菲莱，你也能够带来生机。不然我们要怎么好好地站在这里呢？",
+     "src": "story2/菲莱__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "菲莱",
+   "b": "阿依莎",
+   "kind": "朋友",
+   "strength": 1,
+   "summary": "被她问为何总退后，当夜出手除了蝗灾",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿依莎",
+     "q": "菲莱，我想不明白……你为什么总是这样退后一步？",
+     "src": "story2/菲莱__干员密录__1.wiki"
+    },
+    {
+     "who": "阿依莎",
+     "q": "菲莱，生命没你想的那么脆弱。",
+     "src": "story2/菲莱__干员密录__1.wiki"
+    },
+    {
+     "who": "阿依莎",
+     "q": "可实际上你就是救了我，而且解决了那只源石蝗虫呀？",
+     "src": "story2/菲莱__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "钼铅",
+   "b": "Basalt_Moon",
+   "kind": "网友",
+   "strength": 1,
+   "summary": "见她想放弃，塞给她药剂，拉她接着探矿",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "穆丽儿没再继续说些什么，只是从口袋中摸出一管药剂，塞到BM的手里",
+     "src": "story2/钼铅__干员密录__1.wiki"
+    },
+    {
+     "who": "穆丽儿",
+     "q": "要不要接我的委托——探矿的委托，粉丝小姐？",
+     "src": "story2/钼铅__干员密录__1.wiki"
+    },
+    {
+     "who": "“Basalt_Moon”",
+     "q": "说实话，我没想到，注意到我撤回的那条信息的人，以及最后陪我走这一趟的人会是你。",
+     "src": "story2/钼铅__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "没写"
+   ]
+  },
+  {
+   "a": "重岳",
+   "b": "何昔安",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "在萨尔贡教过他一招，他用这招帮着守玉门",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "萨尔贡打扮的游客",
+     "q": "那位宗师当年游历到萨尔贡，确实教过我，但只教了这一招",
+     "src": "story_text/WB-8 旷古之晤__END.wiki"
+    },
+    {
+     "who": "萨尔贡打扮的游客",
+     "q": "我当然清楚。那位宗师教我武功的时候亲自告诉我的，在萨尔贡。",
+     "src": "story_text/WB-ST-1 忽梦少年事__NBT.wiki"
+    }
+   ],
+   "note": "他只说“那位宗师”，玉门人口中的宗师就是重岳；“何昔安”这个名字是客栈掌柜叫出来的。",
+   "src_parts": [
+    "recheck",
+    "sargon-3-33"
+   ],
+   "checked": true,
+   "cross": [
+    "炎",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "摆渡人",
+   "b": "娜仁图亚",
+   "kind": "想收的手下",
+   "strength": 2,
+   "summary": "前沙盗想拉恨萨尔贡的他入伙，没拉成",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "至于干员娜仁图亚曾盛情邀请赞索斯同去沙漠抢劫萨尔贡商队的事，始终只是一则传闻",
+     "src": "ops2/摆渡人.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "只可惜他不愿意做我手下，不过我不会放弃的！",
+     "src": "ops2/摆渡人.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-27"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "鸿雪",
+   "b": "真理",
+   "kind": "作者与读者",
+   "strength": 2,
+   "summary": "真理读她的书，问她想不想回乌萨斯，她不肯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "请说吧，真理。我很高兴能遇到你这样敏锐的读者，怎么会觉得冒犯呢。",
+     "src": "ops2/鸿雪.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "鸿雪小姐，做个假设，仅仅是个假设——为了您在文学上能更进一步，假如有机会的话，您想回乌萨斯看看吗？",
+     "src": "ops2/鸿雪.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-04"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "刻俄柏",
+   "b": "泡泡",
+   "kind": "玩伴",
+   "strength": 2,
+   "summary": "争爸爸和火神大姐谁更强，争到动手推",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "泡泡有许多朋友，其中关系最好的，是刻俄柏。",
+     "src": "ops2/泡泡.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "泡泡和刻俄柏进行例行活动“爸爸和火神大姐谁更强”时有时会因为双方太过投入而发生肢体冲突",
+     "src": "ops2/泡泡.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-13"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "星极",
+   "b": "特米米",
+   "kind": "拿主意的姐姐",
+   "strength": 2,
+   "summary": "劝她把背着的宝贝摆进宿舍，她照做了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "路过的黎博利",
+     "q": "那么，好好布置一下宿舍，把它变成仅属于你的展馆，会不会更好呢。",
+     "src": "story2/特米米__干员密录__1.wiki"
+    },
+    {
+     "who": "特米米",
+     "q": "嘿嘿，多亏了星极姐姐给我出的点子，最近感觉多了许多想做的和能做的事。",
+     "src": "story2/星极__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-12"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "宴",
+   "b": "嘉维尔",
+   "kind": "带她去度假的人",
+   "strength": 2,
+   "summary": "听她说能度假才跟来，带人袭村被她喝住",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "宴",
+     "q": "比起这个，嘉维尔，说好的这里适合度假呢！",
+     "src": "story2/RI-5 各有所长__END.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "喂，宴，你这家伙在干什么啊！",
+     "src": "story2/RI-5 各有所长__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "higashi-2-09"
+   ],
+   "checked": true,
+   "cross": [
+    "东",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "蓝毒",
+   "b": "特米米",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "借时装杂志给她看，听她诉苦，约她试衣服",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特米米",
+     "q": "请问是蓝毒姐姐吗，我叫特米米。",
+     "src": "story2/特米米__干员密录__1.wiki"
+    },
+    {
+     "who": "蓝毒",
+     "q": "我想带特米米去试一下衣服，您要是方便的话——",
+     "src": "story2/特米米__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-1-33"
+   ],
+   "checked": true,
+   "cross": [
+    "伊比利亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "里底娅",
+   "b": "缇缇",
+   "kind": "合作者",
+   "strength": 2,
+   "summary": "推她接手建神殿，又请她替揭露殖民的论文背书",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "里底娅",
+     "q": "除非您愿意正式参与神殿的重建工作，成为负责人，那所有问题说不定都能迎刃而解。",
+     "src": "story2/ME-3 无解的谜题__BEG.wiki"
+    },
+    {
+     "who": "缇缇",
+     "q": "她来找我，是想让我在那特刊上，以一个萨尔贡人的身份写导读，给论文材料的真实性做背书",
+     "src": "story2/ME-ST-3 无法再一次踏入的河__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "缇缇",
+   "b": "墨格斯",
+   "kind": "恨萨尔贡的老兵",
+   "strength": 2,
+   "summary": "他当众说没法和她共事，扔下没刻字的陶片",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "颓丧的男人",
+     "q": "我没法跟一个萨尔贡人有说有笑地共事。",
+     "src": "story2/ME-3 无解的谜题__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "缇缇意识到，他对萨尔贡人的厌恶之深，让他甚至不屑于参与这个环节，刻下反对的意见。",
+     "src": "story2/ME-3 无解的谜题__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-22"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "缇缇",
+   "b": "贝赫努",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "副使架空她，想拿假琴蒙混过去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝赫努",
+     "q": "既然如此，在你苦思冥想的这段时间里，我就代行梅捷缇克缇小姐的职权，替你处理萨尔贡大使本应该处理的工作好了",
+     "src": "story2/ME-5 汇流__BEG.wiki"
+    },
+    {
+     "who": "缇缇",
+     "q": "贝赫努，你想用假琴进行交换仪式？",
+     "src": "story2/ME-5 汇流__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "里底娅",
+   "b": "贝赫努",
+   "kind": "施压的副使",
+   "strength": 2,
+   "summary": "拿两国邦交施压，逼她把盗琴师徒投进死牢",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "贝赫努",
+     "q": "萨尔贡的帕夏们习惯了靠征服和实力解决问题，最好不要给他们一个发怒的理由，你觉得呢？",
+     "src": "story2/ME-5 汇流__BEG.wiki"
+    },
+    {
+     "who": "文职人员",
+     "q": "那位大使先生向里底娅小姐施压，可能等交换仪式结束就会正式宣判，向雅赛努斯民众通告那两个人的叛国罪名。",
+     "src": "story2/ME-5 汇流__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-35"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "艾丝黛尔",
+   "b": "调香师",
+   "kind": "照料",
+   "strength": 2,
+   "summary": "用“家的味道”帮她放松，劝她多和人聊天",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "调香师",
+     "q": "也只有这种气味对你最有效，能让你放松。",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "艾丝黛尔",
+     "q": "博士和莱娜小姐都希望我能多和人交流",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-18"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "铸铁",
+   "b": "泡泡",
+   "kind": "陪练",
+   "strength": 2,
+   "summary": "练到她没力气还不放人，泡泡只好躲起来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铸铁",
+     "q": "坚雷小姐让我看管你一整天，我有这个责任。",
+     "src": "story2/铸铁__干员密录__1.wiki"
+    },
+    {
+     "who": "泡泡",
+     "q": "丰蹄姐姐，我，我没有力气了",
+     "src": "story2/铸铁__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-12"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "埃拉托",
+   "b": "燧石",
+   "kind": "取材",
+   "strength": 2,
+   "summary": "为写诗向她问英雄事迹，被她叫去揍沙袋",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "埃拉托",
+     "q": "燧石小姐，不，能征善战的勇士啊！你的经历一定非同凡响，我想要了解你的英雄事迹",
+     "src": "story2/埃拉托__干员密录__1.wiki"
+    },
+    {
+     "who": "燧石",
+     "q": "对了，埃拉托，要来打架吗？",
+     "src": "story2/埃拉托__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-06"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "缇缇",
+   "b": "阿斯帕齐娅",
+   "kind": "博物馆里帮过忙",
+   "strength": 2,
+   "summary": "给她看不公开的藏品，她帮忙写展厅改建文书",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿斯帕齐娅",
+     "q": "梅捷缇克缇女士的慷慨使我得以浏览诸多非公开藏品",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    },
+    {
+     "who": "阿斯帕齐娅",
+     "q": "在帮助她们写完改建米诺斯展厅的文书之后，我在这里已经没有更多能做的事情。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-03"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "慑砂",
+   "b": "杜林",
+   "kind": "临时搭档",
+   "strength": 2,
+   "summary": "合力停下失控机甲，守着累睡着的她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "慑砂",
+     "q": "好吧，看在我们刚刚并肩激战的情分上，要让我听你倾诉也不是不可以",
+     "src": "story2/杜林__干员密录__1.wiki"
+    },
+    {
+     "who": "巡林者",
+     "q": "那个叫慑砂的小伙子一直就坐在这边上守着，说是欠你一个人情",
+     "src": "story2/杜林__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-09"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "泡泡",
+   "b": "泡普卡",
+   "kind": "玩伴",
+   "strength": 2,
+   "summary": "拿夹心饼干哄她摘下眼罩，看她的眼睛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泡泡",
+     "q": "那就让我看看呗，就看一眼，好不好？看一眼就戴上，绝对不会出问题的。",
+     "src": "story2/泡普卡__干员密录__1.wiki"
+    },
+    {
+     "who": "泡普卡",
+     "q": "等病养好了第一个就给泡泡看。",
+     "src": "story2/泡普卡__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-30"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "狮蝎",
+   "b": "安赛尔",
+   "kind": "劝她留下的医生",
+   "strength": 2,
+   "summary": "隔着门介绍罗德岛，说动了不肯吃喝的她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "安赛尔",
+     "q": "我们真的很想帮助你……不过你不愿意接受的话，我们也不会强求。",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    },
+    {
+     "who": "惊慌的曼提柯女孩",
+     "q": "不要走……我可以证明自己……",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-25"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "特米米",
+   "b": "森蚺",
+   "kind": "对手，后来同盟",
+   "strength": 2,
+   "summary": "争过大酋长，后来一起给嘉维尔撑腰",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特米米",
+     "q": "没错，如果不是祖玛玛你忽然杀出来，原本应该是由我来成为大酋长的！",
+     "src": "story2/RI-9 走出密林__BEG.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "特米米是自愿的，而如果她不做，我也会这么做。",
+     "src": "story2/IC-6 战逃反应__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "特米米",
+   "b": "依娜姆",
+   "kind": "教外语的老师",
+   "strength": 2,
+   "summary": "教她萨尔贡语，又替她接下王酋的差事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "依娜姆",
+     "q": "她就是靠这些书学的萨尔贡语和对外界的知识的，啊，当然基础是我教她的。",
+     "src": "story2/RI-5 各有所长__END.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "比起让特米米从罗德岛回来，由我这个一直留在阿卡胡拉的人来做王酋更加合适，不是吗？",
+     "src": "story2/IC-6 战逃反应__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "森蚺",
+   "b": "依娜姆",
+   "kind": "同乡",
+   "strength": 2,
+   "summary": "依娜姆给她找机械书，后来托她设计新聚落",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森蚺",
+     "q": "我拜托依娜姆帮我寻找和机械有关的书籍，开始学习萨尔贡语和机械知识。",
+     "src": "story2/RI-8 嘉维尔之拳__BEG.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "所以说，祖玛玛，提亚卡乌的聚落能不能和杜林人的一较高下，可就全看你了。",
+     "src": "story2/森蚺__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "森蚺",
+   "b": "黛柯绮·银币",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "教她把机器人当朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "黛柯绮·银币",
+     "q": "祖玛玛，你说得对，我应该试着和它们“交流”。",
+     "src": "story2/IC-4 “大水坑”__BEG.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "黛柯绮，你是这些小家伙的“家长”。",
+     "src": "story2/IC-4 “大水坑”__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "森蚺",
+   "b": "鸿雪",
+   "kind": "聊过心里话",
+   "strength": 2,
+   "summary": "鸿雪找地图时讲起身世，请她搬去地下，她不肯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿芙朵嘉",
+     "q": "所以，等到杜林在地下重建自己的城市后，我想邀请你们从一无所有的雨林中搬迁到地下来。",
+     "src": "story2/IC-7 生活之道__BEG.wiki"
+    },
+    {
+     "who": "森蚺",
+     "q": "我没有否定你的想法啊，阿芙朵嘉。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "燧石",
+   "b": "嘉维尔",
+   "kind": "想打的对手",
+   "strength": 2,
+   "summary": "要去拦她，输给煌后说对她没了兴趣",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "燧石",
+     "q": "在打败嘉维尔之前，先和你战一场吧。",
+     "src": "story2/RI-6 邂逅__BEG.wiki"
+    },
+    {
+     "who": "燧石",
+     "q": "嘉维尔，我对你失去兴趣了。你好像能和她交流，帮我告诉她，请指导我。",
+     "src": "story2/RI-6 邂逅__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "燧石",
+   "b": "森蚺",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "向她请战去拦嘉维尔，半路输给了煌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "燧石",
+     "q": "那就是不想。让我去阻止她。",
+     "src": "story2/RI-6 邂逅__BEG.wiki"
+    },
+    {
+     "who": "燧石",
+     "q": "祖玛玛这次和我出同一个任务？放心，我不会突然和她打起来的，我和她要决胜负，机会要多少有多少。",
+     "src": "ops2/燧石__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "燧石",
+   "b": "依娜姆",
+   "kind": "托付",
+   "strength": 2,
+   "summary": "受她托付守雨林，打发走帕夏的探子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "燧石",
+     "q": "要是他们有这么好解决，依娜姆就不会特地让我过来守着。",
+     "src": "story2/燧石__干员密录__1.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "那就好，看来你已经把那些人都打发走了？我就觉得交给你一定没问题。",
+     "src": "story2/燧石__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "燧石",
+   "b": "布洛卡",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "假打一架，骗走帕夏派来的探子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "燧石",
+     "q": "这么一来，那边的人才更容易相信我们这些野蛮人脑子里只有拳头吧。",
+     "src": "story2/燧石__干员密录__1.wiki"
+    },
+    {
+     "who": "贾维",
+     "q": "原本看你经常和布洛卡干架，还以为你会是那种直接冲上去，把人都揍翻的家伙呢。",
+     "src": "story2/燧石__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-2-36"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "叙拉古"
+   ]
+  },
+  {
+   "a": "鸿雪",
+   "b": "依娜姆",
+   "kind": "同病相怜",
+   "strength": 2,
+   "summary": "依娜姆自己也躲过权斗，劝她试着相信嘉维尔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "依娜姆",
+     "q": "阿芙朵嘉，其实我们是有些相似的。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "那么，或许你可以试着从相信她开始。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "鸿雪",
+   "b": "克罗绮·砖石",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "克罗绮酒后许诺，让她代自己跟地上人打交道",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克罗绮·砖石",
+     "q": "但是我不是对地上不了解嘛，我当时就说你会代替我和她打交道，然后我会从中学习。",
+     "src": "story2/IC-ST-2 失乐园__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "经际崖城商业代表克罗绮·砖石介绍来罗德岛考察，现作为狙击干员参与外勤任务。",
+     "src": "ops2/鸿雪.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "至简",
+   "b": "耶奇·地心",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "耶奇天天堵门催他修穹顶，后来自责逼太紧",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "？？？",
+     "q": "可地心那老家伙也实在是太烦了，每天就是堵着门唠唠叨叨",
+     "src": "story2/IC-1 沉浸式游览__END.wiki"
+    },
+    {
+     "who": "耶奇·地心",
+     "q": "看到他今天的样子，我忽然回过神来，或许，我之前逼他逼得有点太紧了，而我自己没有发现。",
+     "src": "story2/IC-8 金属气味__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "至简",
+   "b": "黛柯绮·银币",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "她爱在他花园午睡，派机器人去帮他逃",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "黛柯绮·银币",
+     "q": "因为斯第奇的花园很安静啊。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    },
+    {
+     "who": "黛柯绮·银币",
+     "q": "如果斯第奇想要逃，我会帮他逃。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "至简",
+   "b": "依娜姆",
+   "kind": "求助",
+   "strength": 2,
+   "summary": "在雨林讨水喝遇上她，夸大险情请她下地底",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "依娜姆",
+     "q": "斯第奇在我们这里住了一个月，有一天看见了那些正在折腾造火车的阿达克利斯人。",
+     "src": "story2/IC-1 沉浸式游览__END.wiki"
+    },
+    {
+     "who": "依娜姆",
+     "q": "虽然斯第奇极力渲染了一场危机……其实我主要还是为了满足一下自己的好奇心",
+     "src": "story2/IC-1 沉浸式游览__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "至简",
+   "b": "极境",
+   "kind": "背后推他一把的人",
+   "strength": 2,
+   "summary": "看出他自卑，教卡奇封住他的退路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "极境",
+     "q": "出于我也不知道的原因，斯第奇其实是比较自卑的。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    },
+    {
+     "who": "极境",
+     "q": "所以，斯第奇啊，你也该醒一醒了。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "极境",
+   "b": "卡奇·叙光",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "教他别再讲公平，去封住斯第奇的退路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "极境",
+     "q": "既然你喊我一声极境哥，那我这个做哥哥的，自然也要给你支两招。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    },
+    {
+     "who": "卡奇·叙光",
+     "q": "不会啊，极境哥，我很感谢你当时给我的建议。",
+     "src": "story2/IC-ST-2 失乐园__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-38"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "卡奇·叙光",
+   "b": "芬奇·画布",
+   "kind": "前后任",
+   "strength": 2,
+   "summary": "当过他的助手，辞职去寻他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "卡奇·叙光",
+     "q": "作为芬奇大师过去的助手，我比任何人都了解，他虽然是个十分豪放的人，但心底里其实非常关心斯第奇。",
+     "src": "story2/IC-7 生活之道__END.wiki"
+    },
+    {
+     "who": "卡奇·叙光",
+     "q": "其实，我一直都想去把芬奇大师找回来，只有他，才是我们这座城市真正的设计代表。",
+     "src": "story2/IC-9 穹顶之上__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "依娜姆",
+   "b": "克罗绮·砖石",
+   "kind": "生意伙伴",
+   "strength": 2,
+   "summary": "用比赛录像换来她点头炸滑梯",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "克罗绮·砖石",
+     "q": "如果你想说服我同意你们炸滑梯的计划，就拿出点真正能打动我的东西。",
+     "src": "story2/IC-3 奇谈怪论__BEG.wiki"
+    },
+    {
+     "who": "克罗绮·砖石",
+     "q": "依娜姆给我看的录像里，地上的比赛中有一个职位叫做主持人。",
+     "src": "story2/IC-4 “大水坑”__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "嘉维尔",
+   "b": "尤塔",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "他矿石病发作倒下，她当场急救，捡回一命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "尤塔",
+     "q": "她救了我的命，我可是恨不得现在立刻就挖穿地底去见见她，看她现在过得好不好。",
+     "src": "story2/IC-ST-2 失乐园__NBT.wiki"
+    },
+    {
+     "who": "嘉维尔",
+     "q": "不想让你哥哥死的话，就把他交给我，相信我。",
+     "src": "story2/RI-ST-1 悍将之心__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "路加萨尔古斯",
+   "kind": "先祖与后人",
+   "strength": 2,
+   "summary": "她小时候误入密室，听他的影像讲历史",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佩佩",
+     "q": "见到了一段沙阿的影像，但我对他毫无认知，只当他是一个试图与自己沟通的鬼魂。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    },
+    {
+     "who": "佩佩",
+     "q": "他告诉我，这些棺椁只是一段被掩埋在沙土中的历史。",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "佩佩的父亲",
+   "kind": "父女",
+   "strength": 2,
+   "summary": "答应等她的发现，却趁她外出送走弟弟",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佩佩",
+     "q": "可父亲不是和我说……他会等着看到我的发现再做决断吗？",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "阿娜特",
+     "q": "你父亲上书，希望使者提前到来。",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "佩佩",
+   "b": "现任万王之王",
+   "kind": "君臣",
+   "strength": 2,
+   "summary": "论文传开后，他派使者召她进黄金之城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "来自黄金之城的使者",
+     "q": "哈特谢普苏特，陛下希望您亲临黄金之城，为他讲述您在米纳特哈玛仪的经历。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    },
+    {
+     "who": "来自黄金之城的使者",
+     "q": "我想为陛下向您转达感激与赞赏，感激您为萨尔贡历史所添下的精彩一笔",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "娜仁图亚",
+   "b": "哈兰杜汗",
+   "kind": "先祖与后人",
+   "strength": 2,
+   "summary": "被验出是他的后人，宝库依旧约为她打开",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沃奥",
+     "q": "……祖拜尔，你没有找错，她的确是哈兰杜汗的后人。",
+     "src": "story2/AS-7 谁是宠物？__END.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "如果那位梦魇当真是哈兰杜汗的后裔，我将应沙阿之诺，为她打开宝库。",
+     "src": "story2/AS-6 过往云烟__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-15"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "没写"
+   ]
+  },
+  {
+   "a": "娜仁图亚",
+   "b": "衡沙",
+   "kind": "买卖",
+   "strength": 2,
+   "summary": "他放消息引她上门，她把祖拜尔卖给他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "宝石掮客",
+     "q": "刚刚宝石交易所的监管人放出消息，他手中有一块宝石亟待交易，各方面都符合您的描述。",
+     "src": "story2/AS-5 文物也上班__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "宝石交易所年轻的监管人神情复杂地看了她一眼，然后在巨大的镀金箱子前俯下身。",
+     "src": "story2/AS-5 文物也上班__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "衡沙",
+   "b": "莎草",
+   "kind": "引荐人",
+   "strength": 2,
+   "summary": "他来博物馆帮忙救城，后来她把他介绍给罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿娜特",
+     "q": "你们注意一下周围的声音，应该能找到拉恕尔的发条羽兽",
+     "src": "story2/AS-9 向过去告别__BEG.wiki"
+    },
+    {
+     "who": "衡沙",
+     "q": "感谢阿娜特女士促成此次合作，但我已经不是她口中“辉煌之城”的宝石贸易监管人。",
+     "src": "ops2/衡沙__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "衡沙",
+   "b": "沃奥",
+   "kind": "守着他的兽主",
+   "strength": 2,
+   "summary": "陪他守交易所，劝他别忘了自己时光有限",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沃奥",
+     "q": "拉恕尔，在寻找守护者宝石的同时，我希望你铭记，你的时光也很有限。",
+     "src": "story2/衡沙__干员密录__1.wiki"
+    },
+    {
+     "who": "沃奥",
+     "q": "它只是舍不得你，拉恕尔。你不用被它拖延脚步。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "米奥",
+   "b": "祖拜尔",
+   "kind": "兽主与仆从",
+   "strength": 2,
+   "summary": "他沉睡时帮他找宝石，又替他考验佩佩",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米奥",
+     "q": "如果我在你们的眼里还是过去的样貌，那我就得天天被抬出去游行，哪有时间帮你找宝石？",
+     "src": "story2/AS-ST-2 苏醒的城市__NBT.wiki"
+    },
+    {
+     "who": "祖拜尔",
+     "q": "米奥，请为我确认，她是否合格。",
+     "src": "story2/AS-6 过往云烟__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "米奥",
+   "b": "佩佩",
+   "kind": "考验",
+   "strength": 2,
+   "summary": "吞下她考验，又劝她别进黄金之城",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米奥",
+     "q": "这是祖拜尔为你设下的考验，只有通过，你才能见到他。",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "米奥",
+     "q": "蠢丫头，你以为去黄金之城做史官是什么好差事吗？",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "米奥",
+   "b": "祖拜尔的姐姐",
+   "kind": "兽主和小人类",
+   "strength": 2,
+   "summary": "她是它养的第一个人，它眼看她被割掉舌头",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米奥",
+     "q": "蠢丫头，我饲养的第一只小人类可是路加萨尔古斯的小女儿！",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    },
+    {
+     "who": "米奥",
+     "q": "我亲眼目睹那个可怜的女孩被自己的哥哥割掉了舌头！",
+     "src": "story2/AS-8 黄沙尽头__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "沃奥",
+   "b": "娜仁图亚",
+   "kind": "考验",
+   "strength": 2,
+   "summary": "验过她的血脉，又拖她入梦逼她走天途",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沃奥",
+     "q": "年轻的梦魇，请走入梦境——",
+     "src": "story2/AS-7 谁是宠物？__END.wiki"
+    },
+    {
+     "who": "沃奥",
+     "q": "她跳进地下水道深处，已经证明了自己的勇气，所以，我履行了对祖拜尔的承诺。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "米奥",
+   "b": "沃奥",
+   "kind": "同伴",
+   "strength": 2,
+   "summary": "一起守到祖拜尔安息，之后一个留一个走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米奥",
+     "q": "祖拜尔离开之后，我们的承诺也算是全部完成了吧。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    },
+    {
+     "who": "沃奥",
+     "q": "但我还是会留下来，因为现在这座城市活着。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "莎草",
+   "b": "埃里克森",
+   "kind": "仰慕",
+   "strength": 2,
+   "summary": "读着他的书辞职远行，要和他做笔友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿娜特",
+     "q": "我希望像埃里克森先生一样，去看看大地上其他的地方。",
+     "src": "story2/AS-ST-3 十字路口，再出发__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "经罗德岛博士介绍，愿意帮助您的，E.E.埃里克森",
+     "src": "ops2/莎草.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "至简",
+   "b": "森蚺",
+   "kind": "同行",
+   "strength": 2,
+   "summary": "自认设计比不过他，要造一座活的城市",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森蚺",
+     "q": "单论设计能力，我是无论如何也比不过斯第奇的。",
+     "src": "story2/森蚺__干员密录__1.wiki"
+    },
+    {
+     "who": "至简",
+     "q": "森蚺要是接受，那就随她去吧。我还挺想看看她怎么把我的设计搬上移动平台的。",
+     "src": "story2/森蚺__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "森蚺",
+   "b": "熔泉",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "出一趟任务互相打坏装备，成了朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "森蚺",
+     "q": "你之前也打坏了我的液压系统啊！",
+     "src": "story2/熔泉__干员密录__1.wiki"
+    },
+    {
+     "who": "熔泉",
+     "q": "祖玛玛，我的攻城弩MK30调试好了，来训练场！",
+     "src": "story2/熔泉__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-16"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "艾丝黛尔",
+   "b": "嘉维尔",
+   "kind": "同族",
+   "strength": 2,
+   "summary": "给她送伤员，却一直不敢跟她说话",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾丝黛尔",
+     "q": "因为工作的关系我会经常遇到她，但是，我一直没敢开口跟她说话",
+     "src": "story2/艾丝黛尔__干员密录__1.wiki"
+    },
+    {
+     "who": "艾丝黛尔",
+     "q": "那个，总是很活泼的医生，好像和我是同族人吧……虽然我挺想和她说说话的，但是……还是有点害怕她",
+     "src": "ops2/艾丝黛尔__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "特米米",
+   "b": "哈蒂娅",
+   "kind": "点醒",
+   "strength": 2,
+   "summary": "讲自己怎么追嘉维尔，点醒她先建营地",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特米米",
+     "q": "不过，哪怕是部落外面，没有见过的地方，我也很努力、很努力地走出来了。",
+     "src": "story2/哈蒂娅__干员密录__2.wiki"
+    },
+    {
+     "who": "哈蒂娅",
+     "q": "但我刚才遇见了特米米，听了她说的话我突然想清楚了，我还有家人和朋友在哥伦比亚。",
+     "src": "story2/哈蒂娅__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "泡泡",
+   "b": "嘉维尔",
+   "kind": "崇拜",
+   "strength": 2,
+   "summary": "被她摁住打针，反过来成了头号粉丝",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "嘉维尔不仅能摁住想跑的泡泡，还能顺便给她打针。",
+     "src": "ops2/泡泡.wiki"
+    },
+    {
+     "who": "泡泡",
+     "q": "哎呀我可是嘉维尔姐姐的头号粉丝，看到我盾牌里那个签名了吗，是亲笔签名哦！",
+     "src": "ops2/泡泡__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "暴雨",
+   "b": "慑砂",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "拦住慑砂，不让他拿私仇当筹码跟沙卒谈",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "暴雨",
+     "q": "慑砂，抱歉，你的个人诉求不能被算作筹码。",
+     "src": "story2/WD-5 沁礁之地__BEG.wiki"
+    },
+    {
+     "who": "暴雨",
+     "q": "慑砂，他不值得信任。",
+     "src": "story2/WD-5 沁礁之地__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-41"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "凯尔希",
+   "b": "老伊辛",
+   "kind": "互相帮忙",
+   "strength": 2,
+   "summary": "老伊辛安排她离境，她帮他想起忘掉的往事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老伊辛",
+     "q": "您可以在那里雇佣黑工和信使，他们会帮您伪造身份，顺利离开萨尔贡的国境。",
+     "src": "story2/WD-7 家园__BEG.wiki"
+    },
+    {
+     "who": "老伊辛",
+     "q": "是的……年龄让老伊辛混淆了许多记忆……您说对了……",
+     "src": "story2/WD-7 家园__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-37"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "狮蝎",
+   "b": "Stormeye",
+   "kind": "救人反被袭",
+   "strength": 2,
+   "summary": "给昏倒的她喂水，反被她跟上飞行器偷袭",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "Stormeye",
+     "q": "我给了她淡盐水，把她留在村落附近的阴凉处。",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    },
+    {
+     "who": "Stormeye",
+     "q": "如果不是她当时体能不足，我没有把握闪避她的袭击。",
+     "src": "story2/狮蝎__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-38"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "图耶",
+   "b": "纳吉尔",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "合伙骗镇长刨祖坟，给全镇挖出水",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "图耶",
+     "q": "不是报酬，我需要你帮我把它埋在我们昨天去的地方，记得去掉挂绳和银圈",
+     "src": "story2/图耶__干员密录__1.wiki"
+    },
+    {
+     "who": "图耶",
+     "q": "走吧，纳吉尔，我们要做的事情已经结束了。",
+     "src": "story2/图耶__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-04"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "阿勒黛",
+   "b": "铅踝",
+   "kind": "雇主与佣兵",
+   "strength": 2,
+   "summary": "受雇帮她从王陵带走诸王之息，半路取消",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铅踝",
+     "q": "我们的任务是协助这位阿勒黛小姐从诸王长眠之所带走这把剑。",
+     "src": "story2/11-17 回答我__END.wiki"
+    },
+    {
+     "who": "阿勒黛",
+     "q": "好啦，我该走了，铅踝先生和雇佣兵们在等我，我们得再确认一遍行动路线。",
+     "src": "story2/11-10 异路相对__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-13"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "铅踝",
+   "b": "智者侍从",
+   "kind": "发小",
+   "strength": 2,
+   "summary": "写词让他扮“智者”，赚游客的钱",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "智者侍从",
+     "q": "或许在大家眼里我是个油滑的家伙，但你和我一起长大，我不会骗你。",
+     "src": "story2/铅踝__干员密录__2.wiki"
+    },
+    {
+     "who": "智者侍从",
+     "q": "喂，他说的话可都是我胡写的，托特尔。",
+     "src": "story2/铅踝__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红隼",
+   "b": "阿蜜",
+   "kind": "战友",
+   "strength": 2,
+   "summary": "刚来就跟她打一架，又一起造了喷泉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "她看了看自己的胳膊，那次和阿蜜打架并没有给她留下任何一道伤疤。",
+     "src": "story2/红隼__干员密录__2.wiki"
+    },
+    {
+     "who": "首领",
+     "q": "她是担心再被出卖，但她这样做不对，我会去教训她——让她全程给你打下手造那座喷泉，不许有一句怨言",
+     "src": "story2/红隼__干员密录__2.wiki"
+    }
+   ],
+   "note": "部落后来被王酋的军队攻破，只剩红隼一个人。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "红隼",
+   "b": "矿场的孩子们",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "教他们刀法复仇，他们全都死了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "红隼",
+     "q": "我曾收留过一群因战争失去一切的孩子，他们为了复仇，恳求我将刀法传授给他们，我答应了，他们也成功了，不过是以生命为代价",
+     "src": "ops2/红隼__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "但她低估了复仇会付出的代价，这些孩子全部死在了行动里。她目睹了这一惨剧",
+     "src": "ops2/红隼.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "哈蒂娅",
+   "b": "莎草",
+   "kind": "老师",
+   "strength": 2,
+   "summary": "教她诵读文书，帮她过了王酋的试炼",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "文书诵读，阿娜特小姐教授过的技巧，全部都派上了用场。",
+     "src": "ops2/哈蒂娅.wiki"
+    }
+   ],
+   "note": "阿娜特是莎草的本名。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "哈蒂娅",
+   "b": "塞尔玛",
+   "kind": "街区里的朋友",
+   "strength": 2,
+   "summary": "劝她留在街区没成，后来写信讲那里的事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "塞尔玛",
+     "q": "哈蒂娅，要不还是别去街区外面了，找不到什么机会的。",
+     "src": "story2/哈蒂娅__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "自从她只身来到萨尔贡，和五十七街的联络就只剩下了塞尔玛发来的信件。",
+     "src": "story2/哈蒂娅__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-01"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "缇缇",
+   "b": "依娜姆",
+   "kind": "旅途结识",
+   "strength": 2,
+   "summary": "回乡路上搭她的商队，讲起两个朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "没几天，缇缇就与商队的队长交上了朋友。那是位深色皮肤的黎博利，自称依娜姆。",
+     "src": "ops2/缇缇.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "蜜蜡",
+   "b": "伊芙利特",
+   "kind": "伙伴",
+   "strength": 2,
+   "summary": "伊芙利特要独自断后，蜜蜡说相信她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "蜜蜡",
+     "q": "……嗯，好。我相信你。",
+     "src": "story2/伊芙利特__干员密录__1.wiki"
+    },
+    {
+     "who": "蜜蜡",
+     "q": "不是吗？伊芙利特有时会骂人“笨蛋”，但我知道这也是在夸人。",
+     "src": "story2/OF-ST6 邂逅潮声__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-39"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "蜜蜡",
+   "b": "卡蒂姆",
+   "kind": "受托",
+   "strength": 2,
+   "summary": "替腿伤的他把病逝同事的遗物送回家乡",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "办事处干员",
+     "q": "只好把那家伙的东西交给你了，安克赫娜小姐，请你务必要送它们回到他的家乡啊。",
+     "src": "story2/蜜蜡__干员密录__1.wiki"
+    },
+    {
+     "who": "安克赫娜",
+     "q": "先生，我受卡蒂姆先生之托将你的遗物带回你的家乡，如今我已到达",
+     "src": "story2/蜜蜡__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-1-43"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "稀音",
+   "b": "镜头",
+   "kind": "搭档",
+   "strength": 2,
+   "summary": "替她说话的机器人，她当成家人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "稀音说，她相信自己的伙伴，“镜头”就是自己最好的家人之一。",
+     "src": "ops2/稀音.wiki"
+    },
+    {
+     "who": "稀音",
+     "q": "镜头一直在等一个能够理解稀音小姐的人，但现在罗德岛内有许多人都愿意来接触她，镜头感到了快乐",
+     "src": "ops2/稀音__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "稀音",
+   "b": "克洛丝",
+   "kind": "躲懒时的帮手",
+   "strength": 2,
+   "summary": "让镜头藏起她躲过芬，镜头死机她去找人修",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "镜头",
+     "q": "小姐说听上去很有趣，让镜头给克洛丝小姐提供帮助。",
+     "src": "story2/克洛丝__干员密录__1.wiki"
+    },
+    {
+     "who": "克洛丝",
+     "q": "我知道啦，我去找梅尔，稀音就在这里守着镜头吧。",
+     "src": "story2/克洛丝__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "rim-billiton-1-18"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "稀音",
+   "b": "帕萨多",
+   "kind": "拍她的人",
+   "strength": 2,
+   "summary": "别人都走了，帕萨多留到最后拍完她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "帕萨多",
+     "q": "拍摄稀音小姐的这段日子，我能体会到她是真心地为表现这片废墟而努力着。",
+     "src": "story2/稀音__干员密录__1.wiki"
+    },
+    {
+     "who": "帕萨多",
+     "q": "那些人都走了，你为什么留到最后？",
+     "src": "story2/稀音__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-1-44"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "玻利瓦尔"
+   ]
+  },
+  {
+   "a": "钼铅",
+   "b": "钼铅认识的帕夏",
+   "kind": "朋友",
+   "strength": 2,
+   "summary": "帮帕夏找过矿石，帕夏派兵把巨矿送到她展会",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "是我后来重新造访那座城市时，帮帕夏大人找到了一些矿石，然后和帕夏大人成了朋友。",
+     "src": "ops2/钼铅.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "一辆运载着一块巨大的钼铅矿的卡车，在帕夏军队的护送下停在了罗德岛本舰的安全距离外",
+     "src": "ops2/钼铅.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "真言",
+   "b": "帕夏的侍女",
+   "kind": "帕夏和侍女",
+   "strength": 2,
+   "summary": "头一个得到她回应的人，成了王酋的“证据”",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "王酋们带到宫殿之中的那个‘证据’，正是她的侍女，也是她使用源石技艺去回应的第一个对象。",
+     "src": "ops2/真言.wiki"
+    }
+   ],
+   "note": "档案里的帕夏没写名字；认作真言，靠剧情里圣愚对她说破“一位帕夏，这就是你的过去”。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-42"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "黑",
+   "b": "米亚罗",
+   "kind": "救命之恩",
+   "strength": 2,
+   "summary": "他见黑孤身一人，引爆源石锭帮她，自己丧命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米亚罗",
+     "q": "（是黑小姐……）",
+     "src": "story2/OD-6 领主宅邸攻防战__BEG.wiki"
+    },
+    {
+     "who": "米亚罗",
+     "q": "（得帮帮她……）",
+     "src": "story2/OD-6 领主宅邸攻防战__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siesta-1-18"
+   ],
+   "checked": true,
+   "cross": [
+    "汐斯塔",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "青枳",
+   "b": "依娜姆",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "替她的部落盖房，她让人寄来治霉运的石头",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "依娜姆",
+     "q": "你们两个，别忘了向安麦尔道谢。没有她，就像你们这样工作一天快活一天，这些新房子可不知道什么时候才能建好呢！",
+     "src": "story2/SL-4 一个水手出海了__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "依娜姆大姐却非要换成一块丑得要死的石头，说是能治好你的美运体质。",
+     "src": "story2/青枳__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siesta-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "汐斯塔",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "谬因",
+   "b": "异客",
+   "kind": "上一辈有旧",
+   "strength": 3,
+   "summary": "他老师和她父亲是旧识",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "异客",
+     "q": "曾有位洛伦茨是老师的旧识，两人研究领域相近，在很多场合都有过公开的交流。",
+     "src": "ops2/谬因.wiki"
+    }
+   ],
+   "note": "异客只说“有位洛伦茨”；认作她父亲罗伯特，因为两处都写他陷进丑闻、从学界消失。",
+   "src_parts": [
+    "recheck",
+    "sargon-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "哥伦比亚",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "摆渡人",
+   "b": "嘉维尔",
+   "kind": "医患",
+   "strength": 3,
+   "summary": "旁人都怕两人打起来，她却拍肩夸他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "嘉维尔医生看完了新出的体检报告，发现赞索斯确实在遵医嘱按时服药，病情得到了控制，便也忘乎所以，猛拍他的肩膀表示嘉许",
+     "src": "ops2/摆渡人.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "极境",
+   "b": "嘉维尔",
+   "kind": "同事",
+   "strength": 3,
+   "summary": "他自己说，三周左右被她揍一次",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "极境",
+     "q": "也不算经常吧，不过三周左右被揍一次还是……",
+     "src": "story2/IC-1 沉浸式游览__BEG.wiki"
+    },
+    {
+     "who": "特米米",
+     "q": "停！！极境先生只是嘉维尔的普通同事而已，但……",
+     "src": "story2/IC-1 沉浸式游览__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "iberia-2-39"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "萨尔贡"
+   ]
+  },
+  {
+   "a": "狮蝎",
+   "b": "异客",
+   "kind": "疑似旧识",
+   "strength": 3,
+   "summary": "合影时他一站近她就慌，两人都说没见过",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "异客",
+     "q": "狮蝎小姐，我站过来让你很紧张吗？",
+     "src": "story2/RA1-END-3__NBT.wiki"
+    },
+    {
+     "who": "异客",
+     "q": "当然没有，事实上，此次外勤任务中，我与狮蝎小姐是初次相识。",
+     "src": "story2/RA1-END-3__NBT.wiki"
+    }
+   ],
+   "note": "合影时异客一站近，她就往森蚺身边躲；图耶问两人是否有过节，两人都否认。原文没说破。",
+   "src_parts": [
+    "recheck",
+    "sargon-3-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "狮蝎",
+   "b": "夜魔",
+   "kind": "害怕",
+   "strength": 3,
+   "summary": "能力对她不管用，求博士别让她靠近",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "狮蝎",
+     "q": "那个叫“夜魔”的人，请别让她，靠近我……！那个，她，很危险……我的能力，对她不管用",
+     "src": "ops2/狮蝎__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-41"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "图耶",
+   "b": "梅尔",
+   "kind": "躲着的人",
+   "strength": 3,
+   "summary": "摆弄着眼熟的仪器，叫博士瞒着梅尔",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "图耶",
+     "q": "这仪器的构造可真精密……看起来眼熟？对了，如果那个叫梅尔的找过来，别告诉她我在这里。",
+     "src": "ops2/图耶__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "哥伦比亚"
+   ]
+  },
+  {
+   "a": "铅踝",
+   "b": "真理",
+   "kind": "借书",
+   "strength": 3,
+   "summary": "真理借他一本书，里头有首写圣骏堡冬天的诗",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "铅踝",
+     "q": "帮我念下这书上的诗吗？真理小姐借给我的，据说是首很美的诗，写的是圣骏堡的冬天。",
+     "src": "ops2/铅踝__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-3-03"
+   ],
+   "checked": true,
+   "cross": [
+    "萨尔贡",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "哈蒂娅",
+   "b": "红隼",
+   "kind": "请教",
+   "strength": 3,
+   "summary": "眼馋她那把锯刀，想找她讨教",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "哈蒂娅",
+     "q": "你不觉得红隼姐手里的那把武器超级酷吗？！它的挥砍方式和着力点跟一般武器完全不一样，有机会我要找她多讨教几次。",
+     "src": "ops2/哈蒂娅__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "sargon-2-37"
+   ],
+   "checked": true
+  }
+ ]
+}

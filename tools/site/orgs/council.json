@@ -1,0 +1,133 @@
+{
+  "id": "council",
+  "name": "三族议会",
+  "place": "kjerag",
+  "city": "喀兰圣山",
+  "note": "2026-12-28 设计定稿。三大家族见《大地巡旅》5_104、5_107；名单照 docs/次级势力/名单.md，逐人摘录见 docs/次级势力/三族议会/资料.md。蔓珠院的头写初雪：5_106“领导蔓珠院的是宗教长老组成的团体及最高宗教领袖，即……喀兰圣女”，OS-1 BEG“坐在大殿中央的圣女”。喀兰贸易的头写灵知：OS-8 END 接任总裁。菈塔托丝是 1101 年假死之前的家主，之后休露丝接任，各人的介绍里写着。seat=back/front 是大殿里站在后排还是前排；crest 是徽记文件名；ink 是徽记颜色，三家取自 5_104 的环形图。extra.late=true 是已故的四位，不常驻首屏，只在和选中的人有关时露面。 extra.fate 是下落，写进档案：四位已故和耶拉、瓦莱丝、菈塔托丝见 research/factions/kjerag.json 的 note；瓦莱丝另见 RS-ST-2 NBT；阿德颂见 OS-7 END“将阿德颂长老……先带去受审”；银灰见 OS-8 END“将不再担任喀兰贸易的董事长与首席执行官”；灵知见 ops2/灵知.wiki“正式就任谢拉格议会第一任议长”。 extra.real 是全名（原来的 fullNames）：主控定了档案标题写点的那个名字，全名写在下面。",
+  "sections": {
+    "temple": {
+      "name": "蔓珠院",
+      "head": "初雪",
+      "kind": "temple",
+      "side": "centre",
+      "seat": "back",
+      "crest": "temple",
+      "ink": "#d8c4a2"
+    },
+    "silverash": {
+      "name": "希瓦艾什家",
+      "head": "银灰",
+      "kind": "family",
+      "side": "right",
+      "seat": "back",
+      "crest": "silverash",
+      "ink": "#86cdc4"
+    },
+    "browntail": {
+      "name": "布朗陶家",
+      "head": "菈塔托丝",
+      "kind": "family",
+      "side": "left",
+      "seat": "front",
+      "crest": "browntail",
+      "ink": "#e17d44"
+    },
+    "pailrloche": {
+      "name": "佩尔罗契家",
+      "head": "阿克托斯",
+      "kind": "family",
+      "side": "left",
+      "seat": "back",
+      "crest": "pailrloche",
+      "ink": "#82a64b"
+    },
+    "karlan": {
+      "name": "喀兰贸易",
+      "head": "灵知",
+      "kind": "company",
+      "side": "right",
+      "seat": "front",
+      "crest": "karlan",
+      "ink": "#dfe6ee"
+    }
+  },
+  "members": {
+    "前任大长老": "temple",
+    "阿德颂": "temple",
+    "耶拉": "temple",
+    "奥拉维尔·希瓦艾什": "silverash",
+    "伊丽莎白·希瓦艾什": "silverash",
+    "切斯特": "silverash",
+    "崖心": "silverash",
+    "锏": "karlan",
+    "角峰": "karlan",
+    "讯使": "karlan",
+    "卢卡·布朗陶": "browntail",
+    "休露丝": "browntail",
+    "尤卡坦": "browntail",
+    "莫希": "browntail",
+    "佩尔罗契家老家主": "pailrloche",
+    "古罗": "pailrloche",
+    "瓦莱丝": "pailrloche",
+    "雪猎": "pailrloche"
+  },
+  "colour": [
+    0.969,
+    0.969,
+    0.98
+  ],
+  "badge": {
+    "file": "orgs/council/badge.svg"
+  },
+  "extra": {
+    "前任大长老": {
+      "late": true,
+      "fate": "已故"
+    },
+    "奥拉维尔·希瓦艾什": {
+      "late": true,
+      "fate": "已故"
+    },
+    "伊丽莎白·希瓦艾什": {
+      "late": true,
+      "fate": "已故"
+    },
+    "卢卡·布朗陶": {
+      "late": true,
+      "fate": "已故"
+    },
+    "耶拉": {
+      "fate": "后来不再当侍女长"
+    },
+    "瓦莱丝": {
+      "fate": "后来离开佩尔罗契家，在灵知手下带山雪鬼小队"
+    },
+    "阿德颂": {
+      "fate": "后来被银灰下令带去受审"
+    },
+    "菈塔托丝": {
+      "fate": "1101年假死，家主由休露丝接任",
+      "real": "菈塔托丝·布朗陶"
+    },
+    "银灰": {
+      "fate": "后来卸任喀兰贸易的董事长",
+      "real": "恩希欧迪斯·希瓦艾什"
+    },
+    "灵知": {
+      "fate": "后来任谢拉格议会第一任议长",
+      "real": "诺希斯·埃德怀斯"
+    },
+    "初雪": {
+      "real": "恩雅·希瓦艾什"
+    },
+    "崖心": {
+      "real": "恩希亚·希瓦艾什"
+    },
+    "休露丝": {
+      "real": "休露丝·布朗陶"
+    },
+    "阿克托斯": {
+      "real": "阿克托斯·佩尔罗契"
+    }
+  }
+}

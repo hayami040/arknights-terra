@@ -1,0 +1,81 @@
+{
+ "id": "rhodes",
+ "name": "罗德岛",
+ "color": "#59bfe6",
+ "camera": {
+  "target": [
+   815,
+   583.5
+  ],
+  "dist": 175,
+  "fov": 44
+ },
+ "sun": {
+  "el": 17,
+  "energy": 3.0,
+  "color": [
+   0.8,
+   0.9,
+   1.0
+  ],
+  "angle": 10
+ },
+ "hero": "ship",
+ "cities": {
+  "ship": {
+   "name": "罗德岛",
+   "at": [
+    819,
+    590
+   ],
+   "r": 36,
+   "rot": 22,
+   "sit": 70,
+   "label": false
+  }
+ },
+ "hamlets": {},
+ "gain": {
+  "ship": 3.0
+ },
+ "glow": {},
+ "marks": {
+  "长天线": [
+   797.4,
+   557
+  ],
+  "探针": [
+   845.3,
+   543.5
+  ]
+ },
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "territory": {
+  "circle": [
+   819,
+   590,
+   40
+  ]
+ },
+ "sky": "#3f5f92",
+ "sky_energy": 0.46,
+ "exposure": 2.8,
+ "hero_foot": "#091121",
+ "city_tint": [
+  1,
+  1,
+  1
+ ],
+ "rim": false,
+ "outside_cost": 0,
+ "people": {},
+ "curve": {},
+ "labels": {},
+ "scale": 0.5714214905734106,
+ "note": "landship 推近用的副本，由 art/near/_push/new.py 从 art/near/rhodes/ 复制。镜头在 view_1.json 起的几份里"
+}

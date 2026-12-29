@@ -1,0 +1,9 @@
+"""近景和定稿远景对不对得上：把 定稿/泰拉_远景.png 按每个点的地图坐标投到近景的镜头里，和近景上下放；再量海岸线、版图边差几格。
+用法：art/r.sh art/near/match_far.py 渲染.npz 近景.png 输出.jpg"""
+import json, pathlib, sys, numpy as np, cv2
+HERE = pathlib.Path(__file__).resolve().parent; R = HERE.parents[1]; F = json.load(open(R / 'art/c/terra_c.json')); D = np.load(sys.argv[1]); im = cv2.imread(sys.argv[2]); far = cv2.imread(str(R / '定稿/泰拉_远景.png')); h, w = im.shape[:2]
+P = D['Position'].astype(np.float64); o = D['origin']; P = cv2.resize(P, (w, h), interpolation=cv2.INTER_NEAREST); mx, my, z = P[..., 0] + o[0], o[1] - P[..., 1], np.minimum(P[..., 2], 9)
+c = F['camera']; p = np.deg2rad(c['pitch']); t = np.tan(np.deg2rad(c['fov']) / 2); tx, ty = c['target']; X, Y, Z = mx - tx, my - ty - c['dist'] * np.cos(p), z - c['dist'] * np.sin(p); dep = -Y * np.cos(p) - Z * np.sin(p); fx = (X / dep / t * .5 + .5) * far.shape[1]; fy = (.5 - (-Y * np.sin(p) + Z * np.cos(p)) / dep / t / (far.shape[0] / far.shape[1]) * .5) * far.shape[0]
+q = cv2.remap(far, fx.astype(np.float32), fy.astype(np.float32), cv2.INTER_CUBIC); q = np.clip(q * 1.25, 0, 255).astype(np.uint8)
+A, B = np.load(R / 'out/near/world_f.npz'), np.load(R / 'out/terra_world_c.npz'); xx, yy = np.meshgrid(np.arange(850, 1190, .4), np.arange(180, 392, .4)); g = lambda W, n: W[n][((yy - float(W['Y0'])) / float(W['res'])).astype(int), ((xx - float(W['X0'])) / float(W['res'])).astype(int)]
+print('水陆一致', f"{((g(A, 'd') < 0) == (g(B, 'd') < 0)).mean():.2%}", '版图一致', f"{(g(A, 'nat') == g(B, 'nat')).mean():.2%}", '江一致', f"{((g(A, 'riv') > .5) == (g(B, 'riv') > .5)).mean():.2%}", '高低相关', round(float(np.corrcoef(g(A, 'H').ravel(), g(B, 'H').ravel())[0, 1]), 3)); s = (1500, 1500 * h // w); cv2.imwrite(sys.argv[3], np.vstack([cv2.resize(q, s, interpolation=cv2.INTER_AREA), cv2.resize(im, s, interpolation=cv2.INTER_AREA)]), [cv2.IMWRITE_JPEG_QUALITY, 92])

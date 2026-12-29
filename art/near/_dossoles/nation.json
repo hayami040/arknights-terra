@@ -1,0 +1,164 @@
+{
+ "id": "bolivar",
+ "name": "玻利瓦尔",
+ "color": "#74ab82",
+ "camera": {
+  "target": [
+   247,
+   291
+  ],
+  "dist": 212,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 9,
+  "energy": 9.5,
+  "color": [
+   1,
+   0.8,
+   0.58
+  ]
+ },
+ "hero": "duosuoleisi",
+ "cities": {
+  "duosuoleisi": {
+   "name": "多索雷斯",
+   "at": [
+    224,
+    260
+   ],
+   "r": 24,
+   "rot": -4,
+   "sit": 95
+  },
+  "tekema": {
+   "name": "特科马",
+   "at": [
+    249,
+    303
+   ],
+   "r": 13,
+   "sit": 80
+  },
+  "zhongzhiyuan": {
+   "name": "种植园",
+   "at": [
+    265,
+    279
+   ],
+   "r": 12.5,
+   "sit": 70,
+   "label": false
+  },
+  "shiyanchang": {
+   "name": "黑流树海",
+   "at": [
+    259,
+    331
+   ],
+   "r": 10,
+   "sit": 75
+  },
+  "daxinde": {
+   "name": "大辛德拉卡托",
+   "at": [
+    204,
+    334
+   ],
+   "r": 8,
+   "sit": 80
+  },
+  "laounida": {
+   "name": "拉乌尼达",
+   "at": [
+    297,
+    347
+   ],
+   "r": 9,
+   "sit": 80
+  }
+ },
+ "hamlets": {
+  "cunzi": {
+   "at": [
+    218,
+    298
+   ],
+   "r": 6.5,
+   "block": "spread"
+  },
+  "kuang1": {
+   "at": [
+    232,
+    318
+   ],
+   "r": 3.2,
+   "block": "tower"
+  },
+  "kuang2": {
+   "at": [
+    286,
+    293
+   ],
+   "r": 3.2,
+   "block": "tower"
+  }
+ },
+ "gain": {
+  "duosuoleisi": 3.1,
+  "tekema": 2.4,
+  "zhongzhiyuan": 2.5,
+  "shiyanchang": 2.3,
+  "daxinde": 2.4,
+  "laounida": 2.4,
+  "cunzi": 2.4,
+  "kuang1": 2.2,
+  "kuang2": 2.2
+ },
+ "glow": {
+  "duosuoleisi": "#e2a878"
+ },
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "sky": "#8d8782",
+ "sky_energy": 0.58,
+ "curve": {},
+ "labels": {
+  "duosuoleisi": [
+   -0.03,
+   0.074
+  ],
+  "tekema": [
+   0.054,
+   0.173
+  ],
+  "shiyanchang": [
+   0.03,
+   0.171
+  ],
+  "daxinde": [
+   0.013,
+   -0.009
+  ],
+  "laounida": [
+   -0.017,
+   0.022
+  ]
+ },
+ "exposure": 2.9,
+ "hero_foot": "#33231a",
+ "rim": {
+  "glow": "#d98a58",
+  "line": "#f6d3a2"
+ },
+ "grey_tint": 0.3,
+ "out_len": 95,
+ "scale": 0.736111111111111,
+ "note": "dossoles 推近用的副本，由 art/near/_push/new.py 从 art/near/bolivar/ 复制。镜头在 view_1.json 起的几份里"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kawalerielki",
+  "name": "大骑士领",
+  "place": "kazimierz",
+  "city": "大骑士领",
+  "building": "kawalerielki",
+  "note": "设计定稿的名单，还没跑过 build_org.py（等框架通知）；badge.svg、推进的图实现时做。分组照 research/factions/kazimierz.json 的 branch，成员照 docs/次级势力/筛选/数一遍.py 的 CHOSEN（26 人、内部 71 条强 26、对外 78）。head 只填原文写明的两位：焰尾（ops2/焰尾.wiki“红松骑士团团长”）、罗素（ops2/薇薇安娜.wiki“大骑士长罗素”；书 5_115：大骑士长是监正会行政长官的头衔）。其余三家谁当家原文没写，不填。光头马丁、弗格瓦尔德归临光家，依据是关系文件的“临光家旧部”和 MN-6“临光老爷对我们恩重如山”；界面不写“旧部”二字。全名出处：灰毫 PS-ST1，远牙 ops2/远牙，野鬃 ops2/野鬃，约兰塔 ops2/玛恩纳，罗素 NL-10。罗伊、莫妮克不写“泰勒”：那是假死以后的新身份（TC-ST4）。首屏常驻谁由程序算：有干员头像的，加家里有 5 条线以上的。 监正会没有 crest：徽记查不到官方出处，罗素、德米安用空六边形（2026-12-28 审核后定）。sections 的次序就是键盘走的次序。",
+  "colour": [
+    0.063,
+    0.071,
+    0.078
+  ],
+  "badge": {
+    "file": "orgs/kawalerielki/badge.svg"
+  },
+  "sections": {
+    "nearl": {
+      "name": "临光家",
+      "crest": "nearl"
+    },
+    "union": {
+      "name": "商业联合会",
+      "crest": "union"
+    },
+    "pinus": {
+      "name": "红松骑士团",
+      "head": "焰尾",
+      "crest": "pinus"
+    },
+    "armorless": {
+      "name": "无胄盟",
+      "crest": "armorless"
+    },
+    "board": {
+      "name": "监正会",
+      "head": "罗素"
+    }
+  },
+  "members": {
+    "临光": "nearl",
+    "玛恩纳": "nearl",
+    "瑕光": "nearl",
+    "鞭刃": "nearl",
+    "斯尼茨·临光": "nearl",
+    "西里尔·临光": "nearl",
+    "约兰塔": "nearl",
+    "光头马丁": "nearl",
+    "弗格瓦尔德": "nearl",
+    "野鬃": "pinus",
+    "远牙": "pinus",
+    "灰毫": "pinus",
+    "杰米": "pinus",
+    "正义骑士号": "pinus",
+    "白金": "armorless",
+    "罗伊": "armorless",
+    "莫妮克": "armorless",
+    "玄铁": "armorless",
+    "前任白金": "armorless",
+    "马克维茨": "union",
+    "恰尔内": "union",
+    "麦基": "union",
+    "砾": "board",
+    "德米安": "board"
+  },
+  "fullNames": {
+    "临光": "玛嘉烈·临光",
+    "瑕光": "玛莉娅·临光",
+    "玛恩纳": "玛恩纳·临光",
+    "约兰塔": "约兰塔·临光",
+    "灰毫": "格蕾纳蒂·卡利斯卡",
+    "远牙": "查丝汀娜·瓦伦泰",
+    "野鬃": "艾沃娜·克鲁科夫斯卡",
+    "罗素": "伊奥莱塔·罗素"
+  }
+}

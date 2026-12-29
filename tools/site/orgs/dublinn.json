@@ -1,0 +1,19 @@
+{
+  "id": "dublinn",
+  "name": "纳斯尔纱",
+  "place": "victoria",
+  "city": "纳斯尔纱",
+  "building": "nasiersha",
+  "colour": [0.067, 0.082, 0.082],
+  "badge": { "file": "orgs/dublinn/badge.svg", "width": 86 },
+  "note": "关系文件里没有分组和全名。官方没有给深池画过编制图，两块（深池、塔拉）照 docs/次级势力/名单.md 的认定分，逐人依据见 docs/次级势力/深池和塔拉/资料.md 第 1 节。head 是界面上站在前面、画得大的那一位，不是官方职位：死芒是“前深池领袖”（ops2/死芒 档案3），苇草是以塔拉的名义下令的人（story2/SE-ST1）。西尔莎只替深池传过消息；威灵顿公爵是后来倒向塔拉。全名只抄有出处的：爱布拉娜·都柏林（ops2/死芒 档案3）、拉芙希妮·都柏林（ops2/死芒 档案8）、西尔莎·凯利（story2/9-8）。徽记 references/orgs/dublinn/Logo_塔拉.png，深池和塔拉共用（PRTS 的 Logo_深池.png 是同一个文件），没有头像的人也用它当底。底色取自 Avg_59_i10 四角的 #111515。",
+  "sections": {
+    "pool": { "name": "深池", "head": "死芒" },
+    "tara": { "name": "塔拉", "head": "苇草" }
+  },
+  "members": {
+    "死芒": "pool", "和弦": "pool", "蔓德拉": "pool", "校官": "pool", "“间谍”基里安": "pool", "歌唱家": "pool", "塞尔蒙的哥哥": "pool", "西尔莎": "pool",
+    "苇草": "tara", "威灵顿公爵": "tara", "沃里克伯爵": "tara", "拉布雷德": "tara", "涅梅丝": "tara", "水灯心": "tara", "塞尔蒙": "tara", "莫兰": "tara"
+  },
+  "fullNames": { "死芒": "爱布拉娜·都柏林", "苇草": "拉芙希妮·都柏林", "西尔莎": "西尔莎·凯利" }
+}

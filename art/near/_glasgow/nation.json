@@ -1,0 +1,146 @@
+{
+ "id": "victoria",
+ "name": "维多利亚",
+ "color": "#ec9440",
+ "camera": {
+  "target": [
+   594.5,
+   455
+  ],
+  "dist": 131,
+  "fov": 52
+ },
+ "sun": {
+  "el": 17,
+  "energy": 4.6,
+  "angle": 4
+ },
+ "hero": "londinium",
+ "cities": {
+  "londinium": {
+   "name": "伦蒂尼姆",
+   "at": [
+    582.5,
+    445.2
+   ],
+   "r": 18.4,
+   "sit": 85,
+   "zh": 0.5
+  },
+  "nasiersha": {
+   "name": "纳斯尔纱",
+   "at": [
+    625.5,
+    477.5
+   ],
+   "r": 9.2,
+   "sit": 92
+  },
+  "xiaoqiu": {
+   "name": "小丘郡",
+   "at": [
+    627,
+    455.5
+   ],
+   "r": 8.1,
+   "sit": 80
+  },
+  "kaladun": {
+   "name": "卡拉顿",
+   "at": [
+    560,
+    478
+   ],
+   "r": 6.7,
+   "sit": 80
+  },
+  "wangcheng": {
+   "name": "王城遗址",
+   "at": [
+    644,
+    466
+   ],
+   "r": 6.2,
+   "sit": 85
+  }
+ },
+ "hamlets": {
+  "cunzi": {
+   "at": [
+    573,
+    470
+   ],
+   "r": 3.6
+  },
+  "zhenzi": {
+   "at": [
+    606.5,
+    438.5
+   ],
+   "r": 3.2
+  }
+ },
+ "gain": {
+  "londinium": 4.1,
+  "nasiersha": 3.0,
+  "xiaoqiu": 2.8,
+  "kaladun": 2.5,
+  "wangcheng": 2.5,
+  "cunzi": 2.2,
+  "zhenzi": 2.2
+ },
+ "glow": {
+  "londinium": "#c99a4e",
+  "nasiersha": "#7a6247",
+  "xiaoqiu": "#6d5a44",
+  "kaladun": "#7a5a3a"
+ },
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "sky": "#74878a",
+ "sky_energy": 0.62,
+ "exposure": 2.6,
+ "people": {},
+ "curve": {},
+ "labels": {
+  "londinium": [
+   0.065,
+   0.195
+  ],
+  "nasiersha": [
+   -0.065,
+   0.157
+  ],
+  "xiaoqiu": [
+   -0.048,
+   0.089
+  ],
+  "kaladun": [
+   0.084,
+   0.043
+  ],
+  "wangcheng": [
+   0.071,
+   0.034
+  ]
+ },
+ "rim": {
+  "glow": "#7d7038",
+  "line": "#d3bf85"
+ },
+ "hero_foot": "#161f1b",
+ "grey_tint": 0.22,
+ "city_tint": [
+  1.02,
+  1.0,
+  0.95
+ ],
+ "line_shadow": "#1c281d",
+ "scale": 0.5163712269424356,
+ "note": "glasgow 推近用的副本，由 art/near/_push/new.py 从 art/near/victoria/ 复制。镜头在 view_1.json 起的几份里"
+}

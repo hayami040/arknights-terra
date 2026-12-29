@@ -1,0 +1,12 @@
+{
+  "id": "__代号__",
+  "name": "骨架",
+  "place": "kjerag",
+  "city": "图里卡姆",
+  "colour": [0.43, 0.52, 0.75],
+  "badge": { "file": "orgs/__代号__/badge.svg" },
+  "note": "骨架用的假名单，不是设定。每个人为什么算这一家的，依据写在这里：哪一页书、哪一份原文",
+  "sections": { "home": { "name": "希瓦艾什家", "head": "银灰" }, "near": { "name": "身边的人" } },
+  "members": { "崖心": "home", "初雪": "home", "角峰": "near", "讯使": "near" },
+  "fullNames": {}
+}

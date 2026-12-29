@@ -1,0 +1,6647 @@
+{
+ "nation": "卡西米尔",
+ "made": "2026-12-27",
+ "people": [
+  {
+   "name": "临光",
+   "aka": [
+    "干员临光",
+    "玛嘉烈",
+    "玛嘉烈·临光",
+    "耀骑士",
+    "耀骑士临光"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家；使徒",
+   "tier": 1,
+   "avatar": "头像_临光.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "留在卡西米尔处理后续事务。作为合作干员为罗德岛驻卡瓦莱利亚基办事处提供战术支援",
+   "place_src": "ops_new/耀骑士临光.wiki",
+   "why": "两夺特锦赛冠军的耀骑士，曾被当成感染者流放",
+   "note": "她没有感染，那个罪名是祖父为保护她安排的。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "灰毫",
+   "aka": [
+    "小灰",
+    "格蕾纳蒂",
+    "格蕾纳蒂·卡利斯卡",
+    "灰毫骑士"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "红松骑士团",
+   "tier": 1,
+   "avatar": "头像_灰毫.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "格蕾纳蒂离开家乡独自一人来到大骑士领，从地下竞技场一步步打拼上来",
+   "place_src": "ops2/灰毫.wiki",
+   "why": "焰尾最早的搭档，因感染被骑士家族投票赶出来的炮手",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "焰尾",
+   "aka": [
+    "小松鼠",
+    "焰尾骑士",
+    "索娜",
+    "路过的粉丝"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "红松骑士团",
+   "tier": 1,
+   "avatar": "头像_焰尾.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "除了感染者骑士之外，索娜在卡瓦莱利亚基的其他感染者群体之间也颇有名气。",
+   "place_src": "ops2/焰尾.wiki",
+   "why": "红松骑士团团长，把比赛奖金拿来安置感染者",
+   "note": "家乡靠近维多利亚，毁于天灾。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "玛恩纳",
+   "aka": [
+    "游侠",
+    "玛恩纳·临光"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 1,
+   "avatar": "头像_玛恩纳.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "十年来，在大骑士领，我怀有的全部希望并不比这更多。",
+   "place_src": "story2/AW-ST7 告别词__NBT.wiki",
+   "why": "临光姐妹的叔叔，当过游侠，坐了十年办公室",
+   "note": "后来离开大骑士领去找失踪的兄嫂，辞了公司的工作，和罗德岛合作。",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "瑕光",
+   "aka": [
+    "小临光",
+    "玛莉娅",
+    "玛莉娅·临光"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 1,
+   "avatar": "头像_瑕光.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "你想过玛莉娅和佐菲娅也许不再能安稳地生活在大骑士领吗？",
+   "place_src": "story2/NL-9 叹息__END.wiki",
+   "why": "耀骑士的妹妹，为保住家族的贵族身份参赛，后来当工匠",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "白金",
+   "aka": [
+    "小天马",
+    "小白金",
+    "欣特莱雅",
+    "白金大位"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "无胄盟（已离开）",
+   "tier": 1,
+   "avatar": "头像_白金.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "只要你想，欣特莱雅小姐，你的箭能够洞穿大骑士领的夜幕。",
+   "place_src": "story2/PS-ST7 随风飘荡__NBT.wiki",
+   "why": "无胄盟最年轻的白金大位，遭同僚追杀后被博士救下",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "砾",
+   "aka": [
+    "四阶征战骑士",
+    "塞诺蜜"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "监正会",
+   "tier": 1,
+   "avatar": "头像_砾.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "是我没有被骑士拯救，被拐到卡西米尔来，卖到了卡瓦莱利亚基……",
+   "place_src": "story2/砾__干员密录__1.wiki",
+   "why": "小时候被拐卖来的征战骑士，奉命护卫博士",
+   "note": "本来是哪国人，她自己也不知道。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "远牙",
+   "aka": [
+    "查丝汀娜",
+    "查丝汀娜·瓦伦泰",
+    "远牙骑士"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "红松骑士团",
+   "tier": 1,
+   "avatar": "头像_远牙.png",
+   "place": "北部森林和平原交界的村庄；后来在大骑士领",
+   "place_quote": "我出生在这里，后来去了大骑士领。",
+   "place_src": "story2/远牙__干员密录__1.wiki",
+   "why": "红松骑士团的狙击手，听着耀骑士的传说长大",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "野鬃",
+   "aka": [
+    "艾沃娜",
+    "艾沃娜·克鲁科夫斯卡",
+    "野鬃骑士"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "红松骑士团",
+   "tier": 1,
+   "avatar": "头像_野鬃.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "只要我还有一口气，就不可能坐视大骑士领把感染者嚼碎吞掉！",
+   "place_src": "story2/野鬃__干员密录__1.wiki",
+   "why": "征战骑士世家出身，感染后被赶出家门，在团里打头阵",
+   "note": "家里后来写信道歉，她没有放在心上。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "但书",
+   "aka": [
+    "黛丝特"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "长缰律所（已离开）",
+   "tier": 2,
+   "avatar": "头像_但书.png",
+   "place": "大骑士领",
+   "place_quote": "很抱歉，今天是来不及返回大骑士领了。嗯，额外的出差时间会占用年假，我没有异议。",
+   "place_src": "story2/AW-ST2 只见星辰__NBT.wiki",
+   "why": "长缰律所的金牌律师，把证据留给对方律师，然后辞了职",
+   "note": "后来在罗德岛当法律顾问。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "正义骑士号",
+   "aka": [
+    "正义号"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "红松骑士团",
+   "tier": 2,
+   "avatar": "头像_正义骑士号.png",
+   "place": "大骑士领",
+   "place_quote": "“正义骑士号”原为红松骑士团成员，目前授权给罗德岛使用。",
+   "place_src": "ops2/正义骑士号.wiki",
+   "why": "野鬃从垃圾堆捡回来、请人修好的机器人",
+   "note": "地点按红松骑士团的所在地写。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "流星",
+   "aka": [],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 2,
+   "avatar": "头像_流星.png",
+   "place": "家乡的星橼林",
+   "place_quote": "非要那片星橼林吗？那片林子，我家祖祖辈辈无数人守护至今……",
+   "place_src": "story2/流星__干员密录__2.wiki",
+   "why": "守林的猎手，为给村民换药让出祖辈守护的林子",
+   "note": "伐木机爆炸让她感染，之后流浪到罗德岛。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "鞭刃",
+   "aka": [
+    "佐菲娅",
+    "姑母",
+    "鞭刃骑士"
+   ],
+   "op": true,
+   "nation": "卡西米尔",
+   "branch": "临光家旁支",
+   "tier": 2,
+   "avatar": "头像_鞭刃.png",
+   "place": "大骑士领卡瓦莱利亚基",
+   "place_quote": "你想过玛莉娅和佐菲娅也许不再能安稳地生活在大骑士领吗？",
+   "place_src": "story2/NL-9 叹息__END.wiki",
+   "why": "临光姐妹的远房姑母，打进过特锦赛十六强，教瑕光比赛",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "乌尔比安",
+   "aka": [
+    "Ul-pianus",
+    "三队长",
+    "古怪的猎人"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人（已离队）",
+   "tier": 2,
+   "avatar": "头像_乌尔比安.png",
+   "place": "弥利亚留姆的 C-22 研究所；后来独自在深海",
+   "place_quote": "C-22研究所，最早的一批深海猎人实验基地之一。",
+   "place_src": "story2/BP-5 不治的命运__BEG.wiki",
+   "why": "第一个深海猎人，遭阿戈尔追捕，独自混进海嗣找解决它们的办法",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "伺夜",
+   "aka": [
+    "市长先生",
+    "莱昂",
+    "莱昂图索",
+    "莱昂图索·贝洛内"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "新沃尔西尼市政厅；贝洛内家族（已离开）",
+   "tier": 2,
+   "avatar": "头像_伺夜.png",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "他会在全城的巡游队伍面前宣布正式就任新沃尔西尼的市长",
+   "place_src": "story2/PV-1 失途__END.wiki",
+   "why": "放下家族的贝洛内少主，去建没有家族的新沃尔西尼，当了市长",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "凛冬",
+   "aka": [
+    "冬将军",
+    "怒潮凛冬",
+    "索尼娅",
+    "索尼娅·米哈伊里芙娜"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "乌萨斯学生自治团",
+   "tier": 2,
+   "avatar": "头像_凛冬.png",
+   "place": "圣骏堡；生在切尔诺伯格",
+   "place_quote": "任命凛冬为罗德岛在圣骏堡建设办事处的统筹负责人",
+   "place_src": "ops_new/怒潮凛冬.wiki",
+   "why": "学生自治团团长，切城幸存者，带被困学生闯出圣骏堡封锁区",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "塔露拉",
+   "aka": [
+    "“不死的黑蛇”（被附身时）",
+    "塔露拉·雅特利亚斯",
+    "小塔",
+    "白发德拉克",
+    "白发的德拉克",
+    "科西切之女",
+    "龙女"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "整合运动（已离开）",
+   "tier": 2,
+   "avatar": "头像_塔露拉.png",
+   "place": "切尔诺伯格；后来在乌卡边境、圣骏堡",
+   "place_quote": "而整合运动由那个在切城堵截你们，杀死你们战友的名叫塔露拉的女人控制着。",
+   "place_src": "story_text/6-16 黑兔子，白兔子__BEG.wiki",
+   "why": "整合运动的创始人，带队打进圣骏堡推翻帝国后离队",
+   "note": "",
+   "nominated": 7,
+   "checked": true
+  },
+  {
+   "name": "复奏",
+   "aka": [
+    "莉泽尔",
+    "莉泽尔·梅明格"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "黑绒幕乐团",
+   "tier": 2,
+   "avatar": "头像_复奏.png",
+   "place": "新沃尔西尼",
+   "place_quote": "复奏，新沃尔西尼知名乐团的经理人",
+   "place_src": "ops2/复奏.wiki",
+   "why": "流亡乐师们的小指挥，养母被莱塔尼亚派来的人毒杀后接手乐团",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "夜莺",
+   "aka": [
+    "丽兹",
+    "容器",
+    "那个试验品"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "使徒",
+   "tier": 2,
+   "avatar": "头像_夜莺.png",
+   "place": "没写哪座城，只说是赦罪师的实验室；后来随使徒四处行医",
+   "place_quote": "你带着我一路从最黑的房间里逃出去……陪伴着我四处求医……",
+   "place_src": "story2/14-12 使徒__END.wiki",
+   "why": "赦罪师为篡夺王冠造出的容器，闪灵带她逃走，成了使徒的医生",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "守林人",
+   "aka": [],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "边境游击队（已覆灭）",
+   "tier": 2,
+   "avatar": "头像_守林人.png",
+   "place": "卡西米尔和乌萨斯的边境",
+   "place_quote": "于卡西米尔-乌萨斯边境地区作战多年，推测身份：游击队员。",
+   "place_src": "ops2/守林人.wiki",
+   "why": "故乡被乌萨斯毁掉的游击队员，一直在找告密者",
+   "note": "官方档案的出身地写“未公开”，归到卡西米尔是按作战地区推的。",
+   "nominated": 0,
+   "home": "卡西米尔",
+   "checked": true
+  },
+  {
+   "name": "幽灵鲨",
+   "aka": [
+    "劳伦缇娜",
+    "归溟幽灵鲨",
+    "鲨鱼"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_幽灵鲨.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "我暂驻弥利亚留姆的那会儿，她给我准备的是一根熏香蜡烛。",
+   "place_src": "ops2/克莱门莎.wiki",
+   "why": "深海猎人，流落陆地后被深海教会拿去做实验，在愚人号上恢复记忆",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "斯卡蒂",
+   "aka": [
+    "Ska-di",
+    "吟游歌手",
+    "歌手",
+    "流浪歌手",
+    "灾星"
+   ],
+   "op": true,
+   "nation": "阿戈尔",
+   "branch": "深海猎人",
+   "tier": 2,
+   "avatar": "头像_斯卡蒂.png",
+   "place": "弥利亚留姆（驻地；家乡没写）",
+   "place_quote": "三位深海猎人已经回到弥利亚留姆，她们正在东侧的城市单元清剿残留的海嗣。",
+   "place_src": "story2/BP-8 “何谓存续？”__END.wiki",
+   "why": "斩杀海嗣之“神”伊莎玛拉的深海猎人，祂却在她体内活了下来",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "杜宾",
+   "aka": [
+    "杜宾上校",
+    "杜宾教官"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "真正玻利瓦尔人（已离开）",
+   "tier": 2,
+   "avatar": "头像_杜宾.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "亲手刺杀了追随的将军汉科，离国后在罗德岛当教官",
+   "note": "她先在联合政府当上校，后来投了真正玻利瓦尔人。",
+   "nominated": 2,
+   "home": "玻利瓦尔",
+   "checked": true
+  },
+  {
+   "name": "格拉尼",
+   "aka": [
+    "格拉尼警官"
+   ],
+   "op": true,
+   "nation": "维多利亚",
+   "branch": "骑警队（已离开）",
+   "tier": 2,
+   "avatar": "头像_格拉尼.png",
+   "place": "卡拉顿，也在雷德尔城当过骑警",
+   "place_quote": "最后一次，以卡拉顿骑警的命令，夏栎你必须好好休息！",
+   "place_src": "story2/夏栎__干员密录__1.wiki",
+   "why": "什么小事都肯管的骑警，队伍被裁撤后仍替矿石病死者讨公道",
+   "note": "卡拉顿和雷德尔城两段骑警经历，先后原文没写。",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "火神",
+   "aka": [
+    "火神大姐",
+    "铁匠小姐"
+   ],
+   "op": true,
+   "nation": "米诺斯",
+   "branch": "罗德岛工程部",
+   "tier": 2,
+   "avatar": "头像_火神.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "米诺斯来的铁匠，拿过武器锻造冠军却不愿提，在罗德岛修武器",
+   "note": "",
+   "nominated": 1,
+   "checked": true
+  },
+  {
+   "name": "炎客",
+   "aka": [
+    "佣兵刀术师",
+    "背叛的刀术师"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 2,
+   "avatar": "头像_炎客.png",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "杀过亲王和将军的佣兵刀术师，冲着博士才来罗德岛",
+   "note": "",
+   "nominated": 0,
+   "home": "卡兹戴尔",
+   "checked": true
+  },
+  {
+   "name": "特克诺",
+   "aka": [],
+   "op": true,
+   "nation": "玻利瓦尔",
+   "branch": "多索雷斯街头艺术社区",
+   "tier": 2,
+   "avatar": "头像_特克诺.png",
+   "place": "多索雷斯",
+   "place_quote": "特克诺，多索雷斯街头艺术社区成员",
+   "place_src": "ops2/特克诺.wiki",
+   "why": "从地下城出走的杜林木偶艺术家，为护住社区原稿被踩伤右手",
+   "note": "",
+   "nominated": 0,
+   "checked": true
+  },
+  {
+   "name": "空爆",
+   "aka": [
+    "阿莱塔",
+    "雷狼龙S空爆"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "A6 小队",
+   "tier": 2,
+   "avatar": "头像_空爆.png",
+   "place": "偏远地区的小镇，名字没写",
+   "place_quote": "卡西米尔偏远地区空爆的家乡",
+   "place_src": "story2/空爆__干员密录__2.wiki",
+   "why": "炸了领主私人金库的士兵，烛骑士引开追兵她才逃掉",
+   "note": "",
+   "nominated": 0,
+   "home": "卡西米尔",
+   "checked": true
+  },
+  {
+   "name": "芙蓉",
+   "aka": [
+    "濯尘芙蓉"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛医疗部；原行动预备组A1",
+   "tier": 2,
+   "avatar": "头像_芙蓉.png",
+   "place": "伦蒂尼姆",
+   "place_quote": "生于维多利亚的伦蒂尼姆，干员炎熔的孪生姐姐。",
+   "place_src": "ops2/芙蓉.wiki",
+   "why": "炎熔的双胞胎姐姐，罗德岛医生，在维谢海姆救治过夕照区感染者",
+   "note": "",
+   "nominated": 0,
+   "home": "维多利亚",
+   "checked": true
+  },
+  {
+   "name": "薇薇安娜",
+   "aka": [
+    "小薇薇安",
+    "德罗斯特女士",
+    "烛骑士",
+    "薇薇安",
+    "薇薇安娜·冯·霍赫贝格",
+    "薇薇安娜·德罗斯特",
+    "霍赫贝格女士"
+   ],
+   "op": true,
+   "nation": "莱塔尼亚",
+   "branch": "施彤领霍赫贝格家（已离开）",
+   "tier": 2,
+   "avatar": "头像_薇薇安娜.png",
+   "place": "施彤领；后来在卡西米尔的大骑士领和奥格尼斯科",
+   "place_quote": "莱塔尼亚施彤领选帝侯霍赫贝格家族后裔，前卡西米尔人气竞技骑士。",
+   "place_src": "ops2/薇薇安娜.wiki",
+   "why": "施彤领选帝侯的私生女，在卡西米尔当过烛骑士，不肯做女皇之声",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "贝洛内",
+   "aka": [
+    "德米特",
+    "德米特里",
+    "德米特里·切塔尔多",
+    "德米特里·贝洛内",
+    "调酒的"
+   ],
+   "op": true,
+   "nation": "叙拉古",
+   "branch": "贝洛内家族",
+   "tier": 2,
+   "avatar": "头像_贝洛内.png",
+   "place": "沃尔西尼；后来在新沃尔西尼",
+   "place_quote": "即使是现在，在新沃尔西尼的私人酒吧里为自己调酒时",
+   "place_src": "ops2/贝洛内.wiki",
+   "why": "莱昂图索从小的军师，家族散了后接手当家主，靠酒业进了新城",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "赫拉格",
+   "aka": [
+    "赫拉托夫",
+    "赫拉托夫将军",
+    "赫拉格爷爷",
+    "阿法纳西·伊戈里耶维奇·赫拉托夫"
+   ],
+   "op": true,
+   "nation": "乌萨斯",
+   "branch": "感染者诊所“阿撒兹勒”",
+   "tier": 2,
+   "avatar": "头像_赫拉格.png",
+   "place": "切尔诺伯格；后来在圣骏堡",
+   "place_quote": "切尔诺伯格感染者地下诊所“阿撒兹勒”的现任管理者",
+   "place_src": "ops2/赫拉格.wiki",
+   "why": "第六集团军旧将，掌管感染者诊所，冲出圣骏堡报信",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "银灰",
+   "aka": [
+    "凛御银灰",
+    "恩希欧迪斯",
+    "恩希欧迪斯·希瓦艾什",
+    "老哥",
+    "谢拉格的一位大人物"
+   ],
+   "op": true,
+   "nation": "谢拉格",
+   "branch": "希瓦艾什家；喀兰贸易（已卸任）",
+   "tier": 2,
+   "avatar": "头像_银灰.png",
+   "place": "图里卡姆，希瓦艾什家的领地",
+   "place_quote": "从图里卡姆出发，步行来到喀兰圣山，确实是辛苦了。",
+   "place_src": "story2/BI-4 立雪求道__END.wiki",
+   "why": "希瓦艾什家主，喀兰贸易创办人，1101年逼退开斯特公爵的舰队",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "锏",
+   "aka": [
+    "锏姐",
+    "锏小姐",
+    "黑骑士"
+   ],
+   "op": true,
+   "nation": "谢拉格",
+   "branch": "喀兰贸易",
+   "tier": 2,
+   "avatar": "头像_锏.png",
+   "place": "银心湖边；从前在卡西米尔",
+   "place_quote": "在银心湖畔散步一会儿，就会回到自己的住所，结束这一天。",
+   "place_src": "ops2/锏.wiki",
+   "why": "银灰的保镖，生在莱塔尼亚，拿过三届卡西米尔骑士竞赛冠军",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "闪灵",
+   "aka": [
+    "奎萨辛娜",
+    "白角的恶魔",
+    "萨卡兹医师"
+   ],
+   "op": true,
+   "nation": "卡兹戴尔",
+   "branch": "使徒；赦罪师（已离开）",
+   "tier": 2,
+   "avatar": "头像_闪灵.png",
+   "place": "赦罪师在伦蒂尼姆城外的地窟；后来四处行医",
+   "place_quote": "伦蒂尼姆城外，那么大的地窟，那么多处实验基地……哪一处不是由你负责？",
+   "place_src": "story2/14-11 所谓“英雄”__END.wiki",
+   "why": "赦罪师首领的女儿，亲手雕出夜莺的灵魂，又带她逃走行医",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "阿米娅",
+   "aka": [
+    "奇美拉",
+    "小兔子"
+   ],
+   "op": true,
+   "nation": "罗德岛",
+   "branch": "罗德岛；巴别塔（已解散）",
+   "tier": 2,
+   "avatar": "头像_阿米娅.png",
+   "place": "罗德岛本舰；后来在布查特市附近的新基地",
+   "place_quote": "在那场变故里，我们失去了那艘船……普瑞赛斯用源石彻底封锁了那里。",
+   "place_src": "story2/15-20 得以重回__END.wiki",
+   "why": "罗德岛的公开领袖，特蕾西娅死后，由她接过了“魔王”的王冠",
+   "note": "",
+   "nominated": 3,
+   "checked": true
+  },
+  {
+   "name": "龙舌兰",
+   "aka": [
+    "埃内斯托",
+    "埃内斯托·萨拉斯"
+   ],
+   "op": true,
+   "nation": "玻利瓦尔",
+   "branch": "多索雷斯",
+   "tier": 2,
+   "avatar": "头像_龙舌兰.png",
+   "place": "多索雷斯",
+   "place_quote": "我是这座城市的国际贸易管理部的副主任，埃内斯托·萨拉斯。",
+   "place_src": "story2/DH-ST-1 不期而遇__NBT.wiki",
+   "why": "老上校潘乔的儿子、市长坎黛拉的学生，后来接管多索雷斯",
+   "note": "",
+   "nominated": 2,
+   "checked": true
+  },
+  {
+   "name": "光头马丁",
+   "aka": [
+    "颤铁骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "临光家旧部",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "在这座大骑士领，你们无处可逃，他们迟早都会来的。",
+   "place_src": "story2/NL-5 人言可畏__BEG.wiki",
+   "why": "前竞技骑士“颤铁”，断臂后开酒吧，受过西里尔的大恩",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "凯恩",
+   "aka": [
+    "记者"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "玫瑰报业",
+   "tier": 3,
+   "avatar": "",
+   "place": "人在哥伦比亚",
+   "place_quote": "……哥伦比亚。",
+   "place_src": "story2/NL-ST-4 未知与未来__NBT.wiki",
+   "why": "玫瑰新闻联合报业的董事长，外号“记者”，麦基的父亲",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "切斯柏",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "征战骑士",
+   "tier": 3,
+   "avatar": "",
+   "place": "茨沃涅克一带",
+   "place_quote": "以前我也生活在这一带。",
+   "place_src": "story2/AW-ST5 日落已久__NBT.wiki",
+   "why": "玛恩纳的旧友，征战骑士团长，想刺杀莱塔尼亚使者挑起战争",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "前任白金",
+   "aka": [
+    "上一任白金",
+    "白金大位（前任）"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "无胄盟",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "白金的师父，爱上刺杀目标而叛逃，被玄铁一箭射杀",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "卡利斯卡家长骑",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "卡利斯卡家",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡西米尔南方，卡利斯卡家的领地",
+   "place_quote": "让大家看看南方林业的开拓者和主宰者曾经是怎样用火药建立起卡利斯卡的家业！",
+   "place_src": "story2/灰毫__干员密录__1.wiki",
+   "why": "灰毫的家主，召集全族投票，把染上矿石病的她赶出家门",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "可萝尔",
+   "aka": [
+    "憔悴的少女",
+    "滴水村村长"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "滴水村",
+   "tier": 3,
+   "avatar": "",
+   "place": "滴水村",
+   "place_quote": "……滴水村村长可萝尔，虽然上任才半年，就算是我，也是有村长的自尊心的哦。",
+   "place_src": "story2/GT-1 日正当中__BEG.wiki",
+   "why": "滴水村的年轻村长，为了全村甘愿拿命去开宝藏",
+   "note": "《长夜临光》末尾跟着托兰的“憔悴的少女”也叫可萝尔，托兰说同伴里有“活不下去的村长”，应是同一人。",
+   "checked": true
+  },
+  {
+   "name": "哈姆",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "垒石村（受托来谈补偿）",
+   "place_quote": "我也承诺过，一定会为垒石村的村民谈下一个公道的拆迁补偿数额。",
+   "place_src": "story2/AW-ST2 只见星辰__NBT.wiki",
+   "why": "替垒石村谈拆迁补偿的律师，谈输后想进但书的律所",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "大嘴莫布",
+   "aka": [
+    "发言人莫布"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "商业联合会",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "那我是不是总算可以把父母接来大骑士领住啦？",
+   "place_src": "story2/NL-10 耀骑士__BEG.wiki",
+   "why": "特锦赛的金牌解说，后来当上商业联合会的发言人",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "奥尔默·英格拉",
+   "aka": [
+    "英格拉",
+    "锈铜",
+    "锈铜骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "沸血骑士团",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "这就是卡瓦莱利亚基的骑士贵族，暴虐、无知、草菅人命。",
+   "place_src": "story2/NL-2 垂死的刺__END.wiki",
+   "why": "以施暴为乐的贵族骑士，人称“屠夫”，把杰米打死在赛场上",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "奥比娜",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "奥格尼斯科；后来带工匠乘移动平台去了草原",
+   "place_quote": "得知您在奥格尼斯科遇到了一位能关照您的人，我只觉得欣慰",
+   "place_src": "story2/薇薇安娜__干员密录__1.wiki",
+   "why": "奥格尼斯科的老铁匠，薇薇安娜的打铁师傅",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "弗格瓦尔德",
+   "aka": [
+    "巴特巴雅尔",
+    "老弗",
+    "老骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "临光家旧部",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "在这座大骑士领，你们无处可逃，他们迟早都会来的。",
+   "place_src": "story2/NL-5 人言可畏__BEG.wiki",
+   "why": "退役的二阶征战骑士，擅长用弓，拓拉认他作远亲",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "德米安",
+   "aka": [
+    "骑士协会副会长"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "骑士协会、监正会",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "当年他突然退伍，回到大骑士领转行文职工作",
+   "place_src": "story2/PS-ST1 红松__NBT.wiki",
+   "why": "骑士协会副会长、监正会议员，借红松之手让全城停电",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "恰尔内",
+   "aka": [
+    "发言人恰尔内"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "商业联合会（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领；后来流放到乡下小村",
+   "place_quote": "我的家人没有选择和我来这座小村子，他们继续留在大骑士领，享受着生活。",
+   "place_src": "story2/NL-HD-2__NBT.wiki",
+   "why": "替血骑士建起赤盏骑士团的联合会发言人，后来被流放",
+   "note": "他和马克维茨各选一杯酒对饮，其中一杯有毒，只有马克维茨走出屋子。",
+   "checked": true
+  },
+  {
+   "name": "托兰",
+   "aka": [
+    "公会领袖",
+    "托兰·卡什"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "赏金猎人",
+   "tier": 3,
+   "avatar": "",
+   "place": "茨沃涅克、大骑士领城外的村庄",
+   "place_quote": "我们这个平平无奇的小村庄，这两天倒是挺热闹的，不仅骑士团长能巡逻到这里来",
+   "place_src": "story2/AW-ST5 日落已久__NBT.wiki",
+   "why": "断了角的萨卡兹，赏金猎人的头领，玛恩纳当年的同伴",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "拉兹",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "偏远小镇（空爆的家乡），没写镇名",
+   "place_quote": "有请我们镇子里的好小伙，独立骑士——拉兹！",
+   "place_src": "story2/空爆__干员密录__2.wiki",
+   "why": "空爆的旧同事，放走她后丢了差，改当职业骑士",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "拉娜",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "森林边的村子，没写村名",
+   "place_quote": "拉娜病逝后，我带着她的弓，和其他矿石病人一起离开了那片林子。",
+   "place_src": "story2/流星__干员密录__2.wiki",
+   "why": "流星故乡的好友，病死后弓由流星带走",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "拓拉",
+   "aka": [
+    "最后的怯薛",
+    "梦魇",
+    "逐魇骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领（参赛）；老家离得很远",
+   "place_quote": "没有训练场地，甚至都无家可归，每天就在大骑士领当流浪汉吗",
+   "place_src": "story2/NL-7 梦的余韵__END.wiki",
+   "why": "大可汗的后裔，独自走“天途”的梦魇，和临光打成平手",
+   "note": "最后往北走。多年后乌萨斯极北的雪地里有一支被遗弃的号角，原文没点名，应是他的。",
+   "checked": true
+  },
+  {
+   "name": "斯尼茨·临光",
+   "aka": [
+    "临光姐妹的父亲",
+    "斯尼茨",
+    "玛恩纳的兄长"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领；后来在莱塔尼亚出现过",
+   "place_quote": "斯尼茨阁下，约兰塔阁下，我们奉命接送两位离开大骑士领。",
+   "place_src": "ops_new/耀骑士临光.wiki",
+   "why": "临光姐妹的父亲，玛恩纳的哥哥，奉命离家后失踪十多年",
+   "note": "切斯柏临死前说，几年前潜入莱塔尼亚时遇见过他们夫妇。",
+   "checked": true
+  },
+  {
+   "name": "斯特凡",
+   "aka": [
+    "斯特凡·科瓦尔斯基",
+    "老斯特凡"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "卡西米尔最知名的艺术品商人，雷内尔痛恨的亡父",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "最后的骑士",
+   "aka": [
+    "骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "伊比利亚的海岸和外海",
+   "place_quote": "传说最后的骑士回到伊比利亚。他眼中的敌人全非活物，冲锋的目标只有群峦、城市和波涛。",
+   "place_src": "story2/SN-4 灯塔入口__END.wiki",
+   "why": "追着巨浪冲锋的骑士，身体已成海嗣，和乌尔比安结伴",
+   "note": "出身没有明说：达里奥看他的盔甲和枪，问是不是卡西米尔人，他只答“骑士”；起步的动作像库兰塔骑士。",
+   "checked": true
+  },
+  {
+   "name": "杰米",
+   "aka": [
+    "感染者骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "红松骑士团",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领的感染者聚集区",
+   "place_quote": "他们生活在大骑士领最阴暗潮湿的角落里",
+   "place_src": "story2/PS-ST1 红松__NBT.wiki",
+   "why": "照料孩子的感染者骑士，瞒着病情参赛，被英格拉重伤后死去",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "格蕾纳蒂的祖母",
+   "aka": [
+    "威严的祖母"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "卡利斯卡家",
+   "tier": 3,
+   "avatar": "",
+   "place": "卡西米尔南方，卡利斯卡家的林区",
+   "place_quote": "林业？那片林子是我们靠功勋、靠火炮换回来的！",
+   "place_src": "story2/PS-ST2 落灰__NBT.wiki",
+   "why": "亲手教灰毫用炮，想让她把家传的炮术接下去",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "沙雷",
+   "aka": [
+    "拉多斯瓦夫·沙雷"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "黄金平原酒业",
+   "tier": 3,
+   "avatar": "",
+   "place": "新沃尔西尼（叙拉古）",
+   "place_quote": "在新沃尔西尼，在这里，我几乎不用担心某个家族突然插手",
+   "place_src": "story2/CG-ST1 红酒谋杀案__NBT.wiki",
+   "why": "卡西米尔酒商，背靠商业联合会，想吃下叙拉古的红酒生意",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "泰特斯·白杨",
+   "aka": [
+    "左手骑士",
+    "泰特斯"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "锋盔骑士团（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "左手骑士泰特斯·白杨阁下，在十分钟前输给了耀骑士。",
+   "place_src": "story2/NL-2 垂死的刺__END.wiki",
+   "why": "“左手骑士”，锋盔的主将，先后输给瑕光和临光，后来退役",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "泽诺",
+   "aka": [
+    "泽诺·舍尔文"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "茨沃涅克",
+   "place_quote": "也是来茨沃涅克打工的感染者。其实准确来说，也算是一个工头吧",
+   "place_src": "story2/AW-ST3 我曾凝望__NBT.wiki",
+   "why": "为给家里挣酬金，替盖尔工业顶罪的感染者工头",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "玄铁",
+   "aka": [
+    "玄铁大位"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "无胄盟（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "无胄盟的建立者，把荒野里的小猎人罗伊带进这一行",
+   "note": "玄铁有三位。和玛恩纳谈话的那位、捡到罗伊的“老头”都被说成是无胄盟的建立者，应是同一人。",
+   "checked": true
+  },
+  {
+   "name": "瑟奇亚克",
+   "aka": [
+    "塑料骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "呼啸守卫骑士团（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领；后来搬到茨沃涅克",
+   "place_quote": "真没想到搬到茨沃涅克这样偏远的城市来，混进普通市民的队伍里避风头",
+   "place_src": "story2/AW-ST4 不得安宁__NBT.wiki",
+   "why": "“塑料骑士”，得罪联合会后靠红松救回妻儿，躲去外地",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "瑟莉娜",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "征战骑士",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领（被押去受审）",
+   "place_quote": "瑟莉娜被逮捕了，送往了大骑士领。",
+   "place_src": "story2/AW-ST3 我曾凝望__NBT.wiki",
+   "why": "切斯柏的战友和挚爱，因得罪权贵蒙冤受审，丢了性命",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "科瓦尔",
+   "aka": [
+    "科瓦尔师傅",
+    "老工匠",
+    "老科瓦尔"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "工匠团（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "在这座大骑士领，你们无处可逃，他们迟早都会来的。",
+   "place_src": "story2/NL-5 人言可畏__BEG.wiki",
+   "why": "退役的工匠团高级工匠，教瑕光手艺的师傅",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "米沃什",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "多索雷斯；后来和雷内尔一起离开",
+   "place_quote": "多亏了他留下来的东西，我们才能来到异国他乡修建起这座展馆",
+   "place_src": "story2/CR-1 城市主题展__BEG.wiki",
+   "why": "雷内尔的秘书兼护卫，替他布下炸弹，最后开车带他走",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "约兰塔",
+   "aka": [
+    "约兰塔·临光"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领；后来在莱塔尼亚出现过",
+   "place_quote": "斯尼茨阁下，约兰塔阁下，我们奉命接送两位离开大骑士领。",
+   "place_src": "ops_new/耀骑士临光.wiki",
+   "why": "临光姐妹的母亲，用弓的征战骑士，和丈夫一起奉命离家后失踪",
+   "note": "切斯柏临死前说，几年前潜入莱塔尼亚时遇见过他们夫妇。",
+   "checked": true
+  },
+  {
+   "name": "罗伊",
+   "aka": [
+    "约尔·泰勒",
+    "青金",
+    "青金大位",
+    "青金罗伊"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "无胄盟（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "从玻利瓦尔的废墟，到卡西米尔的平原，最后来到这里。",
+   "place_src": "story2/NL-ST-3 酣眠的城市__NBT.wiki",
+   "why": "无胄盟青金，把欣特莱雅提成白金，后来假死换脸脱身",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "罗特的妻子",
+   "aka": [
+    "罗特夫人"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "他从偏远的乡村竞技场一路打到了大骑士领",
+   "place_src": "story2/但书__干员密录__1.wiki",
+   "why": "丈夫被打成重伤，官司输给但书，后来出面举报金盔骑士团",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "罗素",
+   "aka": [
+    "伊奥莱塔",
+    "伊奥莱塔·罗素",
+    "伊奥莱塔宗师",
+    "大骑士长",
+    "年长的骑士"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "监正会",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "大骑士长罗素虽在薇薇安娜到达大骑士领的那一天就与她共进了午餐",
+   "place_src": "ops2/薇薇安娜.wiki",
+   "why": "监正会的大骑士长，薇薇安娜的养母，当年和西里尔并肩作战",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "腐败骑士",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "无胄盟（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "来大骑士领办点事情，其中包括关于……萨卡兹的一点小调查。",
+   "place_src": "story2/NL-9 叹息__END.wiki",
+   "why": "被锯角、灌药当杀手用的萨卡兹骑士，和凋零骑士成对",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莫妮克",
+   "aka": [
+    "唐娜·泰勒",
+    "青金莫妮克"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "无胄盟（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领；原是维多利亚军人",
+   "place_quote": "因为没有贵族身份，当不上军官，最后在联合军演上被商业联合会挖来了。",
+   "place_src": "story2/NL-9 叹息__BEG.wiki",
+   "why": "无胄盟青金，追杀过野鬃和白金，后来和罗伊换脸脱身",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "莱姆",
+   "aka": [
+    "莱姆叔叔",
+    "银枪的天马"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "银枪天马骑士团",
+   "tier": 3,
+   "avatar": "",
+   "place": "边境要塞",
+   "place_quote": "他们从遥远的边境要塞而来。",
+   "place_src": "story2/NL-ST-3 酣眠的城市__NBT.wiki",
+   "why": "银枪的天马，临光小时候跟他学过战场上怎么用枪",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "菲隆",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "偏远小镇（空爆的家乡），没写镇名",
+   "place_quote": "这儿熟吧，以前我做工的厂房，现在整个重修了一遍。",
+   "place_src": "story2/空爆__干员密录__2.wiki",
+   "why": "把空爆藏在家里躲搜查，后来赌骑士赛上了瘾",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "西里尔·临光",
+   "aka": [
+    "临光老爷",
+    "老临光",
+    "西里尔"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "临光家",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "其实今天早晨，我去了祖父的墓前。",
+   "place_src": "story2/AW-ST7 告别词__NBT.wiki",
+   "why": "战争英雄，临光姐妹已故的祖父，为保护玛嘉烈故意让她流放",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "阿莉琪娅",
+   "aka": [],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "没写",
+   "place_quote": "",
+   "place_src": "",
+   "why": "著名设计师，雷内尔的母亲，被丈夫逼着照他的意思创作",
+   "note": "名字只出现一次：修复师说八音盒出自阿莉琪娅，雷内尔说那是母亲做的。",
+   "checked": true
+  },
+  {
+   "name": "阿贝特",
+   "aka": [
+    "阿贝特·伯雷斯瓦夫"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "伯雷斯瓦夫家族",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "在大骑士领，创造出精彩对局的竞技骑士总能获得善报。",
+   "place_src": "story2/灰毫__干员密录__1.wiki",
+   "why": "没落骑士世家的继承人，求灰毫在赛场上杀他，她没开炮",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "雷内尔",
+   "aka": [
+    "雷内尔·科瓦尔斯基"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "多索雷斯；老家在卡西米尔",
+   "place_quote": "各位，欢迎来到多索雷斯，欢迎来到克里斯达尔艺术馆。",
+   "place_src": "story2/CR-ST-2 策展人会客厅__NBT.wiki",
+   "why": "卡西米尔富商之子，想把自己的艺术馆连宾客一起炸掉",
+   "note": "商业联合会要接他回卡西米尔，刚上车就被米沃什开车带走，去向没写。",
+   "checked": true
+  },
+  {
+   "name": "马克维茨",
+   "aka": [
+    "企业员工",
+    "发言人马克维茨"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "商业联合会；后来在玫瑰报业",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "作为一名普通的骑士爱好者，一位大骑士领居民",
+   "place_src": "story2/PS-ST5 骑士之道__NBT.wiki",
+   "why": "临时被推上位的联合会发言人，帮过罗德岛，后来进玫瑰报业",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "麦基",
+   "aka": [
+    "发言人麦基"
+   ],
+   "op": false,
+   "nation": "卡西米尔",
+   "branch": "商业联合会；后来在玫瑰报业",
+   "tier": 3,
+   "avatar": "",
+   "place": "大骑士领",
+   "place_quote": "大骑士领卡瓦莱利亚基，冠军墙展厅",
+   "place_src": "story2/NL-ST-1 欣欣向荣__NBT.wiki",
+   "why": "负责烛骑士事务的联合会发言人，玫瑰报业董事长的儿子",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "博士",
+   "aka": [
+    "Dr.",
+    "义人",
+    "兜帽人",
+    "学者",
+    "巴别塔的恶灵",
+    "恶灵",
+    "罗德岛的博士",
+    "预言家"
+   ],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "罗德岛",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛本舰",
+   "place_quote": "他可是罗德岛的指挥官与创始人之一，我见过的每个干员都很尊敬他",
+   "place_src": "story2/BW-ST5 一次重逢__NBT.wiki",
+   "why": "罗德岛的指挥官，从切尔诺伯格的石棺里救出来时失去了记忆",
+   "note": "失忆前是巴别塔的指挥官，被叫作“巴别塔的恶灵”；前文明时代叫“预言家”。",
+   "checked": true
+  },
+  {
+   "name": "吉安娜",
+   "aka": [],
+   "op": false,
+   "nation": "罗德岛",
+   "branch": "",
+   "tier": 3,
+   "avatar": "",
+   "place": "罗德岛医疗部",
+   "place_quote": "当然可以，你跟我来，她就在这边的病房",
+   "place_src": "story2/流星__干员密录__1.wiki",
+   "why": "废墟里救出的六岁孤女，住在罗德岛医疗部，流星拿她当妹妹带",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "血骑士",
+   "aka": [
+    "炽斧骑士",
+    "狄开俄波利斯",
+    "米诺斯人"
+   ],
+   "op": false,
+   "nation": "米诺斯",
+   "branch": "赤盏骑士团（已离开）",
+   "tier": 3,
+   "avatar": "",
+   "place": "湖边的家乡，没写名；后来在卡西米尔大骑士领，退役后住到乡下",
+   "place_quote": "我突然想起了我的家乡。那围绕在蔚蓝湖畔的白色建筑。",
+   "place_src": "story2/NL-10 耀骑士__END.wiki",
+   "why": "在卡西米尔夺冠的米诺斯感染者，促成了感染者骑士制度",
+   "note": "退役隐居后遭袭，新闻说他多半死了；其实是和罗伊合演同归于尽，借此脱身",
+   "checked": true
+  },
+  {
+   "name": "赦罪师首领",
+   "aka": [
+    "奎萨图什塔",
+    "白角的魔王",
+    "赦罪师"
+   ],
+   "op": false,
+   "nation": "卡兹戴尔",
+   "branch": "赦罪师",
+   "tier": 3,
+   "avatar": "",
+   "place": "古时他建的那座卡兹戴尔；后来在伦蒂尼姆",
+   "place_quote": "那个活在传说中的白角魔王，击败无数强敌，在晨昏倒影下建起一座不灭的卡兹戴尔的英雄",
+   "place_src": "story2/14-12 使徒__BEG.wiki",
+   "why": "几千年前的白角魔王，占着后代的身体活到今天",
+   "note": "闪灵的父亲和弟弟都被他占据。仪式失败后被喀利喀带走，去向没写。",
+   "checked": true
+  },
+  {
+   "name": "迪亚兹",
+   "aka": [
+    "迪亚兹·冈萨雷斯"
+   ],
+   "op": false,
+   "nation": "玻利瓦尔",
+   "branch": "多索雷斯街头艺术社区",
+   "tier": 3,
+   "avatar": "",
+   "place": "多索雷斯",
+   "place_quote": "从辛嘉斯的军队退伍后，你来到多索雷斯成为市消防局的一员。",
+   "place_src": "story2/CR-6 反艺术运动__BEG.wiki",
+   "why": "老消防员，护着街头艺术社区，社区里的人都叫他老爹",
+   "note": "雷内尔把艺术馆转让给他，后来改成了烤肉店",
+   "checked": true
+  },
+  {
+   "name": "马特奥",
+   "aka": [
+    "马特奥上尉"
+   ],
+   "op": false,
+   "nation": "玻利瓦尔",
+   "branch": "联合政府",
+   "tier": 3,
+   "avatar": "",
+   "place": "多索雷斯；后来在种植园一带管哨卡",
+   "place_quote": "我是玻利瓦尔联合政府派驻多索雷斯的代表，先生。",
+   "place_src": "story2/CR-ST-2 策展人会客厅__NBT.wiki",
+   "why": "联合政府派驻多索雷斯的上尉，烧艺术社区、劫持艺术馆",
+   "note": "公审后用馆藏换回一条命，改管哨卡；这段出自用佩德洛记忆搭的梦",
+   "checked": true
+  }
+ ],
+ "ties": [
+  {
+   "a": "临光",
+   "b": "闪灵",
+   "kind": "同伴",
+   "strength": 1,
+   "summary": "闪灵陪她回卡西米尔，她陪闪灵斗赦罪师",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "闪灵",
+     "q": "我和临光？是啊，她是我旅途的伙伴，也是值得托付生命的人。",
+     "src": "ops2/闪灵__语音记录.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "伦蒂尼姆，我们亲自去。一如你回到这里。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "闪灵，我也会为你而战。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-34"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "夜莺",
+   "kind": "同伴",
+   "strength": 1,
+   "summary": "街头牵她跳舞，发誓以后还在她身边",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛嘉烈",
+     "q": "也许有一天，你能够真正起舞的，丽兹。",
+     "src": "story2/NL-5 人言可畏__BEG.wiki"
+    },
+    {
+     "who": "夜莺",
+     "q": "……那一天来临的时候，你还会在我们身边吗？",
+     "src": "story2/NL-5 人言可畏__BEG.wiki"
+    },
+    {
+     "who": "夜莺",
+     "q": "临光好几次试着教我跳舞，拉着我转呀转",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-18"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "薇薇安娜",
+   "kind": "从对手到朋友",
+   "strength": 1,
+   "summary": "赛场交过手，烛骑士后来为她的冒险拔剑",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛嘉烈",
+     "q": "人不因其出身而决定命运，薇薇安娜，在我看来，你是一位优秀的骑士。",
+     "src": "story2/NL-4 诗的容貌__BEG.wiki"
+    },
+    {
+     "who": "烛骑士",
+     "q": "你知道吗，为了你和血骑士那场荒唐的冒险而决心拔剑的时候，我其实……挺兴奋的。",
+     "src": "story2/NL-HD-3__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "经耀骑士临光举荐，在罗德岛登记为合作干员。",
+     "src": "ops2/薇薇安娜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "雷内尔",
+   "b": "米沃什",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "帮他布下炸弹，又交出底牌换他活命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米沃什",
+     "q": "雷内尔一个人是没办法把炸弹布满整座艺术馆的，他只不过是提出想法而已",
+     "src": "story2/CR-7 安全出口__END.wiki"
+    },
+    {
+     "who": "米沃什",
+     "q": "我只希望我的合作态度能为他争得一线生机。",
+     "src": "story2/CR-7 安全出口__END.wiki"
+    },
+    {
+     "who": "雷内尔",
+     "q": "以前你总跟着我四处奔波，或许这次该由你来决定我们的目的地。",
+     "src": "story2/CR-ST-3 艺术馆餐厅__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-35"
+   ],
+   "checked": true
+  },
+  {
+   "a": "迪亚兹",
+   "b": "雷内尔",
+   "kind": "对头",
+   "strength": 1,
+   "summary": "积怨很久，雷内尔被捕后把艺术馆转给他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "迪亚兹",
+     "q": "唉，我们与雷内尔也是积怨很久了，只是没想到……他最终会使用如此下作的手段。",
+     "src": "story2/CR-2 不对称庭园__END.wiki"
+    },
+    {
+     "who": "雷内尔",
+     "q": "说实话，迪亚兹，我还挺喜欢你们在街头艺术社区里搞的那些东西的。",
+     "src": "story2/CR-8 一跃而下__BEG.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "雷内尔走之前把这块地和艺术馆都转让给了老爹，不过军方和商人都不会善罢甘休的。",
+     "src": "ops2/特克诺.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-35"
+   ],
+   "checked": true,
+   "cross": [
+    "玻利瓦尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "雷内尔",
+   "b": "马特奥",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "当众羞辱他，艺术馆反被他带兵劫了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "马特奥",
+     "q": "雷内尔三番五次把我当傻子耍，我要是不回敬些什么，岂不是太窝囊。",
+     "src": "story2/CR-5 消防通道__END.wiki"
+    },
+    {
+     "who": "雷内尔",
+     "q": "马特奥上尉，鉴于我们第一次打交道的经历是如此愉快，我再送你一份礼物。",
+     "src": "story2/CR-ST-2 策展人会客厅__NBT.wiki"
+    },
+    {
+     "who": "带队的军官",
+     "q": "报告上尉，开幕式的观众已经全都被我们控制住，雷内尔也已经被我们绑在阳台上了。",
+     "src": "story2/CR-7 安全出口__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-36"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "玻利瓦尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "瑕光",
+   "kind": "姐妹",
+   "strength": 1,
+   "summary": "姐姐冲进赛场救她，她把参赛资格让出来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "灰毫骑士",
+     "q": "耀骑士再迟一步，玛莉娅必死无疑。",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "你把参赛资格以家族名义让渡给我……你……",
+     "src": "story2/NL-9 叹息__END.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "我现在根本不是骑士，我只单纯地想保护姐姐",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "玛恩纳",
+   "kind": "叔侄",
+   "strength": 1,
+   "summary": "拔剑拦她参赛，没用法术，输了才放行",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛恩纳",
+     "q": "我的剑被你打落，那就是你赢了，玛嘉烈。",
+     "src": "story2/PS-ST5 骑士之道__NBT.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "叔叔输了那场决斗，所以姐姐才能像今天这样重回赛场。现在叔叔已经不会多说什么了。",
+     "src": "story2/NL-1 金盏花__BEG.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "你空有一腔理想，玛嘉烈，但记住，你最大的错误，就是替别人决定了他们生活的轨迹。",
+     "src": "story2/NL-9 叹息__END.wiki"
+    }
+   ],
+   "note": "夺冠夜他出面拦下罗伊；后来对玄铁说，如今信她们有同行的伙伴了。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "焰尾",
+   "kind": "同志",
+   "strength": 1,
+   "summary": "她救过焰尾；夺冠夜焰尾带人替她开路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "不过，她还是救了我这么一个感染者，哪怕明知道有人在盯着她。",
+     "src": "story2/NL-ST-1 欣欣向荣__NBT.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "既然是耀骑士一直以来效力的组织……那么，也可信吧？",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "索娜是一名真正的骑士，我很庆幸，如今的卡西米尔，我还能遇见这样的同伴。",
+     "src": "ops2/焰尾.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "砾",
+   "kind": "先敌后援",
+   "strength": 1,
+   "summary": "白金来杀博士，砾拿命拦；后来砾替她断后",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "你胳膊上的标记……被买来的奴隶，有必要这么忠心地对待一个外人吗？",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    },
+    {
+     "who": "砾",
+     "q": "那可不行，哪怕付出性命，我也不能让你威胁到博士的安危。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    },
+    {
+     "who": "砾",
+     "q": "离开卡西米尔之前……不，在你从博士身边离开之前，我都会盯着你的。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    }
+   ],
+   "note": "先是敌人；白金叛逃后砾奉博士之命拦住追兵，同船离开时仍说会盯着她。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "灰毫",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "混战里联手相识，一起办起红松骑士团",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "灰毫",
+     "q": "我和索娜是在团体混战赛上认识的，那是场苦战",
+     "src": "ops2/灰毫__语音记录.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "格蕾纳蒂同索娜建立起了红松骑士团，一边外出打比赛赚取资金",
+     "src": "ops2/灰毫.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "不许说这种话，索娜，失去你，哪怕成功了，这次行动也没有任何意义。",
+     "src": "story2/NL-4 诗的容貌__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "远牙",
+   "kind": "同志",
+   "strength": 1,
+   "summary": "从无胄盟手里救下远牙，邀她进红松",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "焰尾骑士",
+     "q": "如果没有其他地方可以去的话，查丝汀娜，要不要考虑一下，加入我们，和我们一起走？",
+     "src": "story2/PS-ST4 只影孤身__NBT.wiki"
+    },
+    {
+     "who": "远牙",
+     "q": "我赞同索娜的想法，也愿意为此而战斗……不过，实际上，或许我只是不想失去仅有的容身之所。",
+     "src": "ops2/远牙__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "野鬃",
+   "kind": "同志",
+   "strength": 1,
+   "summary": "补上赔偿金给野鬃解围，又邀她进红松",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "为野鬃解围的正是焰尾与灰毫",
+     "src": "ops2/野鬃.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "野鬃，你愿意成为红松骑士团的一员，作为感染者骑士互帮互助，团结一致",
+     "src": "story2/PS-ST3 我也要大干一场__NBT.wiki"
+    },
+    {
+     "who": "艾沃娜",
+     "q": "索娜，既然认定了，我会一直跟随你。我相信你在做正确的事",
+     "src": "story2/PS-ST3 我也要大干一场__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "野鬃",
+   "b": "正义骑士号",
+   "kind": "主人和宠物",
+   "strength": 1,
+   "summary": "从垃圾堆捡回它，找人修好当宠物",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾沃娜",
+     "q": "我早就想好啦——它就叫正义骑士号，最好是个能干点的宠物。",
+     "src": "story2/PS-ST3 我也要大干一场__NBT.wiki"
+    },
+    {
+     "who": "正义骑士号",
+     "q": "正义号的主人，野鬃骑士艾沃娜将正义号从已经废弃的状态重新启动并修好。",
+     "src": "ops2/正义骑士号__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "鞭刃",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "姑母先反对她参赛，后来答应并全程当教练",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛莉娅",
+     "q": "我是觉得佐菲娅姐姐你肯定会阻止我才",
+     "src": "story2/MN-1 艾伦精选__BEG.wiki"
+    },
+    {
+     "who": "佐菲娅",
+     "q": "两个人一起死总好过玛莉娅一个人",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    },
+    {
+     "who": "瑕光",
+     "q": "佐菲娅是我的远房姑母，也是我的剑术教练，多亏了她我才能在骑士竞赛中生存下来",
+     "src": "ops2/瑕光__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "瑕光",
+   "kind": "叔侄",
+   "strength": 1,
+   "summary": "叔叔逼她退赛，她当面顶回去不肯退",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛恩纳",
+     "q": "你不配站上骑士竞技的赛场，而骑士竞技也配不上临光之名。",
+     "src": "story2/MN-1 艾伦精选__END.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "现在立刻去骑士协会退出骑士竞技，你根本不知道自己在做什么。",
+     "src": "story2/MN-5 斯沃玛食品__END.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "我是不会改变想法的，叔叔。",
+     "src": "story2/MN-5 斯沃玛食品__END.wiki"
+    }
+   ],
+   "note": "后来在罗德岛两人谈了不到十分钟，瑕光像是解开了心结。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-50"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "鞭刃",
+   "kind": "亲人",
+   "strength": 1,
+   "summary": "佐菲娅佩服她才当骑士，重逢先给她一巴掌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佐菲娅",
+     "q": "像我这样单纯钦佩着那个玛嘉烈，头脑一热就成为了骑士的人不在少数啦。",
+     "src": "story2/MN-ST-2 酒杯__NBT.wiki"
+    },
+    {
+     "who": "大嘴莫布",
+     "q": "鞭刃骑士从观众席突入赛场直奔耀骑士而去",
+     "src": "story2/MN-8 商业联合__END.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "我明白，佐菲娅，我也很庆幸有你们在。",
+     "src": "story2/耀骑士临光__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "托兰",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "年轻时结伴，替他护过侄女，又劝他入伙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "托兰",
+     "q": "即使我尽心尽力帮你保护了临光姐妹？",
+     "src": "story2/NL-4 诗的容貌__BEG.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "我当然还是想优先拉你入伙的，可惜，看你也没有改变主意的样子",
+     "src": "story2/AW-ST7 告别词__NBT.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "我从未保证跟着我就有活路，托兰。",
+     "src": "ops2/玛恩纳__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-50"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "斯尼茨·临光",
+   "kind": "手足",
+   "strength": 1,
+   "summary": "兄长失踪十五年，他离城再去找",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛恩纳",
+     "q": "他是战争英雄的长子，他是我玛恩纳的兄弟，是家族最强大的骑士。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "而提到其兄长斯尼茨·临光时，玛恩纳只回答了一句：“他是我的兄弟。”",
+     "src": "ops2/玛恩纳.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在这样漫长的时间过去后，玛恩纳仍然独自追问着二人的下落",
+     "src": "ops2/玛恩纳.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "西里尔·临光",
+   "kind": "父子",
+   "strength": 1,
+   "summary": "他留在城里照料病重的父亲，不再远游",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "？？？",
+     "q": "但你为了西里尔，为了两个年幼的后辈，你选择留在了卡西米尔。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "每天应付完那些传唤，回复完那些信件，给父亲擦洗过身体，又哄孩子们睡着之后，下来车库里打磨它几下。",
+     "src": "ops2/玛恩纳.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "但这一切都比不过父亲在病榻上的最后一声叹息",
+     "src": "story2/MN-5 斯沃玛食品__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "血骑士",
+   "kind": "决赛对手",
+   "strength": 1,
+   "summary": "决赛赢了他，又扶他同去冠军墙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "血骑士",
+     "q": "这就是你最狭隘的地方，玛嘉烈。",
+     "src": "story2/NL-10 耀骑士__BEG.wiki"
+    },
+    {
+     "who": "耀骑士",
+     "q": "这里……咳，没有败者，血骑士。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "企业员工",
+     "q": "耀骑士和血骑士正共同前往冠军墙展厅，董事会对这件事情非常生气",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-03"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "西里尔·临光",
+   "kind": "祖孙",
+   "strength": 1,
+   "summary": "为保护她，故意让她以感染者之名流放",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "光头马丁",
+     "q": "当年临光老爷为了保护年轻气盛的玛嘉烈，故意将玛嘉烈流放。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "爷爷为了保护那个锋芒毕露的我，故意让我离开了卡西米尔。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "你知道父亲，你的爷爷为了把你“送出去”，付出了多大的代价吗？",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "拓拉",
+   "kind": "拦路的对手",
+   "strength": 1,
+   "summary": "拓拉说她信念是借的，她仍举盾拦路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "逐魇骑士",
+     "q": "你的美梦是别人给的，你的信念是从别处借的。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "……你说我的信念是借来的，我无话可说。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    },
+    {
+     "who": "逐魇骑士",
+     "q": "你先天地……有着这种近乎自毁的美德。不失为给我的一次教训，天马，末裔。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "泰特斯·白杨",
+   "kind": "对手",
+   "strength": 1,
+   "summary": "被反复打倒又站起来，最后赢了他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "左手骑士",
+     "q": "站稳了，玛莉娅·临光，我来告诉你，你和那个耀骑士有如天壤之别。",
+     "src": "story2/MN-7 梅什科集团__BEG.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "你……你原来也会累啊，泰特斯……",
+     "src": "story2/MN-7 梅什科集团__END.wiki"
+    },
+    {
+     "who": "左手骑士",
+     "q": "一瞬间的佯攻，集中在盾牌上的法术，你确实……有着天马的血统……啧。",
+     "src": "story2/MN-7 梅什科集团__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-47"
+   ],
+   "checked": true
+  },
+  {
+   "a": "薇薇安娜",
+   "b": "罗素",
+   "kind": "养母",
+   "strength": 1,
+   "summary": "名义上的半个养母，托人捎话叫她来吃饭",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "烛骑士",
+     "q": "毕竟名义上，她算我的半个养母。",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    },
+    {
+     "who": "年长的骑士",
+     "q": "还有，告诉薇薇安娜一声，让她偶尔有空也来陪我吃顿饭吧。",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "她的养母，大骑士长罗素虽在薇薇安娜到达大骑士领的那一天就与她共进了午餐并表达了关心",
+     "src": "ops2/薇薇安娜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-42"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "薇薇安娜",
+   "b": "麦基",
+   "kind": "照看她的发言人",
+   "strength": 1,
+   "summary": "他劝她听联合会的，她说他让自己失望",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人麦基",
+     "q": "德罗斯特小姐和散华骑士团的相关事务一直是我负责的。",
+     "src": "story2/NL-HD-3__NBT.wiki"
+    },
+    {
+     "who": "发言人麦基",
+     "q": "联合会会想办法逼耀骑士落败。败给您是最合适的判断。",
+     "src": "story2/NL-3 筹备着__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "“我让你失望了。”但这句话还是说不出口。",
+     "src": "story2/NL-10 耀骑士__BEG.wiki"
+    }
+   ],
+   "note": "几年后他出面买下移动平台，帮她带走奥格尼斯科的铁匠们。",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "焰尾",
+   "b": "托兰",
+   "kind": "同志",
+   "strength": 1,
+   "summary": "帮她混进联合会大楼，赛后带她去见同道",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "已经够了，谢啦，托兰。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "索娜，你问过我，挫败商业联合会有什么意义，骑士有什么意义。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "自从你和他去了趟大骑士领外的村庄之后，你的神色就变了。",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-49"
+   ],
+   "checked": true
+  },
+  {
+   "a": "远牙",
+   "b": "瑟奇亚克",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "远牙从医院救出他，又接回他的妻儿",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "查丝汀娜",
+     "q": "救出塑料骑士这个任务，不是索娜要求，是我自己主动要去的。这并不违背我的个人意愿。",
+     "src": "story2/PS-ST4 只影孤身__NBT.wiki"
+    },
+    {
+     "who": "查丝汀娜",
+     "q": "如果没有你，那个男孩就无家可归了。",
+     "src": "story2/PS-ST4 只影孤身__NBT.wiki"
+    },
+    {
+     "who": "查丝汀娜",
+     "q": "……你们，是塑料……是瑟奇亚克的家人吗？",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "野鬃",
+   "b": "杰米",
+   "kind": "战友",
+   "strength": 1,
+   "summary": "他死前要她记住仇人，她为他去打无胄盟",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "感染者骑士",
+     "q": "加入红松骑士团是我的荣幸，野鬃。",
+     "src": "story2/NL-1 金盏花__END.wiki"
+    },
+    {
+     "who": "感染者骑士",
+     "q": "要记住他们每一个人的脸……！",
+     "src": "story2/NL-2 垂死的刺__BEG.wiki"
+    },
+    {
+     "who": "艾沃娜",
+     "q": "为了杰米，和那些死在你们手里的无辜者！",
+     "src": "story2/NL-6 被包围者__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "罗伊",
+   "kind": "上下级",
+   "strength": 1,
+   "summary": "罗伊塞给她白金徽章，又说她本该当替罪羊",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "看着我呆滞的样子，青金一边笑，一边把象征着“白金”的徽章塞在了我手里。",
+     "src": "story2/PS-ST7 随风飘荡__NBT.wiki"
+    },
+    {
+     "who": "罗伊",
+     "q": "……最后一点，无论如何，你本来是该死的，作为替罪者。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "罗伊",
+     "q": "啧啧啧，这么喊就生疏了不是？“白金”欣特莱雅……你看，被喊到名字的时候总会觉得很难受吧？还是用昵称吧，小天马。",
+     "src": "story2/NL-ST-1 欣欣向荣__NBT.wiki"
+    }
+   ],
+   "note": "塞徽章的“青金”没写名字；罗伊说过，她师父死的时候青金只有他一个。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "莫妮克",
+   "kind": "追杀",
+   "strength": 1,
+   "summary": "白金叛逃，莫妮克带小队追杀她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫妮克",
+     "q": "欣特莱雅想去哪里，她说了不算。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "告诉我，莫妮克的部署方向在哪里？应用的行动备案是什么？",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "莫妮克",
+     "q": "即使从这个距离，我也能轻易贯穿那个医生和白金大位——这不是什么难事。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "博士",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "来杀博士被一通电话叫停，逃亡时反被救下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "……你就是，罗德岛的“博士”吗",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    },
+    {
+     "who": "砾",
+     "q": "别以为博士救了你，你就能摆脱过去的身份，杀手，沾着鲜血的无胄盟不值得信任。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "白金与罗德岛的联系，大多来源于她与博士之间的信赖关系。",
+     "src": "ops2/白金.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-39"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "白金",
+   "b": "瑟奇亚克",
+   "kind": "拿家人谈判",
+   "strength": 1,
+   "summary": "白金藏起他妻儿没杀，拿下落跟他谈条件",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "我没有杀你的妻子和孩子。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    },
+    {
+     "who": "平静的女人",
+     "q": "那天瑟奇亚克突然倒下，有一个白衣的骑士告诉我们，他是被赛场上的仇家陷害了。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "只要你答应我，今夜之后，不要再和无胄盟为敌，我可以把你的妻儿在哪告诉你。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-31"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "前任白金",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "他招她进无胄盟当学徒，他死后她接了位",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "就成为了无胄盟白金大位的学徒。",
+     "src": "story2/PS-ST7 随风飘荡__NBT.wiki"
+    },
+    {
+     "who": "“青金”",
+     "q": "“白金”已经死了，死在他叛逃的路上。",
+     "src": "story2/PS-ST7 随风飘荡__NBT.wiki"
+    },
+    {
+     "who": "罗伊",
+     "q": "那时候的白金大位是欣特莱雅的师父……差不多这个意思吧。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-05"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "恰尔内",
+   "kind": "雇主和杀手",
+   "strength": 1,
+   "summary": "她没照他的话去灭口，流放时也留了他一命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "恰尔内在那个时候已经被解除了职务，我没必要听他的话，去对一个孩子动手。",
+     "src": "story2/NL-ST-1 欣欣向荣__NBT.wiki"
+    },
+    {
+     "who": "恰尔内",
+     "q": "无胄盟的白金大位也像你这么天真，所以我活下来了。",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "你的流放不会过国民院的流程，你今晚就得离开这里，还有什么留言吗？",
+     "src": "story2/MN-8 商业联合__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-46"
+   ],
+   "checked": true
+  },
+  {
+   "a": "砾",
+   "b": "博士",
+   "kind": "护卫",
+   "strength": 1,
+   "summary": "受命当博士的护卫，后来是真心想护着",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "砾",
+     "q": "您在卡西米尔期间，我将始终负责您的安全，形影不离。",
+     "src": "story2/NL-3 筹备着__BEG.wiki"
+    },
+    {
+     "who": "砾",
+     "q": "很遗憾，我现在是发自真心地想要保护博士。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-40"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "罗素",
+   "b": "西里尔·临光",
+   "kind": "战友",
+   "strength": 1,
+   "summary": "跟他去救被围的同袍，七人只剩他俩回来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊奥莱塔·罗素",
+     "q": "被临光说服参与救援行动的，只有七位骑士。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "伊奥莱塔·罗素",
+     "q": "……但是，那开始的七位骑士，只有西里尔和我回来了。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "伊奥莱塔·罗素",
+     "q": "算了，就像当年我也劝不住你的爷爷……来，凑近点，让我瞧瞧。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-45"
+   ],
+   "checked": true
+  },
+  {
+   "a": "罗伊",
+   "b": "莫妮克",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "一起假死脱身，换脸后扮成夫妻",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫妮克",
+     "q": "联合会的人看起来还没完全相信我们和血骑士同归于尽。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    },
+    {
+     "who": "莫妮克",
+     "q": "唐娜。唐娜·泰勒。你是约尔·泰勒。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    },
+    {
+     "who": "约尔",
+     "q": "啊，那称呼也得变一变了。我们是夫妻，是吧？",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "罗伊",
+   "b": "玄铁",
+   "kind": "老板和手下",
+   "strength": 1,
+   "summary": "玄铁看中打猎的少年罗伊，领进无胄盟",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "老头后来告诉我，他是玄铁，看我应该可以做个青金。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "你这个年纪，没人教，没工具，却能猎到这种精于闪躲，老练猎人都难猎到的羽兽，算是很有天赋了。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    },
+    {
+     "who": "约尔",
+     "q": "以前在树林里靠打猎为生的时候，可没想过会有这么出息的一天。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "马克维茨",
+   "b": "恰尔内",
+   "kind": "前后任",
+   "strength": 1,
+   "summary": "顶了他的位置，被他逼着二选一喝毒酒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "恰尔内的权限现在全部转移给你，是叫……发言人马克维茨，对吧？",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    },
+    {
+     "who": "恰尔内",
+     "q": "你选择一杯，我会喝下另一杯。",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    },
+    {
+     "who": "发言人马克维茨",
+     "q": "我会和你说的那些东西斗争到底，恰尔内。",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-48"
+   ],
+   "checked": true
+  },
+  {
+   "a": "马克维茨",
+   "b": "麦基",
+   "kind": "搭档",
+   "strength": 1,
+   "summary": "麦基带他当发言人，看着他一步步变样",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人麦基",
+     "q": "不过……我向董事会提议，把这件事的负责人变更成了你。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    },
+    {
+     "who": "发言人麦基",
+     "q": "我从没见过你露出那样的笑容，马克维茨兄。",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    },
+    {
+     "who": "发言人麦基",
+     "q": "权力永远令人甘之如饴，是吧，马克维茨。",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-49"
+   ],
+   "checked": true
+  },
+  {
+   "a": "杰米",
+   "b": "奥尔默·英格拉",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "被他在赛场上打成重伤，拼命施法后死去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "感染者骑士",
+     "q": "奥尔默·英格拉，你只是在享受欺压弱小……你根本不敢倾力厮杀。",
+     "src": "story2/NL-2 垂死的刺__BEG.wiki"
+    },
+    {
+     "who": "佐菲娅",
+     "q": "又是英格拉吗……在赛场上杀死对手，这种事情……",
+     "src": "story2/NL-2 垂死的刺__BEG.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "……他叫杰米。是先成为竞技骑士，再因为意外变成感染者的。",
+     "src": "story2/NL-2 垂死的刺__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弗格瓦尔德",
+   "b": "科瓦尔",
+   "kind": "骑士和扈从",
+   "strength": 1,
+   "summary": "一起上过边疆，为同一位队长打了一辈子光棍",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老骑士",
+     "q": "当年他陪着我赶赴边疆的时候可不敢这么和我说话……",
+     "src": "story2/MN-1 艾伦精选__BEG.wiki"
+    },
+    {
+     "who": "老骑士",
+     "q": "当年你是不是我的扈从！你就说是不是！",
+     "src": "story2/MN-1 艾伦精选__BEG.wiki"
+    },
+    {
+     "who": "光头马丁",
+     "q": "谁能想到，你们两个真的为了她打了一辈子光棍呢。",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-43"
+   ],
+   "checked": true
+  },
+  {
+   "a": "恰尔内",
+   "b": "瑕光",
+   "kind": "敌对",
+   "strength": 1,
+   "summary": "拉拢不成，安排两个萨卡兹在赛场上杀她",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "发言人恰尔内",
+     "q": "如果玛莉娅小姐您接收了我向您提出的任何一个骑士团请求",
+     "src": "story2/MN-6 蓝耳酒窖__BEG.wiki"
+    },
+    {
+     "who": "发言人恰尔内",
+     "q": "是的，您说得对。非常感谢您能为我提供……这两位人手。",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    },
+    {
+     "who": "灰毫骑士",
+     "q": "骑士协会，不，也许是更上面的人，安排了玛莉娅的那场战斗。",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    }
+   ],
+   "note": "他在开赛前谢人提供“两位人手”，说一切准备就绪，随后上场的就是腐败、凋零两骑士。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑟奇亚克",
+   "b": "恰尔内",
+   "kind": "仇敌",
+   "strength": 1,
+   "summary": "恰尔内通知他丢了名额，临走还要灭他儿子的口",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人恰尔内",
+     "q": "很遗憾……呼啸骑士团决定换下您的特锦赛首发阵容。",
+     "src": "story2/MN-5 斯沃玛食品__END.wiki"
+    },
+    {
+     "who": "发言人恰尔内",
+     "q": "瑟奇亚克还有个小儿子，事情发生的时候，他在场。",
+     "src": "story2/MN-8 商业联合__END.wiki"
+    },
+    {
+     "who": "发言人恰尔内",
+     "q": "……让他永远没有说出真相的机会。",
+     "src": "story2/MN-8 商业联合__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-45"
+   ],
+   "checked": true
+  },
+  {
+   "a": "格拉尼",
+   "b": "可萝尔",
+   "kind": "恩人",
+   "strength": 1,
+   "summary": "格拉尼救下她，又用自己的血替她开宝箱",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格拉尼",
+     "q": "何况，我一定会照顾好你的。在广场救下你之后我就已经下定决心，绝不会让任何人再从你这夺走什么。",
+     "src": "story2/GT-5 各抒己见__BEG.wiki"
+    },
+    {
+     "who": "可萝尔",
+     "q": "格拉尼你快住手！别这么做！",
+     "src": "story2/GT-6 黄金三角__END.wiki"
+    },
+    {
+     "who": "可萝尔",
+     "q": "路上小心。下次就到丰收的季节再来吧，让我好好招待你。",
+     "src": "story2/GT-HX-1 碧血金沙__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-51"
+   ],
+   "checked": true,
+   "cross": [
+    "维多利亚",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "斯尼茨·临光",
+   "kind": "父女",
+   "strength": 1,
+   "summary": "陪她练完剑，当夜奉命离家，再没回来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "“做得不错，玛嘉烈。”斯尼茨·临光故作不支摔倒在地",
+     "src": "ops_new/耀骑士临光.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "“斯尼茨阁下，约兰塔阁下，我们奉命接送两位离开大骑士领。”",
+     "src": "ops_new/耀骑士临光.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "随后，玛嘉烈站在门前，目送着双亲越行越远。",
+     "src": "ops_new/耀骑士临光.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "切斯柏",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "为拦他挑起战争，亲手杀了旧友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "切斯柏",
+     "q": "我们认识这些年，总是仗着对彼此的了解，认为许多事情不言自明。",
+     "src": "story2/AW-ST6 空盔甲__NBT.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "你的计划不该实现，也不可能实现。你还在执着于什么？",
+     "src": "story2/AW-ST6 空盔甲__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "片刻之后，玛恩纳在雨中跪下，向他曾经的同路人，行以骑士的哀悼礼。",
+     "src": "story2/AW-ST6 空盔甲__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "切斯柏",
+   "b": "托兰",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "托兰看穿他的计划，写信劝他停手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "我已经明白你打算做什么了，切斯柏。我劝你停手。",
+     "src": "story2/AW-ST4 不得安宁__NBT.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "我原本还以为，我跟那小子的关系，至少值得他直接点来问我想法。",
+     "src": "story2/AW-ST5 日落已久__NBT.wiki"
+    },
+    {
+     "who": "切斯柏",
+     "q": "唉，托兰，你知道我是不会违约的……",
+     "src": "story2/AW-ST4 不得安宁__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "泽诺",
+   "kind": "保护",
+   "strength": 1,
+   "summary": "说动企业放了顶罪的他，带他去藏身",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "焰尾",
+     "q": "要谢就谢这位玛恩纳先生好啦。是他说服盖尔工业取消对您的控告的。",
+     "src": "story2/AW-ST3 我曾凝望__NBT.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "……先给这个感染者一个安身处。他现在顶着感染者暴动事件主谋的罪名。",
+     "src": "story2/AW-ST5 日落已久__NBT.wiki"
+    },
+    {
+     "who": "泽诺",
+     "q": "你们敢伤害我的救命恩人的话，就得先沾上我这个感染者的血。",
+     "src": "story2/AW-ST4 不得安宁__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "卡利斯卡家长骑",
+   "kind": "家长和族人",
+   "strength": 1,
+   "summary": "召集家族投票，全票把感染的她赶出家门",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "家族长骑召开集体会议，决定以投票的方式决定格蕾纳蒂这个感染者的去留。",
+     "src": "ops2/灰毫.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "在场没有人投反对票，甚至没有人弃权，连格蕾纳蒂的父母都举起了手。",
+     "src": "ops2/灰毫.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "阿贝特",
+   "kind": "朋友，对手",
+   "strength": 1,
+   "summary": "求她在场上打死他，她先打空了炮弹",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "阿贝特",
+     "q": "灰毫骑士，我想让你在那场比赛里了结我的生命。",
+     "src": "story2/灰毫__干员密录__1.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "在你倒地之前，我就打出了最后一发炮弹，你早该察觉。",
+     "src": "story2/灰毫__干员密录__1.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "你已经无法起身了，阿贝特。胜负已定。",
+     "src": "story2/灰毫__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流星",
+   "b": "吉安娜",
+   "kind": "认的姐妹",
+   "strength": 1,
+   "summary": "收失去家人的她当妹妹，反被她点醒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "流星",
+     "q": "如果你不介意，就把我当作你的姐姐吧，我一直很想有个妹妹呢。",
+     "src": "story2/流星__干员密录__1.wiki"
+    },
+    {
+     "who": "流星",
+     "q": "是啊，你是对的，小猎手错了，我也错了，我怎么能将它杀死呢？",
+     "src": "story2/流星__干员密录__1.wiki"
+    },
+    {
+     "who": "医疗干员",
+     "q": "你昏迷这些天，吉安娜一直守在床边，你可记得好好谢谢她。",
+     "src": "story2/流星__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-04"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "但书",
+   "b": "哈姆",
+   "kind": "谈判对手",
+   "strength": 1,
+   "summary": "谈判桌上压过他，又故意把证据漏给他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "黛丝特",
+     "q": "我只是不小心将重要的资料遗失在了商谈现场，这怎么能算恶意泄密呢？",
+     "src": "story2/AW-ST2 只见星辰__NBT.wiki"
+    },
+    {
+     "who": "哈姆",
+     "q": "您为什么要冒着这么大的风险……帮助这里的村民？",
+     "src": "story2/AW-ST2 只见星辰__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "但书",
+   "b": "罗特的妻子",
+   "kind": "律师和苦主",
+   "strength": 1,
+   "summary": "当庭毁她丈夫名声，又引她去告发骑士团",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "怯懦的女性",
+     "q": "他已经被害成了那样……你们还要连他的名誉都毁得干干净净吗！",
+     "src": "story2/但书__干员密录__1.wiki"
+    },
+    {
+     "who": "黛丝特",
+     "q": "如果您真的下定决心，想让那些玩弄别人的家伙付出点代价的话。",
+     "src": "story2/但书__干员密录__1.wiki"
+    },
+    {
+     "who": "黛丝特",
+     "q": "我不方便留下痕迹，那位夫人也出了一口气，这算是双赢吧？",
+     "src": "story2/但书__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "空爆",
+   "b": "拉兹",
+   "kind": "旧同伴",
+   "strength": 1,
+   "summary": "放她逃走；几年后她在看台上举枪想救他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "巡逻骑士",
+     "q": "（我只是想亲口对你说一句……我没有像你这样的勇气，但我佩服你。）",
+     "src": "story2/空爆__干员密录__1.wiki"
+    },
+    {
+     "who": "空爆",
+     "q": "（拉兹，你这老好人没必要死在这种地方。）",
+     "src": "story2/空爆__干员密录__2.wiki"
+    },
+    {
+     "who": "空爆",
+     "q": "（把欠你的人情还掉，我对这鬼地方也就没什么好留念的了。）",
+     "src": "story2/空爆__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-05"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "空爆",
+   "b": "菲隆",
+   "kind": "旧友",
+   "strength": 1,
+   "summary": "藏过她，后来赌上了瘾，她寒心走人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空爆",
+     "q": "我也差不多该走了，不好在你这里多呆，免得节外生枝，给菲隆哥你也惹上麻烦。",
+     "src": "story2/空爆__干员密录__1.wiki"
+    },
+    {
+     "who": "菲隆",
+     "q": "我跟你说空爆，这个就是我赚钱的秘密。",
+     "src": "story2/空爆__干员密录__2.wiki"
+    },
+    {
+     "who": "空爆",
+     "q": "只是有点交情，不太熟。",
+     "src": "story2/空爆__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-10"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "薇薇安娜",
+   "b": "奥比娜",
+   "kind": "师徒",
+   "strength": 1,
+   "summary": "不问来历教她打铁，工坊保不住时才开口求她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "薇薇安娜",
+     "q": "就像您也不在意我是谁，又从哪里来。",
+     "src": "story2/薇薇安娜__干员密录__1.wiki"
+    },
+    {
+     "who": "奥比娜",
+     "q": "我实在没办法了。对不起，薇薇安娜……",
+     "src": "story2/薇薇安娜__干员密录__1.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "但此时此刻，奥比娜低声下气地叫出这个封号，却令薇薇安娜脊背发凉。",
+     "src": "story2/薇薇安娜__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-1-13"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "玛恩纳",
+   "b": "薇薇安娜",
+   "kind": "报信",
+   "strength": 2,
+   "summary": "她写信说见过临光家的剑枪，他赶来问全部",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛恩纳",
+     "q": "信中说，您见到了甚至触摸过印有临光家徽记的征战骑士的剑枪",
+     "src": "story2/ZT-ST-3 尾奏“晚霞”__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "当她将印有临光家徽章的征战骑士的剑枪曾经出现在荒域的消息告知玛恩纳后，两人同行回到了卡西米尔",
+     "src": "ops2/薇薇安娜.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-19"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "莱塔尼亚"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "凛冬",
+   "kind": "队长和新人",
+   "strength": 2,
+   "summary": "收走她的播放器，说赢过自己一只手就送新的",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "“播放器和耳机我先替你保管。”卡西米尔的骑士毫不在意冬将军的怒意",
+     "src": "ops2/凛冬.wiki"
+    },
+    {
+     "who": "临光",
+     "q": "志气不错，不过等你赢得过我一只手之后再说吧。",
+     "src": "story2/SV-ST6 一切照常__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-01"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "瑕光",
+   "b": "火神",
+   "kind": "爱打铁的同好",
+   "strength": 2,
+   "summary": "跟她学打铁静心，一起研究出超薄材料",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "瑕光",
+     "q": "不，这是我从我的同事，火神小姐那里学来的集中精神的方法。",
+     "src": "story2/瑕光__干员密录__1.wiki"
+    },
+    {
+     "who": "火神",
+     "q": "之前研究过的伸缩部件，还有和瑕光研究出的超薄材料，在这里或许可以用上。",
+     "src": "story2/火神__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-1-14"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "特克诺",
+   "b": "雷内尔",
+   "kind": "对头",
+   "strength": 2,
+   "summary": "骂他看轻社区，还是冲上天台救了他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "特克诺",
+     "q": "雷内尔？他又在放什么屁了？",
+     "src": "story2/CR-1 城市主题展__BEG.wiki"
+    },
+    {
+     "who": "特克诺",
+     "q": "爆炸的气浪冲出排气口的瞬间，我和老爹同时抓住雷内尔的肩膀跳了下去。",
+     "src": "ops2/特克诺.wiki"
+    }
+   ],
+   "note": "档案和语音里是她救的他；活动剧情里拉他跳楼的是艾拉",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-32"
+   ],
+   "checked": true,
+   "cross": [
+    "玻利瓦尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "雷内尔",
+   "b": "斯特凡",
+   "kind": "父子",
+   "strength": 2,
+   "summary": "恨父亲把艺术当生意，拿他的遗产去报复",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾拉",
+     "q": "你痛恨你的父亲老斯特凡，可你真的认真考虑过该如何反抗吗？",
+     "src": "story2/CR-8 一跃而下__END.wiki"
+    },
+    {
+     "who": "雷内尔",
+     "q": "我什么时候说斯特凡·科瓦尔斯基没有亵渎艺术了？",
+     "src": "story2/CR-ST-2 策展人会客厅__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-34"
+   ],
+   "checked": true
+  },
+  {
+   "a": "雷内尔",
+   "b": "阿莉琪娅",
+   "kind": "母子",
+   "strength": 2,
+   "summary": "选母亲离开的那天，要炸掉艺术馆",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "米沃什",
+     "q": "克里斯达尔艺术馆的开幕式，定在了雷内尔母亲离开的日子，那对他有着特殊的意义。",
+     "src": "story2/CR-5 消防通道__BEG.wiki"
+    },
+    {
+     "who": "修复师",
+     "q": "哦……十五年前轰动一时的杰作，出自著名设计师阿莉琪娅之手……真美啊。",
+     "src": "story2/CR-4 非传统艺术空间__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-36"
+   ],
+   "checked": true
+  },
+  {
+   "a": "龙舌兰",
+   "b": "雷内尔",
+   "kind": "查他的人",
+   "strength": 2,
+   "summary": "查出他藏的炸药，又去牢里通知他遣送回国",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "空爆",
+     "q": "布设炸弹的雷内尔和控制人群的上尉好像都不知道对方要做什么，反正埃内斯托是这么说的。",
+     "src": "story2/CR-7 安全出口__BEG.wiki"
+    },
+    {
+     "who": "龙舌兰",
+     "q": "你父亲在联合会中留下的人脉发挥了作用，你现在不必留在多索雷斯，也不用去拉乌尼达，你可以回家了。",
+     "src": "story2/CR-ST-3 艺术馆餐厅__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-37"
+   ],
+   "checked": true,
+   "cross": [
+    "玻利瓦尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "杜宾",
+   "b": "鞭刃",
+   "kind": "同事，争执过",
+   "strength": 2,
+   "summary": "练兵先求齐还是先求专，争了很久",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "在加入之初，鞭刃与杜宾有过相当长一段时间的争执，原因在于二人对于干员培养方针的不同看法。",
+     "src": "ops2/鞭刃.wiki"
+    },
+    {
+     "who": "鞭刃",
+     "q": "我和杜宾教官之间的争执？啊，不必在意，我承认她同样是一位出色的教官",
+     "src": "ops2/鞭刃__语音记录.wiki"
+    }
+   ],
+   "note": "后来开了一次会才和解，之后常一起讨论战术、吃饭",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-22"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "杜宾",
+   "b": "临光",
+   "kind": "战友",
+   "strength": 2,
+   "summary": "临光硬扛塔露拉，铠甲尽毁，杜宾喊她停手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杜宾",
+     "q": "全身的铠甲没有一块是完好的，究竟哪里不要紧了？！",
+     "src": "story2/1-8 意志__BEG.wiki"
+    },
+    {
+     "who": "杜宾",
+     "q": "作为耀骑士，无论在什么时候，都该成为指引众人的光吧？",
+     "src": "story2/1-10 残留__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "bolivar-2-46"
+   ],
+   "checked": true,
+   "cross": [
+    "罗德岛",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "灰毫",
+   "b": "野鬃",
+   "kind": "酒友",
+   "strength": 2,
+   "summary": "约好庆功宴上喝酒，野鬃却重伤而归",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格蕾纳蒂",
+     "q": "下次庆功宴的时候，我可不希望少了你，那就没人喝酒了。",
+     "src": "story2/NL-4 诗的容貌__BEG.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "……艾沃娜受伤很重……但好在没有大碍。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "远牙",
+   "kind": "同伴",
+   "strength": 2,
+   "summary": "灰毫起初不理她，后来靠她掩护脱身",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "焰尾骑士",
+     "q": "其实是小灰她总觉得你和我们不太一样，可能和我们不会是一路的啦。",
+     "src": "story2/PS-ST4 只影孤身__NBT.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "查丝汀娜和塑料骑士去对付白金大位了……我们得去帮他们！",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-12"
+   ],
+   "checked": true
+  },
+  {
+   "a": "远牙",
+   "b": "野鬃",
+   "kind": "同伴",
+   "strength": 2,
+   "summary": "停电夜里，远牙在血泊中找到野鬃",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "查丝汀娜",
+     "q": "……千万不要有事，艾沃娜。",
+     "src": "story2/NL-6 被包围者__END.wiki"
+    },
+    {
+     "who": "艾沃娜",
+     "q": "虽然我们没聊过几句，但现在我还挺喜欢你的！",
+     "src": "story2/远牙__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-48"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "鞭刃",
+   "kind": "亲戚",
+   "strength": 2,
+   "summary": "她来看他的伤，被顶回来，说对他失望",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛恩纳",
+     "q": "……你开始学会指手画脚了，佐菲娅。教玛莉娅成为骑士，就让你这么有成就感吗？",
+     "src": "story2/PS-ST5 骑士之道__NBT.wiki"
+    },
+    {
+     "who": "佐菲娅",
+     "q": "我知道你对我们的态度，马丁也明白，老弗和科瓦尔都明白。但是，我对你也同样……失望。",
+     "src": "story2/PS-ST5 骑士之道__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "闪灵",
+   "kind": "临时联手",
+   "strength": 2,
+   "summary": "约她到街边，一起逼得罗伊收队走人",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "闪灵",
+     "q": "感谢您出手相助……无胄盟，是个强敌。",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "……如果您想知道玛嘉烈这几年所遭遇的，我愿意把我知道的都告诉您。",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-26"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "薇薇安娜",
+   "b": "焰尾",
+   "kind": "救命恩人",
+   "strength": 2,
+   "summary": "接住中箭坠落的她，带她去见大骑士长",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "你这样的大骑士，为什么要救我……救一个感染者？",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "烛骑士救下我之后，我见到了伊奥莱塔·罗素。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "leithanien-2-41"
+   ],
+   "checked": true,
+   "cross": [
+    "莱塔尼亚",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "白金",
+   "b": "瑕光",
+   "kind": "绑架",
+   "strength": 2,
+   "summary": "白金绑走玛莉娅，想逼她姐姐认输",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "毕竟，要是把临光一家最宝贝的小女儿伤着了……耀骑士和玛恩纳是不会袖手旁观的。",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "只是这么爱笑的瑕光小姐，却一次没有在白金小姐面前展露过笑容",
+     "src": "ops2/瑕光.wiki"
+    }
+   ],
+   "note": "后来同在罗德岛，瑕光说自己绝无敌意，但没对她笑过。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "临光",
+   "kind": "监视",
+   "strength": 2,
+   "summary": "奉命盯着她，绑走她妹妹逼她认输",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "？？？",
+     "q": "你的任务是接替他们，监视耀骑士。",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "只要你姐姐乖乖输给烛骑士，我们就不用面对那么多问题",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-25"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "远牙",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "远牙拿弩逼住她，她让远牙传话讲和",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "查丝汀娜",
+     "q": "白金大位……到此为止了。这个距离，你的动作再快也快不过箭。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "还有你，远牙，转告红松骑士团的每个人。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "灰毫",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "白金截住灰毫，远牙打碎路灯助她脱身",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "真希望上一次你和焰尾骑士已经吃够苦头了。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "很遗憾……我是越挨打，越反抗的类型。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-10"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "焰尾",
+   "kind": "旧敌",
+   "strength": 2,
+   "summary": "白金和她们交过手，焰尾说不打算和她交朋友",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "焰尾",
+     "q": "“白金”吗，我知道她后来遇到的事情，但我也不打算和她当好朋友就是啦。",
+     "src": "ops2/焰尾__语音记录.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "真希望上一次你和焰尾骑士已经吃够苦头了。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "野鬃",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "野鬃袭击白金，放走人质，靠同伴掩护撤走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗伊",
+     "q": "欣特莱雅被感染者袭击了。是野鬃骑士。",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "……下一箭，我会贯穿你的双腿，让你无法再奔跑。",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "芙蓉",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "芙蓉带她穿过商业区，逃到罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "芙蓉",
+     "q": "抓紧了啊，呃，无胄盟小姐——！",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "芙蓉",
+     "q": "不用担心，穿过这片商业区，就能看到罗德岛啦。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-35"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "瑕光",
+   "b": "野鬃",
+   "kind": "解围",
+   "strength": 2,
+   "summary": "野鬃撞破绑架，叫托兰先带她走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾沃娜",
+     "q": "玛莉娅·临光？你为什么在这里？",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    },
+    {
+     "who": "艾沃娜",
+     "q": "虽然不知道怎么回事，但能让耀骑士欠我一个人情也是好事。",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "焰尾",
+   "kind": "对手成朋友",
+   "strength": 2,
+   "summary": "混战里交过手，她被追杀时玛莉娅收留了她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛莉娅",
+     "q": "我可抢回来一分了！“焰尾”！",
+     "src": "story2/MN-4 辉煌盾工业__END.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "临光……？呃，长话短说，现在能帮我们一把吗？",
+     "src": "story2/MN-6 蓝耳酒窖__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-49"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "远牙",
+   "kind": "憧憬",
+   "strength": 2,
+   "summary": "在老家的小竞技场，听她的传说长大",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "查丝汀娜",
+     "q": "我在那时……开始憧憬骑士，也在那里听着耀骑士的传说长大。",
+     "src": "story2/NL-ST-1 欣欣向荣__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "由于耀骑士在赛场上的活跃，查丝汀娜所憧憬的骑士形象难得没有受到太多破坏",
+     "src": "ops2/远牙.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "灰毫",
+   "kind": "支持者",
+   "strength": 2,
+   "summary": "夺冠夜朝无胄盟开炮，护她走去冠军墙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格蕾纳蒂",
+     "q": "箭矢可碰不到我们的冠军，无胄盟。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "格蕾纳蒂",
+     "q": "但我们需要的是不懈的斗争，而不是安于现状……我选择耀骑士。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "阿米娅",
+   "kind": "同伴",
+   "strength": 2,
+   "summary": "塔露拉面前要断后，催阿米娅带博士走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "临光",
+     "q": "阿米娅，带博士离开。",
+     "src": "story2/1-8 意志__BEG.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "如果罗德岛呼唤我，那么我一定会前往您的身边，博士，阿米娅。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-35"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "瑕光",
+   "b": "闪灵",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "决赛场上刺客行刺，闪灵用剑柄打退",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛莉娅",
+     "q": "谢、谢谢，闪灵姐姐……",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "呵呵……真是个可爱的小骑士，和她真像。",
+     "src": "story2/MN-8 商业联合__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-30"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "玛恩纳",
+   "b": "玄铁",
+   "kind": "宿敌",
+   "strength": 2,
+   "summary": "玄铁说，再见到他的光就要取他性命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛恩纳",
+     "q": "我们从来是敌非友……“玄铁”。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "？？？",
+     "q": "并且，从那时起我就相信，当我再一次见到你的光芒时，我就必须……",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "罗伊",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "玛恩纳坐在街边挡他清剿，后又剑架他脖子",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗伊",
+     "q": "……玛恩纳，你知道……如果现在我要杀你……得费多少功夫吗？",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "但是下一刻，玛恩纳的剑，已经架在了青金的脖子上。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-22"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "罗素",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "罗素来看他，问那个提剑的游侠回来没有",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗素",
+     "q": "玛恩纳，那个提剑远游的游侠回来了吗？",
+     "src": "story2/NL-6 被包围者__BEG.wiki"
+    },
+    {
+     "who": "大骑士长",
+     "q": "抱歉，玛恩纳。我无法回答你。",
+     "src": "story2/AW-ST1 荒舍__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "莱姆",
+   "kind": "登门致敬",
+   "strength": 2,
+   "summary": "莱姆登门代银枪行礼，他说英雄已经落幕",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "“银枪的天马”",
+     "q": "请允许我们，向您……不，向临光家族致以最崇高的敬意。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "一个普通的卡西米尔人，当得起银枪皮加索斯的郑重行礼吗？",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    }
+   ],
+   "note": "登门的银枪天马没报姓名；他说玛嘉烈误入歧途，与同一夜罗素叫作莱姆的那位口气一致，据此认作莱姆。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "拓拉",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "特锦赛打到一半被叫停，他不服要续战",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "逐魇骑士",
+     "q": "耀骑士将是我这条道路上不可或缺的存在",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    },
+    {
+     "who": "逐魇骑士",
+     "q": "替我转告耀骑士，我与她的决斗未了，只是暂时搁置。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-19"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "罗素",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "邀她进银枪被拒，夺冠夜在冠军墙迎她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“银枪的天马”",
+     "q": "说到玛嘉烈……宗师，她会答应您的提议吗？毕竟，她已经拒绝我们很多次了。",
+     "src": "story2/耀骑士临光__干员密录__1.wiki"
+    },
+    {
+     "who": "伊奥莱塔·罗素",
+     "q": "西里尔的孙女都长大了……真难得，你多像他，他……会欣慰的。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "莱姆",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "带银枪护她去冠军墙，后来又决斗输给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“银枪的天马”",
+     "q": "护送耀骑士与血骑士抵达冠军墙展厅。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "莱姆叔叔，距离我们上次决斗——过去多久了？",
+     "src": "story2/耀骑士临光__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-30"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "泰特斯·白杨",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "两次输给她，第二次后想到了退役",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佐菲娅",
+     "q": "连他在内的三个锋盔骑士团成员在混战赛中围杀玛嘉烈然后全部被干掉",
+     "src": "story2/MN-ST-2 酒杯__NBT.wiki"
+    },
+    {
+     "who": "左手骑士",
+     "q": "再输给耀骑士一次让我意识到了一件事，我已经不再是那个靠一只手打败七名骑士的泰特斯·白杨了。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "罗伊",
+   "kind": "谈判",
+   "strength": 2,
+   "summary": "罗伊来谈互不侵犯，被她当面回绝",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗伊",
+     "q": "无胄盟不会妨碍你的夺冠，更不会对和耀骑士相关的人物出手。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "这不是我索求的东西，无胄盟。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-27"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "莫妮克",
+   "kind": "刺杀",
+   "strength": 2,
+   "summary": "夺冠夜朝她放冷箭，被闪灵接下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫妮克",
+     "q": "我们当真要对耀骑士下手？",
+     "src": "story2/NL-10 耀骑士__BEG.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "转瞬之间，离玛嘉烈的面孔，就只剩咫尺之遥。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-29"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "博士",
+   "kind": "守护",
+   "strength": 2,
+   "summary": "天灾落石里冲出去，用盾护住博士",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "近卫干员",
+     "q": "她救下……她救下博士了！",
+     "src": "story2/1-7 暴君__BEG.wiki"
+    },
+    {
+     "who": "临光",
+     "q": "至少拉上我一起，让我保护博士你！",
+     "src": "story2/1-7 暴君__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-17"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "科瓦尔",
+   "kind": "老工匠",
+   "strength": 2,
+   "summary": "从前替她换过剑，回国后又帮着改剑枪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老工匠",
+     "q": "那时候玛嘉烈来找我给她换一把趁手的剑",
+     "src": "story2/NL-1 金盏花__END.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "这是姐姐的武器，我和科瓦尔师傅已经调整过了。",
+     "src": "story2/NL-ST-1 欣欣向荣__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-26"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "科瓦尔",
+   "kind": "师徒",
+   "strength": 2,
+   "summary": "科瓦尔教她手艺，想把工坊传给她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛莉娅",
+     "q": "嘿嘿，没有的事啦，还不是科瓦尔师傅教得好嘛。",
+     "src": "story2/MN-ST-1 亮相__NBT.wiki"
+    },
+    {
+     "who": "老工匠",
+     "q": "——不过那会我总觉得玛莉娅也会成为骑士来着。不然我早该把工坊托付给玛莉娅啦。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-28"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "弗格瓦尔德",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "两人一起挡住拓拉，不让他去找她姐姐",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "老骑士",
+     "q": "离那个孩子远点，梦魇。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    },
+    {
+     "who": "玛莉娅",
+     "q": "弗格瓦尔德师傅，你先回去……这里有我。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-47"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "托兰",
+   "kind": "指点",
+   "strength": 2,
+   "summary": "送她脱险，说她出剑偏了是心态问题",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "托兰",
+     "q": "麻烦您跟我走啦，临光家的小姐。顺便一提，你和你叔叔真是一点都不像。",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "嗯……对了，出剑方向偏了点，玛莉娅，平衡不对，速度也慢了。",
+     "src": "story2/NL-5 人言可畏__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-51"
+   ],
+   "checked": true
+  },
+  {
+   "a": "鞭刃",
+   "b": "拓拉",
+   "kind": "酒吧冲突",
+   "strength": 2,
+   "summary": "酒吧里他亮兵器，她喝令站住没拦下",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佐菲娅",
+     "q": "可是被你这么刀剑相向，我们怎么可能会轻易放你走啊。",
+     "src": "story2/NL-2 垂死的刺__END.wiki"
+    },
+    {
+     "who": "逐魇骑士",
+     "q": "……如果……卡西米尔只剩下你这样无趣的骑士……那我确实在白费力气，无用的资格被剥夺又何妨。",
+     "src": "story2/NL-2 垂死的刺__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "罗素",
+   "kind": "许诺",
+   "strength": 2,
+   "summary": "停电夜单独见她，答应替她们办回身份",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "烛骑士救下我之后，我见到了伊奥莱塔·罗素。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    },
+    {
+     "who": "年长的骑士",
+     "q": "手续、公文、国民院认可的法律文件。当然，监正会都会为你办妥。这是老德米安答应你的。",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-18"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "罗伊",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "罗伊逼她交芯片，一箭把她射下城区间隙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗伊",
+     "q": "那我再问一遍，要不要把东西交给我？那我可以放走你们。",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "青色的箭矢贯穿了焰尾骑士的盔甲。",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "玄铁",
+   "kind": "来电交易",
+   "strength": 2,
+   "summary": "来电要她交出无胄盟资料，她跳窗跑了",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "电话那头的声音",
+     "q": "交出无胄盟的那份，零号地块的情报你可以带走。",
+     "src": "story2/NL-6 被包围者__END.wiki"
+    },
+    {
+     "who": "电话那头的声音",
+     "q": "服务器已经被我们摧毁，你手里的芯片即是最后的副本。",
+     "src": "story2/NL-6 被包围者__END.wiki"
+    }
+   ],
+   "note": "来电人没报姓名；他要收回无胄盟资料，又知道罗伊就在门外，推断是罗伊称作“老板”的玄铁。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-14"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "血骑士",
+   "kind": "感染者前辈",
+   "strength": 2,
+   "summary": "当年看他一眼就走，决赛夜替他挡无胄盟",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格蕾纳蒂",
+     "q": "你就来看血骑士一眼？",
+     "src": "story2/NL-10 耀骑士__BEG.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "……这是第二次正式见面对吧？两位冠军。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-06"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "焰尾",
+   "b": "杰米",
+   "kind": "团长和同伴",
+   "strength": 2,
+   "summary": "替她牵线找同伴，后来瞒病死在场上",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "那杰米，你之前说过，你还认识几个感染者骑士？",
+     "src": "story2/PS-ST1 红松__NBT.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "不能让杰米的惨剧再发生一次。",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "罗伊",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "她假装发狂冲他开炮，趁他大意跑掉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "罗伊",
+     "q": "啧啧啧，这么近的距离开火，你是打算同归于尽了吗？",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    },
+    {
+     "who": "索娜",
+     "q": "你骗过了罗伊？不错的演技嘛，怎么做到的？",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-11"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "奥尔默·英格拉",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "赛场上打倒他，最后一炮朝天放，没打他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格蕾纳蒂",
+     "q": "比赛已经结束了，就算我再看不起英格拉，也不能再对他下手了。",
+     "src": "story2/PS-ST2 落灰__NBT.wiki"
+    },
+    {
+     "who": "锈铜骑士",
+     "q": "灰毫……格蕾纳蒂……我记住……你了。",
+     "src": "story2/PS-ST2 落灰__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "瑟奇亚克",
+   "kind": "互不顺眼",
+   "strength": 2,
+   "summary": "互相信不过，仍同去联合会楼下探路",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "格蕾纳蒂",
+     "q": "一个骑士贵族，就算因为和无胄盟发生冲突，也不可能消除和感染者的隔阂。你觉得我真会对你放下戒备？",
+     "src": "story2/NL-3 筹备着__END.wiki"
+    },
+    {
+     "who": "塑料骑士",
+     "q": "不要以为只有你不信任我，灰毫骑士。",
+     "src": "story2/NL-3 筹备着__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-09"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "瑟奇亚克",
+   "kind": "同路人",
+   "strength": 2,
+   "summary": "红松救出他，他临别劝她别和城市作对",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "查丝汀娜",
+     "q": "不用担心，索娜让人一直盯着。无胄盟的杀手已经撤退了，他们没有对你的儿子怎么样。",
+     "src": "story2/PS-ST4 只影孤身__NBT.wiki"
+    },
+    {
+     "who": "瑟奇亚克",
+     "q": "念在我们共同战斗过一小段时日的份上……好自为之吧，别和城市作对，焰尾。",
+     "src": "story2/NL-9 叹息__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-15"
+   ],
+   "checked": true
+  },
+  {
+   "a": "野鬃",
+   "b": "血骑士",
+   "kind": "救命恩人",
+   "strength": 2,
+   "summary": "无胄盟正要处决她，血骑士赶到救下她",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "查丝汀娜",
+     "q": "……现场有鲜血法术的痕迹。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    },
+    {
+     "who": "艾沃娜",
+     "q": "是，我看到了血骑士的影子。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    }
+   ],
+   "note": "救她的人当场没有署名，靠她事后说看到血骑士的影子，和现场的鲜血法术痕迹认出。",
+   "src_parts": [
+    "recheck",
+    "minos-2-08"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "米诺斯"
+   ]
+  },
+  {
+   "a": "野鬃",
+   "b": "莫妮克",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "莫妮克两次猎杀野鬃，第二次险些杀死她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫妮克",
+     "q": "野鬃骑士，本来你好几天前就该死了，不过正好，今天你还有一个逞英雄的机会。",
+     "src": "story2/NL-6 被包围者__BEG.wiki"
+    },
+    {
+     "who": "无胄盟成员B",
+     "q": "反正再这样下去，过个几分钟她就要失血而死了，啧啧，莫妮克的手法还真娴熟。",
+     "src": "story2/NL-6 被包围者__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-46"
+   ],
+   "checked": true
+  },
+  {
+   "a": "野鬃",
+   "b": "托兰",
+   "kind": "恩人",
+   "strength": 2,
+   "summary": "托兰从箭下救她，她答应替他引荐",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "艾沃娜",
+     "q": "但既然你刚才救了我一命，我倒是可以帮你引荐一下。",
+     "src": "story2/NL-3 筹备着__END.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "……我们真是捡回一条命啊，库兰塔。",
+     "src": "story2/NL-3 筹备着__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-01"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "马克维茨",
+   "kind": "上下级",
+   "strength": 2,
+   "summary": "他接了恰尔内的权限，白金来听他安排",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "恰尔内的权限现在全部转移给你，是叫……发言人马克维茨，对吧？",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    },
+    {
+     "who": "发言人马克维茨",
+     "q": "你也一样，白金大位，你为什么要被推上这个位置？",
+     "src": "story2/MN-ST-3 缄默启程__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-02"
+   ],
+   "checked": true
+  },
+  {
+   "a": "砾",
+   "b": "罗素",
+   "kind": "引路人",
+   "strength": 2,
+   "summary": "罗素劝她别拘着自己，该出去历练了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "年长的骑士",
+     "q": "塞诺蜜，你还这么年轻，你何必要拘束自己的想法？",
+     "src": "story2/NL-4 诗的容貌__BEG.wiki"
+    },
+    {
+     "who": "伊奥莱塔·罗素",
+     "q": "是吗，也许砾也到了该出去历练的时候了。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "砾",
+   "b": "莫妮克",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "砾拦住追杀白金的她，负了伤也不退",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "砾",
+     "q": "当不了你的对手，阻挠你狙击还是够格的。",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    },
+    {
+     "who": "莫妮克",
+     "q": "……嘁。那个征战骑士负了伤还能做出这样的反抗，也是因为你的法术吗？",
+     "src": "story2/NL-HD-1__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-43"
+   ],
+   "checked": true
+  },
+  {
+   "a": "闪灵",
+   "b": "莫妮克",
+   "kind": "赌约",
+   "strength": 2,
+   "summary": "闪灵接下她三箭，她守约放过罗德岛",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莫妮克",
+     "q": "这个距离，正面接下我三箭，我就放弃对罗德岛的计划，怎么样？",
+     "src": "story2/NL-9 叹息__BEG.wiki"
+    },
+    {
+     "who": "闪灵",
+     "q": "只是接下你三箭而已，无胄盟。",
+     "src": "story2/NL-9 叹息__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-47"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "光头马丁",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "看她带伤要上场，拿自己的断臂劝她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "光头马丁",
+     "q": "明知手臂不行了还要勉强自己，最后只能沦落到这个下场了。",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    },
+    {
+     "who": "光头马丁",
+     "q": "哪怕玛嘉烈听不见，只要她还记得有人支持着她，她就不会倒下。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-16"
+   ],
+   "checked": true
+  },
+  {
+   "a": "罗素",
+   "b": "拓拉",
+   "kind": "招揽",
+   "strength": 2,
+   "summary": "点破他是可汗末裔，劝他回来从军，被拒",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊奥莱塔",
+     "q": "你的先祖确实立下了丰功伟绩。拓拉，你确实在可汗的族谱之上……可汗的末裔，竟然就活在我们的眼下。",
+     "src": "story2/NL-HD-3__NBT.wiki"
+    },
+    {
+     "who": "逐魇骑士",
+     "q": "你和我一路走来见过的卡西米尔骑士如出一辙，傲慢。",
+     "src": "story2/NL-HD-3__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "罗素",
+   "b": "莱姆",
+   "kind": "上下级",
+   "strength": 2,
+   "summary": "莱姆带银枪天马进城，听大骑士长调遣",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "伊奥莱塔·罗素",
+     "q": "看看这面墙，莱姆，特锦赛的历代冠军们。",
+     "src": "story2/NL-7 梦的余韵__BEG.wiki"
+    },
+    {
+     "who": "罗素",
+     "q": "……叫莱姆来见我，尽快。",
+     "src": "story2/17-2 救赎迟来__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-44"
+   ],
+   "checked": true
+  },
+  {
+   "a": "血骑士",
+   "b": "拓拉",
+   "kind": "赛场对手",
+   "strength": 2,
+   "summary": "叫停他和临光的决斗，又在半决赛打昏他",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "广播里的声音",
+     "q": "昨晚的比赛由于逐魇骑士的法术涉嫌违规而遭到终止，而阻止了事态进一步恶化的人，正是“英雄”血骑士！",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    },
+    {
+     "who": "大嘴莫布",
+     "q": "失策啊梦魇！棋差一着！面对掌握鲜血法术的血骑士，轻敌近身正是他最惨痛的失误！！",
+     "src": "story2/NL-9 叹息__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-05"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "血骑士",
+   "b": "恰尔内",
+   "kind": "捧红他的人",
+   "strength": 2,
+   "summary": "明知他是感染者，仍为他量身建骑士团",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人恰尔内",
+     "q": "是的……为您量身打造的骑士团。",
+     "src": "story2/NL-10 耀骑士__BEG.wiki"
+    },
+    {
+     "who": "发言人恰尔内",
+     "q": "我想……这就是我的工作了，狄开俄波利斯。",
+     "src": "story2/NL-10 耀骑士__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "minos-2-04"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "血骑士",
+   "b": "罗伊",
+   "kind": "合谋",
+   "strength": 2,
+   "summary": "假装同归于尽，各自脱身",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "罗伊",
+     "q": "帮我们一个小小的忙，也给自己一个脱身的机会，这应该是一笔很划算的买卖。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    },
+    {
+     "who": "莫妮克",
+     "q": "联合会的人看起来还没完全相信我们和血骑士同归于尽。",
+     "src": "story2/TC-ST4 再见罗伊__NBT.wiki"
+    }
+   ],
+   "note": "原文没写血骑士点头；靠罗伊提议让他脱身，事后又担心他“跳出来搅局”，推出两人合谋、他还活着。",
+   "src_parts": [
+    "recheck",
+    "minos-1-21"
+   ],
+   "checked": true,
+   "cross": [
+    "米诺斯",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "托兰",
+   "b": "莫妮克",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "三次搅了她的猎杀",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "托兰",
+     "q": "无胄盟的“青金大位”莫妮克阁下，是吧？",
+     "src": "story2/NL-6 被包围者__BEG.wiki"
+    },
+    {
+     "who": "莫妮克",
+     "q": "现在，如果你不打算乖乖去死，那就是第三次了，托兰·卡什。",
+     "src": "story2/NL-6 被包围者__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-53"
+   ],
+   "checked": true
+  },
+  {
+   "a": "托兰",
+   "b": "腐败骑士",
+   "kind": "同族",
+   "strength": 2,
+   "summary": "从拓拉手里讨下他，劝他跟自己走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "托兰",
+     "q": "他们也是我的同族。我不忍看见同族在卡西米尔落得如此下场，把他们交给我吧。",
+     "src": "story2/NL-5 人言可畏__BEG.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "你们这么大块头，能干很多活儿吧？我们可是在荒地上扎营的，最缺的就是劳动力",
+     "src": "story2/NL-9 叹息__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-52"
+   ],
+   "checked": true
+  },
+  {
+   "a": "拓拉",
+   "b": "弗格瓦尔德",
+   "kind": "远亲",
+   "strength": 2,
+   "summary": "拓拉认他作血亲，他劝拓拉别活在过去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "逐魇骑士",
+     "q": "巴特巴雅尔，我并不羞于承认，能和你，一位血亲，哪怕是遥远的血亲交谈，也能让我宽慰几分。",
+     "src": "story2/NL-3 筹备着__END.wiki"
+    },
+    {
+     "who": "老骑士",
+     "q": "历史已经过去上千年了……你活在一个怎样的过去？为什么要追寻那样的传统？",
+     "src": "story2/NL-8 最后的怯薛__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-46"
+   ],
+   "checked": true
+  },
+  {
+   "a": "马克维茨",
+   "b": "博士",
+   "kind": "盟友",
+   "strength": 2,
+   "summary": "牵线让博士见高管，最后不敢看博士的信",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人麦基",
+     "q": "你和罗德岛制药的关系十分密切，前些日子，还安排了他们的领导人与其他几家企业的会晤？",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    },
+    {
+     "who": "发言人马克维茨",
+     "q": "原谅我，原谅我甚至不敢看你的信。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-41"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "马克维茨",
+   "b": "奥尔默·英格拉",
+   "kind": "检举",
+   "strength": 2,
+   "summary": "检举他闹出人命，又做交易逼国民院重审",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人麦基",
+     "q": "我听说，你向国民院检举了奥尔默·英格拉？",
+     "src": "story2/NL-3 筹备着__BEG.wiki"
+    },
+    {
+     "who": "电话那头的声音",
+     "q": "明天我就会着手重审奥尔默·英格拉的案件，在七天之内，只要您能给我一个足够有诚意的答案",
+     "src": "story2/NL-ST-2 权与力__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-45"
+   ],
+   "checked": true
+  },
+  {
+   "a": "马克维茨",
+   "b": "凯恩",
+   "kind": "赏识",
+   "strength": 2,
+   "summary": "凯恩重金挖来他，要他当左膀右臂",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人麦基",
+     "q": "现在，在电话那头的，是玫瑰新闻联合报业的董事长……“记者”凯恩。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "电话那头的声音",
+     "q": "马克维茨是我花重金从梅什科工业手里拿下的，他会是我的左膀右臂。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-37"
+   ],
+   "checked": true
+  },
+  {
+   "a": "麦基",
+   "b": "凯恩",
+   "kind": "父子",
+   "strength": 2,
+   "summary": "说没有外人，许他喊自己一声父亲",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "电话那头的声音",
+     "q": "所以这里没有外人，麦基，你可以喊我父亲。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "发言人麦基",
+     "q": "现在，在电话那头的，是玫瑰新闻联合报业的董事长……“记者”凯恩。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "马克维茨",
+   "b": "泰特斯·白杨",
+   "kind": "攀人情",
+   "strength": 2,
+   "summary": "泰特斯主动说能替他问恰尔内的下落",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "左手骑士",
+     "q": "我在联合会里有一些人脉……如果你不方便，我可以帮你问到恰尔内的流放地。",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    },
+    {
+     "who": "左手骑士",
+     "q": "在退役前，我总得和你们这些发言人攀上人情……干嘛摆出那副表情？",
+     "src": "story2/NL-7 梦的余韵__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "光头马丁",
+   "kind": "家族旧友",
+   "strength": 2,
+   "summary": "马丁求他帮玛莉娅，他说自己插不上手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "光头马丁",
+     "q": "但是……事情没有这么简单。你得帮帮她，玛恩纳。",
+     "src": "story2/MN-7 梅什科集团__END.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "如果是发言人和骑士协会直接干预的事，我根本就插不上手……",
+     "src": "story2/MN-7 梅什科集团__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-38"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "守林人",
+   "kind": "并肩作战",
+   "strength": 2,
+   "summary": "替当年没来救援的骑士，向守林人道歉",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "守林人",
+     "q": "我没有怪罪你们骑士，尤其是……怪罪你的意思，临光。",
+     "src": "story_text/7-4 并肩之约-1__BEG.wiki"
+    },
+    {
+     "who": "临光",
+     "q": "守林人小姐，请允许我用这一次战斗向你表达歉意。",
+     "src": "story_text/7-4 并肩之约-1__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-15"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "格拉尼",
+   "kind": "前辈",
+   "strength": 2,
+   "summary": "临光寄信提醒她当心斯卡蒂，信到时事已了",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "（格拉尼启，斯卡蒂已擅自前往滴水村，未任命其任何任务，小心对待。）",
+     "src": "story2/GT-HX-1 碧血金沙__END.wiki"
+    },
+    {
+     "who": "临光",
+     "q": "算了，还是不要给那孩子太多负担比较好。她一定能处理好的，嗯。",
+     "src": "story2/GT-EX-3 与狼共舞__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-50"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "维多利亚"
+   ]
+  },
+  {
+   "a": "光头马丁",
+   "b": "鞭刃",
+   "kind": "长辈",
+   "strength": 2,
+   "summary": "自责害她受过伤，后来拦住要冲进赛场的她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "光头马丁",
+     "q": "玛莉娅会接受一个丢了胳膊，还害得佐菲娅受伤的老马丁去教她？",
+     "src": "story2/MN-3 玫瑰报业__BEG.wiki"
+    },
+    {
+     "who": "光头马丁",
+     "q": "你想陪着一起送死吗！？",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-39"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弗格瓦尔德",
+   "b": "前任白金",
+   "kind": "仇敌",
+   "strength": 2,
+   "summary": "前任白金头一个任务，就是刺杀他爱的女骑士",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "我听说队长继承白金大位的第一个任务，是刺杀一位征战骑士，好像是个很美的女性",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    },
+    {
+     "who": "老工匠",
+     "q": "我们和你上面的那几个人，有点私仇。",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    }
+   ],
+   "note": "他和科瓦尔每年给队长扫墓，为她打了一辈子光棍；白金刚提到被杀的女骑士，就被两人喝止。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-40"
+   ],
+   "checked": true
+  },
+  {
+   "a": "弗格瓦尔德",
+   "b": "白金",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "赶去救玛莉娅，被她拦下动了手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "前二阶征战骑士弗格瓦尔德，或者说，巴特巴雅尔。",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    },
+    {
+     "who": "老骑士",
+     "q": "少扯这些有的没的！玛莉娅的事情是你们在操纵！？",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "鞭刃",
+   "b": "马克维茨",
+   "kind": "旧识",
+   "strength": 2,
+   "summary": "他偷偷把赛事内幕告诉她，说还个人情",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "佐菲娅",
+     "q": "我记得以前你有一家自己的小公司那会儿，为了抢到我的赞助权，你也是这么闯进来的。",
+     "src": "story2/MN-4 辉煌盾工业__END.wiki"
+    },
+    {
+     "who": "企业员工",
+     "q": "不过我觉得也许你该知道……就当我还你一个人情",
+     "src": "story2/MN-4 辉煌盾工业__END.wiki"
+    }
+   ],
+   "note": "当时他只标作“企业员工”；大人物一关里马克维茨说起自己劝玛莉娅签约失败，认出是同一人。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-03"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "马克维茨",
+   "kind": "冠军和发言人",
+   "strength": 2,
+   "summary": "冠军墙前迎她回来，夺冠夜又派人拦她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "发言人马克维茨",
+     "q": "欢迎回到卡西米尔，耀骑士。",
+     "src": "story2/PS-ST5 骑士之道__NBT.wiki"
+    },
+    {
+     "who": "发言人马克维茨",
+     "q": "让无胄盟阻止他们，否则事后，他们两个会再度被联合会视作敌人。",
+     "src": "story2/NL-10 耀骑士__END.wiki"
+    }
+   ],
+   "note": "赛后他当了玫瑰报业董事长助理，采访她时两人握了手。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-04"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "瑟奇亚克",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "看破他新护甲要停下冷却，一剑取胜",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "玛莉娅",
+     "q": "瑟奇亚克先生，强制冷却系统真的适合在赛场上使用吗？",
+     "src": "story2/MN-2 呼啸守卫__END.wiki"
+    },
+    {
+     "who": "大嘴莫布",
+     "q": "看来玛莉娅·临光的源石技艺不容小觑，她靠实力胜过了“塑料”的瑟奇亚克！",
+     "src": "story2/MN-2 呼啸守卫__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-52"
+   ],
+   "checked": true
+  },
+  {
+   "a": "鞭刃",
+   "b": "泰特斯·白杨",
+   "kind": "老对手",
+   "strength": 2,
+   "summary": "他加入锋盔的第一战就碰上她，绝不跟人提起",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佐菲娅",
+     "q": "他正式加入锋盔骑士团的第一战对手就是我。",
+     "src": "story2/MN-ST-2 酒杯__NBT.wiki"
+    },
+    {
+     "who": "泰特斯·白杨",
+     "q": "佐菲娅，以你的消费水准，家业再大，也会有花完的一天。",
+     "src": "story2/鞭刃__干员密录__1.wiki"
+    }
+   ],
+   "note": "后来他退役了，在报刊亭碰上她，拉她投资，劝她为自己想想。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-48"
+   ],
+   "checked": true
+  },
+  {
+   "a": "瑕光",
+   "b": "奥尔默·英格拉",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "无保护单挑，打到两人一起倒下，算平手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "佐菲娅",
+     "q": "但是英格拉也倒下了，你们两个人的积分都没有变化。",
+     "src": "story2/MN-3 玫瑰报业__END.wiki"
+    },
+    {
+     "who": "锈铜骑士",
+     "q": "除了外貌，你有哪点像那个耀骑士了？",
+     "src": "story2/MN-3 玫瑰报业__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-41"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "德米安",
+   "kind": "交易",
+   "strength": 2,
+   "summary": "和她做交易：红松去断电，他给合法身份",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "……是德米安，骑士协会副会长。",
+     "src": "story2/PS-ST1 红松__NBT.wiki"
+    },
+    {
+     "who": "年长的骑士",
+     "q": "手续、公文、国民院认可的法律文件。当然，监正会都会为你办妥。这是老德米安答应你的。",
+     "src": "story2/NL-ST-3 酣眠的城市__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-07"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斯卡蒂",
+   "b": "可萝尔",
+   "kind": "误会",
+   "strength": 2,
+   "summary": "一路追着要她的钥匙，提醒她开箱会没命",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "斯卡蒂",
+     "q": "我不要宝藏。我要的答案在可萝尔身上。",
+     "src": "story2/GT-6 黄金三角__BEG.wiki"
+    },
+    {
+     "who": "斯卡蒂",
+     "q": "在你用那把钥匙打开宝箱的一瞬间，你会没命的。",
+     "src": "story2/GT-6 黄金三角__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-2-47"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "贝洛内",
+   "b": "沙雷",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "先咬定他是凶手，审判后又上门谈合伙",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "德米特里",
+     "q": "是吗？我以为您是这座城里最希望看到我因此事而被捕的人。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "沙雷",
+     "q": "让“黄金平原”为萨卢佐酒业注资，我们强强联合，必然能横扫叙拉古的市场。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-11"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "伺夜",
+   "b": "沙雷",
+   "kind": "向他施压的商人",
+   "strength": 2,
+   "summary": "抬出商业联合会，压他给德米特里定罪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "莱昂图索",
+     "q": "他始终认为我们不会秉公审判，所以一直拿他背后的商业联合会来说事，以此来向我施压。",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    },
+    {
+     "who": "沙雷",
+     "q": "这只是您力所能及范围之内的一桩小事，市长先生。请把那位在我的红酒锦标赛上杀人的黑帮头子绳之以法！",
+     "src": "story2/CG-ST6 新秩序__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-05"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "复奏",
+   "b": "沙雷",
+   "kind": "撤约的雇主",
+   "strength": 2,
+   "summary": "葆拉一死，他不付尾款，也不再续约",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "沙雷",
+     "q": "但正如我刚才所说，后续的话，我们酒业已经决定不再与贵乐团续约了。",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    },
+    {
+     "who": "莉泽尔",
+     "q": "而且，沙雷先生说……合同上写的是全部演出都完成才会给我们结钱，但现在……",
+     "src": "story2/CG-ST5 未至之音__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "siracusa-1-09"
+   ],
+   "checked": true,
+   "cross": [
+    "叙拉古",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "玛恩纳",
+   "b": "约兰塔",
+   "kind": "叔嫂",
+   "strength": 2,
+   "summary": "嫂子和兄长一同失踪，他还在追查下落",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "玛恩纳仍然独自追问着二人的下落",
+     "src": "ops2/玛恩纳.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "而她……是卡西米尔最美的人，优雅，端庄，如同一颗宝石……",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "斯尼茨·临光",
+   "b": "约兰塔",
+   "kind": "夫妻",
+   "strength": 2,
+   "summary": "同团成名，后来一起奉命离家，再没回来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "二人在同一骑士团的旗帜下共同崭露头角，斯尼茨更是在关键战役中临时接过了重伤的骑士团长的指挥权",
+     "src": "ops2/玛恩纳.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "“斯尼茨阁下，约兰塔阁下，我们奉命接送两位离开大骑士领。”",
+     "src": "ops_new/耀骑士临光.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-32"
+   ],
+   "checked": true
+  },
+  {
+   "a": "切斯柏",
+   "b": "瑟莉娜",
+   "kind": "恋人",
+   "strength": 2,
+   "summary": "她蒙冤死去，他想替她复仇",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "她是我见过最忠诚、高尚的骑士，是我的战友，也是我的挚爱。",
+     "src": "story2/AW-ST3 我曾凝望__NBT.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "……顺带，他倒是对我提过，想为瑟莉娜的事复仇。",
+     "src": "story2/AW-ST5 日落已久__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-20"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "瑟莉娜",
+   "kind": "旧日同伴",
+   "strength": 2,
+   "summary": "切斯柏写信替她求救，他看了却没能救",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "切斯柏",
+     "q": "……不过，玛恩纳是知道的。当年瑟莉娜被带去大骑士领的时候，我给他写过求助信。",
+     "src": "story2/AW-ST1 荒舍__NBT.wiki"
+    },
+    {
+     "who": "玛恩纳",
+     "q": "在国民院面前证明无罪没有任何意义。我们都救不了她。",
+     "src": "story2/AW-ST6 空盔甲__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-24"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "但书",
+   "kind": "旅伴",
+   "strength": 2,
+   "summary": "给迷路的她带路，捡回她被做了标记的身份牌",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "黛丝特",
+     "q": "实在是不好意思，玛恩纳先生。要不是租来的车坏了，本来是不用麻烦您的。",
+     "src": "story2/AW-ST2 只见星辰__NBT.wiki"
+    },
+    {
+     "who": "黛丝特",
+     "q": "啊，这是工作制服上的身份牌……带子是什么时候断的？",
+     "src": "story2/AW-ST2 只见星辰__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-17"
+   ],
+   "checked": true
+  },
+  {
+   "a": "玛恩纳",
+   "b": "焰尾",
+   "kind": "搭救",
+   "strength": 2,
+   "summary": "徒手抓住她刺来的剑，又帮她救出泽诺",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "剑刃被牢牢握在了戴着臂甲的手里，焰尾想要将剑抽回都做不到。",
+     "src": "story2/AW-ST3 我曾凝望__NBT.wiki"
+    },
+    {
+     "who": "焰尾",
+     "q": "这次不用谢我们，要谢就谢这位玛恩纳先生好啦。",
+     "src": "story2/AW-ST3 我曾凝望__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-23"
+   ],
+   "checked": true
+  },
+  {
+   "a": "临光",
+   "b": "赫拉格",
+   "kind": "旧敌的孙女",
+   "strength": 2,
+   "summary": "赫拉格认出她祖父是当年挡住乌萨斯的对手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "赫拉格",
+     "q": "可是现在，继承了他血脉的年轻孩子……却被逐出了卡西米尔？",
+     "src": "story2/赫拉格__干员密录__1.wiki"
+    },
+    {
+     "who": "临光",
+     "q": "但无论我在大地何处，我仍以临光二字为豪。",
+     "src": "story2/赫拉格__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-02"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "塔露拉",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "临光断后去挡塔露拉，被烧得铠甲尽毁",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "杜宾",
+     "q": "全身的铠甲没有一块是完好的，究竟哪里不要紧了？！",
+     "src": "story2/1-8 意志__BEG.wiki"
+    },
+    {
+     "who": "临光",
+     "q": "去毁掉那个龙女的法术！",
+     "src": "story2/1-8 意志__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-52"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "乌萨斯"
+   ]
+  },
+  {
+   "a": "正义骑士号",
+   "b": "炎客",
+   "kind": "帮倒忙",
+   "strength": 2,
+   "summary": "天天抢着替他浇花，把他惹火",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "“正义骑士号”",
+     "q": "终于在正义号每天五点过来后，您不再提早浇水时间。",
+     "src": "story2/正义骑士号__干员密录__1.wiki"
+    },
+    {
+     "who": "炎客",
+     "q": "……不要一大早来浇水。",
+     "src": "story2/正义骑士号__干员密录__1.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-08"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "灰毫",
+   "b": "格蕾纳蒂的祖母",
+   "kind": "祖孙",
+   "strength": 2,
+   "summary": "从小教她用火炮，盼她把这手艺传下去",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "威严的祖母",
+     "q": "格蕾纳蒂，你是棵好苗。",
+     "src": "story2/PS-ST2 落灰__NBT.wiki"
+    },
+    {
+     "who": "档案",
+     "q": "格蕾纳蒂的祖母从小就教授她火炮的操控和维修细节",
+     "src": "ops2/灰毫.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-08"
+   ],
+   "checked": true
+  },
+  {
+   "a": "灰毫",
+   "b": "泽诺",
+   "kind": "偶像和粉丝",
+   "strength": 2,
+   "summary": "他替人顶罪，她闯进去救，他却不肯走",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "泽诺",
+     "q": "灰毫骑士，焰尾骑士。非常感谢你们能为我这个只见过一面的人做到这一步……",
+     "src": "story2/AW-ST3 我曾凝望__NBT.wiki"
+    },
+    {
+     "who": "灰毫",
+     "q": "……不管怎样，至少先脱离这些人的掌控。泽诺，跟我们走。",
+     "src": "story2/AW-ST3 我曾凝望__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-21"
+   ],
+   "checked": true
+  },
+  {
+   "a": "流星",
+   "b": "拉娜",
+   "kind": "好友",
+   "strength": 2,
+   "summary": "为换药让出祖传的林子，仍没救回她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "流星",
+     "q": "当年我以为牺牲了一直守护的林子，就可以换回拉娜，换回村子里大家平和宁静的生活。",
+     "src": "story2/流星__干员密录__2.wiki"
+    },
+    {
+     "who": "流星",
+     "q": "拉娜病逝后，我带着她的弓，和其他矿石病人一起离开了那片林子。",
+     "src": "story2/流星__干员密录__2.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-06"
+   ],
+   "checked": true
+  },
+  {
+   "a": "乌尔比安",
+   "b": "最后的骑士",
+   "kind": "同行",
+   "strength": 2,
+   "summary": "离开同伴后，跟着疯骑士去追巨浪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "歌蕾蒂娅",
+     "q": "他是之前和乌尔比安同行的……",
+     "src": "story2/BP-7 从历史中来__END.wiki"
+    },
+    {
+     "who": "乌尔比安",
+     "q": "你在疯狂中窥见的目标，还真是过度雄伟。",
+     "src": "story2/SN-ST-12 格兰法洛__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "aegir-1-12"
+   ],
+   "checked": true,
+   "cross": [
+    "阿戈尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "最后的骑士",
+   "b": "幽灵鲨",
+   "kind": "交过手的援手",
+   "strength": 2,
+   "summary": "击碎壳衣，救出快睡过去的她和同伴",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "幽灵鲨",
+     "q": "呼……好久不见了，骑士先生。",
+     "src": "story2/BP-7 从历史中来__END.wiki"
+    },
+    {
+     "who": "歌蕾蒂娅",
+     "q": "在我们陷入沉睡前的最后时刻，那个在大灯塔现身过的诡异骑士击碎了壳衣。",
+     "src": "story2/BP-7 从历史中来__END.wiki"
+    }
+   ],
+   "note": "先前两人在伊比利亚之眼灯塔下打过一场",
+   "src_parts": [
+    "recheck",
+    "aegir-2-22"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "阿戈尔"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "赦罪师首领",
+   "kind": "对手",
+   "strength": 2,
+   "summary": "和两位同伴迎战他，掷枪击落他的荆棘冠冕",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "旁白",
+     "q": "玛嘉烈掷出了剑枪，枪尖正中奎萨图什塔手中旋转的荆棘冠冕。",
+     "src": "story2/14-12 使徒__END.wiki"
+    },
+    {
+     "who": "奎萨图什塔",
+     "q": "小马驹，像你这样的天马……我过去杀死过不知多少。",
+     "src": "story2/14-12 使徒__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-13"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "卡兹戴尔"
+   ]
+  },
+  {
+   "a": "银灰",
+   "b": "大嘴莫布",
+   "kind": "请来解围的人",
+   "strength": 2,
+   "summary": "请他当众喊出合作，逼停战事",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "恩希欧迪斯",
+     "q": "不，莫布先生，现在我正需要您这样的才能。",
+     "src": "story2/RS-8 极限时速__END.wiki"
+    },
+    {
+     "who": "恩希欧迪斯",
+     "q": "喀兰贸易与卡西米尔商业联合会旗下的公司即将达成合作。",
+     "src": "story2/RS-8 极限时速__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kjerag-1-37"
+   ],
+   "checked": true,
+   "cross": [
+    "谢拉格",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "锏",
+   "b": "临光",
+   "kind": "两代冠军",
+   "strength": 3,
+   "summary": "锏见过她，说不必比试，要打就打全盛的她",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "锏",
+     "q": "我见过耀骑士了。不，不用帮我安排和她的比试，在这里，没有意义。",
+     "src": "ops2/锏__语音记录.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kjerag-1-16"
+   ],
+   "checked": true,
+   "cross": [
+    "谢拉格",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "锏",
+   "b": "白金",
+   "kind": "怕她记仇的人",
+   "strength": 3,
+   "summary": "白金怕她记恨无胄盟，托博士替自己探口风",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "你能不能帮我问问，她对无胄盟还有没有意见，如果有的话，我以后见到她就躲天花板",
+     "src": "ops2/锏.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kjerag-1-22"
+   ],
+   "checked": true,
+   "cross": [
+    "谢拉格",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "白金",
+   "b": "阿米娅",
+   "kind": "没动手",
+   "strength": 3,
+   "summary": "白金想过偷袭她，庆幸自己没动手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "（那就是罗德岛的领导人……如果是现在动手的话……）",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    },
+    {
+     "who": "旁白",
+     "q": "她转瞬之间从那只娇小的卡特斯身上预感到了一种可能性。",
+     "src": "story2/NL-8 最后的怯薛__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-40"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "临光",
+   "b": "野鬃",
+   "kind": "约战",
+   "strength": 3,
+   "summary": "当面约她比划，她说一定奉陪",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "野鬃曾在见到耀骑士的第一面就提出了决斗的要求",
+     "src": "ops2/野鬃.wiki"
+    },
+    {
+     "who": "玛嘉烈",
+     "q": "……一言为定，到时我一定奉陪。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-33"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "阿米娅",
+   "kind": "投奔与合作",
+   "strength": 3,
+   "summary": "带感染者跳上船，约好日后帮建办事处",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "索娜",
+     "q": "啊！你好呀，阿米娅！要不要大家先做个自我介绍？",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    },
+    {
+     "who": "阿米娅",
+     "q": "等到时机成熟，红松骑士团会帮助我们建立办事处的。",
+     "src": "story2/NL-HD-2__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-3-19"
+   ],
+   "checked": true,
+   "cross": [
+    "卡西米尔",
+    "罗德岛"
+   ]
+  },
+  {
+   "a": "夜莺",
+   "b": "玄铁",
+   "kind": "刺杀",
+   "strength": 3,
+   "summary": "玄铁射来的重箭，本要取她性命",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "电话那头的声音",
+     "q": "否则，至少，那个坐在椅子上的萨卡兹必死无疑。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    },
+    {
+     "who": "罗伊",
+     "q": "否则，那边那位坐着的萨卡兹……已经死了。",
+     "src": "story2/NL-5 人言可畏__END.wiki"
+    }
+   ],
+   "note": "坐着的萨卡兹指夜莺；说话的人只标“电话那头的声音”，自称“我的箭矢”，认出是玄铁。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-43"
+   ],
+   "checked": true,
+   "cross": [
+    "卡兹戴尔",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "托兰",
+   "b": "可萝尔",
+   "kind": "同道",
+   "strength": 3,
+   "summary": "他带索娜去见的人里，有滴水村的村长",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "托兰",
+     "q": "好，你也进来吧，可萝尔……",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    },
+    {
+     "who": "托兰",
+     "q": "几个活不下去的村长，几个筋疲力尽的贵族。",
+     "src": "story2/NL-ST-4 未知与未来__NBT.wiki"
+    }
+   ],
+   "note": "凭名字和“活不下去的村长”，对上《骑兵与猎人》里滴水村的村长可萝尔，原文没明说是同一人。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-42"
+   ],
+   "checked": true
+  },
+  {
+   "a": "白金",
+   "b": "玛恩纳",
+   "kind": "监视",
+   "strength": 3,
+   "summary": "奉命派人盯着他，他真敢出手就由她来拦",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "白金",
+     "q": "如果那个玛恩纳真的有胆子做出点什么来……就让我来解决。",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    },
+    {
+     "who": "白金",
+     "q": "毕竟，要是把临光一家最宝贝的小女儿伤着了……耀骑士和玛恩纳是不会袖手旁观的。",
+     "src": "story2/NL-4 诗的容貌__END.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-51"
+   ],
+   "checked": true
+  },
+  {
+   "a": "焰尾",
+   "b": "马克维茨",
+   "kind": "招揽",
+   "strength": 3,
+   "summary": "他替骑士团招揽过她，不忍心骗她签约",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "工作人员",
+     "q": "是……招揽焰尾骑士，还有远牙骑士她们几个人的那一次？",
+     "src": "story2/PS-ST6 大人物__NBT.wiki"
+    },
+    {
+     "who": "马克维茨",
+     "q": "那几个骑士都还很年轻，都还是小姑娘，我们实在不能骗她们。",
+     "src": "story2/PS-ST6 大人物__NBT.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-2-13"
+   ],
+   "checked": true
+  },
+  {
+   "a": "远牙",
+   "b": "瑕光",
+   "kind": "搭档",
+   "strength": 3,
+   "summary": "原定搭档打双人赛，她赛前遇袭没能来",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "大嘴莫布",
+     "q": "十分钟后，就将是玛莉娅·临光与远牙骑士组成的临时队伍——",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    },
+    {
+     "who": "大嘴莫布",
+     "q": "远牙骑士在昨夜的意外事件中负伤，至今下落不明！",
+     "src": "story2/MN-8 商业联合__BEG.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-53"
+   ],
+   "checked": true
+  },
+  {
+   "a": "锏",
+   "b": "前任白金",
+   "kind": "刺客和目标",
+   "strength": 3,
+   "summary": "她刚走下领奖台，他就去刺杀，没得手",
+   "status": "明说",
+   "ev": [
+    {
+     "who": "档案",
+     "q": "在黑骑士走下领奖台的瞬间，针对她的刺杀就已经开始了，我的上一任也去了，我就是从他那里听来的。",
+     "src": "ops2/锏.wiki"
+    }
+   ],
+   "note": "",
+   "src_parts": [
+    "recheck",
+    "kjerag-1-17"
+   ],
+   "checked": true,
+   "cross": [
+    "谢拉格",
+    "卡西米尔"
+   ]
+  },
+  {
+   "a": "流星",
+   "b": "临光",
+   "kind": "少时旧识",
+   "strength": 3,
+   "summary": "认出她是当年爱读书的内向女孩",
+   "status": "推断",
+   "ev": [
+    {
+     "who": "流星",
+     "q": "我没认错，我以前就认识她，那时候她还是个喜欢读书的内向女孩呢。",
+     "src": "ops2/流星__语音记录.wiki"
+    }
+   ],
+   "note": "原话只说“那位卡西米尔骑士”，没点名；临光也爱书，听说博士办公室藏书多就找上门。",
+   "src_parts": [
+    "recheck",
+    "kazimierz-1-29"
+   ],
+   "checked": true
+  }
+ ]
+}

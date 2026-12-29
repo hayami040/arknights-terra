@@ -1,0 +1,287 @@
+{
+ "id": "columbia",
+ "name": "哥伦比亚",
+ "color": "#7389ab",
+ "camera": {
+  "target": [
+   364,
+   334
+  ],
+  "dist": 238.6,
+  "fov": 46.5
+ },
+ "sun": {
+  "el": 35,
+  "energy": 6.4,
+  "color": [
+   1,
+   0.95,
+   0.86
+  ]
+ },
+ "hero": "trimount",
+ "cities": {
+  "trimount": {
+   "name": "特里蒙",
+   "at": [
+    384,
+    285
+   ],
+   "r": 32,
+   "block": "tower",
+   "pal": [
+    "#d7d6d2",
+    "#3d5e6e",
+    "#9fd0cf"
+   ],
+   "hz": 0.9
+  },
+  "rhine": {
+   "name": "莱茵生命总部",
+   "at": [
+    324,
+    277
+   ],
+   "r": 18,
+   "block": "round",
+   "pal": [
+    "#e4e3de",
+    "#3d5e6e",
+    "#bb6644"
+   ]
+  },
+  "propeller": {
+   "name": "螺旋桨天堂",
+   "at": [
+    317,
+    325
+   ],
+   "r": 16,
+   "block": "tower",
+   "pal": [
+    "#e8e2cf",
+    "#7a5a3a",
+    "#eda93c"
+   ],
+   "zh": 0.42,
+   "sit": 97
+  },
+  "base359": {
+   "name": "359号基地",
+   "at": [
+    442,
+    262
+   ],
+   "r": 16.5,
+   "block": "round",
+   "pal": [
+    "#5e6a6c",
+    "#26343a",
+    "#d27758"
+   ]
+  },
+  "mansfield": {
+   "name": "曼斯菲尔德监狱",
+   "at": [
+    399,
+    357
+   ],
+   "r": 14.5,
+   "block": "castle",
+   "pal": [
+    "#c9cfc6",
+    "#3a3d2c",
+    "#9fd0cf"
+   ]
+  },
+  "bones": {
+   "name": "骸骨荒原",
+   "at": [
+    374,
+    392.5
+   ],
+   "r": 12,
+   "block": "spread",
+   "pal": [
+    "#a9a79e",
+    "#575756",
+    "#8a8880"
+   ]
+  },
+  "maxdc": {
+   "name": "麦克斯特区",
+   "at": [
+    364,
+    342
+   ],
+   "r": 9.5,
+   "block": "grid",
+   "pal": [
+    "#c9c9c4",
+    "#4a636c",
+    "#9fd0cf"
+   ]
+  }
+ },
+ "hamlets": {
+  "plata": {
+   "at": [
+    262,
+    268
+   ],
+   "r": 7.5,
+   "rot": -12
+  },
+  "platb": {
+   "at": [
+    286,
+    256
+   ],
+   "r": 7.5,
+   "rot": 8
+  },
+  "platc": {
+   "at": [
+    294,
+    289
+   ],
+   "r": 7.5,
+   "rot": -6
+  },
+  "lanka": {
+   "at": [
+    333,
+    359
+   ],
+   "r": 8.5
+  },
+  "barron": {
+   "at": [
+    444,
+    292
+   ],
+   "r": 8.2,
+   "rot": 10
+  },
+  "farma": {
+   "at": [
+    306,
+    247
+   ],
+   "r": 3.2
+  },
+  "farmb": {
+   "at": [
+    309,
+    352
+   ],
+   "r": 3.0
+  },
+  "farmc": {
+   "at": [
+    283,
+    276
+   ],
+   "r": 2.8
+  },
+  "farmd": {
+   "at": [
+    424,
+    300
+   ],
+   "r": 2.8
+  },
+  "farme": {
+   "at": [
+    386,
+    372
+   ],
+   "r": 2.8
+  },
+  "road": {
+   "at": [
+    352,
+    297
+   ],
+   "r": 3,
+   "hook": true
+  }
+ },
+ "gain": {
+  "trimount": 3.8,
+  "rhine": 1.9,
+  "propeller": 1.9,
+  "base359": 2.6,
+  "mansfield": 1.8,
+  "bones": 2.0,
+  "maxdc": 1.6,
+  "lanka": 1.7,
+  "farma": 1.5,
+  "farmb": 1.5,
+  "farmc": 1.5,
+  "farmd": 1.5,
+  "farme": 1.5,
+  "road": 1.5,
+  "barron": 1.9,
+  "plata": 1.6,
+  "platb": 1.6,
+  "platc": 1.6
+ },
+ "glow": {
+  "trimount": "#8fd0cc"
+ },
+ "marks": {},
+ "keep": [],
+ "title": null,
+ "home": {},
+ "ties": [],
+ "out": [],
+ "fixed": [],
+ "people": {},
+ "note": "blacksteel 推近用的副本，由 art/near/_push/new.py 从 art/near/columbia/ 复制。镜头在 view_1.json 起的几份里",
+ "sky": "#6aa3ad",
+ "sky_energy": 0.62,
+ "exposure": 1.7,
+ "hero_foot": "#1b2a2c",
+ "city_tint": [
+  1.0,
+  1.0,
+  0.985
+ ],
+ "rim": {
+  "glow": "#4c7f80",
+  "line": "#d8e8e0"
+ },
+ "curve": {},
+ "labels": {
+  "trimount": [
+   -0.09,
+   0.14
+  ],
+  "rhine": [
+   0.13,
+   0.05
+  ],
+  "propeller": [
+   0,
+   0.12
+  ],
+  "base359": [
+   -0.1,
+   0.08
+  ],
+  "mansfield": [
+   -0.05,
+   0.1
+  ],
+  "bones": [
+   0.05,
+   0.25
+  ],
+  "maxdc": [
+   0,
+   0.1
+  ]
+ },
+ "scale": 0.8284722222222222
+}
