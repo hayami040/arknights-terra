@@ -70,3 +70,6 @@ art/**/*.txt
 research/brief*.md
 research/factions/brief*.md
 research/factions/给远景的建议.md
+
+# ── 试脚本用的测试副本，不是成品 ──
+art/near/_smoke_*/
