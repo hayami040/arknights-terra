@@ -1,5 +1,5 @@
 // 建筑里面的界面，各家都要过的自测。一家的 check_<代号>.mjs 写明自己是谁、几个人几条线、画面上的东西怎么找，就能直接用；只有自己特有的才另写。
-// 怎么写见 docs/次级势力/加一家要动什么.md 的“自测”一节，样板是 check_rhine.mjs。
+// 样板是 check_rhine.mjs。
 // 每一项还是真的鼠标、键盘、触摸。数字不信网页自己的数据，回到 research/factions/<国>.json 重新数一遍再比。
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'

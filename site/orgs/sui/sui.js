@@ -66,11 +66,11 @@ class View {
     this.sheetOf = null                // 档案里现在写的是谁
     this.hall = null
     this.build()
-    fetch(url('hall.json')).then(answer => answer.json()).then(hall => {
+    fetch(url('hall.json')).then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.json() }).then(hall => {
       if (this.done) return
       this.hall = hall
       if (this.size) this.resize(...this.size, this.density)
-    })
+    }).catch(error => { if (!this.done) console.error('岁家大厅数据没取到', error) })
   }
 
   // ---------- 搭 ----------

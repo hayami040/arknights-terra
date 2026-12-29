@@ -91,7 +91,7 @@ class View {
 
   async fetchChart() {
     const base = new URL('img/', import.meta.url)
-    const [rooms] = await Promise.all([fetch(new URL('rooms.json', base)).then(answer => answer.json()), this.chart.load(base)])
+    const [rooms] = await Promise.all([fetch(new URL('rooms.json', base)).then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.json() }), this.chart.load(base)])
     this.rooms = rooms
     await this.dressRoom()
   }

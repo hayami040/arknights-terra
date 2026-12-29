@@ -90,7 +90,9 @@ export const program = (gl, vertex, fragment) => {
 
 /** 从网址取一张图做成贴图。wrap 时四边接得上，可以铺开 */
 export async function textureFrom(gl, url, { wrap = false, format = gl.RGB } = {}) {
-  const picture = await createImageBitmap(await (await fetch(url)).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+  const answer = await fetch(url)
+  if (!answer.ok) throw new Error(`${answer.status} ${url}`)
+  const picture = await createImageBitmap(await answer.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
   const texture = gl.createTexture()
   gl.bindTexture(gl.TEXTURE_2D, texture)
   gl.texImage2D(gl.TEXTURE_2D, 0, format, format, gl.UNSIGNED_BYTE, picture)
@@ -137,7 +139,7 @@ export class Hall {
     Object.assign(this, { mode, shot: [shot[0], shot[1], shot[2], shot[3]], size: [width, height], seats: new Float32Array(seats.flatMap(([x, y]) => [x, y, 0])), shore, scale, density })
     this.canvas.width = Math.round(width * density)
     this.canvas.height = Math.round(height * density)
-    if (!this.sets.has(mode)) this.fetch(mode)
+    if (!this.sets.has(mode)) this.fetch(mode).catch(error => { if (!this.gone) console.error('审判庭的图没取到', error) })
   }
 
   async fetch(mode) {

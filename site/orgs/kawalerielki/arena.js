@@ -237,7 +237,9 @@ export class Hall {
   }
 
   async take(name, options) {
-    const picture = await createImageBitmap(await (await fetch(new URL(`img/${name}.webp`, import.meta.url))).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+    const answer = await fetch(new URL(`img/${name}.webp`, import.meta.url))
+    if (!answer.ok) throw new Error(`${answer.status} ${name}`)
+    const picture = await createImageBitmap(await answer.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
     await this.turn()
     if (this.gone) return null
     const texture = this.texture(picture, options)
@@ -273,7 +275,7 @@ export class Hall {
       this.buffers.beams = second
       for (const [name, part] of [['one', 4], ['two', 12], ['three', 36]]) for (const way of ['a', 'b']) this.buffers[name + way] = make(Math.round(w / part), Math.round(h / part))
     }
-    if (!this.sets.has(mode)) this.fetch(mode)
+    if (!this.sets.has(mode)) this.fetch(mode).catch(error => { if (!this.gone) console.error('卡瓦莱利亚基的图没取到', error) })
   }
 
   async fetch(mode) {

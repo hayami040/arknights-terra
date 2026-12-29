@@ -46,7 +46,7 @@ const put = (element, name, value) => {
 const asset = name => new URL(`img/${name}`, import.meta.url).href
 const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d: 'M10 3 5 8l5 5' }))
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1 6.5 6l-5 5' }))
-const routes = fetch(new URL('routes.json', import.meta.url)).then(answer => answer.json())
+const routes = fetch(new URL('routes.json', import.meta.url)).then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.json() })
 const ROUTES = await routes
 
 /** 双塔徽：大的是从双塔模型做的浮雕章，行里的小号只有二十几个像素高，只留一白一紫两个剪影 */

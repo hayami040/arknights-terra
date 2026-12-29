@@ -1,5 +1,5 @@
 // 零号公路界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { HERE, sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
@@ -55,6 +55,7 @@ export const tests = {
     const page = await t.open(open, { reducedMotion: true })
     const wrong = []
     let count = 0
+    let skippedRaw = 0
     for (const name of t.ours) {
       await t.enter(page, t.at(name, true))
       const rows = await page.run(`[...document.querySelectorAll('.org .file .list li')].map(li => { const q = li.querySelector('q'), cite = q?.querySelector('cite')?.textContent ?? ''; return { name: li.querySelector('b').textContent, beyond: Boolean(li.closest('.beyond')), cite, text: q ? q.textContent.slice(cite.length) : null, font: q ? parseFloat(getComputedStyle(q).fontSize) : 99 } })`)
@@ -64,15 +65,21 @@ export const tests = {
         const proof = tie.ev.find(e => e.q === row.text)
         count += 1
         if (!proof) { wrong.push(`${name}和${row.name}：“${row.text}”不在关系文件的摘录里`); continue }
-        const line = read(`research/raw/${proof.src}`).split('\n').find(l => l.includes(row.text))
-        if (!line) { wrong.push(`${name}和${row.name}：“${row.text}”不在 ${proof.src} 里`); continue }
+        const rawPath = join(PROJECT, `research/raw/${proof.src}`)
+        if (existsSync(rawPath)) {
+          const line = read(`research/raw/${proof.src}`).split('\n').find(l => l.includes(row.text))
+          if (!line) { wrong.push(`${name}和${row.name}：“${row.text}”不在 ${proof.src} 里`); continue }
+        } else {
+          skippedRaw += 1
+        }
         const who = row.cite.split('对')[0]
         if (![name, row.name].includes(who)) wrong.push(`“${row.text}”写成${who}说的，他不是这两个人`)
         if (![who, ...(CALLED[who] ?? [])].includes(proof.who)) wrong.push(`“${row.text}”摘录里是${proof.who}说的，信上写${who}`)
         if (row.font < 13) wrong.push(`原话的字 ${row.font} 像素，太小`)
       }
     }
-    report(`${count} 处原话（${t.inside.length} 段关系各两头）`, count === t.inside.length * 2 && !wrong.length, wrong.join('；'))
+    const note = skippedRaw ? `本机无 research/raw/，跳过 ${skippedRaw} 处剧情原文对照` : ''
+    report(`${count} 处原话（${t.inside.length} 段关系各两头）`, count === t.inside.length * 2 && !wrong.length, [...wrong, note].filter(Boolean).join('；'))
   },
 
   async '零号公路（公路）：线和概括都不进公路，车停在南境跟前'(open, report) {

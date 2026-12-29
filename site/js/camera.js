@@ -11,8 +11,8 @@
 //   f      焦距，单位是像素
 //   cx, cy 画面中心落在哪个像素
 
-let sinPitch = 0
-let cosPitch = 1
+export let sinPitch = 0
+export let cosPitch = 1
 
 export function setPitch(degrees) {
   sinPitch = Math.sin(degrees * Math.PI / 180)

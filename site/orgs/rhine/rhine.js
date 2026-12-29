@@ -828,6 +828,7 @@ class Rhine {
 
   destroy() {
     cancelAnimationFrame(this.frame)
+    this.slabs?.destroy()
     this.root.replaceChildren()
   }
 }

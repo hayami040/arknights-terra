@@ -1,7 +1,7 @@
 """字：势力大标题、地名、人名。两种画法共用，摆哪、多大写在 layout.json 的 "title" 和 "labels" 里。"""
-import json, pathlib, re, subprocess, tempfile, numpy as np, cv2
+import json, os, pathlib, re, subprocess, tempfile, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
-HERE = pathlib.Path(__file__).resolve().parent; FONTS = HERE.parents[1] / 'deadlock-relationship-web/references/fonts'
+HERE = pathlib.Path(__file__).resolve().parent; FONTS = pathlib.Path(os.environ.get('TERRA_FONTS', HERE.parent / 'references/fonts'))
 
 
 def hexc(c): return np.array([int(c[i:i + 2], 16) / 255 for i in (1, 3, 5)], np.float32)

@@ -741,7 +741,7 @@ class Nuova {
     if (this.film.has(name)) return this.film.get(name)
     this.film.set(name, null)
     // 从文件解，不从网页上那张图解：那样会占着主线程
-    fetch(src).then(answer => answer.blob()).then(createImageBitmap).then(bitmap => { if (this.gone) bitmap.close(); else this.film.set(name, bitmap) }, () => {})
+    fetch(src).then(answer => { if (!answer.ok) throw new Error(answer.status); return answer.blob() }).then(createImageBitmap).then(bitmap => { if (this.gone) bitmap.close(); else this.film.set(name, bitmap) }, () => {})
     return null
   }
 

@@ -1,20 +1,22 @@
 // 其余建筑的简单档案的自测，由 check.mjs 一起跑。全部用真的鼠标、键盘、触摸。
 // 介绍不信网页自己的数据：回到 research/buildings/介绍/ 的原稿逐字比；依据另由 tools/site/places/check_sources.py 核对。
 import { spawnSync } from 'node:child_process'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { HERE, SITE, sleep } from './browser.mjs'
 
 const PROJECT = join(HERE, '../..')
-const shapes = JSON.parse(readFileSync(join(PROJECT, 'research/buildings/_shapes.json')))
-const NATIONS = Object.keys(shapes)
+const SHAPES_FILE = join(PROJECT, 'research/buildings/_shapes.json')
+const HAS_DRAFTS = existsSync(SHAPES_FILE)
+const shapes = HAS_DRAFTS ? JSON.parse(readFileSync(SHAPES_FILE)) : null
+const NATIONS = shapes ? Object.keys(shapes) : JSON.parse(readFileSync(join(PROJECT, 'site/data/places.json')))
 
-/** 原稿：代号 → { what, text }，去掉每句后面的依据编号 */
-const drafts = Object.fromEntries(NATIONS.map(nation => [nation, Object.fromEntries(
+/** 原稿：代号 → { what, text }，去掉每句后面的依据编号（开源仓库不含原始设定稿，不存在时为 null） */
+const drafts = HAS_DRAFTS ? Object.fromEntries(NATIONS.map(nation => [nation, Object.fromEntries(
   readFileSync(join(PROJECT, `research/buildings/介绍/${nation}.txt`), 'utf8').split(/^== */m).slice(1).map(block => {
     const [code, what, ...body] = block.split('\n')
     return [code.trim(), { what: what.trim(), text: body.join('\n').trim().split(/\n\s*\n/).map(p => p.replace(/\s*\[[\d,无]+\]\s*/g, '')) }]
-  }))]))
+  }))])) : null
 const plain = text => text.replaceAll('\u202f', '')
 
 const VIEW = 'terra.places.current?.view'
@@ -89,8 +91,12 @@ export const tests = {
   },
 
   async '建筑档案（数）：每座都点得开，字和原稿一样'(open, report) {
-    const sources = spawnSync('python3', ['-I', join(PROJECT, 'tools/site/places/check_sources.py')], { encoding: 'utf8' })
-    report('依据：摘录逐字对得上，每句都标了依据', sources.status === 0, sources.stdout.trim().split('\n').at(-1))
+    if (HAS_DRAFTS) {
+      const sources = spawnSync('python3', ['-I', join(PROJECT, 'tools/site/places/check_sources.py')], { encoding: 'utf8' })
+      report('依据：摘录逐字对得上，每句都标了依据', sources.status === 0, sources.stdout.trim().split('\n').at(-1))
+    } else {
+      report('依据：跳过原稿核对（本机无 research/buildings/）', true)
+    }
     const wrong = []
     const queue = [...NATIONS]
     let count = 0
@@ -102,7 +108,10 @@ export const tests = {
         await visit(page, `?n=${nation}`)
         const mine = await spotsOf(page, nation)
         const given = await page.run(`Object.values(terra.orgs.orgs).filter(o => o.place === '${nation}').flatMap(o => [o.city, o.building])`)
-        const lost = Object.entries(shapes[nation]).filter(([id, s]) => s.name && !mine.includes(id) && !given.includes(s.name) && !given.includes(id)).map(([, s]) => s.name)
+        const siteSpots = Object.fromEntries(JSON.parse(readFileSync(join(PROJECT, `site/data/places/${nation}.json`))).places.map(p => [p.id, p]))
+        const lost = shapes
+          ? Object.entries(shapes[nation]).filter(([id, s]) => s.name && !mine.includes(id) && !given.includes(s.name) && !given.includes(id)).map(([, s]) => s.name)
+          : Object.values(siteSpots).filter(s => !mine.includes(s.id) && !given.includes(s.name) && !given.includes(s.id)).map(s => s.name)
         if (lost.length) wrong.push(`${nation} 点不开：${lost.join('、')}`)
         for (const id of mine) {
           count += 1
@@ -110,9 +119,14 @@ export const tests = {
           if (!at) { wrong.push(`${nation}/${id} 在近景上点不到`); continue }
           await page.click(...at); await opened(page)
           const seen = await page.run(`({ search: location.search, name: document.querySelector('.places h2').textContent, what: document.querySelector('.places .what').textContent, text: [...document.querySelectorAll('.places .text p')].map(p => p.textContent), fits: (t => t.scrollHeight <= t.clientHeight + 1)(document.querySelector('.places .text')) })`)
-          const draft = drafts[nation][id]
-          if (seen.search !== `?n=${nation}&b=${id}` || seen.name !== shapes[nation][id].name) wrong.push(`${nation}/${id} 开成了 ${seen.name}`)
-          if (seen.what !== draft?.what || plain(seen.text.join('\n')) !== draft.text.join('\n')) wrong.push(`${nation}/${id} 和原稿不一样`)
+          const expectedName = shapes ? shapes[nation][id].name : siteSpots[id]?.name
+          if (seen.search !== `?n=${nation}&b=${id}` || seen.name !== expectedName) wrong.push(`${nation}/${id} 开成了 ${seen.name}`)
+          if (drafts) {
+            const draft = drafts[nation][id]
+            if (seen.what !== draft?.what || plain(seen.text.join('\n')) !== draft.text.join('\n')) wrong.push(`${nation}/${id} 和原稿不一样`)
+          } else if (seen.what !== siteSpots[id]?.what || seen.text.join('\n') !== siteSpots[id]?.text.join('\n')) {
+            wrong.push(`${nation}/${id} 和数据文件不一样`)
+          }
           if (!seen.fits) wrong.push(`${nation}/${id} 字放不下`)
           await page.key('Escape'); await page.until('!terra.places.id && !document.querySelector(".marks").inert')
         }

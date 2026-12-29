@@ -3,9 +3,10 @@
 // 和国家之间推镜头用同一套镜头算法，只多一条：近景那张图是按地面对齐的，到了跟前要按屋顶对齐，
 // 不然楼会散开。所以所有的层一起换一张“对齐用的平面”，换到多高只看镜头的高度。
 
+import { cosPitch, sinPitch } from './camera.js'
 import { clamp01, smooth } from './motion.js'
 
-const COT = 1 / Math.tan(43.5 * Math.PI / 180)
+const cotPitch = () => cosPitch / sinPitch
 const BLEND = [.30, .75]      // 两档之间走到几成开始换下一档、几成换完
 const SOFT = [-.14, .24]     // 近一档图的边：它还比窗口大一点的时候就开始软，等边进到画面里已经看不出是一张方图
 // 离终点还差多少（对数倍数，0 是到了）的时候发生什么。莱茵用的就是这几个数；别家要改，写在 tools/site/orgs/<代号>.json 的 push 里
@@ -16,13 +17,14 @@ const NORMAL = {
 }
 
 /** 同一个镜头，换一张高出 lift 的平面来说 */
-export const lifted = (camera, lift) => ({ ...camera, y: camera.y + lift * COT, h: camera.h - lift })
+export const lifted = (camera, lift) => ({ ...camera, y: camera.y + lift * cotPitch(), h: camera.h - lift })
 
 export class Inner {
   /** raw 是 data/orgs.json 里的一家；groundZ 是近景地砖面离海面多高 */
   constructor(raw) {
     const { push } = raw
-    const own = ({ target: [x, y], dist, f }) => ({ x, y: y + push.groundZ * COT, h: dist * Math.sin(43.5 * Math.PI / 180) - push.groundZ, f })
+    const cot = cotPitch()
+    const own = ({ target: [x, y], dist, f }) => ({ x, y: y + push.groundZ * cot, h: dist * sinPitch - push.groundZ, f })
     this.raw = raw
     this.id = raw.id
     this.inside = raw.place

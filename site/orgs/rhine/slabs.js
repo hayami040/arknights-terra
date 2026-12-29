@@ -173,7 +173,8 @@ export class Slabs {
     this.buffers = [gl.createBuffer(), gl.createBuffer()]
     this.ghosts = new Map()
     this.blank = this.upload(new OffscreenCanvas(1, 1), true)
-    canvas.addEventListener('webglcontextlost', () => location.reload())
+    this.gone = false
+    canvas.addEventListener('webglcontextlost', () => { if (!this.gone) location.reload() })
   }
 
   program(vertex, fragment) {
@@ -299,5 +300,10 @@ export class Slabs {
       gl.uniform1i(at(name), i)
     }
     gl.drawElements(gl.TRIANGLES, this.count, gl.UNSIGNED_SHORT, 0)
+  }
+
+  destroy() {
+    this.gone = true
+    this.gl.getExtension('WEBGL_lose_context')?.loseContext()
   }
 }

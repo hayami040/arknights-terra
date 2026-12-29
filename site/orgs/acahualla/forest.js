@@ -213,7 +213,9 @@ export class Forest {
   }
 
   async take(name, options) {
-    const picture = await createImageBitmap(await (await fetch(new URL(`img/${name}.webp`, import.meta.url))).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+    const answer = await fetch(new URL(`img/${name}.webp`, import.meta.url))
+    if (!answer.ok) throw new Error(`${answer.status} ${name}`)
+    const picture = await createImageBitmap(await answer.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
     const { gl } = this
     const { width, height } = picture
     let texture = null

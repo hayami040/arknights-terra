@@ -249,7 +249,7 @@ export class Disc {
     this.flat = this.load(new ImageData(new Uint8ClampedArray([128, 128, 0, 255]), 1, 1))          // 朝向图还没到时先当它是平的、不反光
     const take = name => this.take(name)
     // 一上来就取：背面、细砂、坑影、轮廓，还有十张正面小图（首屏本来就要用，浏览器里已经有了）
-    this.loading = Promise.all([take('back.webp'), take('relief-back.avif'), take('grain.avif'), take('well.webp'), fetch(file('shapes.bin')).then(r => r.arrayBuffer()), ...names.map((_, i) => take(`face-${i}.webp`))])
+    this.loading = Promise.all([take('back.webp'), take('relief-back.avif'), take('grain.avif'), take('well.webp'), fetch(file('shapes.bin')).then(r => { if (!r.ok) throw new Error('取不到 shapes.bin'); return r.arrayBuffer() }), ...names.map((_, i) => take(`face-${i}.webp`))])
       .then(([back, relief, grain, well, shapes, ...faces]) => {
         if (this.gone) return
         Object.assign(this, { grain: this.load(grain, true), well: this.load(well), shapes: this.read(shapes) })

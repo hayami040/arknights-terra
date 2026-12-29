@@ -108,11 +108,15 @@ class View {
     const names = ['strip-1', 'strip-2', 'strip-3', 'strip-dark-1', 'strip-dark-2', 'strip-dark-3', 'stitch-1', 'stitch-2']
     this.stock = Object.fromEntries(await Promise.all(names.map(async name => [name, await load(name)])))
     // 显卡要的图在后台解成能直接交过去的样子，交的时候不卡
-    const bitmap = async name => createImageBitmap(await (await fetch(picture(name))).blob(), { premultiplyAlpha: 'none', colorSpaceConversion: 'none' })
+    const bitmap = async name => {
+      const answer = await fetch(picture(name))
+      if (!answer.ok) throw new Error(`${answer.status} ${name}`)
+      return createImageBitmap(await answer.blob(), { premultiplyAlpha: 'none', colorSpaceConversion: 'none' })
+    }
     const all = async wants => Object.fromEntries(await Promise.all(Object.entries(wants).map(async ([name, thing]) => [name, await thing])))
     this.shots = {}
     this.loadShot = async mode => (this.shots[mode] ??= all(this.cloth.gl
-      ? { pole: load(`${mode}-pole`), cloth: bitmap(`${mode}-cloth`), relief: bitmap(`${mode}-relief`), wrinkle: bitmap(`${mode}-wrinkle`), blow: fetch(address(`blow-${mode}.bin`)).then(async answer => new Blow(await answer.arrayBuffer())) }
+      ? { pole: load(`${mode}-pole`), cloth: bitmap(`${mode}-cloth`), relief: bitmap(`${mode}-relief`), wrinkle: bitmap(`${mode}-wrinkle`), blow: fetch(address(`blow-${mode}.bin`)).then(async answer => { if (!answer.ok) throw new Error(answer.status); return new Blow(await answer.arrayBuffer()) }) }
       : { pole: load(`${mode}-pole`), flag: load(`${mode}-flag`) }))
     if (this.cloth.gl) {
       const weave = await bitmap('weave')

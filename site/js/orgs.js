@@ -1,5 +1,5 @@
 // 建筑里面的界面的外壳：什么时候取、什么时候开场和收场、地址怎么写、窗口变了怎么办。各家共用。
-// 每一家自己的画面在 site/orgs/<代号>/<代号>.js，导出 mount(选项)，交出下面这些；怎么写见 docs/次级势力/加一家要动什么.md：
+// 每一家自己的画面在 site/orgs/<代号>/<代号>.js，导出 mount(选项)，交出下面这些：
 //   show({ person, file, sheet }, { instant })   现在看谁、档案打没打开；sheet 是档案分好几张时翻到哪张，没有是 null，用不着就不管
 //   enter(instant)、exit()                 开场、收场
 //   focus()                               键盘焦点落到该落的地方
@@ -27,7 +27,10 @@ export class Orgs {
     if (!this.loading.has(id)) {
       const load = Promise.all([
         import(`../orgs/${id}/${id}.js`),
-        fetch(`data/orgs/${id}.json`, { cache: 'no-cache' }).then(answer => answer.json()),
+        fetch(`data/orgs/${id}.json`, { cache: 'no-cache' }).then(answer => {
+          if (!answer.ok) throw new Error(`${answer.status} data/orgs/${id}.json`)
+          return answer.json()
+        }),
         new Promise((done, failed) => {
           const link = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: `orgs/${id}/${id}.css`, onload: done, onerror: failed })
           document.head.append(link)
@@ -104,7 +107,7 @@ export class Orgs {
     const before = this.id
     this.id = id
     this.state = state
-    if (before === id && this.current) {
+    if (before === id && this.current?.id === id) {
       this.current.view.show(state)
       if (!this.entered) this.maybeEnter()
       return

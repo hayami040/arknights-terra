@@ -224,7 +224,9 @@ export class Street {
   }
 
   async take(name, options) {
-    const picture = await createImageBitmap(await (await fetch(new URL(`img/${name}.webp`, import.meta.url))).blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
+    const answer = await fetch(new URL(`img/${name}.webp`, import.meta.url))
+    if (!answer.ok) throw new Error(`${answer.status} ${name}`)
+    const picture = await createImageBitmap(await answer.blob(), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })
     await this.turn()
     if (this.gone || this.lost) return null
     const texture = this.texture(picture, options)

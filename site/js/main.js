@@ -11,6 +11,7 @@ import { FAR, Stage } from './stage.js'
 
 const BACK_HIDES_AFTER = 2600        // 鼠标不动多久以后，“回到泰拉”自己隐去（毫秒）
 const OPENING_AFTER = 600            // 点了建筑，等这么久图还没齐才写“正在打开”，快的时候不闪一下（毫秒）
+const WAIT_LIMIT = 12000             // 最多等这么久（毫秒）：弱网或个别图卡住时直接放行，不把人关在外面
 
 const main = document.querySelector('main')
 const back = document.querySelector('.back')
@@ -20,8 +21,11 @@ const opening = document.querySelector('.opening')
 const [captionText, captionOther] = caption.querySelectorAll('span')
 const captionLink = caption.querySelector('a')
 
-const [atlas, orgList, placeList] = await Promise.all(['data/atlas.json', 'data/orgs.json', 'data/places.json'].map(async file =>
-  (await fetch(file, { cache: 'no-cache' })).json()))      // 每次先问一声变了没有，重出数据后刷新就是新的
+const [atlas, orgList, placeList] = await Promise.all(['data/atlas.json', 'data/orgs.json', 'data/places.json'].map(async file => {
+  const answer = await fetch(file, { cache: 'no-cache' })      // 每次先问一声变了没有，重出数据后刷新就是新的
+  if (!answer.ok) throw new Error(`${answer.status} ${file}`)
+  return answer.json()
+}))
 setPitch(atlas.pitch)
 
 const painter = createPainter(document.querySelector('canvas'), atlas.size)
@@ -96,9 +100,10 @@ function follow(next) {
   document.title = titleOf(next)
   const stayed = Boolean(orgs.expected)                 // 上一次说要去的那一家，图还没齐，人没动
   stopWaiting()
-  if (next.org && !orgs.id) return waitFor(next.org, () => depart(next))
+  if (next.org && next.org !== orgs.id) return waitFor(next.org, () => depart(next))
   if (stayed && targetOf(next) === stage.place) {      // 不去了，留在原地
-    if (!stage.moving) settleSpot()
+    if (next.org) orgs.open(next.org, next)
+    else if (!stage.moving) settleSpot()
     return
   }
   if (samePlace) {
@@ -135,14 +140,15 @@ function waitFor(id, enter) {
   stage.fetchPictures(id)
   orgs.prepare(id, wanted)
   const look = () => {
+    const waited = performance.now() - since
     const { done, asked, all } = orgs.progress()
     if (asked) before ??= done
-    if (all) {
+    if (all || waited >= WAIT_LIMIT) {
       stopWaiting()
       return enter()
     }
     waitTimer = setTimeout(look, 50)
-    if (performance.now() - since < OPENING_AFTER) return
+    if (waited < OPENING_AFTER) return
     const [words, count] = opening.children
     if (!opening.classList.contains('shown')) words.textContent = `正在打开${orgList[id].city}`
     count.textContent = asked > before ? `${done - before}/${asked - before}` : ''
@@ -189,7 +195,10 @@ function arrived(place) {
   credit.classList.toggle('shown', place === FAR)
   orgs.rested(place)
   if (orgList[place]) {                // 停在建筑里面：这里没有地图的热点，焦点交给里面的界面
-    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => orgs.maybeEnter()))
+    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => {
+      orgs.maybeEnter()
+      if (orgs.id === place) orgs.current?.view.focus()
+    }))
     else orgs.current?.view.focus()
     firstArrival = false
     return

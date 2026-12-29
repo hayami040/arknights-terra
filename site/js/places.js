@@ -1,5 +1,5 @@
 // 普通建筑的简单档案的外壳：近景上哪几座能点、什么时候打开和收起。画面本身在 site/places/，由那边自己写；镜头不归它推。
-// 约定写在 docs/次级势力/加一家要动什么.md 的“简单档案的接口”一节：
+// 约定如下：
 //   site/data/places/<国>.json   { name, places: [{ id, name, … }] }，id 是这座建筑在 art/near/<国>/nation.json 里的代号
 //   site/places/places.js        导出 placeMark(建筑, 地址, [图宽, 图高]) → 近景上的热点（一个真链接）
 //                                导出 mount({ root, data, href, frame, picture, reducedMotion }) → { show(id), enter(instant), exit(), focus(), resize(宽, 高, 清晰度), destroy() }
@@ -33,7 +33,10 @@ export class Places {
       new Promise((done, failed) => document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'places/places.css', onload: done, onerror: failed }))),
     ]).then(([module]) => { this.module = module })
     if (!this.loading.has(place)) {
-      const load = Promise.all([fetch(`data/places/${place}.json`, { cache: 'no-cache' }).then(answer => answer.json()), this.shared]).then(([data]) => {
+      const load = Promise.all([fetch(`data/places/${place}.json`, { cache: 'no-cache' }).then(answer => {
+        if (!answer.ok) throw new Error(`${answer.status} data/places/${place}.json`)
+        return answer.json()
+      }), this.shared]).then(([data]) => {
         const taken = Object.values(this.orgs).filter(org => org.place === place)
         this.data.set(place, { ...data, places: data.places.filter(({ id, name }) => !taken.some(org => org.building === id || org.city === name)) })
         this.onReady(place)

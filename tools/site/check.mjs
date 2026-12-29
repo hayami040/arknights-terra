@@ -4,7 +4,7 @@
 //   node tools/site/check.mjs --map      只跑地图自己的，不跑各家建筑里面的
 //   node tools/site/check.mjs --serial   一项一项跑，查问题时用（可以和名字一起写）
 // 每项打一行“过”或“没过”，不管谁先跑完都按固定的顺序打；有没过的，退出码是 1。
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { closeBrowser, HERE, openPage, SITE, sleep } from './browser.mjs'
 
@@ -91,10 +91,15 @@ const tests = {
     report('远景的人和线', farPeople === 32 && farTies === 20, `${farPeople} 人，${farTies} 条线`)
     let people = 0
     let ties = 0
+    let checkedBoxes = 0
     const before = report.failed
     for (const place of NEAR) {
-      const source = JSON.parse(readFileSync(join(PROJECT, `out/near/${place}/boxes.json`)))
-      const heads = source.box.filter(b => b.kind === '头像').map(b => b.name)
+      const boxFile = join(PROJECT, `out/near/${place}/boxes.json`)
+      const source = existsSync(boxFile) ? JSON.parse(readFileSync(boxFile)) : null
+      const own = atlas.places[place]
+      const heads = source ? source.box.filter(b => b.kind === '头像').map(b => b.name) : own.people.map(p => p.name)
+      const expectedLines = source ? source.line : own.ties
+      if (source) checkedBoxes += 1
       await page.goto(`?n=${place}`)
       const shown = await page.run(`({
         people: check.marks(m => m.kind === 'person' && check.spot(m)).map(m => m.name),
@@ -102,12 +107,14 @@ const tests = {
       })`)
       const wrong = []
       if ([...shown.people].sort().join() !== [...heads].sort().join()) wrong.push(`人对不上 ${shown.people.length}/${heads.length}`)
-      if (shown.ties.length !== source.line.length) wrong.push(`线对不上 ${shown.ties.length}/${source.line.length}`)
-      for (const line of source.line) {
+      if (shown.ties.length !== expectedLines.length) wrong.push(`线对不上 ${shown.ties.length}/${expectedLines.length}`)
+      for (const line of expectedLines) {
         const tie = shown.ties.find(t => t.a === line.a && t.b === line.b)
-        const drawn = tie?.path.slice(1).split('L').map(p => p.split(' ').map(Number)) ?? []
-        const off = drawn.length === line.points.length ? Math.max(...drawn.map(([x, y], i) => Math.hypot(x - line.points[i][0], y - line.points[i][1]))) : Infinity
-        if (off > 1) wrong.push(`${line.a}和${line.b}走向差 ${off}`)
+        if (source) {
+          const drawn = tie?.path.slice(1).split('L').map(p => p.split(' ').map(Number)) ?? []
+          const off = drawn.length === line.points.length ? Math.max(...drawn.map(([x, y], i) => Math.hypot(x - line.points[i][0], y - line.points[i][1]))) : Infinity
+          if (off > 1) wrong.push(`${line.a}和${line.b}走向差 ${off}`)
+        }
         if (!tie?.summary) wrong.push(`${line.a}和${line.b}没有概括`)
         if (!tie?.lit) wrong.push(`${line.a}和${line.b}亮不起来`)
         if (!tie?.reachable) wrong.push(`${line.a}和${line.b}鼠标指不到`)
@@ -116,7 +123,10 @@ const tests = {
       ties += shown.ties.length
       if (wrong.length) report(atlas.places[place].name, false, wrong.join('；'))
     }
-    report('二十国近景', report.failed === before, `共 ${people} 人、${ties} 条线，和 boxes.json 逐条对过，走向最多差不到 1 个图上像素（取整）`)
+    const basis = checkedBoxes === NEAR.length
+      ? '和 boxes.json 逐条对过，走向最多差不到 1 个图上像素（取整）'
+      : '和 atlas.json 逐条对过（本机无 out/，跳过 boxes.json 走向对照）'
+    report('二十国近景', report.failed === before, `共 ${people} 人、${ties} 条线，${basis}`)
     report('页面没有报错', !page.problems.length, page.problems.join('；'))
   },
 

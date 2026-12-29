@@ -13,6 +13,7 @@ const PULL = 8.2                      // 退回近景的快慢，略利落一点
 const TURN = 13                       // 换一座建筑时，字退下去、再出来的快慢
 const HANDOFF = 0.14                  // 落稳对齐以后，把画面交还底下画布和热点的淡出时间（秒）
 const WIDTHS = [1600, 2400, 3200]
+const CACHE = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'no-store' : 'default'
 const PATIENCE = 300                  // 底图还没取到时最多等多久再开场（毫秒）。平时几十毫秒就到；等太久，点下去像没反应
 const POOL_UNIT = 100                 // 那团光画的时候半径是 100 像素，用时再放大，见 places.css 的 .light
 const SIDES = ['left', 'right', 'below']
@@ -251,10 +252,10 @@ class PlaceView {
     this.ready = this.load(file).catch(() => {}).then(() => { this.loaded = true })          // 真取不到，也得让人看到字
   }
 
-  /** 每次都重新取，不用浏览器存着的：近景换回一张更旧的图时，存着的那张认不出变了（和 js/pictures.js 同一个道理） */
+  /** 本机看每次都重新取（和 js/pictures.js 同理）；在网上看走浏览器缓存 */
   async load(file) {
     const grab = async path => {
-      const answer = await fetch(path, { cache: 'no-store' })
+      const answer = await fetch(path, { cache: CACHE })
       if (!answer.ok) throw new Error(`没取到 ${path}`)
       return URL.createObjectURL(await answer.blob())
     }

@@ -152,7 +152,11 @@ export class Burn {
 
   /** 两张图。先在别的线程解开，传给显卡时才不卡 */
   async load(page, burn) {
-    const open = async url => createImageBitmap(await (await fetch(url)).blob(), { colorSpaceConversion: 'none' })
+    const open = async url => {
+      const answer = await fetch(url)
+      if (!answer.ok) throw new Error(`${answer.status} ${url}`)
+      return createImageBitmap(await answer.blob(), { colorSpaceConversion: 'none' })
+    }
     this.pictures = await Promise.all([open(page), open(burn)])
     this.fill()
   }

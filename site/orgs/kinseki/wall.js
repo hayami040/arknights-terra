@@ -113,6 +113,7 @@ export class Wall {
     this.pictures.set(mode, entry)
     Promise.all(['off', 'on'].map(async state => {
       const answer = await fetch(address(mode, state))
+      if (!answer.ok) throw new Error(`${answer.status} ${mode}-${state}`)
       const bitmap = await createImageBitmap(await answer.blob(), { colorSpaceConversion: 'none' })
       if (this.gone) return []
       const texture = gl.createTexture()

@@ -8,7 +8,7 @@ const FARTHEST = 1.16                 // 本来就很大的城也靠近一点，
 
 /** 字号和栏宽：一行 24 到 26 个字，栏宽正好是整数个字 */
 function column(width) {
-  const size = width >= 1800 ? 18 : width < 1100 ? 16 : 16
+  const size = width >= 1800 ? 18 : 16
   return { size, width: size * 25 }
 }
 

@@ -1,5 +1,5 @@
 // 岁家和司岁台界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
 
 const HUNG = ['重岳', '望', '令', '均', '颉', '黍', '绩', '易', '年', '方', '夕', '余']
@@ -50,12 +50,16 @@ export const tests = {
     const across = await page.run(`${JSON.stringify(HUNG)}.map(n => { const r = ${V}.face.get(n).picture.getBoundingClientRect(); return r.left + r.width / 2 })`)
     report('十二幅从左到右照碑文的次序站', across.every((x, i) => !i || x > across[i - 1]) && HUNG.every((n, i) => extra[n].rank === i + 1))
     const wrong = []
+    let checked = 0
     for (const [name, about] of Object.entries(extra)) {
       if (!about.stele) continue
-      const text = readFileSync(new URL(`../../research/raw/ops2/${name}.wiki`, import.meta.url), 'utf8')
+      const wiki = new URL(`../../research/raw/ops2/${name}.wiki`, import.meta.url)
+      if (!existsSync(wiki)) continue
+      checked += 1
+      const text = readFileSync(wiki, 'utf8')
       for (const line of about.stele) if (!text.includes(line)) wrong.push(`${name}：${line}`)
     }
-    report('碑文每一句都在干员档案原文里', !wrong.length, wrong.join('；'))
+    report('碑文每一句都在干员档案原文里', !wrong.length, wrong.join('；') || (checked ? '' : '本机无 research/raw/，跳过原文核对'))
     const lamps = await page.run(`[...${V}.face].filter(([, f]) => f.lamp).map(([n, f]) => [n, f.lamp.classList.contains('out')])`)
     report('离开了的灯是灭的，还在的亮着', lamps.length === 4 && lamps.every(([n, out]) => out === extra[n].role.startsWith('曾')), lamps.map(([n, out]) => n + (out ? '灭' : '亮')).join('、'))
     const small = []

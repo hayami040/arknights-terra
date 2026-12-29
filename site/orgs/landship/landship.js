@@ -619,7 +619,9 @@ class Landship {
     if (picture.dataset.src === src) return
     picture.dataset.src = src
     try {
-      const drawing = await createImageBitmap(await (await fetch(src)).blob())
+      const answer = await fetch(src)
+      if (!answer.ok) throw new Error(`${answer.status} ${src}`)
+      const drawing = await createImageBitmap(await answer.blob())
       await this.nextTurn()
       if (picture.dataset.src === src) {                       // 等的时候窗口又变了，就让给后来的
         Object.assign(picture, { width: drawing.width, height: drawing.height })

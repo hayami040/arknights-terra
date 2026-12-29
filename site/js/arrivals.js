@@ -35,8 +35,8 @@ window.fetch = async function (request, options) {
     const response = await plainFetch.call(window, request, options)
     if (!response.ok) arrived()
     // 答复的开头到了不算，内容读完才算
-    for (const read of ['arrayBuffer', 'blob', 'json', 'text']) {
-      response[read] = () => Response.prototype[read].call(response).finally(arrived)
+    for (const read of ['arrayBuffer', 'blob', 'bytes', 'json', 'text']) {
+      if (typeof Response.prototype[read] === 'function') response[read] = () => Response.prototype[read].call(response).finally(arrived)
     }
     return response
   } catch (error) {
@@ -50,6 +50,7 @@ Object.defineProperty(HTMLImageElement.prototype, 'src', {
   ...source,
   set(address) {
     source.set.call(this, address)
+    if (this.complete) return
     const id = address && ownerOf(this.src)
     if (id) watch(bookOf(id), this)
   },
@@ -72,7 +73,7 @@ function lookOver(book, id, root) {
     if (!element.checkVisibility()) continue
     for (const part of [undefined, '::before', '::after']) {
       const { backgroundImage, maskImage } = getComputedStyle(element, part)
-      for (const [, address] of `${backgroundImage} ${maskImage}`.matchAll(/url\("([^"]+)"\)/g)) found.add(address)
+      for (const [, address] of `${backgroundImage} ${maskImage}`.matchAll(/url\(["']?([^"')]+)["']?\)/g)) found.add(address)
     }
   }
   for (const address of found) {
