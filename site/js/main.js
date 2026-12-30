@@ -11,7 +11,6 @@ import { FAR, Stage } from './stage.js'
 
 const BACK_HIDES_AFTER = 2600        // 鼠标不动多久以后，“回到泰拉”自己隐去（毫秒）
 const OPENING_AFTER = 600            // 点了建筑，等这么久图还没齐才写“正在打开”，快的时候不闪一下（毫秒）
-const WAIT_LIMIT = 12000             // 最多等这么久（毫秒）：弱网或个别图卡住时直接放行，不把人关在外面
 
 const main = document.querySelector('main')
 const back = document.querySelector('.back')
@@ -132,7 +131,8 @@ function depart(next) {
 
 let waitTimer = 0
 
-/** 里面的图齐了再叫 enter：先停在原地，旁边写着正在打开。不然镜头推到底，图没到，只剩一片底色 */
+/** 里面的图齐了再叫 enter：先停在原地，旁边写着正在打开。不然镜头推到底，图没到，只剩一片底色。
+    不设最多等多久：网慢时一家要下半分钟到两分钟，到点放行就又是一片底色；不想等的人按 Esc、后退、点别处都能走 */
 function waitFor(id, enter) {
   const since = performance.now()
   let before = null                    // 这一家以前看过的不算，只数这一次的
@@ -140,15 +140,14 @@ function waitFor(id, enter) {
   stage.fetchPictures(id)
   orgs.prepare(id, wanted)
   const look = () => {
-    const waited = performance.now() - since
     const { done, asked, all } = orgs.progress()
     if (asked) before ??= done
-    if (all || waited >= WAIT_LIMIT) {
+    if (all) {
       stopWaiting()
       return enter()
     }
     waitTimer = setTimeout(look, 50)
-    if (waited < OPENING_AFTER) return
+    if (performance.now() - since < OPENING_AFTER) return
     const [words, count] = opening.children
     if (!opening.classList.contains('shown')) words.textContent = `正在打开${orgList[id].city}`
     count.textContent = asked > before ? `${done - before}/${asked - before}` : ''
@@ -195,10 +194,8 @@ function arrived(place) {
   credit.classList.toggle('shown', place === FAR)
   orgs.rested(place)
   if (orgList[place]) {                // 停在建筑里面：这里没有地图的热点，焦点交给里面的界面
-    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => {
-      orgs.maybeEnter()
-      if (orgs.id === place) orgs.current?.view.focus()
-    }))
+    // 直接打开、刷新进来的不给焦点：给了，浏览器会在那个人身上多画一圈框
+    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => orgs.maybeEnter()))
     else orgs.current?.view.focus()
     firstArrival = false
     return

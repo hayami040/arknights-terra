@@ -193,6 +193,8 @@ const tests = {
     await sleep(1500)
     report('停在近景，写着正在打开哪一家', await page.run(`terra.stage.place === 'yan' && !terra.stage.moving && ${hint}`) === '正在打开龙门')
     report('提示在画面里，几个到了几个写得出来', await page.run(`(() => { const e = document.querySelector('.opening'), r = e.getBoundingClientRect(); return r.left >= 0 && r.top >= 0 && r.right <= innerWidth && r.bottom <= innerHeight && /^\\d+\\/\\d+$/.test(e.lastElementChild.textContent) })()`))
+    await sleep(13000)
+    report('图一直不到就一直等，不推进去看空画面', await page.run(`terra.stage.place === 'yan' && !terra.stage.moving && ${hint}`) === '正在打开龙门')
     await page.key('Escape')
     await sleep(300)
     report('按 Esc 就不去了，近景照旧', await page.run(`location.search === '?n=yan' && !(${hint}) && document.querySelectorAll('.building').length > 0 && !document.querySelector('.back').hidden`))
@@ -201,6 +203,20 @@ const tests = {
     await page.send('Fetch.disable')     // 放行
     await page.until(`terra.stage.place === 'lungmen' && !terra.stage.moving && terra.orgs.current && getComputedStyle(terra.orgs.current.root).opacity === '1'`)
     report('图一到就推进去，提示收起', !await page.run(hint))
+  },
+
+  async '直接打开（建筑）：焦点不落在里面，不多一圈框'(open, report) {
+    const orgs = JSON.parse(readFileSync(join(PROJECT, 'site/data/orgs.json')))
+    const page = await open()
+    const wrong = []
+    for (const [id, { place }] of Object.entries(orgs)) {
+      await page.send('Page.navigate', { url: new URL(`?n=${place}&o=${id}`, SITE).href })
+      await page.until(`window.terra && terra.stage.place === '${id}'`)
+      await page.until(`terra.orgs.current?.id === '${id}' && getComputedStyle(terra.orgs.current.root).opacity === '1' && !terra.orgs.current.view.frame`)
+      const at = await page.run('check.focused()')
+      if (at !== 'BODY') wrong.push(`${orgs[id].city}落在${at}`)
+    }
+    report(`${Object.keys(orgs).length} 家逐个直接打开`, !wrong.length, wrong.join('；'))
   },
 
   async '地址（翻张）：一份档案分好几张时，翻到哪张写进地址，后退直接离开档案'(open, report) {
