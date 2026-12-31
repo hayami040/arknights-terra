@@ -3,6 +3,8 @@
 import { PLAN } from './plan.js'
 
 const TALL_BELOW = 1.2                 // 窗口宽高比小于它，书就转成上下两页
+const PHONE = 560                      // 比它还窄，半页纸放不下几行字，介绍另写在一张搭在书上的纸条上
+const DRAWN = { 摩根: 430, 因陀罗: 458, 贝尔德: 500, 卡铎尔: 414 }      // 东西画在右页的四个人：画从哪一行开始（书页的单位，从图上量的），字到它上面为止
 
 export function layoutFor(width, height) {
   const mode = width / height < TALL_BELOW ? 'tall' : 'wide'
@@ -22,8 +24,10 @@ export function layoutFor(width, height) {
   }
   const listWide = tall ? w - 64 * u : w * .5 - Math.max(24, 38 * u) * 2
   const folded = listWide < 500                 // 右页窄，一条写成两行：名字和国名一行，句子一行
+  const phone = tall && width < PHONE
+  const top = tall ? h * .5 + 26 * u : 34 * u
   return {
-    folded,
+    folded, phone,
     mode, tall, u, width, height, seats,
     page: { x, y, w, h },
     tilt: plan.tilt,
@@ -39,9 +43,14 @@ export function layoutFor(width, height) {
     title: { x: x + (tall ? 134 : 168) * u, y: y + (tall ? 26 : 34) * u, size: Math.max(22, (tall ? 28 : 32) * u) },
     // 档案：先看的那半页是大照片和他是谁，后面那半页写他的关系。照片连着纸一起渲好了，这里只排字
     who: tall ? { x: x + (plan.big.x + plan.big.hex / 2 + 28) * u, y: y + (plan.big.y - plan.big.hex * .5) * u, w: 300 * u } : { x: x + (plan.big.x - plan.big.hex / 2 + 8) * u, y: y + (plan.big.y + plan.big.hex * .5774 + 20) * u, w: 278 * u },
-    list: tall ? { x: x + 32 * u, y: y + h * .5 + 26 * u, w: w - 64 * u, h: h * .5 - 62 * u } : { x: x + w * .5 + Math.max(24, 38 * u), y: y + 34 * u, w: w * .5 - Math.max(24, 38 * u) * 2, h: h - 72 * u },
-    row: folded ? 48 : Math.max(32, 36 * u),
+    list: phone ? { x: 16, y: Math.round(y + h * .5 + 8), w: width - 32, h: Math.round(height - 72 - y - h * .5 - 8) } : tall ? { x: x + 32 * u, y: y + top, w: w - 64 * u, h: h * .5 - 62 * u } : { x: x + w * .5 + Math.max(24, 38 * u), y: y + top, w: w * .5 - Math.max(24, 38 * u) * 2, h: h - 72 * u },
+    /** 某个人那一页，字最多写到多高：右页下半画着东西的，写到画的上面就停，多的在里面滚 */
+    roomFor: name => (tall || !DRAWN[name] ? null : (DRAWN[name] - 10) * u - top),
+    floor: y + h - 34 * u,                       // 左页的字最低写到哪
+    row: folded ? 56 : Math.max(34, 36 * u),
     text: Math.max(14, Math.min(18, 15 * u)),
+    small: Math.max(14, Math.round(14 * u)),
+    read: phone ? 16 : tall ? Math.max(15, Math.min(18, Math.floor(listWide / 38))) : Math.max(15, Math.round(16 * u)),      // 正文的字号取整数，一行才排得满
   }
 }
 

@@ -190,20 +190,16 @@ export class Snap {
     g.restore()
   }
 
-  /** 会滚的单子：只画露出来的，两头照网页的样子淡掉 */
+  /** 会滚的那一栏，介绍和单子都在里面：只画露出来的，两头照网页的样子淡掉 */
   list(list, fade) {
     const box = list.getBoundingClientRect()
     const [left, top] = [Math.floor(box.left), Math.floor(box.top)]
     const [wide, high] = [Math.ceil(box.right) - left, Math.ceil(box.bottom) - top]
     const layer = new Snap([left, top, wide, high], this.scale)
-    for (const row of list.querySelectorAll('li')) {
+    for (const row of list.querySelectorAll('.basics, .story > *, li, .unfold')) {
+      if (row.hidden) continue
       const r = row.getBoundingClientRect()
       if (r.bottom < box.top || r.top > box.bottom) continue
-      const line = parseFloat(getComputedStyle(row).borderTopWidth)
-      if (line) {
-        layer.g.fillStyle = getComputedStyle(row).borderTopColor
-        layer.g.fillRect(r.left, r.top, r.width, line)
-      }
       for (const svg of row.querySelectorAll('.hex')) layer.hex(svg)
       layer.texts(row)
       for (const arrow of row.querySelectorAll('.arrow')) layer.stroke(arrow)
@@ -223,10 +219,14 @@ export class Snap {
     const r = svg.getBoundingClientRect()
     const opacity = shown(svg)
     if (!opacity || !r.width) return
-    const [, , w] = svg.getAttribute('viewBox').split(' ').map(Number)
+    const [, , w, h] = svg.getAttribute('viewBox').split(' ').map(Number)
     g.save()
-    g.translate(r.left, r.top)
-    g.scale(r.width / w, r.width / w)
+    const turned = parseFloat(getComputedStyle(svg).rotate) || 0          // “另外几人”那枚箭头是横着的转过来的
+    g.translate((r.left + r.right) / 2, (r.top + r.bottom) / 2)
+    g.rotate(turned * Math.PI / 180)
+    const k = (turned % 180 ? r.height : r.width) / w
+    g.scale(k, k)
+    g.translate(-w / 2, -h / 2)
     g.globalAlpha = opacity
     g.strokeStyle = getComputedStyle(svg).color
     g.lineWidth = 1.6

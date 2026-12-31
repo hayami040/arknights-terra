@@ -5,6 +5,7 @@
 
 import { mix, Run, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { piece } from '../../js/wires.js'
 import { EMBLEM } from './emblem.js'
 import { arcOver, layoutFor } from './layout.js'
@@ -39,6 +40,8 @@ const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'a
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1 6.5 6l-5 5' }))
 const px = value => `${value.toFixed(2)}px`
 const place = (element, { x, y, w, h }) => Object.assign(element.style, { left: px(x), top: px(y), width: px(w), height: px(h) })
+
+const BIOS = await loadBios('glasgow')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new Glasgow(options)
 
@@ -374,6 +377,9 @@ class Glasgow {
 
   fill(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('glasgow', name, this.shown === name)
+    const { layout } = this
     this.written = name
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
@@ -387,24 +393,38 @@ class Glasgow {
     const title = make('h2', { textContent: name, tabIndex: -1 })
     title.setAttribute('aria-label', me.full)
     const lines = [me.full === name ? null : me.full, ...me.from.split('；')].filter(Boolean)
-    const list = this.list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const list = this.list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${me.full}的档案` }, ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
       return button
     }
+    const room = layout.roomFor(name)
+    this.sheet.style.setProperty('--list-h', px(room ?? layout.list.h))
+    const why = make('p', { className: 'why', textContent: me.why })
+    const who = make('div', { className: 'who' }, title, make('div', { className: 'from' }, ...lines.map(text => make('span', { textContent: text }))), why)
     this.sheet.replaceChildren(
-      make('div', { className: 'who' }, title, make('div', { className: 'from' }, ...lines.map(text => make('span', { textContent: text }))), make('p', { textContent: me.why })),
+      who,
       make('div', { className: 'scroll' }, list, more('up'), more('down')),
     )
     // 名字一栏按这一页最长的名字留宽，后面的句子才能从同一条线开始
     this.sheet.style.setProperty('--names', `${Math.ceil(Math.max(...[...list.querySelectorAll('b')].map(b => b.getBoundingClientRect().width)))}px`)
     list.classList.add('set')
+    // 基础档案写在左页介绍底下；写不下（矮窗、竖窗）就挪到右页最上面。手机上那句介绍也一起挪
+    const facts = factsOf(bio)
+    if (facts) {
+      who.append(facts)
+      if (layout.tall || who.getBoundingClientRect().bottom > layout.floor) list.prepend(facts)
+    }
+    if (layout.phone) list.prepend(why)
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    const rest = foldRows({ rows: [...inside, ...beyond], read, groups: [...list.querySelectorAll('ul')], arrow: arrow(), opened: mark })
+    if (rest) list.append(rest)
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
+    list.scrollTop = read.top
     mark()
     for (const svg of this.sheet.querySelectorAll('.hex[data-url]')) picture(svg.dataset.url)
   }
@@ -572,7 +592,7 @@ class Glasgow {
       }
     } else {
       if (part !== 2) snap.texts(element.querySelector('.who'))
-      if (part !== 1) snap.list(this.list, height => {
+      if (part !== 1 && !layout.phone) snap.list(this.list, height => {
         const [up, down] = [this.list.hasAttribute('data-more-above') ? 40 / height : 0, this.list.hasAttribute('data-more-below') ? 56 / height : 0]
         return [[0, up ? 0 : 1], ...(up ? [[8 / height, 0], [up, 1]] : []), ...(down ? [[1 - down, 1], [1 - 8 / height, 0]] : []), [1, down ? 0 : 1]]
       })
@@ -642,7 +662,8 @@ class Glasgow {
     if (this.turning) this.land()
     root.dataset.mode = layout.mode
     root.toggleAttribute('data-folded', layout.folded)
-    const set = { '--u': layout.u, '--name': px(layout.nameSize), '--row': px(layout.row), '--text': px(layout.text) }
+    root.toggleAttribute('data-phone', layout.phone)
+    const set = { '--u': layout.u, '--name': px(layout.nameSize), '--row': px(layout.row), '--text': px(layout.text), '--small': px(layout.small), '--read': px(layout.read) }
     for (const [name, value] of Object.entries(set)) root.style.setProperty(name, value)
     const source = kind => at(`img/${kind}-${layout.mode}.webp`)
     for (const [element, kind] of [[this.room, 'room'], [this.bits, 'bits'], [this.sky.firstChild, 'sky']]) if (element.src !== source(kind)) element.src = source(kind)

@@ -1,6 +1,7 @@
 // 格拉斯哥帮界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { sleep } from './browser.mjs'
 import { standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'glasgow',
@@ -33,7 +34,7 @@ export const org = {
     v.show({ person: name }, { instant: true })
     for (const t of v.tie) if (!t.button.hidden && t.core.getTotalLength() < 70) wrong.push(name + '：' + t.a + '和' + t.b + '的线只露出 ' + Math.round(t.core.getTotalLength()) + ' 像素')
     v.show({ person: name, file: true }, { instant: true })
-    for (const a of document.querySelectorAll('.glasgow .list a')) { const [s, i] = [a.querySelector('span'), a.querySelector('i')].map(e => e && e.getBoundingClientRect()); if (i && s.right > i.left && s.top < i.bottom && i.top < s.bottom) wrong.push(name + '的单子里句子压着国名'); if (s.right > a.getBoundingClientRect().right) wrong.push(name + '的句子出了书页') }
+    for (const a of document.querySelectorAll('.glasgow .list li:not([hidden]) a')) { const [s, i] = [a.querySelector('span'), a.querySelector('i')].map(e => e && e.getBoundingClientRect()); if (i && s.right > i.left && s.top < i.bottom && i.top < s.bottom) wrong.push(name + '的单子里句子压着国名'); if (s.right > a.getBoundingClientRect().right) wrong.push(name + '的句子出了书页') }
   }`,
   resized: `v => document.querySelector('.glasgow .leaf').width === innerWidth * Math.min(2, devicePixelRatio)`,
   withoutWebgl: `v => v.leaf === null && getComputedStyle(document.querySelector('.glasgow .file')).visibility === 'visible'`,
@@ -41,6 +42,27 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '推进之王', back: '戴菲恩' }),
+
+  async '格拉斯哥帮（画着的东西）：字不压在右页画的东西上，左页的字不出纸'(open, report) {
+    const t = toolsFor(org)
+    const { VIEW, at } = t
+    const page = await t.open(open)
+    await t.enter(page, at('摩根', true))
+    const tops = { 摩根: 430, 因陀罗: 458, 贝尔德: 500, 卡铎尔: 414 }          // 画从哪一行开始，书页的单位，从 img/p*-wide.webp 上量的
+    const wrong = []
+    for (const [width, height] of [[1440, 900], [1920, 1080], [1280, 720]]) {
+      await page.size(width, height); await sleep(200)
+      for (const name of org.first) {
+        await t.show(page, name, true); await t.still(page)
+        const seen = await page.run(`(() => { const v = ${VIEW}, { page, u } = v.layout, bottom = q => document.querySelector(q).getBoundingClientRect().bottom; return { list: (bottom('.glasgow .list') - page.y) / u, who: bottom('.glasgow .who') - page.y - page.h, right: (document.querySelector('.glasgow .who .basics')?.getBoundingClientRect().right ?? 0) - page.x - 490 * u } })()`)
+        if (seen.list > (tops[name] ?? 735)) wrong.push(`${name} ${width}：字到 ${Math.round(seen.list)}`)
+        if (seen.who > -20) wrong.push(`${name} ${width}：左页的字出了纸`)
+        if (seen.right > 0) wrong.push(`${name} ${width}：基础档案碰到左页的画`)
+      }
+    }
+    report('七个人、三种窗口都没有压着', !wrong.length, wrong.join('；'))
+  },
 
   async '格拉斯哥帮（翻页）：翻的是整页的贴图，落平换回真字，前后对得上'(open, report) {
     const t = toolsFor(org)
@@ -54,7 +76,7 @@ export const tests = {
     report('翻着的时候只看得见贴图，网页藏着', moving.length > 2 && moving.every(f => f.leaf === 'visible' && f.home === 'hidden' && f.sheet === 'hidden'), `${moving.length} 帧`)
     report('落平以后是真的字，贴图收走', frames.at(-1).leaf === 'hidden' && frames.at(-1).sheet === 'visible')
     const missing = await page.run(`(() => { const v = ${VIEW}, words = []; const real = CanvasRenderingContext2D.prototype.fillText; CanvasRenderingContext2D.prototype.fillText = function (text, ...rest) { words.push(text); return real.call(this, text, ...rest) }; v.snapSpread(v.shown); CanvasRenderingContext2D.prototype.fillText = real
-      const all = words.join(''), box = v.list.getBoundingClientRect(); return [...document.querySelectorAll('.glasgow .who h2, .glasgow .who p, .glasgow .list span, .glasgow .list b')].filter(e => { const r = e.getBoundingClientRect(); return e.closest('.who') || (r.top > box.top && r.bottom < box.bottom) }).map(e => e.textContent).filter(text => !all.includes(text)) })()`)
+      const all = words.join(''), box = v.list.getBoundingClientRect(); return [...document.querySelectorAll('.glasgow .who h2, .glasgow .who p, .glasgow .who dd, .glasgow .list :is(h3, p, blockquote), .glasgow .list span, .glasgow .list b')].filter(e => { const r = e.getBoundingClientRect(); return e.closest('.who') || (r.top > box.top && r.bottom < box.bottom) }).map(e => e.textContent).filter(text => !all.includes(text)) })()`)
     report('看得见的每一句都画进了贴图', !missing.length, missing.join('、'))
     // 往后坐的人往后翻，往前坐的人往回翻
     const ways = []
