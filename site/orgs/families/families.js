@@ -6,6 +6,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { BORDERS, FRAME } from './city.js'
 import { Lamp, PICTURES } from './lamp.js'
@@ -62,6 +63,8 @@ const enamel = () => draw('defs', {},
   draw('linearGradient', { id: 'families-sheen', x1: .1, y1: 0, x2: .9, y2: 1 }, ...[[0, '#fff', .26], [.36, '#fff', .04], [.56, '#000', .04], [1, '#000', .36]].map(([offset, colour, opacity]) => draw('stop', { offset, 'stop-color': colour, 'stop-opacity': opacity }))),
   draw('linearGradient', { id: 'families-iron', x1: .15, y1: 0, x2: .8, y2: 1 }, ...[[0, '#565c63'], [.34, '#3b4046'], [.52, '#474c53'], [.7, '#2f3338'], [1, '#24272b']].map(([offset, colour]) => draw('stop', { offset, 'stop-color': colour }))),
   draw('pattern', { id: 'families-brush', width: 100, height: 7, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(-28)' }, ...[[.6, '#fff', .05], [2.1, '#000', .13], [3.4, '#fff', .035], [5.2, '#000', .09], [6.1, '#fff', .06]].map(([y, colour, opacity]) => draw('path', { d: `M0 ${y}H100`, stroke: colour, 'stroke-opacity': opacity, 'stroke-width': .7 }))))
+
+const BIOS = await loadBios('families')
 
 export const mount = options => new Families(options)
 
@@ -183,7 +186,8 @@ class Families {
     const star = 'M108 18L127 72 135 118 141 171 126 120 117 74ZM180 83L134 116 93 138 45 161 90 132 130 109ZM141 171L95 138 62 106 25 67 67 99 102 131ZM45 161L63 108 84 66 108 18 90 68 70 111ZM25 67L81 67 128 73 180 83 127 81 81 76Z'
     this.cover = make('div', { className: 'cover' }, make('div', { className: 'skin leather' }), make('div', { className: 'patch leather' }), draw('svg', { viewBox: '0 0 200 200', class: 'star', 'aria-hidden': 'true' }, draw('path', { d: star, class: 'low' }), draw('path', { d: star, class: 'high' }), draw('path', { d: star, class: 'cut' })), draw('svg', { viewBox: '0 0 60 60', class: 'star chevron', 'aria-hidden': 'true' }, ...['low', 'high', 'cut'].map(name => draw('path', { d: CHEVRON, class: name }))))
     this.flap = make('div', { className: 'flap' }, this.inside, this.cover)
-    this.folder = make('div', { className: 'folder' }, this.board, ...this.slips, this.leaf, this.flap)
+    // 盖子上有名字，在页面顺序里排最前：打开档案焦点落在名字上，再按 Tab 就进到介绍。画的时候它仍压在内页上面
+    this.folder = make('div', { className: 'folder' }, this.flap, this.board, ...this.slips, this.leaf)
     this.sheet.append(this.folder)
     this.flyer = make('div', { className: 'flyer', ariaHidden: 'true' })
     this.root.append(this.flyer)
@@ -498,6 +502,8 @@ class Families {
     const { data, layout } = this
     const person = this.people.get(name)
     const was = this.content && this.filed.value > .4 ? this.sized : null
+    const bio = BIOS[name]
+    const read = readingOf('families', name, this.content === name)
     this.content = name
     const side = this.plate.get(name).side
     const row = (other, tie, href, more) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
@@ -508,7 +514,11 @@ class Families {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    // 内页：他的事接着他的关系，一起滚
+    const lists = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups: lists, arrow: arrow(), opened: () => this.mark() })
+    const list = this.list = make('div', { className: 'list', role: 'region', ariaLabel: `${person.full}的档案`, tabIndex: 0 }, ...(bio ? [storyOf(bio, data, BIOS._words)] : []), ...lists, ...(fold ? [fold] : []))
+    this.facts = factsOf(bio)
     const more = way => {
       const button = make('button', { className: `more ${way}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: way === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (way === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -517,7 +527,7 @@ class Families {
     // 点进来的名字在前，本名跟在后面；本名就是名字加姓的，姓接着写，不重复
     const short = shortOf(name)
     const rest = person.full === short ? '' : person.full.startsWith(`${short}·`) ? person.full.slice(short.length) : ` ${person.full}`
-    const title = make('h2', { tabIndex: -1, ariaLabel: person.full }, make('span', { textContent: short }), ...(rest ? [make('small', { textContent: rest })] : []))
+    const title = make('h2', { tabIndex: -1, ariaLabel: person.full }, make('span', { textContent: short }), ...(rest ? [make('small', { className: rest.startsWith('·') ? 'surname' : '', textContent: rest })] : []))
     this.portrait = this.hex(person, side, 'hex large')
     this.who.replaceChildren(
       make('div', { className: 'print' }, make('span', { className: 'mount' }), make('div', { className: 'photo' }, this.portrait), draw('svg', { viewBox: '0 0 22 66', class: 'clip', 'aria-hidden': 'true' }, ...['drop', 'wire', 'shine'].map(name => draw('path', { d: CLIP, class: name })))),
@@ -525,43 +535,49 @@ class Families {
     this.scroll = make('div', { className: 'scroll' }, list, more('up'), more('down'))
     this.leaf.replaceChildren(this.scroll)
     this.flyer.replaceChildren(this.hex(person, side, 'hex'))
-    this.sizeFolder(inside.length, beyond.length)
+    this.sizeFolder()
     this.fillPocket()
     if (was) this.stretch.set(was.full - this.sized.full).to(0)
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { read.top = list.scrollTop; mark() }, { passive: true })
     mark()
     this.mark = mark
     if (layout) this.measure()
   }
 
-  sizeFolder(inside, beyond) {
+  /** 先按正文那一栏的宽排一遍，量出字有多高，再定文件夹多高 */
+  sizeFolder() {
     const { folder, mode } = this.layout
-    this.rows = [inside, beyond]
-    this.sized = folderFor(this.layout, inside, beyond)
-    const { row, page, full, top } = this.sized
     const tall = mode === 'tall'
     const px = v => `${v}px`
-    Object.assign(this.folder.style, { left: px(folder.left), top: px(top), width: px(folder.width), height: px(full) })
-    Object.assign(this.flap.style, tall ? { left: 0, top: 0, width: '100%', height: px(folder.flap) } : { left: 0, top: 0, width: px(folder.flap), height: '100%' })
-    Object.assign(this.board.style, tall ? { left: 0, top: px(folder.flap - 10), width: '100%', height: px(full - folder.flap + 10) } : { left: px(folder.flap - 10), top: 0, width: px(folder.width - folder.flap + 10), height: '100%' })
-    Object.assign(this.leaf.style, tall ? { left: px(24), top: px(folder.flap + 20), width: px(folder.width - 48), height: px(page) } : { left: px(folder.flap + 14), top: px(26), width: px(folder.width - folder.flap - 40), height: px(page) })
-    this.folder.style.setProperty('--row', px(row))
+    const words = this.who.lastChild
+    if (this.facts) folder.phone ? this.list.prepend(this.facts) : words.append(this.facts)
+    this.folder.classList.toggle('phone', folder.phone)
+    for (const [name, value] of [['--text', folder.text], ['--side', folder.side], ['--photo', folder.phone ? 112 : tall ? 150 : 220 * folder.s]]) this.folder.style.setProperty(name, px(value))
+    Object.assign(this.folder.style, { left: px(folder.left), width: px(folder.width) })
+    Object.assign(this.flap.style, { left: 0, top: 0, width: tall ? '100%' : px(folder.flap) })
+    Object.assign(this.leaf.style, { width: px(folder.paper), height: px(0) })
+    const { page, full, top, flap, photo } = this.sized = folderFor(this.layout, this.list.scrollHeight, words.offsetHeight)
+    this.folder.style.setProperty('--photo', px(photo))
+    Object.assign(this.folder.style, { top: px(top), height: px(full) })
+    this.flap.style.height = tall ? px(flap) : '100%'
+    Object.assign(this.board.style, tall ? { left: 0, top: px(flap - 10), width: '100%', height: px(full - flap + 10) } : { left: px(flap - 10), top: 0, width: px(folder.width - flap + 10), height: '100%' })
+    Object.assign(this.leaf.style, { left: px(tall ? (folder.width - folder.paper) / 2 : flap + 14), top: px(tall ? flap + 20 : 26), height: px(page) })
     this.leaf.toggleAttribute('data-folded', page > 330)
     for (const slip of this.slips) Object.assign(slip.style, { left: this.leaf.style.left, top: this.leaf.style.top, width: this.leaf.style.width, height: px(page) })
-    this.folder.style.setProperty('--photo', px(tall ? 150 : Math.min(220 * folder.s, (full - 272 * folder.s) * .9)))
   }
 
   /** 插袋缝在哪边：盖子上字底下有地方就缝在盖子上，没有就缝在内页底下；两边都挤就不缝 */
   fillPocket() {
-    const { layout: { folder, mode, plates, map, height }, sized: { page, full }, pocket, tuck } = this
+    const { layout: { folder, mode, plates, map, height }, sized: { page, full, flap }, pocket, tuck } = this
     const tall = mode === 'tall'
     const words = this.who.lastChild
-    const left = tall ? 0 : full - words.offsetTop - words.offsetHeight - 30 * folder.s
-    const right = full - (tall ? folder.flap + 20 : 26) - page - 34
+    const left = tall ? 0 : full - words.offsetTop - words.offsetHeight - 44 * folder.s
+    const right = full - (tall ? flap + 20 : 26) - page - 34
     const room = left > 150 ? left : right
     pocket.hidden = Math.max(left, right) <= 150 || height < 500
     if (pocket.hidden) return
@@ -622,7 +638,7 @@ class Families {
     this.plotFence()
     this.arrivals()
     if (this.content) {
-      this.sizeFolder(...this.rows)
+      this.sizeFolder()
       this.fillPocket()
       this.measure()
       this.mark()

@@ -44,21 +44,28 @@ export function layoutFor(width, height) {
   }
   const pad = tall ? 24 : Math.max(24, (height - 840 * Math.max(1, u)) / 2)
   const s = tall ? 1 : Math.max(1, Math.min(1.2, u))
-  const left = tall ? 24 : Math.max(196, width * .145)
-  const folder = { left, width: width - left - (tall ? 24 : Math.max(28, width * .03)), room: tall ? height - 96 : height - pad * 2, top: 24, pad, s }
-  folder.flap = tall ? 230 : Math.min(400 * s, folder.width * .33)
+  // 文件夹的宽跟着正文走：一行最多 38 个字，纸里左右至少留 least；字号取整数，带小数会让一行少排一个字
+  const phone = tall && width < 600                     // 相片旁边放不下基础档案，挪到内页最上面
+  const text = Math.round(16 * s)
+  const left = tall ? (phone ? 16 : 24) : Math.max(196, width * .145)
+  const span = width - left - (tall ? left : Math.max(28, width * .03))
+  const flap = tall ? 0 : Math.min(400 * s, span * .33)
+  const sides = tall ? (phone ? 24 : 48) : flap + 40    // 内页以外横着占多少
+  const least = phone ? 16 : 48 * s
+  const column = Math.min(38, Math.floor((span - sides - least * 2) / text)) * text
+  const paper = tall ? span - sides : column + Math.min((span - sides - column) / 2, 64 * s) * 2
+  const folder = { left: left + (span - sides - paper) / 2, width: sides + paper, room: tall ? height - 96 : height - pad * 2, top: 24, pad, s, phone, text, flap, paper, side: Math.floor((paper - column) / 2 - .5) }
   return { width, height, mode: tall ? 'tall' : 'wide', u, map, plates, names: NAMES[tall ? 'tall' : 'wide'].map(([text, x, y, side]) => ({ text, side, at: map.to(x, y) })), folder }
 }
 
-/** 文件夹多高：照行数来，行少的矮 */
-export function folderFor({ height, mode, folder }, inside, beyond) {
-  const count = inside + beyond
-  const tall = mode === 'tall'
-  const gap = inside && beyond ? .7 : 0
-  const above = tall ? folder.flap : 0
-  const [out, pages] = [52, 34]                       // 纸到皮边、纸里上下各留多少
-  const row = Math.max(32, Math.min(count <= 8 ? 40 : 36 * folder.s, (folder.room - above - out - pages) / (count + gap)))
-  const need = Math.ceil((count + gap) * row) + pages
-  const full = Math.min(folder.room, Math.max(tall ? above + 190 : 480 * folder.s, above + need + out))
-  return { row, page: Math.min(need, full - above - out), full, top: tall ? folder.top : (height - full) / 2 }
+/** 文件夹多高：内页里的字一共 want 高、盖子上的字 words 高，短的收矮，长的到顶、在纸里滚。竖窗的盖子在上面，flap 是它的高 */
+export function folderFor({ mode, height, folder }, want, words) {
+  const { room, phone, s } = folder
+  const [out, tall] = [52, mode === 'tall']                       // 纸到皮边留多少
+  const flap = tall ? Math.max(phone ? 176 : 230, words + (phone ? 48 : 66)) : folder.flap
+  const above = tall ? flap : 0
+  const photo = tall ? (phone ? 112 : 150) : Math.max(120, Math.min(220 * s, (room - 112 * s - words) / 1.09))
+  const least = tall ? above + 190 : Math.max(480 * s, photo * 1.09 + words + 112 * s)
+  const full = Math.min(room, Math.max(least, above + want + out))
+  return { flap, photo, page: Math.min(want, full - above - out), full, top: tall ? folder.top : (height - full) / 2 }
 }

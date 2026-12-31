@@ -1,6 +1,7 @@
 // 沃尔西尼界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 const OUT = ['西西里夫人', '萨尔瓦多雷·德克萨斯', '甘比诺', '卡彭']          // 城外的四位没有地点，不该有环和尖角
 const NEAR_LEAST = 28                                                     // 一条线至少露在牌外面这么多像素
@@ -12,7 +13,7 @@ export const org = {
   ties: 51,
   hero: '伺夜',
   partner: '斥罪',
-  other: '拉普兰德',
+  other: '德克萨斯',
   quiet: '阿尔贝托',
   touch: ['卢比奥', '卡拉奇'],
   limits: { open: .08, filed: .08, page: .2, light: .16 },
@@ -55,6 +56,7 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '伺夜', back: '斥罪' }),
   async '沃尔西尼（特有）：身份照关系文件、城外四位没有记号、同一方的徽记一样'(open, report) {
     const t = toolsFor(org)
     const page = await t.open(open)
