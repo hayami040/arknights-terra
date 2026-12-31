@@ -3,6 +3,7 @@
 // 位置都用设计稿像素；view 是窗口里看得见设计稿的哪一块，走近就是把这一块变小。
 
 import { SCENE } from './scene.js'
+import { Fall } from './fall.js'
 
 const STRIP = 600                      // 大图分成一条条装，一条多高
 export const TRIBES = ['gwill', 'flint', 'senran', 'inam', 'durin']
@@ -12,8 +13,8 @@ in vec2 at; out vec2 u; void main() { u = vec2(at.x, 1. - at.y); gl_Position = v
 
 const SCENERY = `#version 300 es
 precision highp float; in vec2 u; out vec4 colour;
-uniform sampler2D sunT, skyT, airT, mapA, mapB, mapC, mapD, mapE, noise;
-uniform vec4 view, frame, lens; uniform vec3 lip, deep; uniform float airH, time, stir, shade, veil, bias; uniform float lit[5], rays[5]; uniform vec4 ray[5]; uniform vec2 beam[5];
+uniform sampler2D sunT, skyT, airT, mapA, mapB, mapC, mapD, mapE, noise, fallT;
+uniform vec2 size; uniform vec4 view, frame, lens; uniform vec3 lip, deep; uniform float airH, time, stir, shade, veil, bias; uniform float lit[5], rays[5]; uniform vec4 ray[5]; uniform vec2 beam[5];
 float ss(float a, float b, float x) { float t = clamp((x - a) / (b - a), 0., 1.); return t * t * (3. - 2. * t); }
 vec2 at(vec2 q) { return (q - frame.xy) / frame.zw; }
 float fb(vec2 p) { return texture(noise, p).r * .62 + texture(noise, p * 2.7 + .31).g * .38; }
@@ -34,21 +35,19 @@ void main() {
     glint = pow(texture(noise, g * vec2(.36, .13) + n * .35 + time * vec2(.017, .026)).r * texture(noise, g * vec2(.27, .105) - time * vec2(.021, .013)).g, 6.) * 2.6 * B.r * stir * ss(1200., 380., d);
   }
   vec2 t = at(to); vec3 S = texture(sunT, t, bias).rgb; vec4 K = texture(skyT, t, bias);
-  if (A.b > .01) {                                                            // 瀑布：两份错开半拍往下淌，一份走到头时另一份正显着
-    vec2 go = (C.rg - .5) * 12.; float a = stir > 0. ? fract(time / .85) : .5, b = fract(a + .5), w = abs(1. - 2. * a); vec2 one = at(q - go * 13. * (a - .5)), two = at(q - go * 13. * (b - .5));
-    vec3 s2 = mix(texture(sunT, one, bias).rgb, texture(sunT, two, bias).rgb, w), k2 = mix(texture(skyT, one, bias).rgb, texture(skyT, two, bias).rgb, w); float run = texture(noise, vec2(W.x * .052, W.y * .0040 - time * .26)).r - .5 + (texture(noise, vec2(W.x * .115, W.y * .0070 - time * .46)).g - .5) * .6;
-    s2 *= 1. + .30 * run * stir; k2 *= 1. + .24 * run * stir; float down = A.b * ss(.062, .115, A.g); S = mix(S, s2, down); K.rgb = mix(K.rgb, k2, down);          // 沿口上不挪，落下几米再挪，不然边上露出一道重影
-  }
   S = lin(S); K.rgb = lin(K.rgb);
+  vec4 water = texture(fallT, gl_FragCoord.xy / size);                          // 瀑布：fall.js 画好的水盖在崖上
+  if (water.a > .004) { vec3 w = water.rgb / water.a, tint = mix(vec3(1.), vec3(.34, .80, .82), w.b); S = mix(S, mix(vec3(1.03, .99, .90), vec3(.74, .84, .90), shade) * tint * w.r * w.r * 2.2, water.a); K.rgb = mix(K.rgb, mix(vec3(.86, 1.01, 1.13), vec3(.80, 1.04, 1.26), shade) * tint * w.g * w.g * 1.4, water.a); }
   // 云影：平时一片片慢慢走；点了人，从右上角盖过来，只留下和他有关的几处
   float clear = 1. - ss(.54, .68, fb((g + time * vec2(7., -2.) * stir) / 2640.)), calm = max(clear * (1. - .85 * C.b), D.r), kept = max(max(D.g * lit[0], D.b * lit[1]), max(E.r * lit[2], max(E.g * lit[3], E.b * lit[4])));
   float sw = ss(0., 1., (shade * 1.75 - (1. - p.x) * .72 - p.y * .28 - .16 - (fb(W / 5200.) - .5) * .3) / .36), sun = mix(calm, kept, sw);
   vec3 im = S * (mix(.10, .03, sw) + mix(.90, .97, sw) * sun) + K.rgb * (.80 + .20 * sun) * mix(1., mix(.46, 1., sun), sw); im += glint * vec3(1., .98, .90) * (.12 + .88 * sun) * mix(1., .5, sw);
   im = mix(im, vec3(.367, .674, .823) * mix(vec3(1.), vec3(.24, .32, .38), sw), A.r);
-  // 峡谷里的水雾往上翻；瀑布口溅起来的一层薄雾
-  float n = fb(vec2(W.x / 1200. + time * .0016, W.y / 840. + time * .012 * stir)) * .55 + fb(vec2(W.x / 416. - time * .003, W.y / 352. + time * .030 * stir) + .17) * .45, up = ss(.26, .78, n);
-  float mist = max(ss(6., -104., 8. - 136. * A.g + (n - .5) * 86.) * ss(.02, .22, A.g), exp(-pow((W.x - 770.) / 250., 2.) - pow((W.y - 900.) / 150., 2.)) * ss(.30, .62, n + .1) * .9);
-  im = mix(im, mix(vec3(.212, .456, .604), vec3(.985, 1.08, 1.10), mix(up, .30 + .34 * up, ss(.55, .95, A.g))) * mix(vec3(.90), vec3(.30, .38, .44), sw), .90 * mist);
+  // 峡谷里的水雾：水砸到底激起来的，一团团往上翻，迎着天光的一面亮、背面沉；瀑布口溅起来的一层薄雾
+  vec2 M = W / vec2(760., 640.); float s1 = texture(noise, M * .55 + vec2(.0012, .0085) * time).r; vec2 roll = vec2(s1 - .5, .5 - s1) * .07, q2 = M * 1.25 + roll + vec2(-.0025, .024) * time, q3 = M * 2.9 + roll * 2.4 + vec2(.006, .072) * time;
+  float s2 = texture(noise, q2).g, s3 = texture(noise, q3).r, n = s1 * .46 + s2 * .34 + s3 * .20, relief = (s2 - texture(noise, q2 + vec2(-.018, -.030)).g) * 1.5 + (s3 - texture(noise, q3 + vec2(-.022, -.036)).r) * .8;
+  float mist = max(ss(.10, .76, A.g + (n - .5) * .50), exp(-pow((W.x - 770.) / 290., 2.) - pow((W.y - 930.) / 170., 2.)) * ss(.20, .55, n + .1)) * ss(.0, .10, A.g + .10 * ss(800., 900., W.y));
+  im = mix(im, mix(vec3(.52, .67, .76), vec3(.99, 1.06, 1.07), clamp(.50 + relief * .55 + (n - .5) * .75 + .30 * ss(.45, .95, A.g), 0., 1.)) * mix(vec3(.92), vec3(.30, .38, .44), sw) * (1. - .34 * exp(-pow((W.x - 727.) / 150., 2.) - pow((W.y - 806.) / 74., 2.))), .93 * mist);          // 石柱背后的雾照不到光，沉一点，“际崖城”那两行字也就托得住
   float spray = exp(-pow((W.x - 790.) / 260., 2.) - pow((W.y - 585.) / 60., 2.)) * ss(.34, .92, fb(vec2(W.x / 980. + time * .004, W.y / 700. + time * .014 * stir))) * .40 * K.a; im = mix(im, vec3(1.0, 1.06, 1.06) * mix(1.1, .55, sw), spray);
   vec3 air = lin(texture(airT, vec2((q.x + sin(time * .013) * 10. * k * stir * ss(6., 90., lens.z - q.y) - frame.x) / frame.z, clamp((q.y - frame.y) / airH, .002, .998))).rgb); float L = dot(air, vec3(.3333));
   air *= mix(vec3(1.), vec3(.105, .155, .205) + .15 * ss(.75, 1.45, L), sw); im = mix(air, im, K.a);
@@ -158,6 +157,7 @@ export class Forest {
     this.flat = Object.fromEntries(['scene', 'picture', 'cloth', 'veil'].map(name => [name, this.array(name, { at: [this.box, 2] })]))
     this.flat.flock = this.array('flock', { at: [this.wide, 2], spot: [this.herd, 4, 24, 0, 1], more: [this.herd, 2, 24, 16, 1] })
     this.noise = this.grain()
+    this.fall = new Fall(gl, build)
     canvas.addEventListener('webglcontextlost', event => { event.preventDefault(); this.lost = true; if (!this.gone) this.onLost?.() })
   }
 
@@ -256,10 +256,11 @@ export class Forest {
     const set = { ...(this.sets.get(mode) ?? {}), fine }
     this.sets.set(mode, set)
     this.leafy ??= this.take('leaves', { mip: true })
+    this.foamy ??= this.take('foam', { mip: true, tile: true }).then(height => { if (height) this.fall.bake(height) })
     const old = set.done
-    const names = ['sunT', 'skyT', ...(old ? [] : ['airT', 'mapA', 'mapB', 'mapC', 'mapD', 'mapE'])]
-    const file = { sunT: `sun-${fine}`, skyT: `sky-${fine}`, airT: 'air', mapA: 'a', mapB: 'b', mapC: 'c', mapD: 'd', mapE: 'e' }
-    const [leaves, ...layers] = await Promise.all([this.leafy, ...names.map(name => this.take(`${mode}-${file[name]}`, { mip: name === 'sunT' || name === 'skyT' }))])
+    const names = ['sunT', 'skyT', ...(old ? [] : ['airT', 'mapA', 'mapB', 'mapC', 'mapD', 'mapE', 'mapF'])]
+    const file = { sunT: `sun-${fine}`, skyT: `sky-${fine}`, airT: 'air', mapA: 'a', mapB: 'b', mapC: 'c', mapD: 'd', mapE: 'e', mapF: 'f' }
+    const [leaves, , ...layers] = await Promise.all([this.leafy, this.foamy, ...names.map(name => this.take(`${mode}-${file[name]}`, { mip: name === 'sunT' || name === 'skyT' }))])
     if (this.gone || this.lost || this.sets.get(mode) !== set) return
     this.leaves = leaves
     names.forEach((name, i) => { if (set[name]) this.gl.deleteTexture(set[name]); set[name] = layers[i] })
@@ -330,12 +331,16 @@ export class Forest {
     const set = this.sets.get(this.mode)
     if (!set?.done || this.lost) return
     const plan = SCENE[this.mode]
-    gl.bindFramebuffer(gl.FRAMEBUFFER, null)
-    gl.viewport(0, 0, this.canvas.width, this.canvas.height)
-    gl.disable(gl.BLEND)
     const covered = file?.seen >= 1 && this.cloth.get(`jungle-${file.mode}`)
+    const { width, height } = this.canvas
+    const soft = Math.min(1, 1.5 * view[2] / width)                            // 水是软的，画到设计稿的 1.5 倍清楚就够，省显卡
+    const fallT = covered ? null : this.fall.draw({ view, frame: plan.frame, lens: plan.lens, time, dusk: shade, light: set.mapF, noise: this.noise, width: Math.round(width * soft), height: Math.round(height * soft) })
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null)
+    gl.viewport(0, 0, width, height)
+    gl.disable(gl.BLEND)
     if (!covered) {
-      const at = this.use('scene', { sunT: set.sunT, skyT: set.skyT, airT: set.airT, mapA: set.mapA, mapB: set.mapB, mapC: set.mapC, mapD: set.mapD, mapE: set.mapE, noise: this.noise })
+      const at = this.use('scene', { fallT, sunT: set.sunT, skyT: set.skyT, airT: set.airT, mapA: set.mapA, mapB: set.mapB, mapC: set.mapC, mapD: set.mapD, mapE: set.mapE, noise: this.noise })
+      gl.uniform2f(at.size, width, height)
       gl.uniform4f(at.view, ...view)
       gl.uniform4f(at.frame, ...plan.frame)
       gl.uniform4f(at.lens, ...plan.lens)

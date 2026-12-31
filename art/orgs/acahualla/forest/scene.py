@@ -39,7 +39,7 @@ def ground():
 def sea():
     n = N('水'); w, g = attr(n, 'shore'), attr(n, 'lip'); x, y, z = n.split(n.pos); wob = n.mul(n.sub(n.noise(16, 4), .5), 12); deep = n.ramp(n.mul(n.add(n.mul(w, -1), wob), .02), (.0, '#b4ead6'), (.09, '#62cfc6'), (.26, '#1f97ad'), (.70, '#0c5f8c'))
     rip = n.add(n.noise(2.6, 5, .6, vec=n.join(x, n.mul(y, .55))), n.mul(n.noise(.8, 4, .6), .4)); near = n.ramp(n.mul(y, .001), (.20, .55), (.9, .16), (1., .10))
-    st_ = n.add(n.mul(n.noise(.9, 6, .68, vec=n.join(x, n.mul(y, .10)), warp=.5), .6), n.mul(n.noise(7, 4, .6, vec=n.join(x, n.mul(y, .35))), .4)); fast = n.ramp(n.mul(g, .02), (.0, 1.), (.16, .55), (.55, .10), (.80, 0.)); foam = n.mul(n.ramp(n.add(st_, n.mul(fast, .10)), (.50, 0.), (.66, 1.)), fast); edge = n.mul(n.ramp(n.mul(w, -.1), (.0, 1.), (.16, 0.)), n.ramp(n.noise(1.4, 4), (.45, 0.), (.62, .8))); foam = n.op('MAXIMUM', foam, n.mul(edge, .7))
+    st_ = n.add(n.mul(n.noise(.9, 6, .68, vec=n.join(x, n.mul(y, .10)), warp=.5), .6), n.mul(n.noise(7, 4, .6, vec=n.join(x, n.mul(y, .35))), .4)); fast = n.ramp(n.mul(g, .02), (.0, 1.), (.16, .55), (.55, .10), (.80, 0.)); foam = n.mul(n.ramp(n.add(st_, n.mul(fast, .10)), (.50, 0.), (.66, 1.)), fast); foam = n.mul(foam, .22) if '瀑布' in NO else foam; edge = n.mul(n.ramp(n.mul(w, -.1), (.0, 1.), (.16, 0.)), n.ramp(n.noise(1.4, 4), (.45, 0.), (.62, .8))); foam = n.op('MAXIMUM', foam, n.mul(edge, .7))
     c = n.mix(foam, deep, '#f4fbfa'); n.done(c, n.add(.07, n.mul(foam, .6)), n.bump(n.mul(rip, near), .5, 1), spec=.5); n.b.inputs['IOR'].default_value = 1.33; o = next(q for q in n.t.nodes if q.type == 'OUTPUT_MATERIAL'); t = n.new('ShaderNodeBsdfTransparent'); m = n.new('ShaderNodeMixShader'); n.set(m.inputs[0], n.ramp(n.mul(n.add(g, 5), .1), (.50, 0.), (.60, 1.))); n.t.links.new(t.outputs[0], m.inputs[1]); n.t.links.new(n.b.outputs[0], m.inputs[2]); n.t.links.new(m.outputs[0], o.inputs[0]); return n.m
 def fall():
     """瀑布：一缕缕往下拉长的白水，边上碎，越往下越散"""
@@ -51,7 +51,11 @@ def fall():
 v = L['ground_v']; C.objects.link(mesh('地', v, L['ground_q'], [ground()], dict(shore=L['ground_w'], clear=L['ground_c']))); C.objects.link(mesh('石', L['rock_v'], L['rock_f'], [ROCK]))
 if '水' not in NO:
     q = L['water_q']; u, i = np.unique(q, return_inverse=True); z = v[u].copy(); z[:, 2] = 0; C.objects.link(mesh('水', z, i.reshape(-1, 4), [sea()], dict(shore=L['ground_w'][u], lip=L['ground_g'][u]))); U = L['fall_u']; V = L['fall_v']; sx, sy = CX + F * V[:, 0] / V[:, 1], HOR + F * (CAM - V[:, 2]) / V[:, 1]; one = np.zeros(len(V)); two = one.copy(); go = L['fall_next']; dv = np.maximum(U[go, 1] - U[:, 1], .3); one = (sx[go] - sx) / dv; two = (sy[go] - sy) / dv
-    C.objects.link(mesh('瀑布', V, L['fall_q'], [fall()], dict(u=U[:, 0], v=U[:, 1], side=U[:, 2], layer=U[:, 3], fx=one / 12 + .5, fy=two / 12 + .5)))
+    if '瀑布' not in NO: C.objects.link(mesh('瀑布', V, L['fall_q'], [fall()], dict(u=U[:, 0], v=U[:, 1], side=U[:, 2], layer=U[:, 3], fx=one / 12 + .5, fy=two / 12 + .5)))
+if '--sheet' in A or MASK == 'front':                                                      # 平滑的水幕，网页里的水就贴着它落（fall_lip.py、site/orgs/acahualla/fall.js 同一条抛物线）。--sheet：白水面照得到多少太阳和天光；--mask front：哪里看得见它，前面有树有石头的地方是黑的
+    J = np.load(ROOT / 'out/orgs/acahualla/fall/lip.npz'); n_ = N('水幕'); n_.done('#e6e6e6', 1., spec=0.); out = float(opt('--out', 4.2))
+    for i in range(int(J['n'])):
+        r = J[f'r{i}']; r = np.concatenate([r[:1] - np.r_[(r[1] - r[0])[:2] * 5, 0, 0, 0], r, r[-1:] + np.r_[(r[-1] - r[-2])[:2] * 5, 0, 0, 0]]); t = np.concatenate([np.linspace(-5, 0, 8)[:-1], np.linspace(0, 5.2, 60)]); d = np.where(t < 0, t * 4., t * out)[:, None]; X, Y = r[None, :, 0] + r[None, :, 2] * d, r[None, :, 1] + r[None, :, 3] * d; Z = (.25 - np.where(t > 0, 4.9 * t * t, 0))[:, None] + 0 * X; k = np.arange(X.size).reshape(X.shape); C.objects.link(mesh(f'水幕{i}', np.stack([X, Y, Z], -1).reshape(-1, 3), np.stack([k[:-1, :-1], k[:-1, 1:], k[1:, 1:], k[1:, :-1]], -1).reshape(-1, 4), [n_.m]))
 def scatter(name, models, P, mats):
     """models 是几种模型，P 每行 x y z 大小 转角 颜色；用几何节点摆，几万棵只占一份模型"""
     kind = (np.abs(np.sin(P[:, 0] * 12.9898 + P[:, 1] * 78.233) * 43758.5453) % 1 * len(models)).astype(int)
@@ -88,6 +92,6 @@ if MASK:                                                                        
             else: j.inputs[i].default_value = v
         n.links.new(j.outputs[0], e.inputs[0]); n.links.new(e.outputs[0], o.inputs[0])
     for m in bpy.data.materials:
-        k = m.name.split('.')[0]; tree = k in ('叶', '棕榈叶', '叶芯'); glow(m, *(('fx', 'fy', 1.) if k == '瀑布' else (0, 0, 0)) if MASK == 'fall' else (float(k == '水'), float(tree), float(k.startswith('旗') and k != '旗杆')))
+        k = m.name.split('.')[0]; tree = k in ('叶', '棕榈叶', '叶芯'); glow(m, *(('fx', 'fy', 1.) if k == '瀑布' else (0, 0, 0)) if MASK == 'fall' else (float(k == '水幕'),) * 3 if MASK == 'front' else (float(k == '水'), float(tree), float(k.startswith('旗') and k != '旗杆')))
     [bpy.data.objects.remove(q) for q in list(bpy.data.objects) if q.type == 'LIGHT']; bg.inputs[1].default_value = 0; Y.max_bounces = 0
 bpy.ops.render.render(write_still=True); print('出图', OUT)
