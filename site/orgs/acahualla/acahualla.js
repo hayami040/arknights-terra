@@ -3,6 +3,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { EMBLEMS } from './emblems.js'
 import { Forest, TRIBES } from './forest.js'
 import { layoutFor, toWindow } from './layout.js'
@@ -24,6 +25,8 @@ const FILES_BACK = .95
 const DEEP = [.286, .318, .224]        // 推进来停住的那片深绿
 // 没有官方头像的人：六边形里放他那一拨的记号
 const SIGNS = { senran: { ground: '#16120a', body: '#f2c500', head: '#a9a494' }, inam: { ground: '#23252a', squares: '#f6f6f4', gold: '#f2a31f', holes: '#23252a' } }
+
+const BIOS = await loadBios('acahualla')          // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -182,8 +185,23 @@ class Acahualla {
     if (calm && !instant) this.stage.animate([{ opacity: .2 }, { opacity: 1 }], 150)
     this.wake()
     if (before.person === this.person && before.file === this.file) return
+    if (this.file) this.hold()
+    this.root.toggleAttribute('data-filed', this.file)
     this.focusWanted = this.file ? 'file' : this.person ?? 'top'
     this.settleFocus()
+  }
+
+  /** 手机上整片雨林左右滑着看，档案铺在眼下看得见的那一块上：滑到哪，档案那一层就往右挪多少 */
+  hold() {
+    const { layout } = this
+    const slide = layout?.small ? this.root.scrollLeft : 0
+    if (!layout || slide === this.slide) return
+    const by = slide - (this.slide ?? 0)
+    this.slide = slide
+    const { flag, cloth, face } = layout.file
+    flag[0] += by; face[0] += by; cloth[0] += by; cloth[2] += by
+    this.sheet.style.translate = `${slide}px 0`
+    this.nav.style.setProperty('--slide', `${slide}px`)
   }
 
   enter(instant = false) {
@@ -213,7 +231,12 @@ class Acahualla {
     const { mode, s, r, file: plan } = layout
     Object.assign(this.stage.style, { width: `${layout.width}px`, height: `${layout.height}px` })
     this.stage.classList.toggle('tall', layout.tall)
-    for (const [name, value] of Object.entries({ '--s': s, '--r': `${r}px`, '--u': plan.u })) this.stage.style.setProperty(name, value)
+    this.stage.classList.toggle('small', layout.small)
+    this.slide = 0
+    this.sheet.style.translate = ''
+    this.nav.style.removeProperty('--slide')
+    if (this.file) this.hold()
+    for (const [name, value] of Object.entries({ '--s': s, '--r': `${r}px`, '--u': plan.u, '--read': `${plan.read}px`, '--small': `${plan.small}px` })) this.stage.style.setProperty(name, value)
     this.nav.style.bottom = `${layout.low}px`
     for (const [name, { link }] of this.face) {
       const [x, y] = toWindow(SCENE[mode].seats[name], layout)
@@ -478,6 +501,8 @@ class Acahualla {
 
   fill(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('acahualla', name, this.content === name)
     this.content = name
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
@@ -487,31 +512,40 @@ class Acahualla {
     })
     const beyond = this.data.outside.filter(tie => tie.a === name).map(tie => row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
     const lines = [me.full !== name && me.full, [this.data.sections[me.section].name, me.role].filter(Boolean).join('　')].filter(Boolean)
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const ties = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const facts = factsOf(bio)
+    // 基础档案、介绍、关系在同一个盒子里往下滚
+    const tale = [...(facts ? [facts] : []), ...(bio ? [storyOf(bio, this.data, BIOS._words)] : [])]
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups: ties, arrow: arrow(), opened: () => this.mark() })
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${me.full}的档案` }, ...tale, make('div', { className: 'ties' }, ...ties), ...(rest ? [rest] : []))
     const more = [-1, 1].map(way => make('button', { className: `more ${way < 0 ? 'up' : 'down'}`, type: 'button', tabIndex: -1, ariaHidden: 'true', onclick: () => list.scrollBy({ top: way * list.clientHeight * .6, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }) },
       draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16 }, draw('path', { d: way < 0 ? 'M3 10l5-5 5 5' : 'M3 6l5 5 5-5' }))))
     this.sheet.className = `file ${me.section}`
     this.sheet.replaceChildren(
+      this.dim = make('div', { className: 'dim', ariaHidden: 'true' }),          // 字底下压暗一点，浅的那片林子上才读得清；旗不压
       this.who = make('div', { className: 'who' }, make('h2', { textContent: name, tabIndex: -1 }), make('div', { className: 'post' }, ...lines.map(text => make('span', { textContent: text })))),
       this.why = make('p', { className: 'why' }, ...me.why.split(/(?<=[，。；、])/).map(part => make('span', { textContent: part }))),          // 一小句一小句折行，不把词拆开
       this.scroll = make('div', { className: 'scroll' }, list, ...more))
-    this.rows = [...list.querySelectorAll('li')]
+    this.rows = [...tale, ...list.querySelectorAll('li'), ...(rest ? [rest] : [])]          // 一样一样走进来
     this.mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', this.mark, { passive: true })
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; this.mark() }, { passive: true })
     this.mug.replaceChildren(this.hex(me))
+    const { top } = read
     if (this.layout) this.placeFile()
+    list.scrollTop = top
+    this.mark()
   }
 
-  /** 旗上的字、名单摆在哪；行高在放得下的前提下尽量松 */
+  /** 旗上的字、介绍和名单摆在哪 */
   placeFile() {
-    const { file: { u, who, why, list }, height } = this.layout
+    const { file: { who, why, list, cloth }, tall } = this.layout
+    const from = cloth[2] - (this.slide ?? 0)
+    this.dim.style.maskImage = [`linear-gradient(90deg, transparent ${from}px, rgb(0 0 0 / .5) ${mix(from, tall ? who.left : list.left, .6)}px, #000 ${(tall ? who.left : list.left) + 20}px)`, ...(tall ? [`linear-gradient(180deg, transparent ${list.top - 34}px, #000 ${list.top + 20}px)`] : [])].join(', ')
     for (const [element, box] of [[this.who, who], [this.why, why]]) Object.assign(element.style, { left: `${box.left}px`, top: `${box.top}px`, width: `${box.width}px` })
     Object.assign(this.scroll.style, { left: `${list.left}px`, right: `${list.right}px`, top: `${list.top}px`, bottom: `${list.bottom}px` })
-    const room = height - list.top - list.bottom - 26 * u - 2 - this.rows.length
-    this.scroll.style.setProperty('--row', `${Math.max(36, Math.min(46 * u, room / this.rows.length))}px`)
     this.mark()
   }
 
@@ -710,9 +744,11 @@ class Acahualla {
     if (this.focusWanted === 'file' && this.file) this.settleFocus()
     if (text > .001 && this.rows) {
       this.who.style.opacity = this.why.style.opacity = text
+      this.dim.style.opacity = text
       const time = Math.min((filed - .72) * FILES, page.value * .7)
+      const gap = Math.min(.018, .11 / this.rows.length)          // 行再多，走到旗跟前时也都站定了
       this.rows.forEach((row, i) => {
-        const come = settle((time - i * .018) / .26)
+        const come = settle((time - i * gap) / .26)
         row.style.opacity = come * there
         row.style.transform = come < 1 ? `translateX(${((1 - come) * 18).toFixed(1)}px)` : ''
       })

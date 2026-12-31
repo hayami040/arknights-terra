@@ -1,5 +1,6 @@
 // 阿卡胡拉界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 const EVERYONE = ['嘉维尔', '特米米', '燧石', '森蚺', '尤塔', '大祭司', '依娜姆', '鸿雪', '至简', '克罗绮·砖石', '黛柯绮·银币', '卡奇·叙光', '芬奇·画布', '耶奇·地心']
 export const org = {
@@ -9,7 +10,7 @@ export const org = {
   ties: 26,
   hero: '嘉维尔',
   partner: '依娜姆',
-  other: '特米米',
+  other: '嘉维尔',          // 要选依娜姆那页里没被收起的人
   first: EVERYONE,
   touch: ['至简', '嘉维尔'],
   limits: { open: .08, filed: .08, shade: .10, page: .20, hoist: .10 },
@@ -21,7 +22,7 @@ export const org = {
     covered: (v, box) => [...v.face].filter(([name, f]) => f.pale.target === 0 && probe.hit(box, v.faceBox(name), 2)).map(([name]) => name),
     why: v => document.querySelector('.org .why')?.textContent,
     // 档案没有一个框：横着算旗和单子合起来，竖着算到字和单子的底（退回按钮在它们底下）
-    file: v => { const a = [...document.querySelectorAll('.org .who, .org .why')].map(probe.boxOf), b = probe.boxOf(document.querySelector('.org .list ul:last-child')); return [Math.min(...a.map(q => q[0]), b[0]), Math.min(...a.map(q => q[1]), b[1]), Math.max(...a.map(q => q[2]), b[2]), Math.max(...a.map(q => q[3]), v.layout.tall ? b[3] : 0)] },
+    file: v => { const a = [...document.querySelectorAll('.org .who, .org .why')].map(probe.boxOf), b = probe.boxOf(document.querySelector('.org .scroll')); return [Math.min(...a.map(q => q[0]), b[0]), Math.min(...a.map(q => q[1]), b[1]), Math.max(...a.map(q => q[2]), b[2]), Math.max(...a.map(q => q[3]), v.layout.tall ? b[3] : 0)] },
     titled: v => probe.boxOf(document.querySelector('.org .who')),
     progress: v => ({ open: v.open.value, filed: v.filed.value, shade: v.shade.value, page: v.page.value, hoist: v.hoist.value }),
   }`,
@@ -64,6 +65,7 @@ export const org = {
 const { enter, still, show, VIEW, HOME } = toolsFor(org)
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '嘉维尔', back: '森蚺' }),
   async '阿卡胡拉（特有）：首屏没有关系线，写明城已毁；旗跟着人换；停稳了瀑布还在流'(open, report) {
     const page = await toolsFor(org).open(open)
     await enter(page, HOME)

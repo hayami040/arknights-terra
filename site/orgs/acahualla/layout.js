@@ -12,6 +12,7 @@ const FIT = {
 const FILE = {
   wide: { stage: [1440, 900], flag: [0, 0, 1], face: [186, 562, 55], who: [254, 508, 330], why: [132, 642, 440], list: [706, 52, 112, 44], low: 40 },
   tall: { stage: [820, 1180], flag: [-6, 0, .66], face: [352, 606, 74], who: [468, 176, 312], why: [468, 316, 300], list: [40, 40, 566, 88], low: 24 },
+  small: { stage: [390, 844], flag: [-14, 0, .34], face: [352, 606, 86], who: [208, 62, 176], why: [208, 150, 164], list: [16, 16, 292, 60], low: 24 },          // 手机：整片雨林比窗口宽、左右滑，档案照窗口的宽来排
 }
 const PLANE = { wide: [-160, -130, 1760, 1160], tall: [-70, -60, 960, 1300] }          // 虚林子那张图盖住设计稿的哪一块
 
@@ -26,17 +27,18 @@ export function layoutFor(windowWidth, windowHeight) {
   const seen = [width / s, height / s]
   const middle = mid(seen)
   const view = [0, 1].map(i => Math.min(frame[i] + frame[i + 2] - seen[i], Math.max(frame[i], middle[i] - seen[i] / 2)))
-  return { mode, tall, width, height, s, r: 36 * s * (tall ? .92 : 1), view: [...view, ...seen], wood, low: Math.max(6, Math.min(28, height * .03)), file: fileFor(mode, width, height) }
+  return { mode, tall, width, height, s, r: 36 * s * (tall ? .92 : 1), view: [...view, ...seen], wood, low: Math.max(6, Math.min(28, height * .03)), small: width > windowWidth, file: fileFor(mode, width, height, windowWidth) }
 }
 
 /** 设计稿像素 → 窗口像素；view 不给就是停稳时的 */
 export const toWindow = ([x, y], { s, view }) => [(x - view[0]) * s, (y - view[1]) * s]
 
-function fileFor(mode, width, height) {
-  const plan = FILE[mode]
+function fileFor(mode, width, height, windowWidth) {
+  const small = width > windowWidth
+  const plan = FILE[small ? 'small' : mode]
   const [w, h] = plan.stage
-  const u = Math.min(1.3, Math.max(.78, Math.min(width / w, height / h)))
-  const x = Math.max(0, (width - w * u) / 2)
+  const u = small ? Math.min(1.3, Math.max(.9, Math.min(windowWidth / w, height / 640))) : Math.min(1.3, Math.max(.78, Math.min(width / w, height / h)))
+  const x = Math.max(0, ((small ? windowWidth : width) - w * u) / 2)
   const [fx, fy, big] = plan.flag
   const flag = [x + fx * u, fy * u, 700 * big * u, 812 * big * u]
   const k = big * u
@@ -45,10 +47,11 @@ function fileFor(mode, width, height) {
   const [left, right, top, bottom] = plan.list
   return {
     u, k, flag, jungle,
+    read: Math.round(16 * Math.max(1, u)), small: Math.round(14 * Math.max(1, u)),          // 正文、关系和基础档案的字号，取整数
     cloth: [flag[0] + 98 * k, 66 * k, flag[0] + 606 * k, 788 * k],                       // 布占的那一块
     face: [flag[0] + plan.face[0] * k, flag[1] + plan.face[1] * k, plan.face[2] * k],
     who: { left: x + plan.who[0] * u, top: plan.who[1] * u, width: plan.who[2] * u },
     why: { left: x + plan.why[0] * u, top: plan.why[1] * u, width: plan.why[2] * u },
-    list: { left: x + left * u, right: x + right * u, top: top * u, bottom: bottom * u },
+    list: { left: x + left * u, right: width - (small ? windowWidth : width) + x + right * u, top: top * u, bottom: bottom * u },
   }
 }
