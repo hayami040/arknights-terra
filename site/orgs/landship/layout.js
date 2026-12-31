@@ -79,8 +79,13 @@ export function layoutFor(width, height) {
     const spare = file.right - file.left - most
     if (spare > 0) { file.left += spare * .5; file.right -= spare * .5 }
   }
-  const mini = tall
+  // 手机：夹子竖着放，照片那一面在上，纸在下面占满宽，签排成一行。cover 是上面那一面多高
+  const narrow = tall && width < 560
+  if (narrow) Object.assign(file, { left: 16, top: 184, right: width - 16, bottom: height - 72, cover: 184 })
+  const mini = narrow
+    ? { scale: .2, x: width - 116, y: 16, gap: .74 }
+    : tall
     ? { scale: .29, x: width / 2 - 30, y: 34, gap: .78 }
     : { scale: .272 * u, x: file.left / 2 + 6 * u, y: 116 * u, gap: 1.24 }
-  return { mode, view, u, width, height, left, top, people, labels, rooms, file: { ...file, tabs }, mini, size: size * u }
+  return { mode, narrow, view, u, width, height, left, top, people, labels, rooms, file: { ...file, tabs }, mini, size: size * u }
 }

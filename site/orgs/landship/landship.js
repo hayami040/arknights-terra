@@ -5,6 +5,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { CROPS } from './crops.js'
 import { BEACONS, layoutFor, nameWidth, project } from './layout.js'
@@ -19,6 +20,7 @@ const HOVER_CLOSE = 160
 const OPENING = 1.4
 const FILING = 1.1
 const ONE_SHEET = 18                                   // 关系不超过这么多条，一张纸放完
+const STORY = '介绍'                                    // 介绍自成一张，排在最前；一张纸放完的人，介绍接在关系前面
 const FELLOWS = '其他同僚'                              // 国籍是罗德岛、又不在这 26 人里的
 const UNKNOWN = '来处不明'                              // 关系文件里没写国籍的
 const SEAL = { elite: 'eoSolid', medical: 'medical', sweep: 'sweep' }          // 白纸右下的淡印：自己部门的标志，没有的用塔楼
@@ -48,6 +50,8 @@ const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'a
 const arrow = () => icon('M6 3.5 10.5 8 6 12.5', 'arrow')
 const logo = (name, className) => draw('svg', { viewBox: LOGOS[name].viewBox.join(' '), class: className, 'aria-hidden': 'true' }, draw('path', { d: LOGOS[name].d, 'fill-rule': 'evenodd' }))
 const image = name => new URL(`img/${name}.webp`, import.meta.url).href
+
+const BIOS = await loadBios('landship')
 
 export const mount = options => new Landship(options)
 
@@ -126,7 +130,8 @@ class Landship {
     this.pages = make('div', { className: 'pages' })
     this.tabs = make('div', { className: 'tabs', role: 'tablist', ariaLabel: '这份档案的几张', ariaOrientation: 'vertical' })
     const stack = make('div', { className: 'stack', ariaHidden: 'true' }, make('i'), make('i'), make('i'))
-    this.folder.append(make('div', { className: 'board' }), stack, this.tabs, this.pages, this.inside, this.cover)
+    // 名字在封面内侧，排在签和纸前面：打开时焦点落在名字上，往下一步就是介绍
+    this.folder.append(make('div', { className: 'board' }), stack, this.inside, this.tabs, this.pages, this.cover)
   }
 
   hex(person, large = false) {
@@ -181,6 +186,11 @@ class Landship {
     this.wake()
     if (before.person !== this.person || before.file !== this.file) this.wantFocus()
     else if (this.file && this.content === this.person) this.turnTo(this.sheetNow(), instant)
+    // 收起来又打开同一份：地址里要哪张就是哪张；重新点开的从头看，后退、前进回来的停在刚才读到的地方
+    if (!before.file && this.file && this.content === this.person) {
+      this.turnTo(this.sheetNow(), true)
+      this.resume(readingOf('landship', this.person, false))
+    }
   }
 
   /** 地址里要的那一张；没写、不认识，都算第一张 */
@@ -420,6 +430,22 @@ class Landship {
 
   // ---------- 档案 ----------
 
+  /** 几张纸各停在上次读到的地方 */
+  resume(read) {
+    read.tops ??= {}
+    this.read = read
+    for (const sheet of this.pages.children) sheet.querySelector('.list').scrollTop = read.tops[sheet.dataset.sheet] ?? 0
+  }
+
+  /** 现在每张纸最上面是哪一段、那一段过了几成。改窗口大小以后照着放回去，字重新折行也还在那一段 */
+  placesOf() {
+    return [...this.pages.children].flatMap(sheet => {
+      const list = sheet.querySelector('.list')
+      const part = list.scrollTop > 2 && [...list.querySelectorAll('.story > *, li')].find(e => e.offsetTop + e.offsetHeight > list.scrollTop)
+      return part ? [[list, part, (list.scrollTop - part.offsetTop) / part.offsetHeight]] : []
+    })
+  }
+
   /** 舰外的人分成几张：一国一张，照条数从多到少；不是国家的两张放最后 */
   sheetsOf(name) {
     const inside = this.tiesOf(name)
@@ -437,7 +463,10 @@ class Landship {
 
   fill(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('landship', name, this.content === name)
     this.content = name
+    this.read = null
     const row = (other, tie, href, more) => {
       const inner = [make('b', { textContent: other }), make('span', { textContent: tie.summary }), ...(more && href ? [make('i', { textContent: more })] : []), ...(href ? [arrow()] : [])]
       const line = href ? make('a', { href, draggable: false }, ...inner) : make('div', {}, ...inner)
@@ -462,7 +491,10 @@ class Landship {
         list.toggleAttribute('data-more-above', list.scrollTop > 2)
         list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
       }
-      list.addEventListener('scroll', mark, { passive: true })
+      list.addEventListener('scroll', () => {
+        mark()
+        if (this.read && list.isConnected) this.read.tops[title] = list.scrollTop
+      }, { passive: true })
       const seal = logo(SEAL[me.section] ?? 'tower', 'seal')
       if (me.section === 'elite') seal.append(draw('path', { d: LOGOS.eoTint.d, class: 'tint' }))          // 网点那一片淡一档，不然 E.O. 两个字读不出来
       const sheet = make('section', { className: 'sheet' }, seal, list, this.more(list, 'up'), this.more(list, 'down'))
@@ -470,37 +502,44 @@ class Landship {
       sheet.mark = mark
       return sheet
     }
+    const story = bio ? storyOf(bio, this.data, BIOS._words) : null
+    /** 有介绍的那张要能用键盘翻 */
+    const readable = sheet => {
+      if (story) Object.assign(sheet.querySelector('.list'), { tabIndex: 0, role: 'region', ariaLabel: `${name}的介绍` })
+      return sheet
+    }
     const sheets = this.sheetsOf(name)
     const beyond = this.data.outside.filter(tie => tie.a === name)
     this.folder.classList.toggle('split', Boolean(sheets))
     if (sheets) {
-      this.pages.replaceChildren(...sheets.map(([title, ties, aboard]) => {
-        const sheet = page(title, make('ul', { className: aboard ? '' : 'beyond' }, ...ties.map(tie => (aboard ? ours(tie) : theirs(tie)))))
+      const papers = [...(story ? [[STORY, readable(page(STORY, story))]] : []), ...sheets.map(([title, ties, aboard]) => [title, page(title, make('ul', { className: aboard ? '' : 'beyond' }, ...ties.map(tie => (aboard ? ours(tie) : theirs(tie))))), ties.length])]
+      for (const [title, sheet] of papers) {
         Object.assign(sheet, { id: `sheet-${title}`, role: 'tabpanel' })
         sheet.setAttribute('aria-label', title)
-        return sheet
-      }))
-      this.tabs.replaceChildren(...sheets.map(([title, ties, aboard]) => {
-        const tab = make('a', { className: 'tab', role: 'tab', draggable: false, href: this.href({ person: name, file: true, sheet: aboard ? null : title }) }, make('span', { textContent: title }), make('i', { textContent: ties.length }))
+      }
+      this.pages.replaceChildren(...papers.map(([, sheet]) => sheet))
+      this.tabs.replaceChildren(...papers.map(([title, , count], i) => {
+        const tab = make('a', { className: 'tab', role: 'tab', draggable: false, href: this.href({ person: name, file: true, sheet: i ? title : null }) }, make('span', { textContent: title }), ...(count ? [make('i', { textContent: count })] : []))
         tab.dataset.sheet = title
         tab.setAttribute('aria-controls', `sheet-${title}`)
-        tab.setAttribute('aria-label', `${title}，${ties.length} 条`)
+        tab.setAttribute('aria-label', count ? `${title}，${count} 条` : title)
         return tab
       }))
     } else {
       this.tabs.replaceChildren()
-      this.pages.replaceChildren(page('舰上', make('ul', {}, ...this.tiesOf(name).map(ours)), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond.map(tie => theirs(tie, true)))] : [])))
+      this.pages.replaceChildren(readable(page(STORY, ...(story ? [story] : []), make('ul', {}, ...this.tiesOf(name).map(ours)), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond.map(tie => theirs(tie, true)))] : []))))
     }
     this.tabs.hidden = !sheets
     // 名字那一栏按这一张里最长的名字留宽（几个字宽，至少 6.7 个），长名字不压后面的概括
-    for (const sheet of this.pages.children) sheet.style.setProperty('--names', Math.max(6.7, .2 + Math.max(...[...sheet.querySelectorAll('.row b')].map(b => nameWidth(b.textContent, 1)))).toFixed(2))
+    for (const sheet of this.pages.children) sheet.style.setProperty('--names', Math.max(6.7, .2 + Math.max(0, ...[...sheet.querySelectorAll('.row b')].map(b => nameWidth(b.textContent, 1)))).toFixed(2))
     this.inside.replaceChildren(
       make('i', { className: 'worn' }), make('i', { className: 'pen' }),
       make('div', { className: 'photo' }, make('i', { className: 'lift' }), make('i', { className: 'card' }), this.hex(me, true), make('h2', { textContent: me.full, tabIndex: -1 }), ...(me.real ? [make('small', { textContent: me.real })] : []), make('i', { className: 'gloss' }), make('i', { className: 'clip' })),
-      make('p', { textContent: me.why }), ...(me.fate ? [make('small', { className: 'fate', textContent: me.fate })] : []))
+      make('p', { textContent: me.why }), ...(me.fate ? [make('small', { className: 'fate', textContent: me.fate })] : []), ...[factsOf(bio)].filter(Boolean))
     this.berth.textContent = this.data.sections[me.section].name
     this.turnTo(this.sheetNow(), true)
     this.setRows()
+    this.resume(read)
   }
 
   more(list, side) {
@@ -531,16 +570,14 @@ class Landship {
     this.wake()
   }
 
-  /** 行高：照最长的那一张定，几张都一样高，翻的时候不跳 */
+  /** 行高：照关系最多的那一张定，几张都一样高，翻的时候不跳。有介绍的那张本来就要往下滚，不算它 */
   setRows() {
     const { file, u, mode } = this.layout
-    const counts = [...this.pages.children].map(sheet => {
-      const lists = sheet.querySelectorAll('ul')
-      return sheet.querySelectorAll('li').length + (lists.length - 1) * .6
-    })
+    const counts = [...this.pages.children].filter(sheet => !sheet.querySelector('.story')).map(sheet => sheet.querySelectorAll('li').length)
     const room = file.bottom - file.top - (mode === 'tall' ? 44 : 44 * u)
     this.pages.style.setProperty('--row', `${Math.max(30, Math.min(mode === 'tall' ? 44 : 44 * u, room / Math.max(...counts, 12))).toFixed(2)}px`)
     const tabs = this.tabs.children.length
+    if (this.layout.narrow) this.pages.style.setProperty('--row', '56px')          // 手机：名字一行、概括一行
     if (tabs) this.tabs.style.setProperty('--tab', `${Math.min(46, (file.bottom - file.top - 28) / tabs).toFixed(2)}px`)
     for (const sheet of this.pages.children) sheet.mark()
   }
@@ -548,6 +585,7 @@ class Landship {
   // ---------- 窗口 ----------
 
   resize(width, height, density = 1) {
+    const places = this.content ? this.placesOf() : []
     this.layout = layoutFor(width, height)
     const { layout, root } = this
     const { u, view, file } = layout
@@ -555,6 +593,7 @@ class Landship {
     root.style.setProperty('--name', `${layout.size}px`)
     root.style.setProperty('--r', `${view.r * u}px`)
     root.dataset.mode = layout.mode
+    root.toggleAttribute('data-narrow', layout.narrow)
     const [w, h] = view.picture
     this.density = density
     const grain = `${view.code}-${u * density > 1.15 ? 2 : 1}`          // 用大图还是小图
@@ -597,6 +636,7 @@ class Landship {
     this.prepare()
     if (this.person && !this.file) this.routeTies(this.person)
     if (this.content) this.setRows()
+    for (const [list, part, share] of places) list.scrollTop = part.offsetTop + share * part.offsetHeight
     if (this.hot) this.placeSay(this.hot)
     this.apply()
   }
@@ -725,7 +765,7 @@ class Landship {
     }
     this.berth.style.opacity = shrunk * this.turn.value
     const last = mini.y + (view.y[3] + view.tracks - view.y[0]) * mini.scale * mini.gap + 330 * mini.scale          // 履带底下
-    this.berth.style.transform = layout.mode === 'tall' ? `translate(${mini.x + w * mini.scale / 2 + 8}px, ${mini.y + 90}px)` : `translate(${(36 * u).toFixed(1)}px, ${last.toFixed(1)}px)`
+    this.berth.style.transform = layout.narrow ? `translate(24px, ${mini.y + 90}px)` : layout.mode === 'tall' ? `translate(${mini.x + w * mini.scale / 2 + 8}px, ${mini.y + 90}px)` : `translate(${(36 * u).toFixed(1)}px, ${last.toFixed(1)}px)`
   }
 
   /** 一层的灯：开多少，哪间舱亮着。缩到一边以后换成照小尺寸画好的一张，大图直接缩会满是锯齿 */
@@ -807,12 +847,12 @@ class Landship {
     folder.style.opacity = seen > .004 ? seen : 0          // 封面自己写着 visible，光藏外层藏不住它，会留一层淡影
     if (seen <= .004) return
     folder.style.transform = come < 1 ? `translate3d(${((1 - come) * layout.width * .22).toFixed(1)}px, ${((1 - come) * layout.height * .34).toFixed(1)}px, 0) rotate(${((1 - come) * 6).toFixed(3)}deg) scale(${mix(.72, 1, come).toFixed(4)})` : ''
-    // 封面绕书脊翻：前一半看得到外面，立起来的那一刻换成内侧
+    // 封面绕书脊翻：前一半看得到外面，立起来的那一刻换成内侧。手机上夹子竖着放，书脊横在中间，往上翻
     const angle = smooth(.50, .85, filed) * 180
     this.cover.style.visibility = angle < 90 ? 'visible' : 'hidden'
-    this.cover.style.transform = `perspective(2200px) rotateY(${-angle.toFixed(2)}deg)`
+    this.cover.style.transform = `perspective(2200px) ${layout.narrow ? `rotateX(${angle.toFixed(2)}deg)` : `rotateY(${-angle.toFixed(2)}deg)`}`
     this.inside.style.visibility = angle > 90 ? 'visible' : 'hidden'
-    this.inside.style.transform = angle < 180 ? `perspective(2200px) rotateY(${(180 - angle).toFixed(2)}deg)` : ''
+    this.inside.style.transform = angle < 180 ? `perspective(2200px) ${layout.narrow ? `rotateX(${(angle - 180).toFixed(2)}deg)` : `rotateY(${(180 - angle).toFixed(2)}deg)`}` : ''
     folder.style.setProperty('--shade', (Math.sin(angle * Math.PI / 180) * .3).toFixed(3))
     // 换人：纸和照片往下抽走，新的放上来
     const { turn, flip } = this
@@ -835,7 +875,8 @@ class Landship {
       front.style.opacity = late > 0 ? smooth(0, .5, flip.value) : 1
       if (flip.value === 1) for (const sheet of this.pages.children) sheet.classList.remove('under')
     }
-    this.tabs.style.transform = `translateX(${((1 - smooth(.84, 1.08, filed)) * -Math.min(40, layout.file.tabs)).toFixed(1)}px)`
+    const tucked = 1 - smooth(.84, 1.08, filed)
+    this.tabs.style.transform = layout.narrow ? `translateY(${(tucked * 24).toFixed(1)}px)` : `translateX(${(tucked * -Math.min(40, layout.file.tabs)).toFixed(1)}px)`
     this.tabs.style.opacity = smooth(.84, 1.0, filed) * turn.value
     if (this.focusWanted === 'file' && this.file) this.focus()
   }
