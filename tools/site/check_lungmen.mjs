@@ -1,5 +1,6 @@
 // 龙门界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写龙门是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 const WAS = { 陈: '已离开近卫局', 九: '已离开近卫局', 林舸瑞: '已交出鼠王的位子', 张文浩: '已被送进近卫局' }
 
@@ -10,13 +11,13 @@ export const org = {
   ties: 45,
   hero: '陈',
   partner: '魏彦吾',
-  other: '老鲤',
+  other: '诗怀雅',
   limits: { open: .08, filed: .12, door: .16 },
   words: { token: '头像', open: '拉起卷帘门' },
   probe: `{
     lines: v => v.tie.filter(t => !t.button.hidden && t.power.target === 1).map(t => ({ a: t.a, b: t.b, button: t.button, hit: t.hit, said: t.button.getAttribute('aria-label'), strong: t.button.classList.contains('s1'), drawn: t.hit.getTotalLength() > 4, hits: t.hits })),
     filed: (v, name) => v.file === true && v.content === name && v.doorAt() === 1,
-    list: v => v.scroller,
+    list: v => v.list,
     things: v => [...Object.entries(v.layout.spots).flatMap(([name, s]) => [[name, s.face, 'fixed'], [name + '的名字', s.label, 'fixed']]), ...Object.entries(v.layout.signs).map(([key, s]) => ['牌子' + key, s.box, 'fixed'])],
     covered: (v, box) => Object.entries(v.layout.spots).filter(([name, s]) => v.near.has(name) && (probe.hit(box, s.face, 2) || probe.hit(box, s.label, 2))).map(([name]) => name),
     progress: v => ({ open: v.open.value, filed: v.filed.value, door: v.doorAt() }),
@@ -41,6 +42,7 @@ if (t.ours.size !== org.people) throw new Error('check_lungmen.mjs 里的人数�
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '陈', back: '魏彦吾' }),
   async '龙门（特有）：小字、归属、铺子'(open, report) {
     const page = await t.open(open)
     await t.enter(page)
@@ -52,13 +54,14 @@ export const tests = {
     const wrong = []
     for (const name of t.ours) {
       await t.show(page, name, true)
-      const seen = await page.run(`(() => { const v = ${t.VIEW}, f = document.querySelector('.org .file').getBoundingClientRect(), b = document.querySelector('.org .blackboard'), tight = [...document.querySelectorAll('.org .list a')].filter(a => [...a.children].some((e, i, all) => all[i + 1] && e.getBoundingClientRect().right > all[i + 1].getBoundingClientRect().left + 1) || a.querySelector('span').scrollWidth > a.querySelector('span').clientWidth + 1).map(a => a.querySelector('b').textContent); return { beyond: Boolean(document.querySelector('.org .beyond')), out: f.left < 0 || f.top < 0 || f.right > innerWidth || f.bottom > innerHeight, tight, scroll: b.hasAttribute('data-more-below'), ground: document.querySelector('.org .file').dataset.of } })()`)
-      if (seen.beyond === alone.includes(name)) wrong.push(`${name}的右栏`)
+      const seen = await page.run(`(() => { document.querySelector('.org .unfold')?.click(); const v = ${t.VIEW}, f = document.querySelector('.org .file').getBoundingClientRect(), b = document.querySelector('.org .blackboard'), l = document.querySelector('.org .list'), p = document.querySelector('.org .stand').getBoundingClientRect(), low = Math.max(...[...document.querySelectorAll('.org .who > *')].map(e => e.getBoundingClientRect().bottom)), tight = [...document.querySelectorAll('.org .list a')].filter(a => [...a.children].some((e, i, all) => all[i + 1] && e.getBoundingClientRect().right > all[i + 1].getBoundingClientRect().left + 1) || a.querySelector('span').scrollWidth > a.querySelector('span').clientWidth + 1).map(a => a.querySelector('b').textContent); return { beyond: Boolean(document.querySelector('.org .beyond')), out: f.left < 0 || f.top < 0 || f.right > innerWidth || f.bottom > innerHeight, tight, scroll: b.hasAttribute('data-more-below'), long: l.scrollHeight > l.clientHeight + 2, over: low > p.top - 8, ground: document.querySelector('.org .file').dataset.of } })()`)
+      if (seen.beyond === alone.includes(name)) wrong.push(`${name}的“以外”那一组`)
       if (seen.out) wrong.push(`${name}的铺子出了窗口`)
       if (seen.tight.length) wrong.push(`${name}：${seen.tight}这几行挤住了`)
-      if (seen.scroll !== (name === '陈')) wrong.push(`${name}${seen.scroll ? '要滚' : '不能滚'}`)
+      if (seen.scroll !== seen.long) wrong.push(`${name}${seen.long ? '下面还有却没有提示' : '到底了还提示往下'}`)
+      if (seen.over) wrong.push(`${name}左边的基础档案碰到头像`)
     }
-    report(`外面没有认识的人的不出右栏（${alone.join('、')}）；二十间铺子都放得下，字不挤，只有陈要滚`, !wrong.length, wrong.join('；'))
+    report(`外面没有认识的人的不出“以外”那一组（${alone.join('、')}）；二十间铺子都放得下，字不挤，左边不碰头像，下面还有就有提示`, !wrong.length, wrong.join('；'))
     await page.close?.()
   },
 }

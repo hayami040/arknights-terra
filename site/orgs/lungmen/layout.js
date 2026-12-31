@@ -59,16 +59,23 @@ export function layoutFor(width, height, people) {
   return { tall, u, cover, width, height, vp, base: plan.size, origin: [bw * plan.vp[0], bh * plan.vp[1]], font, small, spots, signs }
 }
 
-/** 铺子多大：两栏还是一栏、黑板多高，都跟着行数走 */
-export function shopFor({ width, height, u, tall }, inside, beyond) {
-  const single = beyond === 0
-  const font = Math.max(13, Math.min(15, 14 * u))
-  const row = Math.max(26, 30 * u)
-  const full = Math.min(width - 80, 1240 * Math.max(1, u))
+/**
+ * 铺子多大。正文一行最多 38 个字，铺子的宽跟着这一栏走；facts 是左边基础档案有几行，want 是玻璃板里的字一共多高（先不写量一次，再写进来）：
+ * 字少的收矮，字多的到顶，在板里滚
+ */
+export function shopFor({ width, height, u, tall }, { facts = 0, want = 0 } = {}) {
+  const phone = tall && width < 600                     // 头像旁边放不下基础档案，挪到板里最上面
+  const text = Math.max(16, 16 * u)
+  const font = Math.max(14, 14 * u)
+  const row = tall ? 40 : Math.max(36, 36 * u)
   const who = tall ? 0 : 230 * Math.max(.9, u)
   const gap = 18
-  const column = (full - who - 60 - gap * 3) * .476
-  const w = single && !tall ? who + 60 + column + gap * 2 : full
+  const sides = tall ? (phone ? 16 : 32) : who + 60     // 板以外横着占多少
+  const full = Math.min(width - (phone ? 32 : 80), 1240 * Math.max(1, u))
+  const least = phone ? 16 : 40 * Math.max(.8, u)       // 板里左右至少留多少
+  const column = Math.min(38, Math.floor((full - sides - least * 2) / text)) * text
+  const w = tall ? full : sides + column + least * 2
+  const pad = Math.floor((w - sides - column) / 2 - .5)      // 留一点余量，差零点几像素一行就会少一个字
   const front = Math.max(60, 84 * u)
   const roll = 40 * Math.max(.8, u)
   const step = 14 * u
@@ -76,12 +83,10 @@ export function shopFor({ width, height, u, tall }, inside, beyond) {
   const face = tall ? 62 : 102 * u
   const intro = tall ? 170 : 0
   const bottom = height - 84
-  const between = tall && !single ? 20 : 0
-  const rows = tall ? inside + beyond : Math.max(inside, beyond)
-  const want = 20 + rows * row + between
-  const least = tall ? 120 : face * 2 + Math.max(14, 16 * u) * 1.6 * 4 + 44 * u - counter
+  // 左边一列从上到下：一句话介绍（最多三行）、基础档案、头像，矮了会叠上
+  const low = tall ? 120 : face * 2 + Math.max(14, 16 * u) * 1.6 * 3 + (facts ? 20 + facts * font * 1.75 : 0) + 44 * u - counter
   const room = bottom - step - counter - (tall ? 28 : height * .04) - front - roll - intro - gap * 2
-  const board = Math.min(room, Math.max(want, least))
+  const board = Math.min(room, Math.max(want, low))
   const h = front + roll + gap * 2 + intro + board + counter + step
-  return { left: (width - w) / 2, top: bottom - h, width: w, height: h, front, roll, step, counter, face, intro, board, who, gap, column, row, font, single, tall, overflow: want > board + .5, between }
+  return { left: (width - w) / 2, top: bottom - h, width: w, height: h, front, roll, step, counter, face, intro, board, who, gap, column, pad, row, font, text, tall, phone }
 }

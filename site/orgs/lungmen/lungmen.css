@@ -45,7 +45,7 @@
 .lungmen .person-link > span { position: absolute; top: calc(var(--r) + 4px * var(--u)); left: 0; transform: translateX(-50%); font-weight: 600; white-space: nowrap; text-align: center; opacity: calc(1 - var(--pale, 0) * .5); text-shadow: 0 1px 3px #0a0b1a, 0 0 8px #0a0b1a; }
 .lungmen .person-link small { display: block; font-size: var(--small); font-weight: 400; line-height: 1.4; color: #cfd1e4; opacity: var(--was, 1); }
 .lungmen .person-link em { position: absolute; top: calc(var(--r) + 4px * var(--u) + var(--font) * 1.4); left: 0; transform: translateX(-50%); display: flex; align-items: center; gap: 2px; font-size: max(12px, calc(var(--u) * 13px)); font-weight: 600; white-space: nowrap; color: #ffb7ec; opacity: 0; text-shadow: 0 0 6px #0a0b1a; }
-.lungmen em svg, .lungmen .list a > svg:last-child, .lungmen .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.lungmen em svg, .lungmen .arrow, .lungmen .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .lungmen em svg { width: 12px; height: 12px; }
 
 /* 灯管：三层描边，不用模糊 */
@@ -83,14 +83,16 @@
 .lungmen .room { inset: var(--front) 0 var(--step); background: #0a0e1c url(img/shop-wall.webp) 50% 0 / 100% 100%; box-shadow: inset 0 0 0 1px rgb(168 188 240 / .16), 0 18px 46px #000c; overflow: hidden; }
 .lungmen .who { left: calc(var(--u) * 28px); top: calc(var(--roll) + var(--gap) + 6px); width: calc(var(--who) - var(--u) * 6px); }
 .lungmen .who p { margin: 0; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.6; color: #e2e8f8; text-wrap: pretty; text-shadow: 0 1px 2px #05070e; }
-.lungmen .blackboard { right: 20px; bottom: calc(var(--counter) + var(--gap)); left: calc(var(--who) + 40px); height: var(--board); background: #0c1020 url(img/shop-board.webp) 50% 50% / 100% 100%; box-shadow: inset 0 0 0 1px rgb(164 186 242 / .22), inset 0 1px 0 rgb(225 236 255 / .14), 0 4px 18px #0008; }
+.lungmen .basics { --soft-text: #93a1c4; color: #d3dcf2; font-size: var(--font); }
+.lungmen .who .basics { margin-top: 20px; text-shadow: 0 1px 2px #05070e; }
+.lungmen .blackboard { container-type: inline-size; right: 20px; bottom: calc(var(--counter) + var(--gap)); left: calc(var(--who) + 40px); height: var(--board); background: #0c1020 url(img/shop-board.webp) 50% 50% / 100% 100%; box-shadow: inset 0 0 0 1px rgb(164 186 242 / .22), inset 0 1px 0 rgb(225 236 255 / .14), 0 4px 18px #0008; }
 .lungmen .counter { right: 0; bottom: 0; left: 0; height: var(--counter); background: #111626 url(img/shop-counter.webp) 50% 0 / 100% 100%; box-shadow: inset 0 1px 0 rgb(186 208 255 / .22); }
 .lungmen .lampshade { inset: 0; background: linear-gradient(180deg, var(--accent-glow), transparent 34%); opacity: .34; pointer-events: none; }
 .lungmen .doorway { inset: var(--front) 0 var(--step); overflow: hidden; pointer-events: none; }
 .lungmen .door { position: absolute; inset: 0; background: #1e2538 url(img/shop-door.webp) 50% 100% / 100% auto repeat-y; box-shadow: 0 8px 20px #000c; }
 .lungmen .grip { position: absolute; bottom: 7px; left: 50%; width: calc(var(--u) * 120px); height: 7px; margin-left: calc(var(--u) * -60px); background: linear-gradient(#647294, #1b2133); box-shadow: 0 1px 3px #000a; }
 .lungmen .slit { position: absolute; right: 0; bottom: 0; left: 0; z-index: 1; height: 3px; background: var(--accent); box-shadow: 0 0 12px var(--accent); opacity: 0; }
-.lungmen .plate { top: 0; right: 0; left: 0; display: flex; align-items: center; height: var(--front); padding: 5px; background: linear-gradient(180deg, color-mix(in srgb, var(--of) 86%, #1f2948), #080b16); box-shadow: inset 0 0 0 1px rgb(224 234 255 / .28), inset 0 -2px 0 0 var(--accent), 0 3px 16px var(--accent-glow), 0 8px 24px #000c; }
+.lungmen .plate { z-index: 1; top: 0; right: 0; left: 0; display: flex; align-items: center; height: var(--front); padding: 5px; background: linear-gradient(180deg, color-mix(in srgb, var(--of) 86%, #1f2948), #080b16); box-shadow: inset 0 0 0 1px rgb(224 234 255 / .28), inset 0 -2px 0 0 var(--accent), 0 3px 16px var(--accent-glow), 0 8px 24px #000c; }
 .lungmen .crest { flex: none; display: grid; place-items: center; width: calc(var(--front) - 10px); height: calc(var(--front) - 10px); background: #eef2ff; }
 .lungmen .crest[hidden] { display: none; }
 .lungmen .crest svg { width: 100%; height: 100%; opacity: var(--words, 1); }
@@ -105,33 +107,49 @@
 .lungmen .stand .seat { fill: #0d1222; stroke: var(--accent); stroke-width: 1.8; }
 .lungmen .spill { top: 100%; right: 4%; left: 4%; height: calc(var(--u) * 78px); background: radial-gradient(58% 100% at 50% 0, var(--accent-glow), transparent 72%); pointer-events: none; opacity: 0; }
 
-.lungmen .list { position: absolute; inset: 6px 4px; display: grid; grid-template: minmax(0, 1fr) / var(--column) minmax(0, 1fr); column-gap: var(--gap); padding: 0 calc(var(--gap) - 4px); outline: none; }
-.lungmen .single .list { grid-template-columns: minmax(0, 1fr); }
-.lungmen .list ul { min-width: 0; margin: 0; padding: 4px 0; list-style: none; }
-.lungmen .overflow .list { bottom: 40px; }
-.lungmen .beyond, .lungmen.tall .list { overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; }
-.lungmen .beyond::-webkit-scrollbar, .lungmen.tall .list::-webkit-scrollbar { display: none; }
-.lungmen.tall .list { display: block; }
-.lungmen.tall .beyond { overflow: visible; margin-top: var(--between); }
-.lungmen .list a { display: grid; grid-template-columns: 22px minmax(4em, max-content) minmax(0, 1fr) auto 10px; column-gap: 8px; align-items: center; height: var(--row); outline: none; color: #d6dff5; white-space: nowrap; }
-.lungmen .list .hex { width: 22px; height: 25.4px; }
+/* 玻璃板里：介绍接着关系，一起滚。标题最亮，正文退一点 */
+.lungmen .list { --above: 0px; --below: 0px; position: absolute; inset: 1px; display: grid; grid-template-columns: 26px minmax(4em, max-content) minmax(0, 1fr) auto 12px; column-gap: 12px; align-content: start; padding: 32px calc(var(--pad) - 1px); overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain; outline: none; font-size: var(--font); color: #f6f8ff; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.lungmen .list::-webkit-scrollbar { display: none; }
+.lungmen .blackboard:has(.list:focus-visible) { outline: 2px solid #fff; outline-offset: 2px; }
+.lungmen [data-more-above] .list { --above: 40px; }
+.lungmen [data-more-below] .list { --below: 56px; }
+.lungmen .list > * { grid-column: 1 / -1; }
+.lungmen .list .story { --story-text: #c5cee4; font-size: var(--text); }
+.lungmen .story blockquote { font-size: calc(var(--text) * 1.25); }
+.lungmen .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.lungmen .list li[hidden=""] { display: none; }
+.lungmen .list ul { margin: 0; padding: 0; list-style: none; }
+.lungmen .list .beyond { margin-top: 16px; }
+.lungmen .list .empty { margin: 0; }
+.lungmen .list a { align-items: center; min-height: var(--row); outline: 2px solid transparent; outline-offset: -2px; }
+.lungmen .list .hex { width: 26px; height: 30px; }
 .lungmen .list .hex .edge { stroke-width: 11; }
-.lungmen .list b { font-weight: 400; color: #eef3ff; }
-.lungmen .list .strong b { font-weight: 700; color: #ffffff; }
-.lungmen .list i { font-size: 12.5px; color: #92a0c4; }
-.lungmen .here a { grid-template-columns: 22px minmax(4em, max-content) minmax(0, 1fr) 10px; }
-.lungmen .list a > svg:last-child { width: 12px; height: 12px; margin-left: -2px; color: #92a0c4; }
-.lungmen .list a:hover { background: rgb(148 184 255 / .12); }
-.lungmen .list a:focus-visible { box-shadow: inset 0 0 0 2px #fff; }
-.lungmen [data-more-below] .beyond, .lungmen.tall [data-more-below] .list { mask-image: linear-gradient(#000 calc(100% - 40px), transparent calc(100% - 4px)); }
-.lungmen [data-more-above] .beyond, .lungmen.tall [data-more-above] .list { mask-image: linear-gradient(transparent 4px, #000 40px); }
-.lungmen [data-more-above][data-more-below] .beyond, .lungmen.tall [data-more-above][data-more-below] .list { mask-image: linear-gradient(transparent 4px, #000 40px, #000 calc(100% - 40px), transparent calc(100% - 4px)); }
-.lungmen.tall .beyond.beyond { mask-image: none; }
-.lungmen .more { position: absolute; bottom: 5px; left: calc(var(--column) + var(--gap) * 2 + (100% - var(--column) - var(--gap) * 3) / 2); display: grid; place-items: center; width: 30px; height: 30px; margin-left: 4px; padding: 0; border: 0; border-radius: 50%; background: #161d34; color: #eef3ff; box-shadow: 0 2px 8px #0008; cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .15s, visibility 0s .15s; }
-.lungmen .more.up { margin-left: -34px; }
-.lungmen.tall .more { left: 50%; }
+.lungmen .list b { font-weight: 400; color: #eef3ff; white-space: nowrap; }
+.lungmen .list .strong b { font-weight: 600; color: #fff; }
+.lungmen .list a span { line-height: 1.45; color: #c5cee4; text-wrap: pretty; }
+.lungmen .list i { color: #93a1c4; text-align: right; white-space: nowrap; }
+.lungmen .arrow { width: 12px; height: 12px; color: #93a1c4; }
+.lungmen .list a .arrow { grid-column: 5; }
+.lungmen .list :is(a, .unfold):hover { background: rgb(148 184 255 / .12); }
+.lungmen .list :is(a, .unfold):focus-visible { outline-color: #fff; }
+.lungmen .list .unfold { margin-top: 4px; font-size: var(--font); }
+.lungmen .unfold .arrow { flex: none; margin-left: auto; }
+.lungmen .more { position: absolute; bottom: 8px; left: 50%; display: grid; place-items: center; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; background: #161d34; color: #eef3ff; box-shadow: 0 2px 8px #0008; cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .15s, visibility 0s .15s; }
+.lungmen .more.up { top: 8px; bottom: auto; }
 .lungmen [data-more-below] .more.down, .lungmen [data-more-above] .more.up { opacity: 1; visibility: visible; transition: opacity .15s; }
+@supports (hanging-punctuation: first) { .lungmen :is(.who p, .list a span) { text-wrap: wrap; } }
 
-.lungmen.tall .who { left: calc(32px + var(--face) * 1.732 + 28px); top: calc(var(--roll) + var(--gap)); right: 32px; width: auto; height: calc(var(--intro) - 12px); display: grid; align-items: center; }
+.lungmen.tall .who .basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); column-gap: 16px; margin-top: 12px; }
+.lungmen.tall .who { left: calc(32px + var(--face) * 1.732 + 28px); top: calc(var(--roll) + var(--gap)); right: 32px; width: auto; height: calc(var(--intro) - 12px); display: grid; align-content: center; }
 .lungmen.tall .blackboard { right: 16px; bottom: var(--gap); left: 16px; }
 .lungmen.tall .stand { left: 32px; bottom: auto; top: calc(var(--front) + var(--roll) + var(--gap) + var(--intro) / 2 - 6px - var(--face)); }
+
+/* 手机：头像旁边只放一句话，基础档案挪进板里；一行关系写成两行 */
+.lungmen .phone .blackboard { right: 8px; left: 8px; }
+.lungmen .phone .list { padding-block: 20px; }
+.lungmen .phone .list .basics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 32px; }
+.lungmen .phone .list a { grid-template: auto auto / 26px minmax(0, 1fr) auto 12px; column-gap: 12px; padding: 8px 0; }
+.lungmen .phone .list a .hex { grid-row: 1 / 3; }
+.lungmen .phone .list a span { grid-area: 2 / 2 / 3 / 4; }
+.lungmen .phone .list a i { grid-area: 1 / 3; }
+.lungmen .phone .list a .arrow { grid-area: 1 / 4 / 3 / 5; }

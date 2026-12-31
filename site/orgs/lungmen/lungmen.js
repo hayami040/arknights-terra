@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { GLOWS } from './glows.js'
 import { layoutFor, shopFor } from './layout.js'
@@ -34,6 +35,7 @@ const picture = name => new URL(`img/${name}.webp`, import.meta.url).href
 const image = (name, className) => make('img', { src: picture(name), className, alt: '', draggable: false, decoding: 'sync' })
 const icon = d => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d }))
 const back = () => icon('M10 3 5 8l5 5')
+const onward = () => { const arrow = icon('m6 3 5 5-5 5'); arrow.classList.add('arrow'); return arrow }
 const px = value => `${Math.round(value * 100) / 100}px`
 
 /** 每一帧只写变了的：没变的样式再写一遍，浏览器照样要重算 */
@@ -50,6 +52,8 @@ const css = (element, name, value) => {
 /** 卷帘门：先猛后缓。照第 1 话 3:40.17–3:41.2，前四成时间走七成半 */
 const START = smooth(-.12, .52, 0)      // 一上来就有速度：抓住门底猛地一抬
 const lift = t => (t < .52 ? .76 * (smooth(-.12, .52, t) - START) / (1 - START) : .76 + .24 * settle((t - .52) / .48))
+
+const BIOS = await loadBios('lungmen')
 
 export const mount = options => new View(options)
 
@@ -132,18 +136,20 @@ class View {
     this.stand = make('div', { className: 'stand' })
     this.plate = make('header', { className: 'plate' }, make('span', { className: 'crest' }), make('h2', { tabIndex: -1 }), make('span', { className: 'whose' }))
     this.who = make('div', { className: 'who' }, make('p'))
-    this.list = make('div', { className: 'list' })
+    this.list = make('div', { className: 'list', role: 'region', tabIndex: 0 })
+    this.list.addEventListener('scroll', () => { if (this.read) this.read.top = this.list.scrollTop; this.edges() }, { passive: true })
     this.more = [['up', 'm4 10 4-4 4 4'], ['down', 'm4 6 4 4 4-4']].map(([way, d]) => {
       const button = make('button', { className: `more ${way}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, icon(d))
-      button.addEventListener('click', () => this.scroller.scrollBy({ top: (way === 'up' ? -.6 : .6) * this.scroller.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
+      button.addEventListener('click', () => this.list.scrollBy({ top: (way === 'up' ? -.6 : .6) * this.list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
       return button
     })
     this.board = make('div', { className: 'blackboard' }, this.list, ...this.more)
     this.door = make('div', { className: 'door' }, make('i', { className: 'grip' }))
     this.shop.append(
+      this.plate,                 // 名字排最前：打开档案焦点落在这里，再按 Tab 就进到介绍
       make('div', { className: 'room' }, this.who, this.board, make('i', { className: 'counter' }), make('i', { className: 'lampshade' })),
       make('div', { className: 'doorway' }, make('i', { className: 'slit' }), this.door),
-      this.plate, make('i', { className: 'sill' }), this.stand, this.spill = make('i', { className: 'spill' }))
+      make('i', { className: 'sill' }), this.stand, this.spill = make('i', { className: 'spill' }))
     this.slit = this.shop.querySelector('.slit')
   }
 
@@ -408,16 +414,19 @@ class View {
 
   // ---------- 铺子 ----------
 
-  /** 换成这个人的铺子：门头、介绍、黑板、门外的头像，连同铺子的大小 */
+  /** 换成这个人的铺子：门头、左边的介绍和基础档案、玻璃板里的故事和关系、门外的头像，连同铺子的大小 */
   fill(name) {
     const me = this.people.get(name)
     const old = this.content && this.content !== name ? this.shopBox : null
+    const bio = BIOS[name]
+    this.read = null                  // 换字的时候单子会自己滚回去，别记
+    const read = readingOf('lungmen', name, this.content === name)
     this.content = name
     const other = tie => this.people.get(tie.a === name ? tie.b : tie.a)
     const inside = this.tiesOf(name)
     const beyond = this.data.outside.filter(tie => tie.a === name)
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
-      this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), icon('m6 3 5 5-5 5')))
+      this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), onward()))
     const [crest, title, whose] = this.plate.children
     crest.replaceChildren(...(me.section ? [draw('svg', { viewBox: '0 0 100 100', 'aria-hidden': 'true' }, this.mark(me.section, [50, 50], 76))] : []))
     crest.hidden = !me.section
@@ -426,30 +435,37 @@ class View {
     title.ariaLabel = me.full
     whose.textContent = me.was ?? (me.section ? this.data.sections[me.section].name : '')
     this.shop.dataset.of = me.section ?? 'none'
-    this.who.firstChild.textContent = me.why
     this.stand.replaceChildren(this.hex(me, true))
+
+    const facts = factsOf(bio)
+    const measure = shopFor(this.layout)
+    this.who.replaceChildren(make('p', { textContent: me.why }), ...(facts && !measure.phone ? [facts] : []))
     const lists = [make('ul', { className: 'here' }, ...inside.map(tie => row(other(tie), tie, this.href({ person: other(tie).name, file: true }))))]
     if (beyond.length) lists.push(make('ul', { className: 'beyond' }, ...beyond.map(tie => row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))))
-    this.list.replaceChildren(...lists)
+    const fold = bio && foldRows({ rows: lists.flatMap(list => [...list.children]), read, groups: lists, arrow: onward(), opened: () => this.edges() })
+    this.list.replaceChildren(...(facts && measure.phone ? [facts] : []), ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...lists, ...(fold ? [fold] : []))
+    this.list.ariaLabel = `${me.full}的档案`
 
-    const box = this.shopBox = shopFor(this.layout, inside.length, beyond.length)
-    const { style, classList } = this.shop
-    Object.assign(style, { left: px(box.left), top: px(box.top), width: px(box.width), height: px(box.height) })
-    for (const key of ['front', 'roll', 'step', 'counter', 'face', 'intro', 'board', 'who', 'gap', 'column', 'row', 'font', 'between']) style.setProperty(`--${key}`, px(box[key]))
-    classList.toggle('single', box.single)
-    classList.toggle('overflow', box.overflow)
+    // 先按正文那一栏的宽排一遍，量出字有多高，再定铺子多高
+    const { style } = this.shop
+    const sized = box => {
+      Object.assign(style, { left: px(box.left), top: px(box.top), width: px(box.width), height: px(box.height) })
+      for (const key of ['front', 'roll', 'step', 'counter', 'face', 'intro', 'board', 'who', 'gap', 'pad', 'row', 'font', 'text']) style.setProperty(`--${key}`, px(box[key]))
+      this.shop.classList.toggle('phone', box.phone)
+    }
+    sized({ ...measure, board: 0 })
+    const box = this.shopBox = shopFor(this.layout, { facts: bio?.facts?.length, want: this.list.scrollHeight })
+    sized(box)
     this.nav.style.left = px(Math.max(24, this.layout.tall ? box.left : 24))
-    this.scroller = box.tall || box.single ? this.list : lists[1]
-    this.list.scrollTop = 0
-    this.scroller.scrollTop = 0
-    this.scroller.onscroll = () => this.edges()
+    this.list.scrollTop = read.top
+    this.read = read
     this.edges()
     // 门关死的那一刻换大小：新的铺子先按旧的大小画，再长到自己的大小
     this.morph = old ? { x: old.width / box.width, y: old.height / box.height } : null
   }
 
   edges() {
-    const { scrollTop, clientHeight, scrollHeight } = this.scroller
+    const { scrollTop, clientHeight, scrollHeight } = this.list
     this.board.toggleAttribute('data-more-above', scrollTop > 2)
     this.board.toggleAttribute('data-more-below', scrollTop + clientHeight < scrollHeight - 2)
   }
