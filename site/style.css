@@ -246,3 +246,34 @@ canvas { display: block; width: 100%; height: 100%; }
   .caption, .back, .credit, .credit.shown, .opening, .opening.shown, .marks path { transition: none; }
   .opening::before { animation: none; }
 }
+
+/* ---------- 人物档案的介绍 ----------
+   各家共用的底子，内容和行为在 js/story.js，各家在自己的样式里改颜色、字号和位置。
+   照 cuvii.dev/notes/zh/typography/：不画线，靠远近分组。小标题上面空 32、下面空 4，同一场的两段隔 12，介绍和关系清单隔 48；
+   小标题和正文同一个字号，正文颜色浅一点，标题自己就显出来 */
+
+.org .story { margin: 0 0 48px; font-size: 16px; line-height: 1.75; }
+.org .story h3 { margin: 32px 0 4px; font-size: inherit; font-weight: 600; text-wrap: balance; }
+.org .story h3:lang(zh) { text-spacing-trim: trim-start; }
+.org .story h3:first-child { margin-top: 0; }
+.org .story p { width: min(38em, 100%); width: min(38em, round(down, 100%, 1em)); margin: 0; color: var(--story-text, color-mix(in srgb, currentColor 84%, transparent)); text-wrap: pretty; }
+.org .story p:lang(zh) { text-align: justify; }
+.org .story p + p { margin-top: 12px; }
+.org .story blockquote { margin: 32px 0 0; font-size: 20px; line-height: 1.5; text-wrap: balance; }
+/* 行够长才护住名字：行一短，整个名字挪下去，上一行会被撑得很松。装介绍的盒子要写 container-type: inline-size */
+@container (min-width: 512px) { .org .story .whole { white-space: nowrap; } }
+
+.org .basics { margin: 0; font-size: 14px; line-height: 1.75; }
+.org .basics div { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); }
+.org .basics dt { color: var(--soft-text, color-mix(in srgb, currentColor 68%, transparent)); }
+.org .basics dd { margin: 0; text-wrap: pretty; }
+
+.org li[hidden=""] { display: none; }
+.org .unfold { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font-family: inherit; text-align: left; white-space: nowrap; cursor: pointer; outline: 2px solid transparent; outline-offset: -2px; }
+.org .unfold:focus-visible { outline-color: currentColor; }
+.org .unfold .faces { display: flex; gap: 4px; min-width: 0; overflow: hidden; }
+.org .unfold .hex { flex: none; }
+.org .unfold .arrow { rotate: 90deg; }
+
+/* Safari 的 pretty 会把中文每一行都排短，退回普通折行 */
+@supports (hanging-punctuation: first) { .org :is(.story p, .basics dd):lang(zh) { text-wrap: wrap; } }
