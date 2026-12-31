@@ -1,5 +1,5 @@
 // 把人物档案一份份打开截图。先起本机服务，在项目文件夹里：
-//   node tools/site/people/shots.mjs 输出文件夹 莱茵的代号 1440x900 [人名…]      不写人名就全部；加 --end 再截一张滚到底、展开以后的
+//   node tools/site/people/shots.mjs 输出文件夹 莱茵的代号 1440x900 [人名…]      不写人名就全部；加 --end 再截一张滚到底、展开以后的；有“另外几人”的，再截一张收着的
 import { readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { closeBrowser, HERE, openPage, SITE, sleep } from '../browser.mjs'
@@ -50,6 +50,7 @@ await Promise.all(Array.from({ length: Math.min(4, names.length) }, async () => 
           for (const row of Object.values(rows)) { const step = row.gaps.sort((a, b) => a - b)[row.gaps.length >> 1]; if (step > em * 1.07) wrong.push('行太松 ' + (step / em).toFixed(2) + '：' + row.text.slice(0, 8)) } }
         return [l.scrollHeight + '/' + l.clientHeight, ...wrong].join('；') })()`))
       if (end) {
+        if (await page.run(`Boolean(document.querySelector('.org .unfold')?.scrollIntoView({ block: 'end' }) ?? document.querySelector('.org .unfold'))`)) { await sleep(300); await steadyShot(page, resolve(out, `${name}_${size}_收着.jpg`)) }
         await page.run(`(() => { document.querySelector('.org .unfold')?.click(); const l = document.querySelector('.org .list'); l.scrollTop = 1e5 })()`); await sleep(300)
         await steadyShot(page, resolve(out, `${name}_${size}_底.jpg`))
       }

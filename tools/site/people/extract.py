@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """给一家的人抽剧情原文，收素材用。
 用法（在项目文件夹里）：python3 -I tools/site/people/extract.py <代号> <输出文件夹>
-出两样：<输出>/txt/<活动>__<关卡>__<BEG|END|NBT>.txt，去掉了代码，一行一句，“人名：台词”，没有人名的是旁白和字幕；<输出>/files.json，人 → 活动 → [[文件名, 说话句数], …]，0 句是只被提到。
+出两样：<输出>/txt/<活动>__<关卡>__<BEG|END|NBT>.txt，去掉了代码，一行一句，“人名：台词”，没有人名的是旁白，画面上的字前面写着（字幕）（贴字）（选项）；<输出>/files.json，人 → 活动 → [[文件名, 说话句数], …]，0 句是只被提到。
 顺便打印每个人：是不是干员、几条关系、在哪几场说了多少句。说话人的别名取自 research/factions/ 里的 aka，名字对不上的自己加 --alias 别名=网页上的名字
 """
 import collections
@@ -38,7 +38,7 @@ for f in sorted(glob.glob('research/raw/story*/*.wiki')):
     if not m:
         continue
     group, hit = m[1].strip().replace('/', '_'), collections.Counter()
-    for a in re.findall(r'\[name="([^"]*)"', s):
+    for a in re.findall(r'\[(?:name=|multiline\(name=)"([^"]*)"', s):
         if a in alias:
             hit[alias[a]] += 1
     for n, who in alias.items():
@@ -48,8 +48,13 @@ for f in sorted(glob.glob('research/raw/story*/*.wiki')):
         continue
     lines = []
     for x in s.split('\n'):
-        x = re.sub(r'^\[(?:Subtitle|subtitle)\(.*?text="([^"]*)".*$', r'（字幕）\1', x.strip())
-        x = re.sub(r'\[[^\]]*\]', '', re.sub(r'^\[name="([^"]*)"[^\]]*\]', r'\1：', x)).strip()
+        x = x.strip()
+        # 画面上的字也是正文：字幕、贴在画面上的字（日记、旁白，人物的下落常写在这里）、博士的选项。2026-12-31 以前只留了字幕，Guard 的死就这样漏掉了
+        x = re.sub(r'^\[subtitle\(.*?text="([^"]*)".*$', r'（字幕）\1', x, flags=re.I)
+        x = re.sub(r'^\[sticker\(.*?text="([^"]*)".*$', lambda m: '（贴字）' + re.sub(r'\\[nrt]', ' ', m[1]).strip(), x, flags=re.I)
+        x = re.sub(r'^\[decision\(.*?options="([^"]*)".*$', r'（选项）\1', x, flags=re.I)
+        x = re.sub(r'^\[(?:name=|multiline\(name=)"([^"]*)"[^\]]*\]', r'\1：', x, flags=re.I)
+        x = re.sub(r'<[^>]{1,40}>|\[[^\]]*\]', '', x).strip()
         if x and not x.startswith(('//', '{{', '}}', '<!--')):
             lines.append(x)
     name = f'{group}__{os.path.basename(f)[:-5]}'

@@ -24,7 +24,7 @@ export function storyTests(org, { long, back, box = '.org .list' }) {
           if (!bio) continue
           await enter(page, at(name, true))
           const seen = await page.run(`(() => { const s = document.querySelector('.org .file'), text = q => [...s.querySelectorAll(q)].map(e => e.textContent), rows = [...s.querySelectorAll('.list li')], l = document.querySelector('${box}')
-            const before = { story: text('.story > *'), facts: text('.basics dt, .basics dd'), shown: rows.filter(r => !r.hidden).length, strong: rows.filter(r => !r.hidden).every(r => r.querySelector('.strong')), said: s.querySelector('.unfold span')?.textContent ?? '', wide: l.scrollWidth > l.clientWidth + 1, torn: [...s.querySelectorAll('.unfold image')].filter(i => !i.closest('svg').querySelector(i.getAttribute('clip-path').slice(4, -1))).length }
+            const before = { story: text('.story > *'), facts: text('.basics dt, .basics dd'), shown: rows.filter(r => !r.hidden).length, strong: rows.filter(r => !r.hidden).every(r => r.querySelector('.strong')), said: s.querySelector('.unfold span')?.textContent ?? '', wide: l.scrollWidth > l.clientWidth + 1, torn: [...s.querySelectorAll('.unfold image')].filter(i => { const cut = i.closest('[clip-path]'); return cut && !i.closest('svg').querySelector(cut.getAttribute('clip-path').slice(4, -1)) }).length }
             s.querySelector('.unfold')?.click()
             return { ...before, all: rows.filter(r => !r.hidden).length, left: Boolean(s.querySelector('.unfold')) } })()`)
           const total = of(inside, name).length + of(outside, name).length
