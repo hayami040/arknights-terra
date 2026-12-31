@@ -22,7 +22,9 @@ export function layoutFor(windowWidth, windowHeight) {
   const seen = [width / s, height / s]
   const middle = mid(seen)
   const view = [0, 1].map(i => Math.min(frame[i] + frame[i + 2] - seen[i], Math.max(frame[i], middle[i] - seen[i] / 2)))
-  return { mode, tall, width, height, s, view: [...view, ...seen], pool, low: Math.max(3, Math.min(24, height - (floor - view[1]) * s - 13)), name: Math.max(14, 16 * s), role: Math.max(12, 12 * s), sign: signFor(tall, width, height) }
+  // 手机：街照旧左右滑着看，档案另排，正好放进窗口
+  const phone = tall && windowWidth < width
+  return { mode, tall, phone, width, height, s, view: [...view, ...seen], pool, low: Math.max(3, Math.min(24, height - (floor - view[1]) * s - 13)), name: Math.max(14, 16 * s), role: Math.max(12, 12 * s), sign: phone ? signFor('phone', windowWidth, height) : signFor(mode, width, height) }
 }
 
 /** 设计稿像素 → 窗口像素；view 不给就是停稳时的 */
@@ -59,23 +61,35 @@ export function hitsOf(rope, mode) {
 const PARTS = {
   wide: { stage: [1440, 900], image: [56, 8, 920, 624], hub: [296, 288, 94], board: [478, 1362, 132], words: [122, 402, 348, 170], poles: [404, 1132], low: 44, around: [84, 1384] },
   tall: { stage: [820, 1180], image: [8, 24, 804, 394], hub: [160, 191, 68], board: [40, 780, 372], words: [256, 92, 414, 198], poles: [150, 670], low: 104, around: [18, 802] },
+  // 同竖窗的那两块牌，缩到窗口那么宽；介绍他的那句挪到字板上，头牌只留名字
+  phone: { stage: [820, 0], image: [8, 24, 804, 394], hub: [160, 191, 68], board: [40, 780, 372], words: [256, 92, 414, 198], poles: [150, 670], low: 0, around: [18, 802] },
 }
 const RIM = 22                         // 字板的边框多宽
 export const PAD = 22                  // 字板里头上下各空多少
 export const GAP = 20                  // 这里的人和外面的人之间
 
-function signFor(tall, width, height) {
-  const plan = PARTS[tall ? 'tall' : 'wide']
-  const k = Math.min(1.3, Math.max(.8, Math.min(width / plan.stage[0], height / plan.stage[1])))
+const PHONE_TOP = 36                   // 手机上头牌从标题底下开始
+const PHONE_LOW = 60                   // 手机上底下留给两个按钮
+
+function signFor(mode, width, height) {
+  const plan = PARTS[mode]
+  const [phone, tall] = [mode === 'phone', mode !== 'wide']
+  const k = phone ? width / plan.stage[0] : Math.min(1.3, Math.max(.8, Math.min(width / plan.stage[0], height / plan.stage[1])))
   const x = (width - (plan.around[0] + plan.around[1]) * k) / 2
-  const y = Math.max(0, (height - plan.stage[1] * k) / 2) * .8
+  const y = phone ? PHONE_TOP : Math.max(0, (height - plan.stage[1] * k) / 2) * .8
   const [l, r, t] = plan.board
   const [hx, hy, hr] = plan.hub
+  // 一行最多 38 个字，剩下的宽度左右分；横窗里头牌压住字板左边一条，分的时候让开
+  const font = Math.max(16, Math.round(16 * k)), wide = (r - l) * k, hidden = mode === 'wide' ? 16 * k : 0
+  const top = mode === 'wide' ? Math.max(38, 38 * k) : PAD          // 横窗的箭头尖伸进字板，字从它底下开始
+  const least = phone ? [16, 16] : tall ? [24, 20] : [50 * k, 26]
+  const inner = Math.min(38 * font, wide - least[0] - least[1])
+  const left = Math.max(least[0], hidden + (wide - hidden - inner) / 2)
   return {
-    k, tall, rim: RIM * k,
+    k, tall, phone, font, top, pads: [left, wide - left - inner], rim: RIM * k,
     image: [x + plan.image[0] * k, y + plan.image[1] * k, plan.image[2] * k, plan.image[3] * k],
     hub: [x + hx * k, y + hy * k, hr * k],
-    board: { left: x + l * k, top: y + t * k, width: (r - l) * k, room: height - y - t * k - (RIM + plan.low) * k - PAD * 2 },
+    board: { left: x + l * k, top: y + t * k, width: (r - l) * k, room: height - y - t * k - (RIM + plan.low) * k - top - PAD - (phone ? PHONE_LOW : 0) },
     words: { left: x + plan.words[0] * k, top: y + plan.words[1] * k, width: plan.words[2] * k, height: plan.words[3] * k },
     poles: plan.poles.map(at => x + at * k),
   }

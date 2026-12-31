@@ -1,5 +1,7 @@
 // 走到一个人的路牌跟前：头牌、箭头、字板。牌子从街上他那一块的大小长过来，字板再从箭头底下往下展开，字一行行亮。
+// 字板上先是基础档案和介绍，再是和他有关系的人，在同一个盒子里往下翻。介绍的内容和行为是各家共用的 js/story.js
 import { mix, Run, settle, smooth } from '../../js/motion.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { arrow, hex } from './hex.js'
 import { GAP, PAD } from './layout.js'
 
@@ -13,19 +15,28 @@ const make = (tag, props = {}, ...children) => {
 }
 const image = name => new URL(`img/${name}.webp`, import.meta.url).href
 
+const BIOS = await loadBios('volcano')
+
 export class Sheet {
-  /** rows 是 { person, mark, tie, href, nation }；ours 是这里的人有几行，后面都是外面的 */
-  constructor({ person, mark, group, role, rows, ours }) {
-    Object.assign(this, { person: person.name, group, count: rows.length, split: ours > 0 && ours < rows.length })
+  /** rows 是 { person, mark, tie, href, nation }；ours 是这里的人有几行，后面都是外面的。data 是这一家的名单，介绍里护住人名用 */
+  constructor({ person, mark, group, role, rows, ours, data }) {
+    Object.assign(this, { person: person.name, group })
+    const bio = BIOS[person.name]
+    this.read = readingOf('volcano', person.name, false)
     this.run = new Run(0, OPENS, CLOSES)
     this.wait = 0
     const row = ({ person: other, mark: sign, tie, href, nation }) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       hex(other, sign, 24), make('b', { textContent: other.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
-    this.items = rows.map(row)
+    const lines = rows.map(row)
     const lists = []
-    if (ours) lists.push(make('ul', {}, ...this.items.slice(0, ours)))
-    if (rows.length > ours) lists.push(make('ul', { className: 'beyond' }, ...this.items.slice(ours)))
-    this.list = make('div', { className: 'list', tabIndex: -1 }, ...lists)
+    if (ours) lists.push(make('ul', {}, ...lines.slice(0, ours)))
+    if (rows.length > ours) lists.push(make('ul', { className: 'beyond' }, ...lines.slice(ours)))
+    const about = bio ? [factsOf(bio), storyOf(bio, data, BIOS._words)].filter(Boolean) : []
+    this.list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${person.full}的档案` }, ...about, ...lists)
+    const rest = foldRows({ rows: lines, read: this.read, groups: lists, arrow: arrow(), opened: () => this.fit() })
+    if (rest) this.list.append(rest)
+    this.items = [...about, ...lines, ...(rest ? [rest] : [])]
+    this.count = this.items.length
     this.hop = make('button', { className: 'hop', type: 'button', tabIndex: -1, ariaHidden: 'true', hidden: true }, arrow())
     this.poles = [0, 1].map(() => make('div', { className: 'pole' }))
     this.board = make('div', { className: 'board' }, this.list, this.hop)
@@ -33,11 +44,12 @@ export class Sheet {
     this.plate = make('img', { className: 'plate', alt: '', draggable: false })
     this.face = make('div', { className: 'face' }, hex(person, mark, 100))
     // 一句一段，只在逗号后面折行
-    const why = make('p', {}, ...person.why.split(/(?<=[，；])/).map(part => make('span', { textContent: part })))
-    this.who = make('div', { className: 'who' }, make('h2', { tabIndex: -1, ariaLabel: person.full }, make('b', { textContent: person.name })), make('em', {}, ...[person.full !== person.name && person.full, role].filter(Boolean).map(text => make('span', { textContent: text }))), why)
+    this.why = make('p', { className: 'why' }, ...person.why.split(/(?<=[，；])/).map(part => make('span', { textContent: part })))
+    this.who = make('div', { className: 'who' }, make('h2', { tabIndex: -1, ariaLabel: person.full }, make('b', { textContent: person.name })), make('em', {}, ...[person.full !== person.name && person.full, role].filter(Boolean).map(text => make('span', { textContent: text }))))
     this.head = make('div', { className: 'head' }, this.plate, this.face, this.who)
-    this.root = make('article', { className: `sheet ${group}` }, this.field, this.head)
-    this.list.addEventListener('scroll', () => this.more(), { passive: true })
+    // 名字排在介绍前面，焦点落在名字上以后，下一个就是介绍；头牌靠 z-index 盖在字板上
+    this.root = make('article', { className: `sheet ${group}` }, this.head, this.field)
+    this.list.addEventListener('scroll', () => { if (this.list.isConnected && !this.fitting) this.read.top = this.list.scrollTop; this.more() }, { passive: true })
     this.hop.addEventListener('click', () => this.list.scrollBy({ top: this.list.clientHeight * .6 * (this.end ? -1 : 1), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }))
   }
 
@@ -50,19 +62,19 @@ export class Sheet {
   resize({ sign, tall, height }, from) {
     this.sign = sign
     this.from = from
-    const { k, board, hub, words, poles } = sign
+    const { k, board, hub, words, poles, phone, font, pads } = sign
     const { style } = this.root
     this.root.classList.toggle('tall', tall)
+    this.root.classList.toggle('phone', phone)
+    if (phone) this.list.prepend(this.why)
+    else this.who.append(this.why)
     const src = image(`head${tall ? 'tall' : ''}-${this.group}`)
     if (this.plate.src !== src) this.plate.src = src
     style.setProperty('--board', `url(${image(`board-${this.group}`)})`)
-    // 行高：能用的高度除以行数，夹在 30 到 52 之间；行少字板就矮，不留一片空
-    const line = Math.max(30, Math.min(52 * Math.min(1.12, Math.max(1, k)), Math.floor((board.room - (this.split ? GAP : 0)) / this.count * 100) / 100))
-    const tallest = Math.min(this.count * line + (this.split ? GAP : 0), Math.max(line * 3, board.room))
-    for (const [name, value] of Object.entries({ '--row': line, '--rim': sign.rim, '--pad': PAD, '--gap': GAP, '--name': Math.max(24, 30 * k), '--k': 14 * k })) style.setProperty(name, `${value}px`)
-    this.root.classList.toggle('roomy', line > 44)
-    this.box = [board.left, board.top, board.left + board.width, board.top + tallest + PAD * 2]
-    Object.assign(this.board.style, { left: `${board.left}px`, top: `${board.top}px`, width: `${board.width}px`, height: `${tallest + PAD * 2}px` })
+    for (const [name, value] of Object.entries({ '--row': phone ? 56 : Math.max(38, Math.round(38 * k)), '--rim': sign.rim, '--pad': PAD, '--top': sign.top, '--left': pads[0], '--right': pads[1], '--gap': GAP, '--name': Math.max(24, 30 * k), '--k': 14 * k, '--story': font })) style.setProperty(name, `${value}px`)
+    this.root.classList.toggle('roomy', k > 1.1)
+    Object.assign(this.board.style, { left: `${board.left}px`, top: `${board.top}px`, width: `${board.width}px` })
+    this.fit()
     // 柱子一直插到窗口外面的地里。横窗左边那根撑着头牌，跟头牌一起走近，所以要够长；其余的立在字板后面，字板顺着它们往下展开
     this.poles.forEach((pole, i) => {
       const own = !i && !tall
@@ -77,6 +89,18 @@ export class Sheet {
     Object.assign(this.face.style, { left: `${x - r * .866}px`, top: `${y - r}px`, width: `${r * 1.732}px`, height: `${r * 2}px` })
     Object.assign(this.who.style, { left: `${words.left}px`, top: `${words.top}px`, width: `${words.width}px`, height: `${words.height}px` })
     this.head.style.transformOrigin = `${x}px ${y}px`
+  }
+
+  /** 字板多高：跟着内容走，短的收矮，长的到顶再滚。停在刚才读到的地方 */
+  fit() {
+    const { sign } = this, { board } = sign
+    this.fitting = true
+    this.board.style.height = '0px'
+    const tallest = Math.min(this.list.scrollHeight, board.room)
+    this.board.style.height = `${tallest + sign.top + PAD}px`
+    this.box = [board.left, board.top, board.left + board.width, board.top + tallest + sign.top + PAD]
+    this.list.scrollTop = this.read.top
+    this.fitting = false
     this.more()
   }
 

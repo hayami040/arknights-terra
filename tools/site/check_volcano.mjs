@@ -1,5 +1,7 @@
 // 新汐斯塔界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
+import { sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'volcano',
@@ -19,7 +21,7 @@ export const org = {
     things: v => [...v.seat.keys()].flatMap(name => v.boxesOf(name).map((box, i) => [name + (i ? '的字板' : '的头像'), box, 'fixed'])),
     rows: v => [...document.querySelectorAll('.volcano .file .list a')].map(a => ({ link: a, name: a.querySelector('b').textContent, summary: a.querySelector('span').textContent, strong: a.classList.contains('strong'), nation: a.closest('.beyond') ? a.querySelector('i')?.textContent ?? '' : null })),
     list: v => document.querySelector('.volcano .file .list'),
-    why: v => document.querySelector('.volcano .file .who p')?.textContent,
+    why: v => document.querySelector('.volcano .file .why')?.textContent,
     file: v => { const b = probe.boxOf(document.querySelector('.volcano .file .board')), rim = v.layout.sign.rim; return [b[0] - rim, b[1] - rim, b[2] + rim, b[3] + rim] },
     titled: v => probe.boxOf(document.querySelector('.volcano .file .who')),
     progress: v => ({ open: v.open.value, filed: v.closeness ?? 0, dusk: v.dusk.value }),
@@ -53,7 +55,10 @@ export const org = {
     const words = [...who.children].map(probe.boxOf), low = Math.max(...words.map(b => b[3])), wide = [Math.min(...words.map(b => b[0])), Math.max(...words.map(b => b[2]))]
     if (low > (v.layout.tall ? plate[1] + 280 * k : plate[1] + 572 * k)) wrong.push(name + '：介绍伸出头牌，低了 ' + Math.round(low - plate[1] - 572 * k))
     if (who.scrollWidth > who.clientWidth + 1) wrong.push(name + '：头牌上的字横着放不下')
-    for (const a of document.querySelectorAll('.volcano .file .list a .hex')) if (!v.layout.tall && a.getBoundingClientRect().left < plate[0] + 456 * k) wrong.push(name + '：头牌压住名单')
+    for (const a of document.querySelectorAll('.volcano .file .list li:not([hidden]) a .hex')) if (!v.layout.tall && a.getBoundingClientRect().left < plate[0] + 456 * k) wrong.push(name + '：头牌压住名单')
+    const list = document.querySelector('.volcano .file .list'), body = probe.boxOf(list)
+    if (!v.layout.tall && body[0] < plate[0] + 456 * k) wrong.push(name + '：头牌压住介绍')
+    if (list.scrollWidth > list.clientWidth + 1) wrong.push(name + '：字板上的字横着放不下')
     for (const e of [probe.leave(v), probe.putBack(v)]) if (probe.hit(probe.boxOf(e), [plate[0], plate[1], plate[0] + 456 * k, plate[1] + (v.layout.tall ? 300 : 600) * k])) wrong.push(name + '：按钮压住头牌')
   }`,
   withoutWebgl: `v => !v.street && document.querySelector('.volcano .still').checkVisibility() && v.root.hasAttribute('data-plain')`,
@@ -63,6 +68,32 @@ const t = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '锡兰', back: '苍苔' }),
+
+  async '新汐斯塔（手机）：街滑开以后再打开档案，两块牌和按钮都在窗口里，单子展开也放得下'(open, report) {
+    const page = await t.open(open, { reducedMotion: true })
+    await page.size(390, 844)
+    await t.enter(page)
+    const wrong = []
+    for (const slid of [0, 220]) {
+      for (const name of t.names ?? (await page.run(`[...${t.VIEW}.seat.keys()]`))) {
+        await page.run(`(() => { const v = ${t.VIEW}; v.show({ person: ${JSON.stringify(name)} }, { instant: true }); v.root.scrollLeft = ${slid}; v.show({ person: ${JSON.stringify(name)}, file: true }, { instant: true }); document.querySelector('.volcano .file .unfold')?.click() })()`)
+        await sleep(30)
+        const seen = await page.run(`(() => { const box = q => { const b = document.querySelector(q).getBoundingClientRect(); return [b.left, b.top, b.right, b.bottom] }, file = '.volcano .file ', list = document.querySelector(file + '.list')
+          const rows = [...document.querySelectorAll(file + '.list li')].filter(row => { const line = row.querySelector('a > span'); return line.scrollWidth > line.clientWidth + 1 || line.getBoundingClientRect().height > 40 || row.querySelector('b').getBoundingClientRect().right > row.getBoundingClientRect().right }).length
+          return { board: box(file + '.board'), who: box(file + '.who'), face: box(file + '.face'), ways: box('.volcano .ways'), rows, wide: list.scrollWidth > list.clientWidth + 1, words: Math.max(...[...document.querySelector(file + '.who').children].map(e => e.getBoundingClientRect().bottom)), plate: box(file + '.plate') } })()`)
+        const out = Object.entries({ board: seen.board, who: seen.who, face: seen.face, ways: seen.ways }).filter(([, b]) => b[0] < 0 || b[2] > 390 || b[3] > 844).map(([key]) => key)
+        if (out.length) wrong.push(`${name}（滑开 ${slid}）：${out}出了窗口`)
+        if (seen.board[3] > seen.ways[1] - 4) wrong.push(`${name}：字板压住按钮`)
+        if (seen.rows || seen.wide) wrong.push(`${name}：单子有 ${seen.rows} 行放不下`)
+        if (seen.words > seen.board[1] - 30) wrong.push(`${name}：头牌上的字太长`)
+        await page.run(`${t.VIEW}.show({ person: ${JSON.stringify(name)} }, { instant: true })`)
+      }
+    }
+    report('18 个人、街滑开和没滑开，都放得下', !wrong.length, wrong.slice(0, 6).join('；'))
+    report('回到街上以后还能左右滑', await page.run(`(() => { const r = ${t.VIEW}.root; r.scrollLeft = 150; return r.scrollLeft === 150 && getComputedStyle(r).overflowX === 'auto' })()`))
+    report('没有报错', !page.problems.length, page.problems.join('；'))
+  },
 
   async '新汐斯塔（特有）：标志和身份跟着名单走，灯停了水还在动'(open, report) {
     const page = await t.open(open, { reducedMotion: true })

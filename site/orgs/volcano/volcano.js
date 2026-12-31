@@ -53,6 +53,7 @@ class Town {
     this.aim = [new Spring(0, 9), new Spring(0, 9)]       // 走近时对着街上哪一处
     this.sheets = []                   // 正看着的那块大路牌，加上还没收完的
     this.sheet = null
+    this.slid = 0                      // 手机上打开档案时，街往左滑开了多少
     this.build()
   }
 
@@ -136,6 +137,7 @@ class Town {
     const evening = this.dusk.value > .5
     this.dusk.to(this.person ? 1 : 0)
     this.erupt.to(this.person ? 1 : 0)
+    this.pin()
     if (this.file) this.turnOver(before.file && before.person !== this.person)
     for (const sheet of this.sheets) {
       const on = this.file && sheet.person === this.person
@@ -211,11 +213,11 @@ class Town {
         return { person, mark: this.markOf(person), tie, href: this.href({ person: person.name, file: true }) }
       })
       const beyond = this.data.outside.filter(tie => tie.a === me.name).map(tie => ({ person: { name: tie.b, face: tie.face }, tie, href: this.href({ place: tie.place, person: tie.person ? tie.b : null }), nation: tie.nation }))
-      this.sheet = new Sheet({ person: me, mark: this.markOf(me), group: me.section, role: me.role, rows: [...inside, ...beyond], ours: inside.length })
+      this.sheet = new Sheet({ person: me, mark: this.markOf(me), group: me.section, role: me.role, rows: [...inside, ...beyond], ours: inside.length, data: this.data })
       if (swap) this.sheet.wait = .22
       this.sheets.push(this.sheet)
       this.pile.append(this.sheet.root)
-      if (this.layout) this.sheet.resize(this.layout, this.spotOf(me.name))
+      if (this.layout) this.sheet.resize(this.layout, this.fromOf(me.name))
     }
     const { at } = SCENE[this.layout?.mode ?? 'wide'].seats[this.person]
     const fresh = !this.sheets.some(sheet => sheet !== this.sheet && sheet.run.value > 0)
@@ -280,7 +282,8 @@ class Town {
     }
     this.street?.resize(layout.width, layout.height, density, mode)
     if (!this.street) this.placeStill()
-    for (const sheet of this.sheets) sheet.resize(layout, this.spotOf(sheet.person))
+    this.pin()
+    for (const sheet of this.sheets) sheet.resize(layout, this.fromOf(sheet.person))
     if (this.sheet) this.aim.forEach((spring, i) => spring.set(seats[this.sheet.person].at[i]))
     this.pointed && this.placeSay(this.pointed)
     this.ready ??= Promise.all([...new Set(this.data.people.map(person => person.section))].map(group => Sheet.fetch(group, layout.tall)))
@@ -292,6 +295,22 @@ class Town {
   spotOf(name) {
     const { at, r } = SCENE[this.layout.mode].seats[name]
     return [...toWindow(at, this.layout), r * this.layout.s]
+  }
+
+  /** 大路牌从哪里长出来：手机上街可能滑开了一截，大路牌是照窗口摆的，扣掉这一截 */
+  fromOf(name) {
+    const [x, y, r] = this.spotOf(name)
+    return [x - this.slid, y, r]
+  }
+
+  /** 手机上看档案：街停在滑到的地方不再动，大路牌、标题和按钮都挪到窗口里来 */
+  pin() {
+    const { root, layout } = this
+    const held = Boolean(this.file && layout?.phone)
+    if (held || !this.sheets.length) this.slid = held ? root.scrollLeft : 0
+    root.classList.toggle('held', held)
+    this.pile.style.left = `${this.slid}px`
+    for (const part of [this.nav, this.brand]) part.style.translate = held ? `${this.slid}px` : ''
   }
 
   /** 他的牌连框占的地方，窗口像素 */
@@ -500,7 +519,7 @@ class Town {
       const { hub: [hx, hy] } = layout.sign
       const big = mix(1, .5, near)
       const [w2, h2] = [view[2] * big, view[3] * big]
-      const goal = [this.aim[0].value - hx / layout.width * w2, this.aim[1].value - hy / layout.height * h2].map((v, i) => Math.min(frame[i] + frame[i + 2] - [w2, h2][i], Math.max(frame[i], v)))
+      const goal = [this.aim[0].value - (hx + this.slid) / layout.width * w2, this.aim[1].value - hy / layout.height * h2].map((v, i) => Math.min(frame[i] + frame[i + 2] - [w2, h2][i], Math.max(frame[i], v)))
       // 一边走近一边把那块牌移到头牌的位置：缩放是匀的，看着才像走过去
       const part = (1 - big) / .5
       view = [mix(view[0], goal[0], part), mix(view[1], goal[1], part), w2, h2]
