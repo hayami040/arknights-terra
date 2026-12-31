@@ -5,6 +5,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn } from '../../js/wires.js'
 import { CORE, layoutFor, NAMES, pathsFor } from './layout.js'
 import { Fire, REACH } from './fire.js'
@@ -34,6 +35,8 @@ const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'a
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1 6.5 6l-5 5' }))
 const picture = (name, className = '') => make('img', { className, src: url(`img/${name}.webp`), alt: '', draggable: false, decoding: 'async' })
 const chance = seed => { const v = Math.sin(seed * 127.1 + 11.7) * 43758.5453; return v - Math.floor(v) }
+
+const BIOS = await loadBios('furnace')          // 每个人的介绍，见 docs/人物档案/做法.md
 
 export function mount(options) {
   return new Furnace(options)
@@ -397,10 +400,12 @@ class Furnace {
 
   // ---------- 纸上写什么 ----------
 
-  /** 把一个人的那一页写进 into，返回这页纸该摆在哪、多大 */
-  write(name, into) {
+  /** 把一个人的那一页写进 into，返回这页纸该摆在哪、多大。same：现在开着的就是他（换窗口大小） */
+  write(name, into, same = false) {
     const { data, layout } = this
     const person = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('furnace', name, same)
     const row = (other, tie, href, beyond) => {
       const link = make('a', { className: tie.strength === 1 ? 'strong' : '', draggable: false },
         this.hex(other), make('b', { textContent: other?.name ?? tie.b }), make('span', { textContent: tie.summary }))
@@ -419,7 +424,17 @@ class Furnace {
     // 没写是哪国人的没有地方可去：不画箭头，也不是链接
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie, tie.place ? this.href({ place: tie.place, person: tie.person ? tie.b : null }) : null, true))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const ties = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const mark = () => {
+      list.toggleAttribute('data-more-above', list.scrollTop > 2)
+      list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
+    }
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups: ties, arrow: arrow(), opened: () => { this.resettle(); mark() } })
+    // 基础档案写在左栏；竖窗的左栏横在最上面，放进去就把正文挤没了，改放在单子开头，跟着一起滚
+    const facts = [factsOf(bio)].filter(Boolean)
+    const tall = layout.mode === 'tall'
+    const list = make('div', { className: 'list', tabIndex: bio ? 0 : -1 }, ...(tall ? facts : []), ...(bio ? [storyOf(bio, data, BIOS._words)] : []), ...ties, ...(rest ? [rest] : []))
+    if (bio) Object.assign(list, { role: 'region', ariaLabel: `${person.real ?? name}的档案` })
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -427,29 +442,41 @@ class Furnace {
     }
     into.replaceChildren(
       make('div', { className: 'who' }, make('div', { className: 'portrait' }, this.hex(person, 'hex large')), make('h2', { textContent: name, tabIndex: -1 }),
-        ...(person.real ? [make('b', { textContent: person.real })] : []), ...(person.where ? [make('i', { textContent: person.where })] : []), make('p', { textContent: person.why })),
+        ...(person.real ? [make('b', { textContent: person.real })] : []), ...(person.where ? [make('i', { textContent: person.where })] : []), make('p', { textContent: person.why }), ...(tall ? [] : facts)),
       make('div', { className: 'scroll' }, list, more('up'), more('down')),
     )
-    const { room, mode } = layout
+    const box = this.boxFor(into)
+    list.scrollTop = read.top
+    mark()
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
+    return box
+  }
+
+  /** 纸多大：宽是定好的，高跟着字走，长的到顶就在纸里滚 */
+  boxFor(into) {
+    const { room, mode } = this.layout
     into.style.maxHeight = `${room.bottom - room.top}px`
     into.style.maxWidth = `${room.right - room.left}px`
     into.style.width = mode === 'tall' ? `${room.right - room.left}px` : ''
     const [w, h] = [into.offsetWidth, into.offsetHeight]
     const x = room.left + (room.right - room.left - w) / 2
     const y = mode === 'tall' ? room.top : room.top + (room.bottom - room.top - h) / 2
-    const mark = () => {
-      list.toggleAttribute('data-more-above', list.scrollTop > 2)
-      list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
-    }
-    list.addEventListener('scroll', mark, { passive: true })
-    mark()
     return [Math.round(x), Math.round(y), w, h]
   }
 
   fill(name) {
+    const same = this.content === name
     this.content = name
-    this.contentBox = this.write(name, this.sheet)
+    this.contentBox = this.write(name, this.sheet, same)
     Object.assign(this.sheet.style, { left: `${this.contentBox[0]}px`, top: `${this.contentBox[1]}px` })
+  }
+
+  /** 点开“另外几人”以后字变多了，纸没到顶就跟着长高 */
+  resettle() {
+    if (this.turning) return
+    this.sheetBox = this.contentBox = this.boxFor(this.sheet)
+    Object.assign(this.sheet.style, { left: `${this.contentBox[0]}px`, top: `${this.contentBox[1]}px` })
+    this.apply()
   }
 
   measure(name) {

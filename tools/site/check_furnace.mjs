@@ -1,6 +1,7 @@
 // 卡兹戴尔城界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'furnace',
@@ -39,7 +40,7 @@ export const org = {
   withoutWebgl: `v => v.paper === null && getComputedStyle(document.querySelector('.furnace .file:not(.draft)')).visibility === 'visible'`,
   /** 强度 1 的线，露在两个头像外面的够不够长；档案正文不小于 14 */
   windowMore: `(v, wrong, name) => {
-    const small = [...document.querySelectorAll('.furnace .file:not(.draft) :is(.list b, .list span, .who p)')].find(e => parseFloat(getComputedStyle(e).fontSize) < 14); if (small) wrong.push(name + '的正文小于 14')
+    const small = [...document.querySelectorAll('.furnace .file:not(.draft) :is(.list b, .list a span, .story p, .basics dd, .who p)')].find(e => parseFloat(getComputedStyle(e).fontSize) < 14); if (small) wrong.push(name + '的正文小于 14')
     v.show({ person: name }, { instant: true }); for (const t of v.tie) if (!t.button.hidden && t.strength === 1 && t.lines[1].getTotalLength() < 44) wrong.push(name + '：' + t.a + '和' + t.b + '的粗线只露出 ' + Math.round(t.lines[1].getTotalLength()))
     v.show({ person: name, file: true }, { instant: true })
   }`,
@@ -47,6 +48,7 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '魔王', back: 'W' }),
   async '卡兹戴尔城（特有）：生死三处、没有去处的人、连点三个人'(open, report) {
     const t = toolsFor(org)
     const { VIEW, plan } = t
