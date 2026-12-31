@@ -8,6 +8,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { mix, Run, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { pointOn } from '../../js/wires.js'
 import { Burn } from './burn.js'
 import { Burning } from './closing.js'
@@ -49,6 +50,8 @@ const show = (element, opacity) => {
   element.style.visibility = opacity > .002 ? 'visible' : 'hidden'
 }
 
+const BIOS = await loadBios('afterglow')      // 每个人的介绍，见 docs/人物档案/做法.md
+
 export const mount = options => new Afterglow(options)
 
 class Afterglow {
@@ -59,6 +62,7 @@ class Afterglow {
     this.person = null
     this.file = false
     this.content = null                // 人物页上现在写的是谁
+    this.reading = null                // 这个人读到哪了（story.js 记着的那一份）
     this.peek = null                   // 全图里指着谁
     this.frame = 0
     this.lastTime = 0
@@ -248,8 +252,10 @@ class Afterglow {
     }
     if (file) {
       if (this.burn.value === 0) {
-        if (this.content !== person) this.write(person)
-        this.part.list.scrollTop = 0
+        // 趁空写好的那一份直接用；展开没展开和该有的样子对不上，才重写
+        if (this.content === person) this.reading = readingOf('afterglow', person, false)
+        if (this.content !== person || this.part.opened !== this.reading.open) this.write(person)
+        else this.part.list.scrollTop = this.reading.top
         this.read.set(1)
       }
       this.burn.to(1)
@@ -396,6 +402,8 @@ class Afterglow {
 
   write(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    if (this.content !== name) this.reading = readingOf('afterglow', name, false)
     const row = (other, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(other, { small: true, ours: nation === undefined }), make('b', { textContent: other.name }), make('span', { textContent: tie.summary }), ...(nation === undefined ? [] : [make('i', { textContent: nation })]), arrow()))
     const inside = this.tiesOf(name).sort((x, y) => x.strength - y.strength).map(tie => {
@@ -405,7 +413,16 @@ class Afterglow {
     const beyond = this.data.outside.filter(tie => tie.a === name).map(tie =>
       row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
     const clef = className => draw('svg', { viewBox: REPEAT.viewBox.join(' '), class: `repeat ${className}`, 'aria-hidden': 'true' }, draw('path', { d: REPEAT.d }))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    // 介绍在前，关系接在下面，同一个盒子里滚；关系多的先列最要紧的
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const view = this
+    const read = { get open() { return view.reading.open }, set open(open) { view.reading.open = open } }
+    const fold = foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => { this.part.opened = true; this.arrange() } })
+    const facts = factsOf(bio)
+    const story = bio && storyOf(bio, this.data, BIOS._words)
+    for (const title of story?.querySelectorAll('h3') ?? []) title.classList.toggle('named', title.textContent.startsWith('《'))
+    const inner = make('div', { className: 'inner' }, ...(facts ? [facts] : []), ...(story ? [story] : []), make('div', { className: 'rows' }, ...groups), ...(fold ? [fold] : []))
+    const list = make('div', { className: 'list', tabIndex: bio ? 0 : -1, role: bio ? 'region' : null, ariaLabel: bio ? `${me.full}的档案` : null }, inner)
     const step = (way, d) => {
       const button = make('button', { className: `more ${way < 0 ? 'up' : 'down'}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, chevron(d, [16, 16], ''))
       button.addEventListener('click', () => list.scrollBy({ top: way * list.clientHeight * .6, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -415,10 +432,9 @@ class Afterglow {
       make('div', { className: 'staff', ariaHidden: 'true' }, make('div', { className: 'lines' }), clef('first'), clef('last')),
       make('div', { className: 'who' }, make('div', { className: 'portrait' }, this.hex(me)), this.title(me), make('p', { className: 'why', textContent: me.why }), ...(me.fate ? [make('p', { className: 'fate', textContent: me.fate })] : [])),
       make('div', { className: 'scroll' }, list, step(-1, 'M4 10l4-4 4 4'), step(1, 'M4 6l4 4 4-4')))
-    this.part = { list, portrait: this.sheet.querySelector('.portrait'), staff: this.sheet.querySelector('.lines'), first: this.sheet.querySelector('.first'), last: this.sheet.querySelector('.last'), name: this.sheet.querySelector('h2'), why: [...this.sheet.querySelectorAll('.who p')], rows: [...list.querySelectorAll('li')] }
-    list.addEventListener('scroll', () => this.markMore(), { passive: true })
+    this.part = { list, portrait: this.sheet.querySelector('.portrait'), staff: this.sheet.querySelector('.lines'), first: this.sheet.querySelector('.first'), last: this.sheet.querySelector('.last'), name: this.sheet.querySelector('h2'), why: [...this.sheet.querySelectorAll('.who p')], rows: [...(facts ? [facts] : []), ...(story?.children ?? []), ...list.querySelectorAll('li'), ...(fold ? [fold] : [])], inner, opened: this.reading.open, top: this.reading.top }
+    list.addEventListener('scroll', () => { if (this.part.list === list) this.reading.top = list.scrollTop; this.markMore() }, { passive: true })
     this.content = name
-    this.rowsNumber = [inside.length + beyond.length, beyond.length, Boolean(me.fate)]
     this.shade.style.backgroundImage = `url("${picture(`shade-${SHADES[name] ?? 'stand'}`)}")`
     if (this.layout) this.arrange()
   }
@@ -440,24 +456,33 @@ class Afterglow {
   arrange() {
     const { layout, sheet, part } = this
     const nav = this.navBox
-    const page = this.paper = pageFor(layout, nav, ...this.rowsNumber)
-    const [left, top] = [page.box.left, page.box.top]
-    place(sheet, { left, top, width: page.box.right - left, height: page.box.bottom - top })
+    // 先定多宽，量出字有多高，再定多高、往下落多少
+    let page = pageFor(layout, nav)
+    const [left, right] = [page.box.left, page.box.right]
+    sheet.style.width = `${right - left}px`
     const set = (name, value) => sheet.style.setProperty(name, `${value}px`)
+    set('--read', page.read)
+    set('--text', page.list.left - left)
+    set('--px', page.portrait.x - left)
+    set('--r', page.portrait.r)
+    set('--wide', page.list.width)
+    const scroll = sheet.querySelector('.scroll')
+    scroll.style.width = `${page.list.width}px`
+    const [why, fate] = part.why.map(line => line.offsetHeight)
+    page = this.paper = pageFor(layout, nav, why + (fate ? fate + 2 : 0), part.inner.offsetHeight)
+    const { top } = page.box
+    place(sheet, { left, top, width: right - left, height: page.box.bottom - top })
     const { staff, portrait, list } = page
     set('--name', staff.name)
     set('--staff', staff.y - top)
     set('--gauge', staff.name * .27)
     set('--why', page.why - top)
-    set('--row', page.row)
-    set('--gap', page.gap)
-    set('--text', list.left - left)
-    set('--r', portrait.r)
-    set('--px', portrait.x - left)
+    set('--fate', page.why - top + why + 2)
     set('--py', portrait.y - top)
-    Object.assign(sheet.querySelector('.scroll').style, { left: `${list.left - left}px`, top: `${list.top - top}px`, width: `${list.width}px`, height: `${list.height}px` })
+    Object.assign(scroll.style, { left: `${list.left - left}px`, top: `${list.top - top}px`, width: `${list.width}px`, height: `${list.height}px` })
     part.name.style.maxWidth = `${(layout.mode === 'tall' ? page.box.right : portrait.x - portrait.r - 12 * page.k) - left - 48 * page.k}px`
-    sheet.toggleAttribute('data-few', page.few)
+    if (part.top !== null) part.list.scrollTop = part.top          // 刚写好的：停在上回读到的地方
+    part.top = null
     this.markMore()
     // 焦边、左下烧掉的一块、影子
     if (!this.flame) {
@@ -727,7 +752,8 @@ class Afterglow {
     part.name.style.setProperty('--cool', Math.min(smooth(.62, .82, burnt), turning ? smooth(.08, .3, read) : 1).toFixed(3))
     for (const line of part.why) line.style.opacity = at(.62, .16, .06).toFixed(3)
     part.rows.forEach((row, i) => {
-      const seen = at(.62 + i * .024, .16, .08 + i * .018)
+      const late = Math.min(i, 13)                               // 一屏以外的不用再排，跟着最后一行一起出
+      const seen = at(.62 + late * .024, .16, .08 + late * .018)
       row.style.opacity = seen.toFixed(3)
       row.style.transform = seen < 1 ? `translateY(${((1 - seen) * 8).toFixed(1)}px)` : ''
     })

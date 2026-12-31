@@ -83,34 +83,55 @@
 .afterglow .file h2 { position: absolute; left: calc(var(--gauge) * 2.7); top: calc(var(--staff) - var(--name) * .72); margin: 0; font-size: var(--name); line-height: 1.4; font-weight: 900; white-space: nowrap; text-wrap-style: balance; outline: none; color: color-mix(in srgb, #c8341f, #ece6df calc(var(--cool, 1) * 100%)); text-shadow: 0 2px 10px rgb(24 4 5 / .7); }
 .afterglow .file h2:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
 .afterglow .file small { margin-left: .5em; font-size: max(15px, .34em); font-weight: 700; color: color-mix(in srgb, #c8341f, var(--soft) calc(var(--cool, 1) * 100%)); }
-.afterglow .who p { position: absolute; left: var(--text); top: var(--why); margin: 0; font-size: clamp(15px, calc(var(--u) * 16px), 16px); line-height: 1.5; text-wrap: pretty; max-width: calc(var(--px) - var(--r) - var(--text)); }
-.afterglow .who p.fate { top: calc(var(--why) + 26px); color: var(--soft); }
-.afterglow[data-mode="tall"] .who p { max-width: none; }
+.afterglow .who p { position: absolute; left: var(--text); top: var(--why); margin: 0; font-size: var(--read); line-height: 1.5; text-wrap: pretty; max-width: calc(var(--px) - var(--r) - var(--text)); }
+.afterglow .who p.fate { top: var(--fate); color: var(--soft); }
+.afterglow[data-mode="tall"] .who p { max-width: var(--wide); }
 .afterglow .portrait { position: absolute; left: calc(var(--px) - var(--r) * .866); top: calc(var(--py) - var(--r)); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); transform-origin: center; will-change: transform; }
 .afterglow .portrait .hex { width: 100%; height: 100%; overflow: visible; }
 .afterglow .portrait .rim { stroke-width: 2.4; }
 
-.afterglow .scroll { position: absolute; }
-.afterglow .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); display: grid; grid-template-columns: 28px max-content minmax(0, 1fr) auto 12px; align-content: start; column-gap: 14px; }
+.afterglow .scroll { position: absolute; container-type: inline-size; }
+.afterglow .scroll:has(.list:focus-visible) { outline: 2px solid var(--ink); outline-offset: 8px; }
+.afterglow .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
 .afterglow .list::-webkit-scrollbar { display: none; }
 .afterglow .list[data-more-above] { --above: 40px; }
 .afterglow .list[data-more-below] { --below: 56px; }
-.afterglow .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
-.afterglow .list ul { margin: 0; padding: 0; list-style: none; }
-.afterglow .list .beyond { margin-top: var(--gap); }
-.afterglow .list li { border-bottom: .5px solid rgb(239 227 210 / .24); }
-.afterglow .list a { align-items: center; min-height: var(--row); outline: 2px solid transparent; outline-offset: -2px; }
+
+/* 介绍：红纸上的宋体。标题最亮，正文退一点；书名号没有半宽的，自己往左挪 */
+.afterglow .story { font-size: var(--read); --story-text: #ddcdbb; }
+.afterglow .story h3 { font-weight: 900; }
+.afterglow .story .named { text-indent: -.42em; }
+.afterglow .story blockquote { font-size: calc(var(--read) * 1.25); font-weight: 700; }
+.afterglow .basics { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 16px; margin-bottom: 32px; font-size: calc(var(--read) - 2px); --soft-text: #c3a994; }
+
+.afterglow .rows { display: grid; grid-template-columns: 28px max-content minmax(0, 1fr) auto 12px; column-gap: 14px; }
+.afterglow .rows :is(ul, li:not([hidden=""]), a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.afterglow .rows ul { margin: 0; padding: 0; list-style: none; }
+.afterglow .rows ul:not(.empty) + .beyond { margin-top: 20px; }
+.afterglow .rows a { align-items: center; min-height: 44px; outline: 2px solid transparent; outline-offset: -2px; }
 .afterglow .list .hex { width: 26px; height: 30px; overflow: visible; }
 .afterglow .list .rim { stroke-width: 5; }
-.afterglow .list b { min-width: 5em; font-size: max(14px, calc(var(--u) * 16px)); font-weight: 400; white-space: nowrap; }
-.afterglow .list .strong b { font-weight: 900; }
-.afterglow .list span { font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.4; text-wrap: pretty; }
-.afterglow .list i { grid-column: 4; font-size: max(13px, calc(var(--u) * 14px)); color: var(--soft); white-space: nowrap; }
-.afterglow .list .arrow { grid-column: 5; color: rgb(239 227 210 / .6); }
-.afterglow [data-few] .list :is(b, span) { font-size: max(16px, calc(var(--u) * 18px)); }
-.afterglow .list a:hover { background: rgb(20 4 5 / .42); }
-.afterglow .list a:hover .arrow { color: var(--copper-soft); }
-.afterglow .list a:focus-visible { outline-color: var(--ink); }
+.afterglow .rows :is(b, span, i), .afterglow .unfold { font-size: calc(var(--read) - 2px); line-height: 1.4; }
+.afterglow .rows b { min-width: 5em; font-weight: 400; white-space: nowrap; }
+.afterglow .rows .strong b { font-weight: 900; }
+.afterglow .rows span { text-wrap: pretty; }
+.afterglow .rows i { grid-column: 4; justify-self: end; color: var(--soft); white-space: nowrap; }
+.afterglow .list .arrow { color: rgb(239 227 210 / .6); }
+.afterglow .rows .arrow { grid-column: 5; }
+.afterglow .unfold { margin-top: 4px; padding-right: 2px; }          /* 箭头转了向，比原来宽一点 */
+.afterglow .unfold .faces { position: static; flex: 1; }
+.afterglow .rows a:hover, .afterglow .unfold:hover { background: rgb(20 4 5 / .42); }
+.afterglow :is(.rows a, .unfold):hover .arrow { color: var(--copper-soft); }
+.afterglow :is(.rows a, .unfold):focus-visible { outline-color: var(--ink); }
+/* 窄窗口一行放不下：名字一行，概括另起一行 */
+@container (max-width: 480px) {
+  .afterglow .basics { grid-template-columns: 1fr 1fr; }
+  .afterglow .rows b { min-width: 0; }
+  .afterglow .rows a { align-content: center; row-gap: 2px; padding: 6px 0; }
+  .afterglow .rows .hex { grid-row: 1 / 3; }
+  .afterglow .rows span { grid-area: 2 / 2 / 3 / 5; }
+  .afterglow .rows .arrow { grid-row: 1 / 3; }
+}
 
 .afterglow .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #1a0809; color: var(--ink); box-shadow: 0 3px 10px rgb(0 0 0 / .45); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
 .afterglow .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -119,7 +140,7 @@
 .afterglow .list[data-more-above] ~ .up, .afterglow .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
 
 /* Safari 的 pretty 会把中文每一行都排短，退回普通折行（和 site/style.css 里同一条） */
-@supports (hanging-punctuation: first) { .afterglow :is(.who p, .list span, .say span) { text-wrap: wrap; } }
+@supports (hanging-punctuation: first) { .afterglow :is(.who p, .rows span, .say span) { text-wrap: wrap; } }
 @media (prefers-reduced-motion: reduce) { .afterglow :is(.say, .say.shown, .more) { transition: none; } }
 @media (prefers-reduced-motion: no-preference) {
   .afterglow .leave { transition: opacity .18s; }

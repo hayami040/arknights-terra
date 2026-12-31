@@ -34,32 +34,32 @@ export function hitsOf(curve, others) {
 }
 
 /**
- * 人物页。nav 是两个按钮占的框 [左, 上, 右, 下]，rows 有几行，beyond 有没有以外的人，fate 有没有写结局那一行。
- * 只有三行以内的人：谱线放到官方人物页那个高度（画面三成多），整组往下落，行也松一点，不挤在顶上
+ * 人物页。nav 是两个按钮占的框 [左, 上, 右, 下]，said 名字下面那一两行字多高，content 介绍和关系一共多高（还没量就不写）。
+ * 字少、一屏放得下还有富余的：谱线往下落，整组不挤在顶上；字多的到底为止，在里面滚。
+ * 手机那么窄的窗口：火退到边上，头像收小，字才排得开
  */
-export function pageFor({ width, height, mode, u }, nav, rows, beyond, fate) {
+export function pageFor({ width, height, mode, u }, nav, said = 24, content = Infinity) {
   const tall = mode === 'tall'
+  const small = tall && width < 560
   const k = Math.max(.72, u)
-  const few = rows <= 3
-  const drop = few ? height * (tall ? .12 : .17) : 0
-  const left = tall ? 92 * k : Math.max(236 * k, nav[2] + 60)                    // 单子的左边：让开烧掉的那块
-  const [start, end] = [tall ? 72 * k : left - 60 * k, width - (tall ? 54 : 128) * k]
-  const staff = { left: start, right: end, y: (tall ? 250 : 128) * k + drop, name: (tall ? 50 : 64) * k }
-  const portrait = { r: (tall ? 88 : 112) * k, x: end - (tall ? 116 : 164) * k, y: (tall ? 116 : 232) * k + drop }
-  const why = staff.y + staff.name * .54 + 14 * k
-  const top = why + (few ? 64 : 48) * k + (fate ? 26 : 0)
+  const read = Math.round(16 * Math.min(1.25, Math.max(1, u)))                 // 正文字号取整数，不然一行会少排一个字
   const bottom = tall ? nav[1] - 84 : height - 32 * k
-  const gap = beyond ? 20 : 0
-  const row = Math.min(few ? 60 : 46, Math.max(tall ? 40 : 34, (bottom - top - gap - 2) / Math.max(1, rows) - 1))
-  const wide = tall ? end - left - 8 * k : Math.min(720 * k, portrait.x - portrait.r - 40 * k - left)
+  const head = (small ? 190 : tall ? 250 : 128) * k + (tall ? 50 : 64) * k * .54 + 14 * k + said + 32 * k          // 名字、谱线、那一行字占的
+  const drop = Math.min(height * (tall ? .12 : .17), Math.max(0, bottom - head - content) / 2)
+  const left = small ? 40 : tall ? 92 * k : Math.max(236 * k, nav[2] + 60)                    // 单子的左边：让开烧掉的那块
+  const [start, end] = [small ? 28 : tall ? 72 * k : left - 60 * k, width - (small ? 28 : (tall ? 54 : 128) * k)]
+  const staff = { left: start, right: end, y: (small ? 190 : tall ? 250 : 128) * k + drop, name: (tall ? 50 : 64) * k }
+  const portrait = { r: (small ? 68 : tall ? 88 : 112) * k, x: end - (small ? 80 : tall ? 116 : 164) * k, y: (small ? 88 : tall ? 116 : 232) * k + drop }
+  const why = staff.y + staff.name * .54 + 14 * k
+  const top = why + said + 32 * k
+  const wide = small ? width - left * 2 : Math.min(read * 38, tall ? end - left - 8 * k : portrait.x - portrait.r - 40 * k - left)
   return {
-    staff, portrait, why, row, gap,
-    list: { left, top, width: wide, height: Math.min(bottom - top, (row + 1) * rows + gap + 2) },
+    staff, portrait, why, read,
+    list: { left, top, width: wide, height: Math.min(bottom - top, content) },
     box: { left: start, top: tall ? 24 * k : staff.y - staff.name, right: end, bottom },
     shade: tall || height < 560 ? null : { x: portrait.x, top: portrait.y + portrait.r + 28 * k, bottom: height - 40 * k },
-    edges: [Math.max(width * (tall ? .034 : .055), 40), width - Math.max(width * (tall ? .034 : .055), 40)],
+    edges: small ? [16, width - 16] : [Math.max(width * (tall ? .034 : .055), 40), width - Math.max(width * (tall ? .034 : .055), 40)],
     corner: { width: (nav[2] + 26) / 222 * 360, height: (height - nav[1] + 34) / 152 * 260 },
-    few,
     k,
   }
 }

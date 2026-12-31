@@ -1,6 +1,7 @@
 // 夕照区界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写夕照区是谁、画面上的东西怎么找，和它自己特有的几样。
 import { sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'afterglow',
@@ -9,7 +10,7 @@ export const org = {
   ties: 13,
   hero: '黑键',
   partner: '车尔尼',
-  other: '白垩',
+  other: '格特鲁德',          // 要在两人的单子里都先列出来，没被收进“另外几人”
   quiet: '芙蓉',
   touch: ['车尔尼', '白垩'],
   limits: { open: .08, burn: .1, night: .16, read: .28 },
@@ -47,6 +48,7 @@ const { VIEW, HOME, at, open: near, enter, still, show } = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '车尔尼', back: '黑键' }),
 
   async '夕照区（特有）：十三根弦一开始就在，点人只剩他的，回来又都在'(open, report) {
     const page = await near(open)
