@@ -1,12 +1,12 @@
 // 黑钢国际：巴伦基地里的训练靶场。梁上吊着八块红边钢牌，一块一个人，红缆是他们之间全部的关系；再点一次，他的工牌从上面放下来。
-// 三层怎么换、每样东西往哪走、键盘焦点在这里；摆在哪看 layout.js，缆看 cables.js，网点看 dots.js，标志看 logos.js。设计卡在 docs/次级势力/黑钢国际/设计卡.md
+// 三层怎么换、每样东西往哪走、键盘焦点在这里；摆在哪看 layout.js，缆看 cables.js，标志看 logos.js。设计卡在 docs/次级势力/黑钢国际/设计卡.md
 
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { piece, pointOn } from '../../js/wires.js'
 import { Cables } from './cables.js'
-import { Dots } from './dots.js'
 import { HALF, layoutOf, POINT } from './layout.js'
 import { MARK, WORD } from './logos.js'
 
@@ -16,7 +16,8 @@ const HOVER_OPEN = 110                 // 停一会儿才算指到，路过不�
 const HOVER_CLOSE = 160
 const FROM = '杰西卡'                   // 开场时红线从她往外长：八个人里线最多
 const SEATS = ['香草', '芙兰卡', '雷蛇', '杏仁', '杰西卡', '克里夫', '卡尔（黑钢）', '寻澜']          // 牌子的图按 plan.json 里的次序编号
-const FEW = 6                          // 关系不超过这么多行，工牌用松的一档
+const LEAD = .40                       // 工牌露面之前那一段：只把靶场压暗
+const FEW = 6                          // 关系不超过这么多行，工牌上的头像用大的一档
 
 const img = name => new URL(`img/${name}`, import.meta.url).href
 const make = (tag, props = {}, ...children) => {
@@ -31,11 +32,13 @@ const draw = (tag, attributes = {}, ...children) => {
   return element
 }
 const logo = ({ viewBox, d }, name) => draw('svg', { viewBox: viewBox.join(' '), class: name, 'aria-hidden': 'true' }, draw('path', { d, 'fill-rule': 'evenodd' }))
-const arrow = d => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d }))
+const arrow = d => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d }))
 const LEFT = 'M10 3 5 8l5 5'
 const RIGHT = 'M6 4l4 4-4 4'
 const HEX = hexagon([0, 0, 100, 115.47])
 const INNER = hexagon([3, 3.46, 97, 112.01])
+
+const BIOS = await loadBios('blacksteel')
 
 export const mount = options => new View(options)
 
@@ -48,9 +51,7 @@ class View {
     this.frame = 0                     // 不是 0 就是还在动：外面和自测靠它知道停稳了没有
     this.lastTime = 0
     this.open = new Run(0, 1.1, .45)   // 开场：全黑、亮灯、名字、红线
-    this.filed = new Run(0, 1.1, .45)  // 工牌放下来
-    this.spark = new Run(1, .46)       // 打开那一下的网点，走完就是 1
-    this.keep = new Spring(1, 22)      // 网点没走完就反悔：往回缩
+    this.filed = new Run(0, 1.1, .45)  // 工牌放下来；露面之前那一段走得快一倍，见 tick()
     this.slide = new Run(1, .30)       // 工牌里换人
     this.dim = new Spring(0, 11)       // 灯调暗
     this.tilt = new Spring(0, 7)       // 工牌朝鼠标那边偏一点：套子上的倒影、防伪贴的颜色跟着走
@@ -71,7 +72,6 @@ class View {
       this.plates = make('div', { className: 'plates' }),
       this.night = layer('night'),
       this.veil = layer('veil'),
-      this.canvas = make('canvas', { className: 'dots', ariaHidden: 'true' }),
       this.desk = make('div', { className: 'desk' }, this.sheet = make('article', { className: 'hang file' })),
       this.say = make('p', { className: 'say', ariaHidden: 'true' }, make('b'), make('span')),
       this.brand = make('h1', { className: 'brand', tabIndex: -1, textContent: data.name }),
@@ -107,17 +107,7 @@ class View {
       const forward = (steps.get(tie.a) ?? 9) <= (steps.get(tie.b) ?? 9)
       return { ...tie, button, hit, step: Math.min(2, step), forward, mine: false, shown: [0, 0], lit: new Spring(0, 9), pale: new Spring(0, 12), hot: new Spring(1, 18), aimed: new Spring(0, 18), hum: new Run(1, .95) }
     })
-    this.dots = null
-    const idle = window.requestIdleCallback ?? (run => setTimeout(run, 60))
-    idle(() => this.prepare(), { timeout: 1500 })
     this.listen()
-  }
-
-  /** 网点那段要编译，费时：趁空做，不挡着进来。没做好就打开工牌，这一下省掉 */
-  prepare() {
-    if (this.gone || this.reducedMotion.matches) return
-    try { this.dots = Dots.on(this.canvas) } catch (error) { console.warn('网点画不了，打开工牌时省掉', error) }
-    if (this.size) this.dots?.resize(...this.size, this.sharp)
   }
 
   /** 六边形头像；没有官方头像的自己人用黑钢的徽记，外面的人用一枚空的六边形 */
@@ -147,11 +137,6 @@ class View {
     if (this.file) this.fill(before.file && before.person !== this.person && !still)
     const mine = this.person ? this.tiesOf(this.person) : []
     const near = new Set([this.person, ...mine.flatMap(tie => [tie.a, tie.b])])
-    if (this.file && !before.file && !still) {
-      if (this.filed.value < .05) this.spark.set(0)
-      this.spark.to(1)
-      this.keep.set(1)
-    } else if (!this.file && !this.spark.still) this.keep.to(0)
     this.filed.to(this.file ? 1 : 0)
     this.dim.to(this.person ? 1 : 0)
     for (const [name, plate] of this.plate) {
@@ -189,8 +174,6 @@ class View {
   /** 不演，直接到头 */
   finish() {
     for (const part of [this.filed, this.slide, ...this.springs]) part.set(part.target)
-    this.spark.set(1)
-    this.keep.set(1)
     for (const tie of this.tie) tie.hum.set(1)
     this.dropGhost()
   }
@@ -217,7 +200,6 @@ class View {
 
   resize(width, height, sharp = 1) {
     this.size = [width, height]
-    this.sharp = sharp
     this.layout = layoutOf(width, height, this.data.ties)
     const { tall, u, at, bonds } = this.layout
     const { root } = this
@@ -248,7 +230,6 @@ class View {
       tie.thick = (tie.strength === 1 ? Math.max(4.4, 5.4 * u) : Math.max(2.4, 2.9 * u))
     }
     this.drawnAs = ''                    // 尺寸变了，缆要重画
-    this.dots?.resize(width, height, sharp)
     if (this.file || this.sheet.childElementCount) this.settleSheet()
     this.apply()
   }
@@ -257,7 +238,6 @@ class View {
     this.gone = true
     cancelAnimationFrame(this.frame)
     clearTimeout(this.timer)
-    this.dots?.destroy()
   }
 
   // ---------- 量 ----------
@@ -337,36 +317,45 @@ class View {
     const name = make('h2', { tabIndex: -1 }, make('span', { textContent: me.short ?? me.name }))
     name.setAttribute('aria-label', me.full)
     if (me.full !== me.name) name.append(make('small', { textContent: me.full }))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    // 整张卡面从头像到最后一行关系一起滚：红条下面全归正文，读起来不局促
+    const bio = BIOS[me.name]
+    const read = readingOf('blacksteel', me.name, false)
+    const part = (name_, ...children) => make('div', { className: name_ }, ...children)
+    const deco = (name_, ...children) => make('div', { className: name_, ariaHidden: 'true' }, ...children)
+    const facts = factsOf(bio)
+    const lists = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups: lists, arrow: arrow(RIGHT), opened: () => this.edges() })
+    // 部门名里手打的空格去掉，间距交给浏览器自己留。这行不用 p：自测和读屏找一句话介绍都认 .who p 的第一句
+    const list = make('div', { className: 'list', role: 'region', ariaLabel: `${me.full}的档案`, tabIndex: 0 },
+      part('who', this.hex(me, true), part('text', name, part('unit', me.unit.replace(/([一-鿿]) (?=[A-Z])/g, '$1')), make('p', { className: 'why', textContent: me.why })), ...(facts ? [facts] : []), deco('foil')),
+      ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...lists, ...(fold ? [fold] : []))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, arrow(side === 'down' ? 'M3 6l5 5 5-5' : 'M3 10l5-5 5 5'))
       button.addEventListener('click', () => list.scrollBy({ top: list.clientHeight * (side === 'down' ? .6 : -.6), behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
       return button
     }
-    const part = (name_, ...children) => make('div', { className: name_ }, ...children)
-    const deco = (name_, ...children) => make('div', { className: name_, ariaHidden: 'true' }, ...children)
     this.list = list
     this.sheet.classList.toggle('few', inside.length + beyond.length <= FEW)
+    this.sheet.classList.toggle('plain', !facts)
     this.sheet.classList.toggle('long', beyond.some(li => li.querySelector('b').textContent.length > 4))
     this.sheet.replaceChildren(
       deco('strap'), deco('webbing'),
-      this.card = part('card', deco('bar', logo(WORD, 'word')),
-        part('who', this.hex(me, true), part('text', name, make('p', { className: 'unit', textContent: me.unit }), make('p', { className: 'why', textContent: me.why }))),
-        part('scroll', list, more('up'), more('down')), deco('foil'), deco('shade_')),
+      this.card = part('card', deco('bar', logo(WORD, 'word')), part('scroll', list, more('up'), more('down')), deco('shade_')),
       deco('pouch'), deco('sheen'), deco('hole'), deco('clip'))
-    // 自测和读屏找介绍都认 .who p 的第一句：把部门那行放成别的标签
-    const unit = this.sheet.querySelector('.unit')
-    unit.replaceWith(make('div', { className: 'unit', textContent: me.unit }))
     this.name = name
-    this.rows = [this.sheet.querySelector('.hex'), ...this.sheet.querySelectorAll('.unit, .why, .list li, .more')]
-    list.addEventListener('scroll', () => this.edges(), { passive: true })
+    this.rows = [...this.sheet.querySelectorAll('.who > .hex, .unit, .why, .basics, .story > *, .list li, .unfold, .more.down')]
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; this.edges() }, { passive: true })
+    const { top } = read                 // 排版的时候浏览器可能先报一次滚动，把它盖掉
     if (this.size) this.settleSheet()
+    list.scrollTop = top
+    this.edges()
   }
 
   edges() {
     const { list } = this
     list.parentElement.toggleAttribute('data-more-above', list.scrollTop > 2)
     list.parentElement.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
+    list.parentElement.style.setProperty('--risen', Math.min(1, list.scrollTop / 64).toFixed(3))
   }
 
   /** 牌子跟着内容长短变：量出多高，再定吊多低 */
@@ -411,7 +400,7 @@ class View {
   // ---------- 每一帧 ----------
 
   get springs() {
-    return [this.dim, this.keep, this.tilt, ...[...this.plate.values()].flatMap(plate => [plate.pale, plate.chosen]), ...this.tie.flatMap(tie => [tie.lit, tie.pale, tie.hot, tie.aimed])]
+    return [this.dim, this.tilt, ...[...this.plate.values()].flatMap(plate => [plate.pale, plate.chosen]), ...this.tie.flatMap(tie => [tie.lit, tie.pale, tie.hot, tie.aimed])]
   }
 
   wake() {
@@ -421,8 +410,8 @@ class View {
   tick(time) {
     this.frame = 0
     const seconds = this.lastTime ? Math.min(LONGEST_FRAME, (time - this.lastTime) / 1000) : 1 / 60
-    const busy = [this.open, this.filed, this.spark, this.slide, ...this.tie.map(tie => tie.hum), ...this.springs].map(part => part.step(seconds)).some(Boolean)
-    if (this.spark.still && this.keep.target === 0) this.keep.set(1)
+    this.filed.there = this.filed.value < LEAD ? .55 : 1.1
+    const busy = [this.open, this.filed, this.slide, ...this.tie.map(tie => tie.hum), ...this.springs].map(part => part.step(seconds)).some(Boolean)
     if (this.slide.still) this.dropGhost()
     this.apply()
     this.lastTime = busy ? time : 0
@@ -470,17 +459,16 @@ class View {
 
   applyFile(filed) {
     const [, height] = this.size
-    const on = filed > .398             // 前面那一段只有网点
+    const on = filed > LEAD
     if (on !== this.fileOn) {
       this.fileOn = on
       this.desk.style.visibility = on ? 'visible' : 'hidden'
       if (on && this.waiting) this.focus()
     }
     this.veil.style.opacity = smooth(.08, .36, filed) * .6
-    if (this.dots) this.dots.draw(this.spark.value, this.person ? this.layout.at.get(this.person) : [0, 0], this.keep.value)
     if (!on) return
     // 落下来，先快后慢，绕着夹子晃一下
-    const down = settle((filed - .40) / .34)
+    const down = settle((filed - LEAD) / .34)
     const w = clamp01((filed - .56) / .44)
     const swing = Math.sin(w * Math.PI * 2.3) * (1 - w) ** 2 * 1.9
     const far = -(height + 64)            // 黄带的末端先进来，工牌在后

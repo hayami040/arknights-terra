@@ -1,5 +1,6 @@
 // 黑钢国际界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里写黑钢是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'blacksteel',
@@ -39,15 +40,18 @@ export const org = {
     const card = probe.boxOf(v.card)
     if (card[1] < 40 || innerHeight - card[3] < 90) wrong.push(name + '的工牌顶到边了，看不见夹子或黄带')
     const h = v.sheet.querySelector('.why'); if (h.scrollWidth > h.clientWidth + 1) wrong.push(name + '的介绍放不下')
-    for (const p of v.sheet.querySelectorAll('.list span')) if (p.scrollWidth > p.clientWidth + 1) wrong.push(name + '：“' + p.textContent + '”被截断')
+    for (const p of v.sheet.querySelectorAll('.list a span')) if (p.scrollWidth > p.clientWidth + 1) wrong.push(name + '：“' + p.textContent + '”被截断')
+    const foil = probe.boxOf(v.sheet.querySelector('.foil')), words = document.createRange()
+    for (const e of v.sheet.querySelectorAll('h2 > *, .unit, .why, .basics dd')) { words.selectNodeContents(e); if ([...words.getClientRects()].some(b => probe.hit([b.left, b.top, b.right, b.bottom], foil, 0))) wrong.push(name + '：镭射徽记压住“' + e.textContent + '”') }
   }`,
-  withoutWebgl: `v => v.dots === null && getComputedStyle(v.desk).visibility === 'visible'`,
+  withoutWebgl: `v => getComputedStyle(v.desk).visibility === 'visible'`,
 }
 
 const t = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '杰西卡', back: '杰西卡' }),          // 关系超过 6 条的只有她一个
   async '黑钢（特有）：首屏 11 条线全在、指得到，已故和离队写在名字下，动效用完收干净'(open, report) {
     const page = await t.open(open)
     await t.enter(page)
@@ -65,7 +69,7 @@ export const tests = {
     report('还没选人时，每条线也指得出那一句', !wrong.length, wrong.join('；'))
     await t.show(page, '克里夫', true); await t.still(page)
     await page.run(`probe.rows(${t.VIEW}).find(r => r.name === '杰西卡').link.click()`); await t.still(page)
-    report('换完人，旧的那张工牌拆掉了，网点收起来了', await page.run(`document.querySelectorAll('.blacksteel .hang').length === 1 && getComputedStyle(document.querySelector('.blacksteel .dots')).visibility === 'hidden'`))
+    report('换完人，旧的那张工牌拆掉了', await page.run(`document.querySelectorAll('.blacksteel .hang').length === 1`))
     report('页面没有报错', !page.problems.length, page.problems.join('；'))
   },
 }
