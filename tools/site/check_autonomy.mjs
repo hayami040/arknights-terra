@@ -1,5 +1,6 @@
 // 乌萨斯学生自治团界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'autonomy',
@@ -7,8 +8,8 @@ export const org = {
   people: 8,
   ties: 13,
   hero: '凛冬',
-  partner: '真理',
-  other: '早露',
+  partner: '苦艾',
+  other: '早露',          // 要在苦艾先列出来的那几行里，自己的关系又多到要收起
   quiet: '烈夏',
   touch: ['早露', '苦艾'],
   limits: { open: .13, filed: .08, side: .08, lift: .16 },
@@ -39,6 +40,7 @@ const t = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '凛冬', back: '真理' }),
 
   async '自治团（特有）：首屏十三根红线全在，粗细对，没有多的'(open, report) {
     const page = await t.open(open)

@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { FULL, SMALL } from './emblem.js'
 import { FIRE } from './fire.js'
@@ -40,6 +41,7 @@ const draw = (tag, attributes = {}, ...children) => {
   element.append(...children)
   return element
 }
+const onward = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M2 2l4 4-4 4' }))
 const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d: 'M10 3 5 8l5 5' }))
 const createImageBitmapOf = async image => { await image.decode(); return createImageBitmap(image) }
 const picture = name => Object.assign(new Image(), { src: art(name), decoding: 'async' })
@@ -50,6 +52,8 @@ const part = ([a, q, z], t0, t1) => {
   const at = (s, t) => [0, 1].map(i => (1 - s) * (1 - t) * a[i] + (s * (1 - t) + t * (1 - s)) * q[i] + s * t * z[i])
   return [at(t0, t0), at(t0, t1), at(t1, t1)]
 }
+
+const BIOS = await loadBios('autonomy')
 
 export const mount = options => new View(options)
 
@@ -277,12 +281,9 @@ class View {
     for (const page of this.leaving) page.element.remove()
     this.leaving = []
     if (this.page) {
-      const scroll = this.page.list.scrollTop
       const side = this.page.side
       this.page.element.remove()
-      this.page = Object.assign(this.write(this.page.person), { side })
-      this.page.list.scrollTop = scroll
-      this.edges(this.page)
+      this.page = Object.assign(this.write(this.page.person, true), { side })
     }
     this.apply()
   }
@@ -393,23 +394,27 @@ class View {
 
   // ---------- 档案 ----------
 
-  /** 写一份档案：左边一张是他，右边一张是他的全部关系 */
-  write(name) {
+  /** 写一份档案：左边一张是他和基础档案，右边一张是他的事，接着是他的关系。same：只是重排，还是同一份 */
+  write(name, same = false) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('autonomy', name, same)
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
-      this.hex(person, true), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), make('i', { textContent: nation ?? '' }), draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M2 2l4 4-4 4' }))))
+      this.hex(person, true), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), onward()))
     const inside = this.tiesOf(name).map(tie => {
       const other = this.people.get(tie.a === name ? tie.b : tie.a)
       return row(other, tie, this.href({ person: other.name, file: true }))
     })
     const beyond = this.data.outside.filter(tie => tie.a === name).sort((a, b) => a.strength - b.strength)
       .map(tie => row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const place = fileOut(this.layout, [inside.length, beyond.length])
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const lists = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const facts = factsOf(bio)
+    const rough = fileOut(this.layout)
+    const list = make('div', { className: 'list', role: 'region', ariaLabel: `${name}的档案`, tabIndex: 0 }, ...(facts && rough.phone ? [facts] : []), ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...lists)
     const more = make('button', { className: 'more', type: 'button', tabIndex: -1, ariaHidden: 'true', hidden: true }, draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16 }, draw('path', { d: 'M3 6l5 5 5-5' })))
-    const who = make('div', { className: 'who' }, make('h2', { textContent: name, tabIndex: -1 }), ...(me.real ? [make('b', {}, ...me.real.split(/(?<=·)/).flatMap((part, i) => (i ? [make('wbr'), part] : [part])))] : []), make('p', { textContent: me.why }))
+    const who = make('div', { className: 'who' }, make('h2', { textContent: name, tabIndex: -1 }), ...(me.real ? [make('b', {}, ...me.real.split(/(?<=·)/).flatMap((part, i) => (i ? [make('wbr'), part] : [part])))] : []), make('p', { textContent: me.why }), ...(facts && !rough.phone ? [facts] : []))
     const page = {
-      person: name, place, list, who, more,
+      person: name, list, who, more,
       card: make('div', { className: 'card' }, make('canvas'), who),
       sheet: make('div', { className: 'sheet' }, make('canvas'), list, more),
       hex: this.hex(me),
@@ -418,20 +423,28 @@ class View {
       going: null,
     }
     page.element = make('section', { className: 'page' }, page.card, page.sheet, page.hex, ...page.pins)
-    page.element.style.setProperty('--row', `${place.row}px`)
-    page.element.style.setProperty('--gap', `${place.gap}px`)
-    page.element.style.setProperty('--pad', `${place.pad}px`)
+    page.element.classList.toggle('phone', rough.phone)
+    for (const key of ['row', 'pad', 'side', 'text']) page.element.style.setProperty(`--${key}`, `${rough[key]}px`)
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups: lists, arrow: onward(), opened: () => this.edges(page) })
+    if (fold) list.append(fold)
     this.sheets.prepend(page.element)
+    // 先按纸的宽排一遍，量出字有多高，再定两张纸各多高
+    const lay = place => {
+      for (const part of ['card', 'sheet']) { const { left, top, width, height } = place[part]; Object.assign(page[part].style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px` }) }
+    }
+    lay(rough)
+    const place = page.place = fileOut(this.layout, { who: who.offsetHeight, want: list.scrollHeight })
+    lay(place)
     const { paper } = this.images
     const { u } = this.layout
     for (const [part, seed] of [['card', 141], ['sheet', 233]]) {
-      const { left, top, width, height } = place[part]
-      Object.assign(page[part].style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px` })
+      const { width, height } = place[part]
       if (paper?.ready) sheet(page[part].firstChild, { width, height, margin: 34 * u, ratio: this.wants.ratio, paper, seed: seed + ORDER.indexOf(name) * 17, u, shadow: .62 })
     }
     const { card, sheet: right } = place
     ;[[card.left + card.width * .5, card.top + 15 * u], [right.left + 18 * u, right.top + 13 * u], [right.left + right.width - 20 * u, right.top + 13 * u]].forEach(([x, y], i) => Object.assign(page.pins[i].style, { left: `${x}px`, top: `${y}px` }))
-    list.addEventListener('scroll', () => this.edges(page), { passive: true })
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { read.top = list.scrollTop; this.edges(page) }, { passive: true })
     more.addEventListener('click', () => list.scrollBy({ top: list.clientHeight * .6, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
     this.edges(page)
     return page
@@ -603,8 +616,16 @@ class View {
     const far = width - right.left + 60 * u
     page.sheet.style.transform = `translateX(${(1 - come + 1 - aside + away) * far}px)`
     page.who.style.opacity = words
-    const list = page.list.style
-    if (words < 1) { list.maskImage = `linear-gradient(#000, #000), url("${art('brush-edge')}")`; list.maskRepeat = 'no-repeat'; const at = mix(-60, 101, words); list.maskSize = `${Math.max(0, at)}% 100%, 60% 100%`; list.maskPosition = `0 0, ${at / .4}% 0` } else if (list.maskImage) list.maskImage = list.maskRepeat = list.maskSize = list.maskPosition = ''
+    const { list, more } = page
+    more.style.opacity = words
+    if (words < 1) {          // 几刷子把字刷出来；上下还有内容的那一边照样淡出，刷完才不会突然变一下
+      const [above, below] = ['above', 'below'].map(side => list.hasAttribute(`data-more-${side}`))
+      const at = mix(-60, 101, words)
+      Object.assign(list.style, {
+        maskImage: `linear-gradient(${above ? 'transparent 4px, #000 40px' : '#000 0'}, ${below ? '#000 calc(100% - 56px), transparent calc(100% - 4px)' : '#000 100%'}), linear-gradient(#000, #000), url("${art('brush-edge')}")`,
+        maskRepeat: 'no-repeat', maskComposite: 'intersect, add, add', maskSize: `100% 100%, ${Math.max(0, at)}% 100%, 60% 100%`, maskPosition: `0 0, 0 0, ${at / .4}% 0`,
+      })
+    } else if (list.style.maskImage) for (const key of ['maskImage', 'maskRepeat', 'maskComposite', 'maskSize', 'maskPosition']) list.style[key] = ''
     page.pins.forEach((pin, i) => {
       const press = Math.min(settle((filed - .75 - i * .03) / .16), page.side.value === 1 ? 1 : settle((beside - .62 - i * .02) / .12)) * (1 - smooth(0, .08, gone))
       pin.style.opacity = clamp01(press * 2)

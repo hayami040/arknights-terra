@@ -99,28 +99,53 @@
 .autonomy .file:not([inert]) .card, .autonomy .file:not([inert]) .sheet { pointer-events: auto; }
 .autonomy .page > .hex { position: absolute; left: 0; top: 0; width: 173.2px; height: 200px; will-change: transform; }
 .autonomy .who { position: absolute; left: calc(var(--u) * 28px); right: calc(var(--u) * 24px); top: calc(var(--u) * 250px); }
-.autonomy.tall .who { left: calc(var(--u) * 190px); right: calc(var(--u) * 30px); top: calc(var(--u) * 48px); }
+.autonomy.tall .who { left: calc(var(--u) * 196px); right: calc(var(--u) * 30px); top: 50%; translate: 0 -50%; }
 .autonomy h2 { margin: 0; outline: none; font-size: max(22px, calc(var(--u) * 28px)); font-weight: 700; line-height: 1.35; text-wrap: balance; overflow-wrap: anywhere; }
 .autonomy .who b { display: block; margin-top: 2px; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
 .autonomy .who p { margin: calc(var(--u) * 8px) 0 0; font-size: max(14px, calc(var(--u) * 15px)); line-height: 1.65; text-wrap: pretty; }
 @supports (hanging-punctuation: first) { .autonomy :is(p, li):lang(zh) { text-wrap: wrap; } }
 
-.autonomy .list { position: absolute; inset: var(--pad) calc(var(--pad) * 1.1); overflow: hidden auto; outline: none; scrollbar-width: none; }
+.autonomy .basics { --soft-text: var(--soft); margin-top: calc(var(--u) * 18px); font-size: max(14px, calc(var(--u) * 14px)); }
+
+/* 右边那张：他的事接着他的关系，一起滚 */
+.autonomy .sheet { container-type: inline-size; }
+.autonomy .list { position: absolute; inset: var(--pad) var(--side); display: grid; grid-template-columns: 26px minmax(4em, max-content) minmax(0, 1fr) auto 8px; column-gap: 12px; align-content: start; overflow: hidden auto; outline: none; scrollbar-width: none; overscroll-behavior: contain; }
 .autonomy .list::-webkit-scrollbar { display: none; }
+.autonomy .sheet:has(.list:focus-visible) { outline: 2px solid var(--ink); outline-offset: -12px; }
+.autonomy .list > * { grid-column: 1 / -1; }
+.autonomy .list .story { --story-text: #45403b; font-size: var(--text); }
+.autonomy .story blockquote { font-size: calc(var(--text) * 1.25); }
+.autonomy .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.autonomy .list li[hidden=""] { display: none; }
 .autonomy .list ul { margin: 0; padding: 0; list-style: none; }
-.autonomy .list ul + ul { margin-top: var(--gap); }
-.autonomy .list li { height: var(--row); box-sizing: border-box; }
-.autonomy .list li + li { border-top: .5px solid rgb(74 60 46 / .38); }
-.autonomy .list a { display: grid; grid-template-columns: 22px 9.2em minmax(0, 1fr) auto 8px; column-gap: 10px; align-items: center; height: 100%; outline: 2px solid transparent; outline-offset: -2px; font-size: max(14px, calc(var(--u) * 15px)); line-height: 1.4; white-space: nowrap; }
-.autonomy .list .hex { width: 22px; height: 25px; }
-.autonomy .list b { font-weight: 400; }
+.autonomy .list .beyond { margin-top: 16px; }
+.autonomy .list .empty { margin: 0; }
+.autonomy .list a { align-items: center; min-height: var(--row); outline: 2px solid transparent; outline-offset: -2px; font-size: max(14px, calc(var(--u) * 14px)); line-height: 1.45; }
+.autonomy .list .hex { width: 26px; height: 30px; }
+.autonomy .list b { font-weight: 400; white-space: nowrap; }
 .autonomy .list .strong b { font-weight: 600; }
-.autonomy .list span { overflow: hidden; text-overflow: ellipsis; }
-.autonomy .list i { color: var(--soft); }
-.autonomy .list .arrow { color: rgb(74 60 46 / .6); }
-.autonomy .list a:hover { background: rgb(255 252 244 / .55); }
-.autonomy .list a:hover .arrow { color: #9c1d1a; }
-.autonomy .list a:focus-visible, .autonomy h2:focus-visible { outline-color: #2a2726; }
+.autonomy .list a span { grid-column: 3; color: #45403b; text-wrap: pretty; }
+.autonomy .list i { grid-column: 4; color: var(--soft); white-space: nowrap; }
+.autonomy .list a .arrow { grid-column: 5; }
+.autonomy .list .arrow { color: rgb(74 60 46 / .7); }
+.autonomy .list .unfold { margin-top: 4px; font-size: max(14px, calc(var(--u) * 14px)); }
+.autonomy .unfold .faces { position: static; }          /* 墙上那一层人也叫 faces */
+.autonomy .unfold .arrow { margin: 0 2px 0 auto; }
+.autonomy .list :is(a, .unfold):hover { background: rgb(255 252 244 / .55); }
+.autonomy .list :is(a, .unfold):hover .arrow { color: #9c1d1a; }
+.autonomy .list :is(a, .unfold):focus-visible, .autonomy h2:focus-visible { outline-color: #2a2726; }
+@supports (hanging-punctuation: first) { .autonomy .list a span:lang(zh) { text-wrap: wrap; } }
+
+/* 竖窗：基础档案排成几列；手机上挪进纸里，一行关系写成两行 */
+.autonomy.tall .who .basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); column-gap: 16px; margin-top: 12px; }
+.autonomy .phone .who b, .autonomy .phone .who p { font-size: 14px; }
+.autonomy .phone .list .basics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 32px; }
+.autonomy .phone .list a { grid-template: auto auto / 26px minmax(0, 1fr) auto 8px; column-gap: 12px; padding: 8px 0; }
+.autonomy .phone .list a .hex { grid-row: 1 / 3; }
+.autonomy .phone .list a span { grid-area: 2 / 2 / 3 / 4; }
+.autonomy .phone .list a i { grid-area: 1 / 3; }
+.autonomy .phone .list a .arrow { grid-area: 1 / 4 / 3 / 5; }
+
 .autonomy .list[data-more-below] { mask-image: linear-gradient(#000 calc(100% - 56px), transparent calc(100% - 4px)); }
 .autonomy .list[data-more-above] { mask-image: linear-gradient(transparent 4px, #000 40px); }
 .autonomy .list[data-more-above][data-more-below] { mask-image: linear-gradient(transparent 4px, #000 40px, #000 calc(100% - 56px), transparent calc(100% - 4px)); }

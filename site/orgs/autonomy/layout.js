@@ -37,22 +37,32 @@ export function layOut(width, height) {
   }
 }
 
-/** 档案两张纸各多大、摆在哪。rows 是 [自己人几行, 外面的人几行] */
-export function fileOut({ width, height, tall, u, X, Y }, [near, far]) {
-  const row = Math.max(26, 31 * u)
-  const gap = near && far ? 20 * u : 0
-  const pad = 22 * u
-  const left = X(tall ? 24 : 48)
-  const card = tall ? [772 * u, 196 * u] : [330 * u, 448 * u]
-  const start = tall ? left : left + card[0] + 18 * u
-  const most = (tall ? 864 : 828) * u
-  const wide = tall ? 772 * u : Math.max(996 * u, Math.min(width - X(0) - 48 * u - start, 1100 * u))
-  const sheet = [near + far > 6 ? wide : Math.min(wide, 760 * u), Math.min((near + far) * row + gap + pad * 2, most)]
-  const top = tall ? Y(30) : sheet[1] > 600 * u ? (height - sheet[1]) / 2 : Y(150)
+/**
+ * 档案两张纸各多大、摆在哪。右边那张的宽跟着正文走，一行最多 38 个字；两张的高都是字有多高就多高，长的到顶，在纸里滚。
+ * who 是左边（竖窗在上面）的字有多高，want 是右边的字一共多高：先不写量一次，再写进来
+ */
+export function fileOut({ width, height, tall, u, Y }, { who = 0, want = 0 } = {}) {
+  const phone = tall && width < 600                     // 头像旁边放不下基础档案，挪到右边那张纸的最上面
+  const text = Math.max(16, Math.round(16 * u))         // 带小数会让一行少排一个字
+  const row = phone ? 0 : Math.max(36, 36 * u)
+  const pad = Math.max(24, 30 * u)
+  const side = phone ? 20 : Math.max(28, 46 * u)
+  const edge = phone ? 8 : tall ? 24 * u : 40 * u
+  const between = 18 * u
+  const most = width - edge * 2 - side * 2 - (tall ? 0 : 330 * u + between)
+  const column = Math.min(38, Math.floor(most / text)) * text
+  const paper = column + side * 2
+  const card = tall ? [paper, Math.max(150 * u + 24, who + 44 * u)] : [330 * u, Math.max(400 * u, 250 * u + who + 30 * u)]
+  const left = (width - (tall ? paper : card[0] + between + paper)) / 2
+  const highest = tall ? Math.max(12, Math.min(30 * u, height * .04)) : 36 * u
+  const top0 = tall ? highest + card[1] + between : highest
+  const lowest = tall ? height - Math.max(16, 22 * u) - 52 : height - highest          // 竖窗底下要留给两个退回按钮
+  const high = Math.min(want + pad * 2, lowest - top0)
+  const top = tall ? highest : Math.max(high, card[1]) > 600 * u ? Math.max(highest, (height - Math.max(high, card[1])) / 2) : Y(150)
   return {
-    row, gap, pad,
+    phone, text, row, pad, side,
     card: { left, top, width: card[0], height: card[1] },
-    sheet: { left: start, top: tall ? top + card[1] + 18 * u : top, width: sheet[0], height: sheet[1] },
+    sheet: { left: tall ? left : left + card[0] + between, top: tall ? top0 : top, width: paper, height: high },
     hex: tall ? { x: left + 96 * u, y: top + card[1] / 2, size: 150 * u } : { x: left + 28 * u + 103 * u * .866, y: top + 131 * u, size: 206 * u },
   }
 }
