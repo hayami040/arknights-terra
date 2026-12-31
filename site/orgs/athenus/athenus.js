@@ -6,6 +6,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { Disc } from './disc.js'
 import { drawFigure } from './emblems.js'
 import { layoutFor, listBox, SEATS, STAGE } from './layout.js'
@@ -63,6 +64,8 @@ function fit(w, h, [a, b, c, d]) {
   const g = (sx * dy2 - dx2 * sy) / under, k = (dx1 * sy - sx * dy1) / under
   return [(b[0] - a[0] + g * b[0]) / w, (d[0] - a[0] + k * d[0]) / h, a[0], (b[1] - a[1] + g * b[1]) / w, (d[1] - a[1] + k * d[1]) / h, a[1], g / w, k / h, 1]
 }
+
+const BIOS = await loadBios('athenus')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new Athenus(options)
 
@@ -342,8 +345,10 @@ class Athenus {
   // ---------- 背面写什么 ----------
 
   fill(name) {
-    const { data, sheet } = this
+    const { data, sheet, layout } = this
     const person = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('athenus', name, this.content === name)
     this.content = name
     this.take(name)
     const row = (other, tie, href, more) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
@@ -354,9 +359,10 @@ class Athenus {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    this.placeList(inside.length + beyond.length, beyond.length ? 2 : 1)
-    this.drawBehind(name, inside.length + beyond.length)
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    this.placeList()
+    this.drawBehind(name)
+    const lists = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${person.full}的档案` }, ...(bio ? [storyOf(bio, data, BIOS._words)] : []), ...lists)
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -364,34 +370,52 @@ class Athenus {
     }
     const heading = make('h2', { textContent: person.name, tabIndex: -1 })
     heading.setAttribute('aria-label', person.full)
-    sheet.replaceChildren(
-      make('div', { className: 'who' }, person.face ? this.hex(person, 'hex large') : make('img', { className: 'large', src: file(`img/clay/face-${SHARDS.indexOf(name)}.webp`), alt: '', draggable: false }), heading,
-        make('div', { className: 'facts' }, ...(person.full !== name ? [make('span', { textContent: person.full })] : []), make('span', { textContent: person.fate ?? person.role })), make('p', { textContent: person.why })),
-      make('div', { className: 'scroll' }, list, more('up'), more('down')))
+    const who = make('div', { className: 'who' }, person.face ? this.hex(person, 'hex large') : make('img', { className: 'large', src: file(`img/clay/face-${SHARDS.indexOf(name)}.webp`), alt: '', draggable: false }), heading,
+        make('div', { className: 'facts' }, ...(person.full !== name ? [make('span', { textContent: person.full })] : []), make('span', { textContent: person.fate ?? person.role })), make('p', { textContent: person.why }))
+    sheet.replaceChildren(who, make('div', { className: 'scroll' }, list, more('up'), more('down')))
+    // 基础档案写在中孔里，人往上让一点；孔太小写不下（手机）就排在介绍前面
+    const facts = factsOf(bio)
+    if (facts) {
+      who.append(facts)
+      who.classList.add('full')
+      if (layout?.phone || !this.within(facts)) { who.classList.remove('full'); list.prepend(facts) }
+    }
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    // 展开以后字变高，盒子跟着长
+    const fit = () => { this.placeList(); this.placeList(list.scrollHeight); mark() }
+    const rest = foldRows({ rows: [...inside, ...beyond], read, groups: lists, arrow: arrow(), opened: fit })
+    if (rest) list.append(rest)
+    fit()
+    list.scrollTop = read.top
     mark()
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
   }
 
-  /** 右边那一列字从哪到哪 */
-  placeList(rows, blocks) {
+  /** 这一块字的四个角都在中孔里 */
+  within(element) {
+    const { file } = this.layout ?? {}
+    if (!file) return true
+    const [half, low] = [element.offsetWidth / 2, element.offsetParent.offsetTop + element.offsetTop + element.offsetHeight - file.y]
+    return Math.hypot(half, low) < file.r * .217
+  }
+
+  /** 右边那一列字从哪到哪；want 是字有多高，不给就占满 */
+  placeList(want) {
     if (!this.layout) return
     const { width, height } = this.layout
-    const [left, top, right, bottom] = listBox(this.layout, rows, blocks)
+    const [left, top, right, bottom] = listBox(this.layout, want)
     for (const [name, value] of Object.entries({ '--left': left, '--right': width - right, '--top': top, '--bottom': height - bottom })) this.root.style.setProperty(name, `${value}px`)
   }
 
-  /** 陶背左下那幅黑像画。竖窗里画在列表底下，列表长得盖住它就不画 */
-  drawBehind(name, rows) {
+  /** 陶背左下那幅黑像画。竖窗里画在列表底下，列表到它的上沿为止 */
+  drawBehind(name) {
     const { disc, layout } = this
     if (!disc || !layout) return
-    const { file, art, u } = layout
-    const room = layout.mode === 'wide' || file.y + file.r * .272 + rows * file.row + 40 * u < file.y + art[1] * file.r
     drawFigure(name, this.drawing ??= document.createElement('canvas'))
-    disc.setArt(room ? this.drawing : null, art)
+    disc.setArt(this.drawing, layout.art)
   }
 
   // ---------- 窗口 ----------
@@ -401,6 +425,7 @@ class Athenus {
     const { root } = this
     const { u } = layout
     root.dataset.mode = layout.mode
+    root.toggleAttribute('data-phone', layout.phone)
     root.style.setProperty('--u', u)
     root.style.setProperty('--big', `${layout.fonts[0]}px`)
     root.style.setProperty('--small', `${layout.fonts[1]}px`)
@@ -422,7 +447,7 @@ class Athenus {
     }
     if (this.person) this.gather(new Set([this.person, ...this.tiesOf(this.person).flatMap(tie => [tie.a, tie.b])]))
     const { file } = layout
-    for (const [name, value] of Object.entries({ '--fx': file.x, '--fy': file.y, '--fr': file.r, '--row': file.row })) root.style.setProperty(name, `${value}px`)
+    for (const [name, value] of Object.entries({ '--fx': file.x, '--fy': file.y, '--fr': file.r, '--row': file.row, '--text': layout.text, '--note': layout.small })) root.style.setProperty(name, `${value}px`)
     this.disc?.resize(width, height, density)
     if (this.content) this.fill(this.content)
     if (this.person) this.take(this.person)

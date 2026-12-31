@@ -33,16 +33,19 @@ function nameBox({ x, y, r, side, shift }, name, role, [big, small], k) {
 }
 
 /**
- * 档案右边那一列字放在哪：rows 行、分成 blocks 段。宽窗里对着人像上下居中，上不碰断口，右边顺着陶片的弧收进来；
- * 竖窗排在孔底下。返回 [左, 上, 右, 下]
+ * 档案那一列字（介绍、关系）放在哪；want 是字全排出来有多高。宽窗里对着人像上下居中，短的收矮，长的到顶再滚：
+ * 右边不过两处断口的左沿（右上那处从 file.x + 846u 起，右下那处从 file.y + 430u 起）；竖窗排在孔底下，到那幅黑像画的上沿为止。
+ * 返回 [左, 上, 右, 下]
  */
-export function listBox({ mode, u, width, height, file }, rows, blocks) {
-  const tall = rows * file.row + (blocks - 1) * 26 * u
-  if (mode === 'tall') return [56 * u, file.y + file.r * .272, width - 56 * u, height - 60 * u]
-  const top = Math.max(file.y - 206 * u, Math.min(file.y - tall / 2, height - 40 * u - tall))
-  const low = Math.min(height - 40 * u, top + tall)
-  const reach = Math.max(Math.abs(low - file.y), Math.abs(top - file.y) * .9) / file.r
-  return [file.x + 284 * u, top, Math.min(file.x + 908 * u, file.x + file.r * Math.sqrt(.935 ** 2 - reach ** 2)), height - 40 * u]
+export function listBox({ mode, phone, u, width, height, file, art, text }, want = Infinity) {
+  if (mode === 'tall') {
+    const wide = phone ? width - 40 : Math.min(width - 112 * u, 38 * text)
+    return [(width - wide) / 2, file.y + file.r * (phone ? .264 : .272), (width + wide) / 2, Math.min(height - 40 * u, file.y + art[1] * file.r) - 8]
+  }
+  const [left, first, last] = [file.x + 284 * u, Math.max(24, file.y - 322 * u), Math.min(height - 40 * u, file.y + 424 * u)]
+  const tall = Math.min(want, last - first)
+  const top = Math.max(first, Math.min(file.y - tall / 2, last - tall))
+  return [left, top, left + Math.min(34, Math.floor(544 * u / text)) * text, top + tall]
 }
 
 export function layoutFor(width, height, roles, wide = WIDE, narrow = TALL) {
@@ -78,10 +81,18 @@ export function layoutFor(width, height, roles, wide = WIDE, narrow = TALL) {
   const top = plan.bands[0] * u
   const ground = height - plan.bands[1] * u
   // 档案：陶片翻到背面，三面出画，右边露出断口
-  const file = tall
-    ? { x: cx, y: 268 * u, r: 1070 * u, row: 32.4 * u }
-    : { x: cx - 396 * u, y: height * .42, r: 1018 * u, row: Math.max(29, 37 * u) }
-  // 陶背上的黑像画：孔的左下。竖窗放在列表底下、有空才画
-  const art = tall ? [-.19, .60, .19, .816] : [-.149, .285, .240, .506]
-  return { mode: tall ? 'tall' : 'wide', u, width, height, ring, people, moons, pipers, hero, star, top, ground, file, art, fonts }
+  // 手机又窄又长，陶片放大到盖住整个窗口，字才有地方写
+  const phone = tall && height > 1240 * u
+  const file = phone
+    ? { x: cx, y: height * .17, r: Math.min(height * .88, width * 2), row: 44 }
+    : tall
+      ? { x: cx, y: 268 * u, r: 1070 * u, row: Math.max(32, 36 * u) }
+      : { x: cx - 396 * u, y: height * .42, r: 1018 * u, row: Math.max(32, 36 * u) }
+  // 陶背上的黑像画：孔的左下。竖窗放在列表底下；手机上缩小一点，贴着底
+  const foot = (height - 44 - file.y) / file.r
+  const art = phone ? [-.118, foot - .134, .118, foot] : tall ? [-.19, .60, .19, .816] : [-.149, .285, .240, .506]
+  // 档案里的正文、清单多大：取整数，带小数一行会少排一个字
+  const text = phone ? 15 : Math.max(14, Math.round(16 * u))
+  const small = Math.max(14, Math.round(14 * u))
+  return { mode: tall ? 'tall' : 'wide', phone, u, width, height, ring, people, moons, pipers, hero, star, top, ground, file, art, fonts, text, small }
 }

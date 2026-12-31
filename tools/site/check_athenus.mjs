@@ -1,5 +1,6 @@
 // 雅赛努斯界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'athenus',
@@ -32,6 +33,7 @@ const { inside, ours, VIEW, enter, open: openNear } = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '调香师', back: '摆渡人' }),
   async '雅赛努斯（陶背画）：每个人翻开都有自己的一幅，换人跟着换'(open, report) {
     const page = await openNear(open)
     await enter(page)
