@@ -1,6 +1,7 @@
 // 岁家和司岁台界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { existsSync, readFileSync } from 'node:fs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 const HUNG = ['重岳', '望', '令', '均', '颉', '黍', '绩', '易', '年', '方', '夕', '余']
 
@@ -10,11 +11,11 @@ export const org = {
   people: 19,
   ties: 45,
   hero: '望',
-  partner: '颉',
-  other: '余',
+  partner: '左乐',
+  other: '夕',          // 要在左乐先列出来的那几行里，自己的关系又多到要收起
   roads: [['望', '陈'], ['夕', '嵯峨']],
   limits: { open: .08, filed: .12 },
-  words: { token: '幅字', open: '拨开那幅字', partner: '她', other: '他' },
+  words: { token: '幅字', open: '拨开那幅字', partner: '他', other: '她' },
   probe: `{
     link: (v, name) => v.face.get(name).link,
     things: v => [...v.face.values()].flatMap(({ spot }) => { const { x, y, r, words, name } = spot; return [[name, [x - r * .92, y - r * .8, x + r * .92, y + r * .8], 'fixed'], [name + '的字', words, 'fixed']] }),
@@ -40,6 +41,7 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '左乐', back: '望' }),
 
   async '岁家（幅和人）：次序、碑文、离没离开、头像大小照名单'(open, report) {
     const t = toolsFor(org)

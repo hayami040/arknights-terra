@@ -86,27 +86,44 @@
 .sui .who .hex { flex: none; width: calc(var(--u) * 132px); opacity: var(--told, 1); }
 .sui .who p { align-self: stretch; margin: 0; font-size: var(--text, 15px); line-height: 1.65; text-wrap: pretty; opacity: var(--told, 1); }
 .sui .who .where { display: grid; margin-top: calc(var(--u) * -8px); font-weight: 900; }
-.sui .paper { position: absolute; top: calc(var(--u) * 36px); left: calc(max(200px, var(--u) * 240px) + var(--u) * 58px); right: calc(var(--u) * 36px); min-height: 200px; max-height: calc(100% - var(--u) * 72px); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); padding: calc(var(--u) * 34px) calc(var(--u) * 40px); background: #d8d2c3 url(img/paper.webp) 0 0 / 512px; box-shadow: 0 16px 48px rgb(0 0 0 / .5); }
-.sui .single .paper { right: auto; width: max(480px, calc(var(--u) * 640px)); }
+.sui .paper { position: absolute; top: calc(var(--u) * 36px); left: calc(max(200px, var(--u) * 240px) + var(--u) * 58px); width: calc(var(--read) * 38 + var(--u) * 88px + 1px); min-height: 200px; max-height: calc(100% - var(--u) * 72px); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); padding: calc(var(--u) * 38px) calc(var(--u) * 44px); container-type: inline-size; background: #d8d2c3 url(img/paper.webp) 0 0 / 512px; box-shadow: 0 16px 48px rgb(0 0 0 / .5); }
 .sui .ink, .sui .mist { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .sui .mist { background: #cfc9ba; }
-.sui .list { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 0 calc(var(--u) * 44px); min-height: 0; overflow: auto; scrollbar-width: none; outline: none; color: var(--pale); --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent); }
-.sui .single .list { grid-template-columns: minmax(0, 1fr); }
+.sui .list { position: relative; min-height: 0; margin: 0 -8px; padding: 0 8px; overflow: auto; scrollbar-width: none; outline: none; color: var(--pale); --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent); }
 .sui .list::-webkit-scrollbar { display: none; }
 .sui .list[data-more-above] { --above: 40px; }
 .sui .list[data-more-below] { --below: 56px; }
+.sui .list:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .sui .ruled .list { color: var(--ink); }
-.sui .list ul { margin: 0; padding: 0; list-style: none; min-width: 0; }
-.sui .list a { display: flex; align-items: center; gap: 10px; height: var(--row, 48px); min-width: 0; font-size: var(--text, 15px); white-space: nowrap; outline: none; }
-.sui .list .hex { flex: none; width: 26px; height: 30px; }
-.sui .list b { flex: none; min-width: 3.4em; font-weight: 400; }
-.sui .list span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+/* 介绍：一行正好 38 个字，纸就按这个宽度裁；标题最清楚，正文退一点。宋体没有 600 这一档，写 700 才真的更粗 */
+.sui .file, .sui .gone { --read: max(16px, calc(var(--u) * 16px)); --small: max(14px, calc(var(--u) * 14px)); }
+.sui .story { font-size: var(--read); --story-text: #cdc7b9; }
+.sui .ruled .story { --story-text: #37322b; }
+.sui .story h3 { font-weight: 900; }
+.sui .story .named { text-indent: -.42em; }        /* 宋体没有半宽的书名号，text-spacing-trim 收不掉，自己往左挪 */
+.sui .story blockquote { font-size: calc(var(--read) * 1.25); }
+.sui .basics { font-size: var(--small); }
+.sui .who .basics { align-self: stretch; font-size: 14px; --soft-text: #5b554a; opacity: var(--told, 1); }
+.sui .who .basics div { grid-template-columns: 4.8em minmax(0, 1fr); }
+.sui .list .basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--small) * 11), 1fr)); column-gap: 16px; margin-bottom: 32px; }
+
+.sui .list ul { margin: 0; padding: 0; list-style: none; }
+.sui .list .beyond { margin-top: 20px; }
+.sui .list .empty { margin: 0; }
+.sui .list a { display: flex; align-items: center; gap: calc(var(--u) * 10px); min-height: calc(var(--small) * 3); font-size: var(--small); line-height: 1.5; outline: none; }
+.sui .list .hex { flex: none; width: calc(var(--small) * 1.86); height: calc(var(--small) * 2.14); }
+.sui .list a b { flex: none; min-width: 3.4em; font-weight: 400; white-space: nowrap; }
+.sui .list a span { flex: 1; min-width: 0; text-wrap: pretty; }
 .sui .list .strong b { font-weight: 900; }
-.sui .list i { flex: none; font-size: 12px; opacity: .78; }
+.sui .list i { flex: none; font-size: max(12px, calc(var(--u) * 12px)); opacity: .78; white-space: nowrap; }
 .sui .list .arrow { opacity: .6; }
-.sui .list a:hover b, .sui .list a:hover span, .sui .list a:hover .arrow { color: var(--gold); opacity: 1; }
-.sui .ruled .list a:hover b, .sui .ruled .list a:hover span, .sui .ruled .list a:hover .arrow { color: #7d1d15; }
-.sui .list a:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.sui .list :is(a, .unfold):hover :is(b, span, .arrow) { color: var(--gold); opacity: 1; }
+.sui .ruled .list :is(a, .unfold):hover :is(b, span, .arrow) { color: #7d1d15; }
+.sui .list :is(a, .unfold):focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.sui .list .unfold { min-height: calc(var(--small) * 3.4); gap: calc(var(--u) * 14px); margin-top: 4px; font-size: var(--small); }
+.sui .unfold .faces { flex: 1; }
+.sui .unfold .arrow { margin-right: 2px; }        /* 横过来的箭头宽 12，占的位置只有 8 */
 .sui .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #e9e3d4; color: var(--ink); opacity: 0; visibility: hidden; cursor: pointer; }
 .sui .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .sui .more.up { top: 16px; }
@@ -129,8 +146,7 @@
 .sui[data-shape="tall"] .who .hex { position: absolute; top: 14px; left: 146px; width: 116px; }
 .sui[data-shape="tall"] .who p { position: absolute; top: 10px; left: 284px; width: min(420px, calc(100vw - 340px)); color: var(--pale); font-size: 16px; }
 .sui[data-shape="tall"] .who .where { top: 100px; margin: 0; }
-.sui[data-shape="tall"] .paper { top: 330px; left: 24px; right: 24px; width: auto; max-height: calc(100% - 330px - 72px); padding: 22px 26px; }
-.sui[data-shape="tall"] .list { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.sui[data-shape="tall"] .paper { top: 330px; left: 24px; right: 24px; width: auto; max-height: calc(100% - 330px - 72px); padding: 30px max(28px, calc((100vw - 48px - var(--read) * 38) / 2)); }
 .sui[data-shape="tall"] .ways { flex-direction: row; left: 20px; }
 
 .sui:lang(zh) { font-synthesis-style: none; }

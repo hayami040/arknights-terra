@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { Ink } from './ink.js'
 import { HUNG, layout } from './layout.js'
 import { pointOn, route, upTo } from './lines.js'
@@ -46,6 +47,8 @@ function column(lines, font, { gap = 1, stop = 0 } = {}) {
   picture.setAttribute('viewBox', `0 0 100 ${y}`)
   return picture
 }
+
+const BIOS = await loadBios('sui')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new View(options)
 
@@ -163,7 +166,8 @@ class View {
     this.file = Boolean(file && this.person)
     this.heatUp(null)
     const still = instant || this.reducedMotion.matches
-    if (this.file && this.sheetOf !== this.person) {
+    const shut = !before.file && this.filed.value === 0                    // 收好了再打开同一个人，也从头看
+    if (this.file && (this.sheetOf !== this.person || shut)) {
       const turning = before.file && this.filed.value > .5 && !still
       if (turning) this.keepOld()
       this.fill()
@@ -385,6 +389,9 @@ class View {
 
   fill() {
     const me = this.people.get(this.person)
+    const bio = BIOS[me.name]
+    // 后退时外壳先叫 show()，story.js 随后才记下“这是后退”；所以当场看一眼，是后退就接着上次读到的地方
+    const read = readingOf('sui', me.name, window.event?.type === 'popstate')
     this.sheetOf = me.name
     const ruled = !HUNG.includes(me.name)                                  // 没有碑的人不给拓本，是朱栏纸写的卷宗
     const row = (person, tie, href, nation) => {
@@ -401,9 +408,10 @@ class View {
     const where = me.at?.replace('\n', '，') ?? me.role
     const left = /^(曾|已)/.test(where)                                    // 已故、已离任的一定写明；别的，介绍里说过就不再说一遍
     const notes = [...(left || !me.why.includes(where.slice(-2)) ? [where] : []), ...(me.full === me.name ? [] : [`本名${me.full}`])]
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const list = make('div', { className: 'list', tabIndex: bio ? 0 : -1 }, ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    if (bio) Object.assign(list, { role: 'region', ariaLabel: `${me.full}的档案` })
     const name = make('h2', { tabIndex: -1 }, this.writing(me.name), make('span', { className: 'spoken', textContent: me.name }))
-    this.sheet.className = `file${ruled ? ' ruled' : ''}${beyond.length ? '' : ' single'}`
+    this.sheet.className = `file${ruled ? ' ruled' : ''}`
     this.sheet.replaceChildren(
       this.strip = make('div', { className: `strip n${me.name.length}${me.late ? ' late' : ''}` }, make('div', { className: 'who' }, name,
         ...(me.stele ? [this.steleOf(me)] : []), this.hex(me), make('p', { textContent: me.why }), ...(notes.length ? [make('p', { className: 'where' }, ...notes.map(text => make('span', { textContent: text })))] : []))),
@@ -413,18 +421,22 @@ class View {
           button.addEventListener('click', () => list.scrollBy({ top: way * list.clientHeight * .6, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
           return button
         })))
+    for (const title of list.querySelectorAll('h3')) title.classList.toggle('named', title.textContent.startsWith('《'))
     this.list = list
+    this.basics = factsOf(bio)
     const more = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', more, { passive: true })
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups: [...list.querySelectorAll('ul')], arrow: arrow(), opened: () => { this.fit(); this.apply() } })
+    if (rest) list.append(rest)
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; more() }, { passive: true })
     this.watcher?.disconnect()
     this.watcher = new ResizeObserver(more)
     this.watcher.observe(list)
-    this.most = Math.max(inside.length, beyond.length)
-    this.total = inside.length + beyond.length
     if (this.size) this.fit()
+    list.scrollTop = read.top
+    more()
   }
 
   /** 布上的大字：上好墨的图，四边比字格多出一圈，由样式里 h2 的负外边距收回来 */
@@ -445,18 +457,20 @@ class View {
     return picture
   }
 
-  /** 行高、纸多大，跟着窗口和行数走。字和行都在底稿里定好，放不下才压行高，再放不下就滚 */
+  /** 纸多高跟着内容走，长的到顶就在纸里滚。墨要知道字在哪，字要知道墨什么时候到，都在这里量 */
   fit() {
-    const [width, height] = this.size
-    const { tall, u } = this.board
-    const room = tall ? height - 330 - 72 - 44 : height - 72 * u - 68 * u
-    const rows = tall ? this.total + .6 : this.most
-    this.sheet.style.setProperty('--row', `${Math.max(30, Math.min(tall ? 40 : 48, room / rows))}px`)
-    this.sheet.style.setProperty('--text', `${width < 1400 ? 14 : 15}px`)
-    this.measured = { width: this.paper.offsetWidth, height: this.paper.offsetHeight, left: this.paper.offsetLeft, strip: [this.strip.offsetLeft, this.strip.offsetWidth], calm: [...this.list.querySelectorAll('ul')].map(ul => { const [x, y, last] = [this.list.offsetLeft + ul.offsetLeft, this.list.offsetTop, ul.lastChild]; return [x, y + ul.offsetTop, x + ul.offsetWidth, y + last.offsetTop + last.offsetHeight] }), rows: [...this.list.querySelectorAll('li')].map(li => {
-      const beyond = li.parentNode.className === 'beyond'
-      return { li, order: clamp01(((beyond && !tall ? .55 : .1) * .56 + (li.offsetTop - this.list.offsetTop + 30) / Math.max(1, this.paper.offsetHeight) * .44)) }
-    }) }
+    const { list, paper, strip, basics, board: { tall } } = this
+    this.sheet.style.setProperty('--text', `${this.size[0] < 1400 ? 14 : 15}px`)
+    if (basics) {                                                          // 基础档案写在布上介绍底下；布上放不下（矮窗、竖窗）就挪到纸的最上面
+      const who = strip.firstChild
+      if (!tall) who.append(basics)
+      if (tall || who.scrollHeight > who.clientHeight) list.prepend(basics)
+    }
+    const [left, top] = [list.offsetLeft, list.offsetTop]
+    const lines = [...list.querySelectorAll('.basics, .story > *, li, .unfold')].filter(line => !line.hidden)
+    this.measured = { width: paper.offsetWidth, height: paper.offsetHeight, left: paper.offsetLeft, strip: [strip.offsetLeft, strip.offsetWidth],
+      calm: [[left, top, left + list.offsetWidth, top + list.offsetHeight]],
+      rows: lines.map(line => ({ line, order: clamp01(.1 * .56 + (line.offsetTop - list.scrollTop + 30) / Math.max(1, paper.offsetHeight) * .44) })) }
   }
 
   /** 换人时旧的那幅布带着旧的纸一起往左出去：留一份影子，画完就扔 */
@@ -475,6 +489,7 @@ class View {
     copy.setAttribute('aria-hidden', 'true')
     for (const e of copy.querySelectorAll('[id]')) e.id = ''
     this.sheet.before(this.old = copy)
+    copy.querySelector('.list').scrollTop = this.list.scrollTop            // 复制出来的单子会回到开头，拨回刚才读到的地方
   }
 
   dropOld() {
@@ -590,7 +605,7 @@ class View {
     mist.style.opacity = 1 - smooth(.3, .62, p)
     const spread = clamp01((p - .35) / .5)
     this.ink?.draw(measured.width, measured.height, this.density, spread, sheet.classList.contains('ruled'), Math.max(.8, this.board.u), measured.calm)
-    for (const { li, order } of measured.rows) li.style.opacity = smooth(.43 + order * .42, .55 + order * .42, p)
+    for (const { line, order } of measured.rows) line.style.opacity = smooth(.43 + order * .42, .55 + order * .42, p)
     strip.style.setProperty('--told', smooth(turning ? .5 : .62, turning ? .75 : .92, p))
     if (this.old) {
       this.old.style.transform = `translate(${-settle(p / .42) * width * 1.05}px, 0)`
