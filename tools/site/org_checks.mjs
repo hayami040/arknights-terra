@@ -321,9 +321,19 @@ export function standardTests(org) {
       const row = await t.tabTo(page, `e => probe.rows(${VIEW}).some(r => r.link === e && r.nation === null && r.name === ${JSON.stringify(other)})`, 4 + await page.run(`probe.rows(${VIEW}).findIndex(r => r.nation === null && r.name === ${JSON.stringify(other)})`))
       await page.key('Enter')
       report(`在单子里 Tab 到${other}，Enter 换成${words.other}的档案`, row && await reached(page, at(other, true)) && await focused(page) === full(other), await focused(page))
+      // 关系太多、先收成“另外几人”的那几家：Tab 到它、按 Enter 展开，再往下走
+      if (await page.run(`Boolean(document.querySelector('.org .unfold'))`)) {
+        const folded = await t.tabTo(page, `e => e.classList.contains('unfold')`)
+        await page.key('Enter')
+        report('Tab 到“另外几人”，Enter 展开，焦点落在新露出来的人上', folded && await page.run(`!document.querySelector('.org .unfold') && probe.rows(${VIEW}).every(r => !r.link.parentElement.hidden) && probe.rows(${VIEW}).some(r => r.link === document.activeElement)`))
+      }
       const count = await page.run(`probe.rows(${VIEW}).length`)
       let last = ''
-      for (let i = 0; i < count + 3; i += 1) { await page.key('Tab'); const now = await page.run(`probe.rows(${VIEW}).find(r => r.link === document.activeElement)?.name ?? ''`); if (now) last = now }
+      for (let i = 0; i < count + 3; i += 1) {
+        await page.key('Tab')
+        const now = await page.run(`probe.rows(${VIEW}).find(r => r.link === document.activeElement)?.name ?? ''`); if (now) last = now
+        if (await page.run(`probe.rows(${VIEW}).at(-1).link === document.activeElement`)) break       // 到底了就停，不然会绕回开头
+      }
       report('Tab 走到最后一行，单子跟着滚', await page.run(`(() => { const last = probe.rows(${VIEW}).at(-1), r = last.link.getBoundingClientRect(), b = probe.list(${VIEW}).getBoundingClientRect(); return last.name === ${JSON.stringify(last)} && r.bottom <= b.bottom + 1 && r.top >= b.top - 1 })()`), last)
       await page.key('Escape'); const relation = await reached(page, at(other))
       await page.key('Escape'); const home = await reached(page, HOME)
@@ -381,6 +391,7 @@ export function standardTests(org) {
         const lit = places[place].people.some(p => p.name === stranger)
         await enter(page, at(name, true))
         const row = `probe.rows(${VIEW}).find(r => r.nation !== null && r.name === ${JSON.stringify(stranger)}).link`
+        await page.run(`document.querySelector('.org .unfold')?.click()`)      // 收起来的先展开
         await page.run(`${row}.scrollIntoView({ block: 'center' })`); await sleep(120)
         await page.click(...await page.run(`(() => { const r = ${row}.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2] })()`))
         await page.until(`terra.stage.place === '${place}' && !terra.stage.moving`); await page.settled(); await sleep(150)

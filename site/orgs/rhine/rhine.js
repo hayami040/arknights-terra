@@ -50,6 +50,17 @@ const logo = ({ viewBox, d, rule = 'nonzero' }, className = '') =>
 const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d: 'M10 3 5 8l5 5' }))
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1 6.5 6l-5 5' }))
 
+// 每个人的介绍单独一份（原稿 research/people/rhine.json，tools/site/build_people.py 出）。取不到也不挡着档案打开，只是没有介绍
+const BIOS = await fetch(new URL('../../data/people/rhine.json', import.meta.url), { cache: 'no-cache' }).then(answer => (answer.ok ? answer.json() : {})).catch(() => ({}))
+const MANY = 6                // 关系超过几条就先只列最要紧的
+const WHOLE = ['埃琳娜', '乔伊丝', '拂哀菈', '布莱克', '古斯塔夫', '艾尔启', '米兰妮', '艾雅法拉', '特里蒙', '罗德岛', '哥伦比亚', '谢拉格', '梅兰德', '莱塔尼亚', '维多利亚', '卡兹戴尔', '万星园']      // 介绍里不拆成两行的词；这一家和外面有关系的人另外加上
+
+// 从档案点去别人那里、再后退回来，还停在刚才读到的地方。只在后退、前进时恢复，重新点开一个人从头看
+const READ = new Map()        // 谁 → { top 滚到哪, open “另外几人”展开了没有 }
+let returning = false
+addEventListener('popstate', () => { returning = true })
+addEventListener('click', () => { returning = false }, true)
+
 export function mount(options) {
   return new Rhine(options)
 }
@@ -491,6 +502,10 @@ class Rhine {
   fill(name) {
     const { data, sheet } = this
     const person = this.people.get(name)
+    const bio = BIOS[name]
+    if (this.content !== name && !returning) READ.delete(name)      // 改窗口大小会重排同一个人，读到哪还在哪
+    const read = READ.get(name) ?? { top: 0, open: false }
+    READ.set(name, read)
     this.content = name
     const row = (other, tie, href, more) => {
       const link = make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
@@ -503,7 +518,9 @@ class Rhine {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const list = make('div', { className: 'list', tabIndex: bio ? 0 : -1 }, ...(bio ? [this.story(bio)] : []), make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    if (bio) Object.assign(list, { role: 'region', ariaLabel: `${person.full}的档案` })
+    if (bio) this.fold(read, list, [...inside, ...beyond])
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -511,16 +528,61 @@ class Rhine {
     }
     const name2 = make('h2', { textContent: person.full, tabIndex: -1 })
     sheet.replaceChildren(
-      make('div', { className: 'who' }, make('div', { className: 'portrait' }, this.hex(person, 'hex large')), name2, make('p', { textContent: person.why })),
+      make('div', { className: 'who' }, make('div', { className: 'portrait' }, this.hex(person, 'hex large')), name2, make('p', { textContent: person.why }),
+        ...(bio?.facts?.length ? [make('dl', { className: 'facts' }, ...bio.facts.map(([key, value]) => make('div', {}, make('dt', { textContent: key }), make('dd', { textContent: value }))))] : [])),
       make('div', { className: 'scroll' }, list, more('up'), more('down')),
     )
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    this.markList = mark
+    list.scrollTop = read.top
     mark()
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
     this.paintGhost(name)
+  }
+
+  /** 介绍：小标题和段落。人名、地名包一层，折行时不拆开 */
+  story({ bio, quote }) {
+    const { data } = this
+    const whole = [...new Set([...WHOLE, ...data.people.map(p => p.name), ...data.outside.map(tie => tie.b)])].filter(word => /^[\u4e00-\u9fff]{3,5}$/.test(word)).sort((a, b) => b.length - a.length)
+    const names = new RegExp(`(${whole.join('|')})`)
+    const kept = text => text.split(names).map((part, i) => (i % 2 ? make('span', { className: 'whole', textContent: part }) : part))
+    return make('div', { className: 'story' },
+      ...bio.flatMap(([title, ...paragraphs]) => [make('h3', { textContent: title }), ...paragraphs.map(text => make('p', {}, ...kept(text)))]),
+      ...(quote ? [make('blockquote', { textContent: `“${quote}”` })] : []))
+  }
+
+  /** 关系太多时先只列最要紧的，其余收成“另外几人”，点开就地展开。收起的仍能被浏览器的页内查找搜到 */
+  fold(read, list, rows) {
+    if (rows.length <= MANY || read.open) return
+    const strong = rows.filter(row => row.querySelector('.strong')).slice(0, MANY)
+    const shown = strong.length ? strong : rows.slice(0, 3)
+    const rest = rows.filter(row => !shown.includes(row))
+    const findable = 'onbeforematch' in HTMLElement.prototype
+    for (const row of rest) row.setAttribute('hidden', findable ? 'until-found' : '')
+    const groups = [...list.querySelectorAll('ul')]
+    const tidy = () => { for (const group of groups) group.classList.toggle('empty', [...group.children].every(row => row.hidden)) }
+    const faces = rest.map(row => row.querySelector('.hex')).filter(hex => hex.querySelector('image')).slice(0, 10).map(hex => {
+      const copy = hex.cloneNode(true), clip = copy.querySelector('clipPath')      // 裁切形状要换个自己的名字：原来那行一收起，它的形状就用不了了
+      clip.id += '-copy'
+      for (const part of copy.querySelectorAll('[clip-path]')) part.setAttribute('clip-path', `url(#${clip.id})`)
+      return copy
+    })
+    const button = make('button', { className: 'unfold', type: 'button', ariaExpanded: 'false' }, make('span', { textContent: `另外\u202F${rest.length}\u202F人` }), make('div', { className: 'faces', ariaHidden: 'true' }, ...faces), arrow())
+    const unfold = event => {
+      read.open = true
+      for (const row of rest) row.removeAttribute('hidden')
+      button.remove()
+      tidy()
+      if (event.type === 'click' && !event.detail) rest[0].querySelector('a').focus()       // 键盘按开的，接着从新露出来的第一个往下走
+      this.markList()
+    }
+    button.addEventListener('click', unfold)
+    list.addEventListener('beforematch', unfold, { once: true })
+    tidy()
+    list.append(button)
   }
 
   /** 磨砂后面透出来的影子：把档案里的几大块画小、画糊 */
@@ -542,6 +604,12 @@ class Rhine {
     fill(this.sheet.querySelector('.portrait'), 'rgb(196 214 214 / .85)')
     fill(this.sheet.querySelector('.hex.large'), 'rgb(90 92 96 / .7)', -.6)
     fill(this.sheet.querySelector('h2'), 'rgb(28 28 28 / .92)')
+    for (const text of this.sheet.querySelectorAll('.story p')) {
+      const r = text.getBoundingClientRect(), y = clamp01((r.top - base.top) / base.height) * H, end = Math.min(r.bottom, box.bottom)
+      if (end <= r.top) continue
+      g.fillStyle = 'rgb(110 100 88 / .22)'
+      g.fillRect((r.left - base.left) / base.width * W, y, r.width / base.width * W, (end - r.top) / base.height * H)
+    }
     for (const link of this.sheet.querySelectorAll('.list a')) {
       const r = link.getBoundingClientRect()
       if (r.top < box.top || r.bottom > box.bottom) continue
@@ -804,10 +872,10 @@ class Rhine {
 
   /** 衬纸、名条、白卡是一层层浮在盒子里的：露出来有先后，鼠标动时近的多动一点 */
   floatLayers(clear) {
-    const [portrait, name, note] = this.sheet.querySelector('.who')?.children ?? []
+    const [portrait, name, note, facts] = this.sheet.querySelector('.who')?.children ?? []
     if (!note) return
     const [x, y] = this.gaze?.map(spring => spring.value) ?? [0, 0]
-    for (const [element, depth, late, slide] of [[portrait, 1.5, .16, 0], [name, 5, .42, -34], [note, 3, .56, -22]]) {
+    for (const [element, depth, late, slide] of [[portrait, 1.5, .16, 0], [name, 5, .42, -34], [note, 3, .56, -22], ...(facts ? [[facts, 1.5, .56, -14]] : [])]) {
       const come = 1 - settle((clear - late) / .44)
       element.style.transform = `translate(${(-x * depth + come * slide).toFixed(2)}px, ${(-y * depth).toFixed(2)}px)`
     }

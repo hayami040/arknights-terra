@@ -173,7 +173,7 @@ export async function openPage({ width = 1440, height = 900, density = 1, reduce
       return file
     },
     async key(key, modifiers = 0) {
-      const codes = { Tab: 9, Enter: 13, Escape: 27, ' ': 32 }
+      const codes = { Tab: 9, Enter: 13, Escape: 27, ' ': 32, PageDown: 34 }
       const common = { key, code: key === ' ' ? 'Space' : key, windowsVirtualKeyCode: codes[key], modifiers }
       await send('Input.dispatchKeyEvent', { type: 'keyDown', ...common, ...(key === 'Enter' ? { text: '\r' } : {}) })
       await send('Input.dispatchKeyEvent', { type: 'keyUp', ...common })
