@@ -1,5 +1,6 @@
 // 深池和塔拉的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'dublinn',
@@ -42,6 +43,7 @@ const { HOME, VIEW, at, enter, link } = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '苇草', back: '死芒' }),
   async '深池（特有）：近的先亮，全屏只剩一种火'(open, report) {
     const page = await toolsFor(org).open(open)
     await enter(page, HOME)

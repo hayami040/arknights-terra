@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, pointOn, route } from '../../js/wires.js'
 import { MARK, MARK_VIEW } from './mark.js'
 import { Scene } from './scene.js'
@@ -52,6 +53,8 @@ const plait = (across, down) => {
   }
   return draw('svg', { viewBox: `-1 -1 ${across * step + 2} ${down * step + 2}`, class: 'plait', 'aria-hidden': 'true' }, draw('path', { d }))
 }
+
+const BIOS = await loadBios('dublinn')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new View(options)
 
@@ -146,10 +149,11 @@ class View {
       list.addEventListener('scroll', () => this.markScroll(), { passive: true })
       return [list, make('div', { className: 'scroll' }, list, more('up'), more('down'))]
     }
+    this.intro = make('div', { className: 'intro' })                       // 基础档案和介绍
     this.inside = make('ul')
     this.beyondTitle = make('h3', { textContent: `${Object.values(this.data.sections).map(section => section.name).join('和')}以外` })
     this.beyond = make('ul', { className: 'beyond' })
-    ;[this.list, this.listBox] = scroller(this.inside)
+    ;[this.list, this.listBox] = scroller(this.intro, this.inside)
     ;[this.listTwo, this.listTwoBox] = scroller()
     this.who = make('div', { className: 'who' })
     const paper = (n, ...inside) => {
@@ -162,6 +166,7 @@ class View {
   }
 
   markScroll() {
+    if (this.read) Object.assign(this.read, { top: this.list.scrollTop, side: this.listTwo.scrollTop })
     for (const list of [this.list, this.listTwo]) {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
@@ -179,7 +184,7 @@ class View {
     const changed = before.person !== this.person
     const still = instant || this.reducedMotion.matches
     if (this.file) {
-      if (still || this.filed.value === 0 || this.written === this.person) this.fill()
+      if (still || this.filed.value === 0 || this.written === this.person) this.fill(before.file && this.filed.value > 0)
       else {
         const { value } = this.turn                      // 纸已经在外面：先落下去，换了字再起来。半路上又换人，从现在的高低接着
         if (value >= .3) this.turn.set(.3 * (1 - (value - .3) / .7))
@@ -313,7 +318,7 @@ class View {
     this.routed = false
     if (this.person) this.routeTies()
     this.prepare()
-    if (this.written) this.fill()
+    if (this.written) this.fill(true)
     this.apply()
     this.wake()
   }
@@ -445,12 +450,13 @@ class View {
     const large = width >= 1800 && height >= 1000
     const { tall } = this
     const small = !tall && (width < 1360 || height < 820)
-    const page = this.page = { text: large ? 18 : 15, row: large ? 62 : 53, pad: large ? 48 : tall ? 40 : small ? 32 : 36, edge: tall || !small ? 44 : 32 }
-    if (tall) Object.assign(page, { front: [width * .073, Math.min(250, height * .212), width * .854], hex: [width * .073 + 66, 158, 132] })
+    const page = this.page = { text: large ? 18 : 15, read: large ? 18 : 16, row: large ? 62 : 53, pad: large ? 48 : tall ? (width < 560 ? 24 : 40) : small ? 32 : 36, edge: tall || !small ? 44 : 32 }
+    if (tall && width < 560) Object.assign(page, { front: [12, 192, width - 24], hex: [62, 134, 84] })          // 手机上纸占满宽，头像缩小，不被纸压住
+    else if (tall) Object.assign(page, { front: [width * .073, Math.min(250, height * .212), width * .854], hex: [width * .073 + 66, 158, 132] })
     else {
       const left = Math.min(440, Math.max(238, width * .23))
       const right = width - (large ? 64 : 40)
-      const front = (right - left + 34) * .505
+      const front = (right - left + 34) * (small ? .53 : .56)          // 前一张写介绍，一行放得下三十来个字；小窗口里给关系多留一点，一句话不折行
       page.front = [left, 0, front]
       page.behind = [left + front - 34, 0, right - left - front + 34]
       const hex = Math.min(220, Math.max(132, width * .118))
@@ -458,14 +464,18 @@ class View {
     }
     const { style } = this.sheet
     style.setProperty('--text', `${page.text}px`)
+    style.setProperty('--read', `${page.read}px`)
     style.setProperty('--row', `${page.row}px`)
     style.setProperty('--pad', `${page.pad}px`)
   }
 
-  fill() {
+  /** same：还是刚才开着的那个人（改窗口大小、半路又点回来），接着读，不回到开头 */
+  fill(same = false) {
     const me = this.people.get(this.person ?? this.written)
-    const { page, tall } = this
-    if (this.written !== me.name) this.list.scrollTop = this.listTwo.scrollTop = 0
+    const bio = BIOS[me.name]
+    const { tall } = this
+    const read = readingOf('dublinn', me.name, same && this.written === me.name)
+    this.read = null                                                       // 正在换字，滚动条自己跳的不算读到的地方
     this.written = me.name
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), onward(16)))
@@ -473,38 +483,61 @@ class View {
       const other = this.people.get(tie.a === me.name ? tie.b : tie.a)
       return row(other, tie, this.href({ person: other.name, file: true }))
     })
-    const outside = this.data.outside.filter(tie => tie.a === me.name)
+    const outside = this.data.outside.filter(tie => tie.a === me.name).map(tie => row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
     this.who.replaceChildren(make('h2', { tabIndex: -1, ariaLabel: me.full }, me.name, ...(me.full === me.name ? [] : [make('small', { textContent: me.full })])), make('p', { textContent: me.why }))
+    const facts = factsOf(bio)
+    this.intro.replaceChildren(...(facts ? [facts] : []), ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []))
+    for (const title of this.intro.querySelectorAll('h3')) title.classList.toggle('named', title.textContent.startsWith('《'))
+    Object.assign(this.list, { tabIndex: bio ? 0 : -1, role: bio ? 'region' : null, ariaLabel: bio ? `${me.full}的档案` : null })
     this.inside.replaceChildren(...inside)
-    this.beyond.replaceChildren(...outside.map(tie => row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation)))
+    this.beyond.replaceChildren(...outside)
     this.portrait.replaceChildren(make('i', { className: `ember ${me.section}` }), this.hex(me))
     this.portrait.className = `portrait ${me.section}`
-    const two = !tall && outside.length > 0
-    ;(two ? this.listTwo : this.list).append(...(outside.length ? [this.beyondTitle, this.beyond] : []))
-    if (!outside.length) { this.beyondTitle.remove(); this.beyond.remove() }
-    // 行少的人纸短一些
+    // 有外面的人就写成两张：前一张是介绍，后一张是关系；没有的话关系接在介绍底下。竖窗总是一张
+    this.two = !tall && outside.length > 0
+    this.fold?.remove()
+    this.fold = bio && foldRows({ rows: [...inside, ...outside], read, groups: [this.inside, this.beyond], arrow: onward(16), opened: () => this.lay() })
+    for (const part of [this.beyondTitle, this.beyond]) part.remove()
+    ;(this.two ? this.listTwo : this.list).append(this.inside, ...(outside.length ? [this.beyondTitle, this.beyond] : []), ...(this.fold ? [this.fold] : []))
+    this.lay()
+    this.list.scrollTop = read.top
+    this.listTwo.scrollTop = read.side ?? 0
+    this.read = read
+    this.markScroll()
+  }
+
+  /** 纸多高跟着字走：先放到最矮量一遍，短的收矮，长的到顶就在纸里滚 */
+  lay() {
+    const { page, tall, two } = this
     const [width, height] = this.size
-    const room = tall ? height - page.front[1] - 148 : height - page.edge * 2
-    const head = page.text * 7 + page.pad * 2
-    const need = Math.max(inside.length * page.row + head, two ? outside.length * page.row + page.text * 3 + page.pad * 2 : 0)
-    const high = tall ? Math.min(room, Math.max(SHORTEST, inside.length * page.row + head + (outside.length ? outside.length * page.row + page.text * 5 : 0))) : Math.min(room, Math.max(Math.min(SHORTEST, room), need))
-    const top = tall ? page.front[1] : (height - high) / 2
     const [third, second, first] = this.papers
-    const lay = (paper, x, y, w, h, tilt) => {
+    const kept = [this.list.scrollTop, this.listTwo.scrollTop]
+    const need = (paper, w, list, above) => {
+      Object.assign(paper.box.style, { width: `${w}px`, height: '0px' })
+      return page.pad * 1.5 + above() + list.scrollHeight
+    }
+    const front = need(first, page.front[2], this.list, () => this.who.offsetHeight)
+    const wish = Math.max(front, two ? need(second, page.behind[2], this.listTwo, () => 0) : 0)
+    const room = tall ? height - page.front[1] - 148 : height - page.edge * 2
+    const high = Math.min(room, Math.max(Math.min(SHORTEST, room), Math.ceil(wish)))
+    const top = tall ? page.front[1] : (height - high) / 2
+    const put = (paper, x, y, w, h, tilt) => {
       paper.rest = { x, y, w, h, tilt }
       Object.assign(paper.box.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` })
       paper.box.style.setProperty('--tilt', `${tilt}deg`)
     }
-    lay(first, page.front[0], top, page.front[2], high, -.35)
+    put(first, page.front[0], top, page.front[2], high, -.35)
     if (two) {
-      lay(second, page.behind[0], top + 10, page.behind[2], high - 4, .5)
-      lay(third, page.behind[0] + 10, top + 20, page.behind[2] - 4, high - 6, 1.1)
+      put(second, page.behind[0], top + 10, page.behind[2], high - 4, .5)
+      put(third, page.behind[0] + 10, top + 20, page.behind[2] - 4, high - 6, 1.1)
     } else {
-      lay(second, page.front[0] + 8, top + 8, page.front[2], high - 4, .8)
-      lay(third, page.front[0] + 14, top + 16, page.front[2] - 4, high - 6, 1.6)
+      put(second, page.front[0] + 8, top + 8, page.front[2], high - 4, .8)
+      put(third, page.front[0] + 14, top + 16, page.front[2] - 4, high - 6, 1.6)
     }
     second.box.classList.toggle('empty', !two)
-    first.box.classList.toggle('tight', first.rest.h > 0 && inside.length * page.row + head > high - 24)
+    first.box.classList.toggle('tight', front > high - 24)                 // 字写满了，纸角的编织纹收窄；纸边窄的窗口里不放
+    first.box.classList.toggle('narrow', page.pad < 36)
+    ;[this.list.scrollTop, this.listTwo.scrollTop] = kept
     this.markScroll()
   }
 

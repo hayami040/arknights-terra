@@ -98,32 +98,48 @@
 .dublinn .lit, .dublinn .text { position: absolute; inset: 0; }
 .dublinn .text { display: grid; grid-template-rows: auto minmax(0, 1fr); padding: var(--pad) 0 calc(var(--pad) * .5); }
 .dublinn .n2 .text { grid-template-rows: minmax(0, 1fr); }
-.dublinn .who { padding: 0 var(--pad) 14px; }
+.dublinn .who { padding: 0 var(--pad) 20px; }
 .dublinn .file h2 { font-size: calc(var(--text) * 2); font-weight: 700; line-height: 1.2; outline: none; }
 .dublinn .file h2 small { margin-left: .8em; font-size: calc(var(--text) + 1px); font-weight: 400; }
 .dublinn .who p { margin: 6px 0 0; font: 400 calc(var(--text) + 1px)/1.6 "Kaiti SC", "KaiTi", "STKaiti", serif; text-wrap: pretty; }
-.dublinn .file h3 { padding: 0 0 8px; font-size: calc(var(--text) + 4px); font-weight: 700; line-height: 1.4; }
-.dublinn .n1 .list h3 { margin-top: 24px; }
+.dublinn .list > h3 { margin: 32px 0 4px; font-size: var(--read); font-weight: 700; line-height: 1.75; }
+.dublinn .list > h3:has(+ .empty) { display: none; }
+.dublinn .list .empty + h3 { margin-top: 0; }
 .dublinn .n1 .plait { position: absolute; right: 8px; bottom: 22px; width: 24px; height: auto; color: var(--brown); stroke-width: 2.4; opacity: .55; pointer-events: none; }
-.dublinn .tight .plait { display: none; }
+.dublinn .tight .plait { width: 14px; }
+.dublinn .tight.narrow .plait { display: none; }
 
 .dublinn .scroll { position: relative; min-width: 0; min-height: 0; }
-.dublinn .list { position: absolute; inset: 0; overflow: auto; padding: 0 calc(var(--pad) - 8px); scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.dublinn .list { container-type: inline-size; position: absolute; inset: 0; overflow: auto; padding: 0 calc(var(--pad) - 8px); scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
 .dublinn .n2 .list { padding-left: 48px; }
 .dublinn .list::-webkit-scrollbar { display: none; }
 .dublinn .list[data-more-above] { --above: 40px; }
 .dublinn .list[data-more-below] { --below: 56px; }
 .dublinn .list ul { margin: 0; padding: 0; list-style: none; }
-.dublinn .n2 .list h3, .dublinn .n1 .list h3 { padding-left: 8px; }
+.dublinn .list > h3, .dublinn .intro, .dublinn .list .unfold { padding: 0 8px; }
+.dublinn .n1 .list:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+
+/* 介绍：标题最黑，正文退一点。宋体没有 600 这一档，写 700 才真的更粗；书名号没有半宽的，自己往左挪 */
+.dublinn .story { font-size: var(--read); --story-text: #43382d; }
+.dublinn .story h3 { font-weight: 700; }
+.dublinn .story .named { text-indent: -.42em; }
+.dublinn .story blockquote { font-size: calc(var(--read) * 1.25); }
+.dublinn .basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); column-gap: 16px; margin-bottom: 32px; --soft-text: #5c4e3e; }
+.dublinn .basics div { grid-template-columns: 4.8em minmax(0, 1fr); }
+.dublinn .list .unfold { min-height: 48px; margin-top: 4px; font-size: var(--text); }
+.dublinn .unfold .faces { position: static; flex: 1; }
+.dublinn .unfold .arrow { color: rgb(38 30 23 / .5); }
+.dublinn .unfold:hover { background: rgb(255 250 238 / .3); }
+
 .dublinn .list a { display: grid; grid-template: auto auto / 30px minmax(0, 1fr) auto 16px; column-gap: 12px; align-content: center; align-items: center; min-height: var(--row); padding: 2px 8px; outline: 2px solid transparent; outline-offset: -2px; }
 .dublinn .list .hex { grid-row: 1 / 3; width: 30px; height: 34.6px; }
 .dublinn .list .hex .edge { stroke: none; }
 .dublinn .list .hex .focus { display: none; }
-.dublinn .list b { grid-area: 1 / 2; font-weight: 400; font-size: calc(var(--text) + 1px); line-height: 1.4; white-space: nowrap; }
-.dublinn .list .strong b { font-weight: 700; }
-.dublinn .list span { grid-area: 2 / 2 / 3 / 4; line-height: 1.4; text-wrap: pretty; }
-.dublinn .list i { grid-area: 1 / 3; font-size: max(14px, calc(var(--text) - 1px)); white-space: nowrap; }
-.dublinn .list .arrow { grid-area: 1 / 4 / 3 / 5; color: rgb(38 30 23 / .5); }
+.dublinn .list a b { grid-area: 1 / 2; font-weight: 400; font-size: calc(var(--text) + 1px); line-height: 1.4; white-space: nowrap; }
+.dublinn .list a.strong b { font-weight: 700; }
+.dublinn .list a span { grid-area: 2 / 2 / 3 / 4; line-height: 1.4; text-wrap: pretty; }
+.dublinn .list a i { grid-area: 1 / 3; font-size: max(14px, calc(var(--text) - 1px)); white-space: nowrap; }
+.dublinn .list a .arrow { grid-area: 1 / 4 / 3 / 5; color: rgb(38 30 23 / .5); }
 .dublinn .list a:hover { background: rgb(255 250 238 / .3); }
 .dublinn .list a:hover .arrow { color: var(--ink); }
 .dublinn .list a:focus-visible { outline-color: var(--ink); }
