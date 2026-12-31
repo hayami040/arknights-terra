@@ -1,5 +1,6 @@
 // 审判庭界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写审判庭是谁、画面上的东西怎么找，和它自己特有的几样。
 import { standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'inquisition',
@@ -25,7 +26,7 @@ export const org = {
     return seen.filter(([who, light]) => (who === name ? light < 1.5 : near.has(who) ? light !== 1 : light > .05)).map(([who, light]) => `${who}的灯亮度不对：${light}`)
   },
   windowMore: `(v, wrong, name) => {
-    for (const a of document.querySelectorAll('.org .list a')) { const b = a.querySelector('b'); if (b.scrollWidth > b.clientWidth + 1 && getComputedStyle(b).display !== 'inline') wrong.push(name + '的单子里名字放不下') ; const s = a.querySelector('span').getBoundingClientRect(), t = a.querySelector('strong').getBoundingClientRect(); if (t.right > s.left + 1) wrong.push(name + '的单子里名字压住概括') }
+    for (const a of document.querySelectorAll('.org .list a')) { const b = a.querySelector('b'); if (b.scrollWidth > b.clientWidth + 1 && getComputedStyle(b).display !== 'inline') wrong.push(name + '的单子里名字放不下') ; const s = a.querySelector('span').getBoundingClientRect(), t = a.querySelector('strong').getBoundingClientRect(); if (t.right > s.left + 1 && t.bottom > s.top + 1) wrong.push(name + '的单子里名字压住概括') }
     for (const hex of document.querySelectorAll('.org .seat .hex')) if (hex.getBoundingClientRect().width < 67.9) wrong.push('首屏头像小于 68')
   }`,
   withoutWebgl: `v => v.hall === null && v.leaf === null && getComputedStyle(document.querySelector('.org .file')).visibility === 'visible' && getComputedStyle(document.querySelector('.org .hall')).backgroundImage.includes('still')`,
@@ -35,6 +36,7 @@ const { VIEW, HOME, at, open: openPage, enter, still } = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '艾丽妮', back: '圣徒卡门' }),
   async '审判庭（特有）：谁在楼梯上、谁吊着、谁在地上，灯真的能单独亮灭'(open, report) {
     const page = await openPage(open)
     await enter(page)

@@ -42,9 +42,9 @@ const wordsTop = (hall, name) => {
 
 // 档案：三种横窗各一套数，中间的窗口取最近的一套再微调；竖窗并成一页
 const BOOKS = [
-  { from: 1680, lamp: [.099, .48, 400], book: [340, 64, 80, 64], hex: 176, title: 34, text: 17, small: 14, row: 54, gap: 10, pad: [60, 50, 40, 48], right: 32 },
-  { from: 1360, lamp: [.093, .48, 310], book: [232, 44, 24, 44], hex: 150, title: 28, text: 15, small: 12, row: 46, gap: 6, pad: [48, 34, 24, 32], right: 14 },
-  { from: 0, lamp: [.080, .49, 230], book: [186, 24, 10, 24], hex: 112, title: 24, text: 14, small: 12, row: 38, gap: 5, pad: [36, 26, 16, 22], right: 15 },
+  { from: 1680, lamp: [.099, .48, 400], book: [340, 64, 80, 64], hex: 176, title: 34, read: 18, text: 17, small: 14, row: 54, gap: 10, pad: [60, 50, 40, 48], right: 32 },
+  { from: 1360, lamp: [.093, .48, 310], book: [232, 44, 24, 44], hex: 150, title: 28, read: 16, text: 15, small: 12, row: 46, gap: 6, pad: [48, 34, 24, 32], right: 14 },
+  { from: 0, lamp: [.080, .49, 230], book: [186, 24, 10, 24], hex: 112, title: 24, read: 16, text: 14, small: 12, row: 38, gap: 5, pad: [36, 26, 16, 22], right: 14 },
 ]
 
 export function layoutFor(width, height) {
@@ -68,8 +68,9 @@ export function layoutFor(width, height) {
     file = { ...b, left: l, top: t, width: Math.min(width - l - r, 1640), height: Math.min(height - t - d, 1040), lamp: { x: width * b.lamp[0], y: height * b.lamp[1], tall: b.lamp[2] } }
     file.top = (height - file.height) / 2
   } else {
-    const w = Math.min(width - 48, 900)
-    file = { hex: 112, title: 26, text: 15, small: 13, row: 34, gap: 8, pad: [32, 76, 58, 20], right: 0, left: (width - w) / 2, top: 168, width: w, height: height - 168 - 104, lamp: { x: (width + w) / 2 - 90, y: 100, tall: 168 } }
+    const small = width < 560                               // 手机上书占满宽，页边收窄，一行才放得下二十来个字
+    const w = Math.min(width - (small ? 12 : 48), 900)
+    file = { hex: small ? 80 : 112, title: 26, read: 16, text: 15, small: small ? 12 : 13, row: small ? 44 : 46, gap: 8, pad: small ? [24, Math.round(w * .058) + 14, Math.round(w * .022) + 18, 24] : [32, 76, 58, 20], right: 0, left: (width - w) / 2, top: 168, width: w, height: height - 168 - (small ? 72 : 104), lamp: { x: (width + w) / 2 - 90, y: 100, tall: 168 } }
   }
   return { width, height, mode, hall, k, face, type, seats, file, shot: [left + hall.shot[0] * k, top + hall.shot[1] * k, hall.shot[2] * k, hall.shot[3] * k] }
 }

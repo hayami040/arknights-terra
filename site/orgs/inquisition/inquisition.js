@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { mix, Run, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { LANTERN, LANTERN_SMALL } from './emblem.js'
 import { Hall } from './hall.js'
@@ -29,6 +30,8 @@ const FAINT = .03
 const ORDER = ['达里奥', '安纳斯塔西奥', '西尔弗', '艾丽妮', '斐戴拉', '圣徒卡门', '德鲁莎', '瓦列里奥', '流明']
 const SHORT = { 圣徒卡门: '卡门' }      // 灯下面已经写着“圣徒”，名字里就不再重复
 const CALLED = { 深巡: '西昆妲' }       // 她那句概括里用的是这个名字（research/factions 里的 aka）
+
+const BIOS = await loadBios('inquisition')          // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -174,7 +177,7 @@ class Inquisition {
     this.blinked = person
     if (file && !this.filed.target && this.filed.value < .02) {
       this.flipping = true                                       // 从头打开才翻那三张纸；合到一半又打开，接着走就行
-      if (this.content !== person) this.fill(person)
+      this.fill(person)                                          // 重新打开的从头看；后退回来的停在刚才读到的地方
       this.turn.set(1)
     }
     this.filed.to(file ? 1 : 0)
@@ -371,9 +374,12 @@ class Inquisition {
 
   // ---------- 经卷上写什么 ----------
 
-  fill(name) {
+  /** 左页是这个人，右页是介绍和关系，右页自己往下滚；竖窗只有一页，全接在一起。same：还是刚才写着的那个人（换窗口大小） */
+  fill(name, same = false) {
     const { data, sheet } = this
     const person = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('inquisition', name, same)
     this.content = name
     const row = (other, label, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(other), make('strong', {}, make('b', { textContent: label }), ...(CALLED[label] ? [make('small', { textContent: CALLED[label] })] : [])), make('span', { textContent: tie.summary }), make('i', { textContent: nation ?? '' }), arrow()))
@@ -383,22 +389,28 @@ class Inquisition {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie.b, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
+    const groups = [make('ul', {}, ...inside), make('ul', { className: 'beyond' }, ...beyond)].filter(group => group.children.length)
+    const mark = () => {
+      list.toggleAttribute('data-more-above', list.scrollTop > 2)
+      list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
+    }
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => mark() })
     // 点进来的名字在上，本名小一号跟在下面
     const title = make('h2', { tabIndex: -1, textContent: name })
-    const list = make('div', { className: 'list', tabIndex: -1 },
-      make('section', { className: 'own' }, make('div', { className: 'who' }, this.hex(person), make('div', {}, title, ...(person.full !== name ? [make('h3', { textContent: person.full })] : []), make('i', { textContent: person.role }), make('p', { textContent: person.why }), ...(person.fate ? [make('p', { className: 'fate', textContent: person.fate })] : []))), make('ul', {}, ...inside)),
-      make('section', { className: 'others' }, make('ul', { className: 'beyond' }, ...beyond), ...(beyond.length < 9 ? [lantern(LANTERN, 'watermark')] : [])))
+    const facts = factsOf(bio)
+    const own = make('section', { className: 'own' }, make('div', { className: 'who' }, this.hex(person), make('div', {}, title, ...(person.full !== name ? [make('h3', { textContent: person.full })] : []), make('i', { textContent: person.role }), make('p', { textContent: person.why }), ...(person.fate ? [make('p', { className: 'fate', textContent: person.fate })] : []))), ...(facts ? [facts] : []))
+    const tall = this.layout?.mode === 'tall'
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${person.full}的档案` },
+      ...(tall ? [own] : []), ...(bio ? [storyOf(bio, data, BIOS._words)] : []), make('div', { className: 'ties' }, ...groups), ...(rest ? [rest] : []))
+    for (const heading of list.querySelectorAll('.story h3')) heading.classList.toggle('named', heading.textContent.startsWith('《'))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
       return button
     }
-    sheet.replaceChildren(list, more('up'), more('down'))
-    const mark = () => {
-      list.toggleAttribute('data-more-above', list.scrollTop > 2)
-      list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
-    }
-    list.addEventListener('scroll', mark, { passive: true })
+    sheet.replaceChildren(...(tall ? [] : [own]), list, more('up'), more('down'))
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
     mark()
   }
 
@@ -409,7 +421,7 @@ class Inquisition {
     const { layout, root } = this
     const { k, file, type, seats } = layout
     root.dataset.mode = layout.mode
-    for (const [key, value] of Object.entries({ '--k': k, '--face': `${layout.face}px`, '--name': `${type.name}px`, '--role': `${type.role}px`, '--hex': `${file.hex}px`, '--title': `${file.title}px`, '--text': `${file.text}px`, '--small': `${file.small}px`, '--row': `${file.row}px`, '--gap': `${file.gap}px`, '--tall': `${file.lamp.tall}px` })) root.style.setProperty(key, value)
+    for (const [key, value] of Object.entries({ '--k': k, '--face': `${layout.face}px`, '--name': `${type.name}px`, '--role': `${type.role}px`, '--hex': `${file.hex}px`, '--title': `${file.title}px`, '--read': `${file.read}px`, '--text': `${file.text}px`, '--small': `${file.small}px`, '--row': `${file.row}px`, '--gap': `${file.gap}px`, '--tall': `${file.lamp.tall}px` })) root.style.setProperty(key, value)
     for (const [i, side] of ['top', 'gutter', 'left', 'bottom'].entries()) root.style.setProperty(`--${side}`, `${file.pad[i]}px`)
     root.style.setProperty('--edge', `${layout.mode === 'wide' ? file.width * .0355 : 0}px`)               // 封皮和书口占掉的那一圈
     root.style.setProperty('--right', `${file.right}px`)
@@ -443,7 +455,7 @@ class Inquisition {
     this.lamp?.resize(file.lamp.tall, Math.min(density, 2))
     const above = file.lamp.y - file.lamp.tall / 2                       // 灯上面还有多高：横窗的链子到标题底下就没进暗处，竖窗的一直通到画面外
     root.style.setProperty('--links', `${layout.mode === 'wide' ? Math.max(0, above - 78) + file.lamp.tall * .075 : above + file.lamp.tall * .075 + 8}px`)
-    if (this.content) this.fill(this.content)
+    if (this.content) this.fill(this.content, true)
     this.paths.clear()
     this.prepare()
     if (this.person && !this.file) this.routeTies(this.person)
