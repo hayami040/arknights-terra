@@ -1,5 +1,6 @@
 // 金石会界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'kinseki',
@@ -8,7 +9,7 @@ export const org = {
   ties: 28,
   hero: '星熊',
   partner: '遥',
-  other: '松桐',
+  other: '吉星',
   quiet: '铁斋',
   touch: ['三船光平', '星熊'],
   roads: [['遥', '调香师'], ['吉星', '休谟斯'], ['松桐', '宫司']],
@@ -33,7 +34,7 @@ export const org = {
     if (loose.length) wrong.push(`没接到机壳上：${loose}`)
     return wrong
   },
-  windowMore: `(v, wrong, name) => { const list = document.querySelector('.org .list'); if (list.scrollHeight > list.clientHeight + 1) wrong.push(name + '的单子要滚'); const page = v.page.getBoundingClientRect(); for (const e of v.inner.querySelectorAll('.words, .portrait')) { const r = e.getBoundingClientRect(); if (r.bottom > page.bottom || r.right > page.right) wrong.push(name + '的介绍出了屏幕') } }`,
+  windowMore: `(v, wrong, name) => { const list = v.list.getBoundingClientRect(), page = v.page.getBoundingClientRect(); if (v.list.scrollWidth > v.list.clientWidth + 1) wrong.push(name + '的单子横着超出'); if (list.height < 240) wrong.push(name + '的单子只剩 ' + Math.round(list.height) + ' 高'); for (const e of v.inner.querySelectorAll('.words, .words > *, .portrait')) { const r = e.getBoundingClientRect(); if (r.bottom > page.bottom - 8 || r.right > page.right) wrong.push(name + '的左栏出了屏幕'); if (r.right > list.left + 1 && r.bottom > list.top + 1 && r.left < list.right && r.top < list.bottom) wrong.push(name + '的左栏压住单子') } }`,
   resized: `v => Math.abs(document.querySelector('.org .file').getBoundingClientRect().left - v.slot[0]) < 1 && document.querySelector('canvas.wall').width === Math.round(innerWidth * Math.min(2, devicePixelRatio))`,
   withoutWebgl: `v => v.wall === null && getComputedStyle(document.querySelector('.org .file')).visibility === 'visible'`,
 }
@@ -42,6 +43,7 @@ const t = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '星熊', back: '遥' }),
   async '金石会（特有）：没有头像的一律雪花，雪花停稳了还走、要求少动时不走，两间不混'(open, report) {
     const page = await t.open(open)
     await t.enter(page)

@@ -3,6 +3,7 @@
 
 import { mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { CASES, PLACES } from './places.js'
 import { SNOW, Wall } from './wall.js'
@@ -17,7 +18,7 @@ const OPENING = 1.2                    // 开场多长（秒），下面 GATES �
 const FILING = 1.05
 const LANDED = .56                    // 档案电视到位是第几秒；往后只剩雪花散开、字出来
 const DARK_NAME = .36                  // 关掉的电视上名字还剩多亮
-const FEW = 4                          // 关系不到这么多条的，档案用大字版
+const PHONE = .7                       // 画面缩到这么小就是手机：档案电视撑满窗口，基础档案挪进单子最上面
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -31,7 +32,8 @@ const draw = (tag, attributes = {}, ...children) => {
   return element
 }
 const picture = name => new URL(`img/${name}.webp`, import.meta.url).href
-const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d: 'M10 3 5 8l5 5' }))
+const icon = (d, name = '') => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, class: name, 'aria-hidden': 'true' }, draw('path', { d }))
+const back = () => icon('M10 3 5 8l5 5')
 /** 那套又窄又高的字。fold：名字里有间隔号的折成两行 */
 const word = (name, fold = false) => {
   const { box, d } = (fold && WORDS[`${name}/`]) || WORDS[name]
@@ -53,6 +55,8 @@ const exact = (curve, [left, top, right, bottom], outside, inward) => {
   }
   return out
 }
+
+const BIOS = await loadBios('kinseki')
 
 export const mount = options => new View(options)
 
@@ -158,11 +162,19 @@ class View {
 
   buildFile() {
     this.sheet.append(
-      this.case = make('img', { className: 'case', alt: '', draggable: false }),
+      this.case = make('div', { className: 'case' }),
       this.marks = make('div', { className: 'marks' }, make('i'), make('i')),
       this.page = make('div', { className: 'page' },
         this.inner = make('div', { className: 'inner' }),
         this.cover = make('div', { className: 'cover' })))
+    // 单子的外框一直留着，换人只换里面的字：介绍接着关系，一起滚
+    this.list = make('div', { className: 'list', role: 'region', tabIndex: 0 })
+    this.list.addEventListener('scroll', () => { if (this.read) this.read.top = this.list.scrollTop; this.edges() }, { passive: true })
+    this.reel = make('div', { className: 'reel' }, this.list, ...[['up', 'm4 10 4-4 4 4'], ['down', 'm4 6 4 4 4-4']].map(([way, d]) => {
+      const button = make('button', { className: `more ${way}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, icon(d))
+      button.addEventListener('click', () => this.list.scrollBy({ top: (way === 'up' ? -.6 : .6) * this.list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
+      return button
+    }))
     this.cover.style.backgroundImage = `linear-gradient(rgb(8 14 16 / .36) 0 0), url(${this.static})`
     this.root.style.setProperty('--static', `url(${this.static})`)
   }
@@ -181,6 +193,7 @@ class View {
 
     if (this.file) {
       if (before.file && before.person !== this.person) this.turn.to(this.turn.target + 30)
+      if (!before.file && !this.filed.value) this.content = null          // 重新打开的：从头看；后退回来的停在读到的地方
       if (still || this.filed.value < .5) this.fill(this.person)
       if (!still && this.filed.value === 0) this.veil.set(1)
     }
@@ -267,7 +280,6 @@ class View {
       this.mode = mode
       this.wall?.use(mode, (m, state) => picture(`${m}-${state}`), () => { this.paint() })
       if (!this.wall) this.canvas.style.backgroundImage = `url(${picture(`${mode}-off`)})`
-      this.case.src = picture(`case-${mode}`)
       this.prepare()
     }
     if (!this.wall) {
@@ -289,23 +301,36 @@ class View {
       const [x, y] = this.toWindow([bay.x0 + (mode === 'tall' ? 20 : bay === place.bays[0] ? 36 : 26), (above + bay.top) / 2])
       Object.assign(element.style, { left: `${x}px`, top: `${y}px` })
     }
-    // 档案电视站在地台上，靠右
+    // 档案电视站在地台上，靠右。竖窗里字要往下排，机器往上接高：上下两头照原样，中间那截拉长（longer）
     const kind = CASES[mode]
-    const right = mode === 'tall' ? 804 : 1412
+    const tall = mode === 'tall'
+    const phone = tall && scale < PHONE
+    const right = tall ? 804 : 1412
     const [w, h] = kind.size
+    const foot = this.toWindow([0, place.bays.at(-1).floor])[1]
     this.slot = this.toWindow([right - w, place.bays.at(-1).floor - h, right, place.bays.at(-1).floor])
+    if (tall) this.slot[1] = phone ? 12 : Math.max(16, this.slot[1] - 160 * scale)
+    if (phone) this.slot[3] = height - (height - foot) / 2 - 32          // 一直站到按钮上面
+    const longer = this.slot[3] - this.slot[1] - h * scale
     put(this.sheet, this.slot)
-    put(this.page, kind.screen.map(v => v * scale))
+    put(this.page, kind.screen.map((v, i) => v * scale + (i === 3 ? longer : 0)))
+    const image = `url(${picture(`case-${mode}`)})`
+    Object.assign(this.case.style, tall ? { backgroundImage: '', borderWidth: `${60 * scale}px 0 ${120 * scale}px`, borderImage: `${image} 120 0 240 fill` } : { backgroundImage: image, borderWidth: 0, borderImage: '' })
     for (const [i, mark] of [...this.marks.children].entries()) {
       const knob = kind.knobs[i]
       mark.hidden = !knob
-      if (knob) Object.assign(mark.style, { left: `${knob[0] * scale}px`, top: `${knob[1] * scale}px`, height: `${knob[2] * scale}px` })
+      if (knob) Object.assign(mark.style, { left: `${knob[0] * scale}px`, top: `${knob[1] * scale + longer}px`, height: `${knob[2] * scale}px` })
     }
-    const foot = this.toWindow([0, place.bays.at(-1).floor])[1]
+    this.root.style.setProperty('--text', `${Math.max(16, Math.round(16 * scale))}px`)          // 取整数，不然一行会少排一个字
+    if (this.phone !== phone) {
+      this.phone = phone
+      this.root.classList.toggle('phone', phone)
+      if (this.content) this.fill(this.content, true)
+    }
     this.root.style.setProperty('--foot', `${height - foot}px`)
     this.root.style.setProperty('--side', `${this.at.left + (mode === 'tall' ? 16 : 36) * scale}px`)
     for (const tie of this.tie) if (!tie.button.hidden) this.trace(tie)
-    if (this.list) this.edges()
+    this.edges()
     this.apply()
   }
 
@@ -396,12 +421,16 @@ class View {
 
   // ---------- 档案 ----------
 
-  fill(name) {
-    if (this.content === name) return
+  /** 换成这个人的字：左边是头像、名字和基础档案，右边是介绍，下面接着他的关系。again：同一个人重排一遍 */
+  fill(name, again = false) {
+    if (this.content === name && !again) return
+    const read = readingOf('kinseki', name, this.content === name)
+    this.read = null                  // 换字的时候单子会自己滚回去，别记
     this.content = name
     const me = this.people.get(name)
+    const bio = BIOS[name]
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
-      this.hex(person, !nation), make('b', { textContent: person.name, className: person.name.length > 6 ? 'long' : '' }), make('span', { textContent: tie.summary }), make('i', { textContent: nation ?? '' })))
+      this.hex(person, !nation), make('b', { textContent: person.name, className: person.name.length > 6 ? 'long' : '' }), make('span', { textContent: tie.summary }), make('i', { textContent: nation ?? '' }), icon('m6 3 5 5-5 5', 'arrow')))
     const inside = this.tiesOf(name).sort((a, b) => a.strength - b.strength).map(tie => {
       const other = this.people.get(tie.a === name ? tie.b : tie.a)
       return row(other, tie, this.href({ person: other.name, file: true }))
@@ -412,22 +441,26 @@ class View {
     const title = make('h2', { tabIndex: -1 }, word(name, !me.face), said(name))
     const portrait = make('div', { className: `portrait${me.face ? '' : ' blank'}` }, ...(me.face ? [this.hex(me)] : [title]))
     if (me.screen) portrait.style.background = me.screen
-    this.inner.replaceChildren(
-      make('div', { className: 'who' }, portrait, make('div', { className: 'words' }, ...(me.face ? [title] : []),
-        make('p', { textContent: me.why }), ...(notes.length ? [make('em', {}, ...notes.map(line => make('span', { textContent: line })))] : []))),
-      this.list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])))
-    this.inner.classList.toggle('few', inside.length + beyond.length < FEW)
-    this.inner.classList.toggle('many', inside.length + beyond.length > 8)
-    this.parts = [portrait, this.inner.querySelector('.words'), ...this.inner.querySelectorAll('li')]
-    this.list.addEventListener('scroll', () => this.edges(), { passive: true })
+    const facts = factsOf(bio)
+    const words = make('div', { className: 'words' }, ...(me.face ? [title] : []),
+      make('p', { textContent: me.why }), ...(notes.length ? [make('em', {}, ...notes.map(line => make('span', { textContent: line })))] : []), ...(facts && !this.phone ? [facts] : []))
+    const lists = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const story = bio && storyOf(bio, this.data, BIOS._words)
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups: lists, arrow: icon('m6 3 5 5-5 5', 'arrow'), opened: () => this.edges() })
+    this.list.replaceChildren(...(facts && this.phone ? [facts] : []), ...(story ? [story] : []), ...lists, ...(fold ? [fold] : []))
+    this.list.ariaLabel = `${me.full}的档案`
+    this.inner.replaceChildren(make('div', { className: 'who' }, portrait, words), this.reel)
+    this.parts = [portrait, words, ...this.list.querySelectorAll(':scope > :not(ul), li')]
+    this.list.scrollTop = read.top
+    this.read = read
     this.edges()
   }
 
   /** 单子那头还有没有内容，有就淡出边缘 */
   edges() {
-    const { list } = this
-    list.toggleAttribute('data-more-above', list.scrollTop > 2)
-    list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
+    const { scrollTop, clientHeight, scrollHeight } = this.list
+    this.reel.toggleAttribute('data-more-above', scrollTop > 2)
+    this.reel.toggleAttribute('data-more-below', scrollTop + clientHeight < scrollHeight - 2)
   }
 
   // ---------- 每一帧 ----------
