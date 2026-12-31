@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { layoutOf } from './layout.js'
 import { still, Water } from './water.js'
@@ -36,7 +37,10 @@ const draw = (tag, attributes = {}, ...children) => {
 const stroke = (d, size = 16) => draw('svg', { viewBox: '0 0 16 16', width: size, height: size, class: 'stroke', 'aria-hidden': 'true' }, draw('path', { d }))
 const back = () => stroke('M10 3 5 8l5 5')
 const file = name => new URL(name, import.meta.url).href
+const onward = () => { const arrow = stroke('M6 3l5 5-5 5', 14); arrow.classList.add('arrow'); return arrow }
 let ids = 0
+
+const BIOS = await loadBios('wetland')          // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new View(options)
 
@@ -114,10 +118,10 @@ class View {
     const id = `wetland-${ids += 1}`
     const inside = draw('g', { 'clip-path': `url(#${id})` })
     picture.append(draw('clipPath', { id }, draw('path', { d: outer })), inside)
-    if (person?.face) inside.append(draw('path', { d: outer, class: 'back' }), draw('image', { href: file(`people/${encodeURIComponent(person.name)}.webp`), x: -7.7, y: 0, width: 115.47, height: 115.47 }))
+    if (person?.face) inside.append(draw('path', { d: outer, class: 'back' }), draw('image', { href: file(`people/${encodeURIComponent(person.name)}.webp`), x: -7.7, y: 0, width: 115.47, height: 115.47, 'clip-path': `url(#${id})` }))
     else {
       inside.append(draw('path', { d: outer, class: this.people.has(person.name) ? 'dark' : 'blank' }))
-      if (this.people.has(person.name)) inside.append(draw('image', { href: file('badge.svg'), x: 19, y: 26, width: 62, height: 62 }))
+      if (this.people.has(person.name)) inside.append(draw('image', { href: file('badge.svg'), x: 19, y: 26, width: 62, height: 62, 'clip-path': `url(#${id})` }))
     }
     if (large) {
       const glow = `${id}-glow`
@@ -205,7 +209,7 @@ class View {
       link.style.cssText = `--size: ${size.toFixed(1)}px; transform: translate(${x.toFixed(1)}px, ${(y - size * .57735).toFixed(1)}px) translateX(-50%)`
     }
     const [left, top, right, bottom] = box.inner
-    this.sheet.style.cssText = `left: ${left}px; top: ${top}px; width: ${right - left}px; height: ${bottom - top}px; --face: ${box.face}px`
+    this.sheet.style.cssText = `left: ${left}px; top: ${top}px; width: ${right - left}px; height: ${bottom - top}px; --face: ${box.face}px; --read: ${box.read}px; --small: ${box.small ? 14 : Math.max(14, Math.round(box.read * .875))}px`
     this.routeTies()
     if (this.water) {
       this.water.resize(width, height, Math.min(2, density))
@@ -222,7 +226,7 @@ class View {
       const [l, t, r, b] = box.box
       this.pool.style.cssText = `left: ${l}px; top: ${t}px; width: ${r - l}px; height: ${b - t}px`
     }
-    this.mark?.()
+    this.fit()
     this.apply()
   }
 
@@ -327,16 +331,23 @@ class View {
   /** 写上现在这个人。swap：洞已经开着，旧的那份留一会儿淡掉 */
   fill(swap) {
     const me = this.people.get(this.person)
+    const bio = BIOS[me.name]
+    const read = readingOf('wetland', me.name)
     const row = (person, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
-      this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), stroke('M6 3l5 5-5 5', 14)))
+      this.hex(person), make('b', { textContent: person.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), onward()))
     const inside = this.tiesOf(me.name).map(tie => {
       const other = this.people.get(tie.a === me.name ? tie.b : tie.a)
       return row(other, tie, this.href({ person: other.name, file: true }))
     })
     const beyond = this.data.outside.filter(tie => tie.a === me.name).map(tie =>
       row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []),
+    const ties = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups: ties, arrow: onward(), opened: () => this.mark() })
+    // 介绍、关系、酒壶在同一个盒子里往下滚，盒子不出黑水
+    const list = make('div', { className: 'list', tabIndex: bio ? 0 : -1 }, ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...ties, ...(rest ? [rest] : []),
       ...(me.name === FLASK.of ? [make('figure', { className: 'flask' }, make('img', { src: file('img/flask.webp'), alt: '水底一只旧酒壶', width: 300, height: 450, draggable: false }), make('p', {}, ...FLASK.lines.map(line => make('span', { textContent: line }))))] : []))
+    if (bio) Object.assign(list, { role: 'region', ariaLabel: `${me.full}的档案` })
+    for (const title of list.querySelectorAll('h3')) title.classList.toggle('named', title.textContent.startsWith('《'))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, stroke(side === 'down' ? 'M3 6l5 5 5-5' : 'M3 10l5-5 5 5'))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -349,7 +360,7 @@ class View {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', this.mark, { passive: true })
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; this.mark() }, { passive: true })
     this.ghost?.remove()
     this.ghost = null
     if (swap && this.page) {
@@ -364,8 +375,25 @@ class View {
       this.turn.set(1)
     }
     this.page = page
+    this.list = list
+    this.basics = factsOf(bio)
     this.sheet.append(page)
     this.written = this.person
+    const { top } = read
+    this.fit()
+    list.scrollTop = top
+    this.mark()
+  }
+
+  /** 基础档案写在头像和介绍底下；矮窗里那一栏会碰到左下角的碎冰，竖窗、手机里没有那一栏，就挪到单子的最上面 */
+  fit() {
+    const { page, list, basics } = this
+    if (!page) return
+    if (basics) {
+      const who = page.querySelector('.who')
+      if (this.place.file.stacked || this.root.hasAttribute('data-tight')) list.prepend(basics)
+      else who.append(basics)
+    }
     this.mark()
   }
 

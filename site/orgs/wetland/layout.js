@@ -55,7 +55,7 @@ function fileOf(width, height) {
     const small = width < 560
     const hole = { x: width / 2, y: (84 + height - 92) / 2, rx: width / 2 - (small ? 8 : 36), ry: (height - 92 - 84) / 2 }
     const pad = small ? 30 : 74
-    return { stacked: true, small, hole, box: [hole.x - hole.rx, hole.y - hole.ry, hole.x + hole.rx, hole.y + hole.ry], face: small ? 84 : 140, inner: [hole.x - hole.rx + pad, hole.y - hole.ry + (small ? 40 : 100), hole.x + hole.rx - pad, hole.y + hole.ry - (small ? 40 : 90)] }
+    return { stacked: true, small, read: 16, hole, box: [hole.x - hole.rx, hole.y - hole.ry, hole.x + hole.rx, hole.y + hole.ry], face: small ? 84 : 140, inner: [hole.x - hole.rx + pad, hole.y - hole.ry + (small ? 40 : 100), hole.x + hole.rx - pad, hole.y + hole.ry - (small ? 40 : 90)] }
   }
   const k = Math.min(1.25, Math.max(.83, Math.min(width / 1440, height / 900)))
   const rx = Math.min(660, Math.max(430, 528 * Math.max(k, .9)))
@@ -63,5 +63,5 @@ function fileOf(width, height) {
   const x = Math.min(width - rx - 26, width / 2 + 160 * k)
   const hole = { x, y: height / 2, rx, ry }
   const inner = [x - rx + 88 * Math.max(k, .9), height / 2 - ry + 40, x + rx - 98 * Math.max(k, .9), height / 2 + ry - 40]
-  return { stacked: false, small: false, hole, box: [x - rx, hole.y - ry, x + rx, hole.y + ry], face: Math.round(176 * Math.min(1.1, k)), inner }
+  return { stacked: false, small: false, read: Math.round(16 * Math.max(1, k)), hole, box: [x - rx, hole.y - ry, x + rx, hole.y + ry], face: Math.round(176 * Math.min(1.1, k)), inner }
 }

@@ -1,5 +1,6 @@
 // 泽地部族界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'wetland',
@@ -43,6 +44,7 @@ const { VIEW, HOME, open: near, enter, at, still } = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '寒檀', back: '寒檀' }),          // 关系超过 6 条的只有寒檀
   async '泽地（特有）：首屏八条线都在、水停稳后还在动、酒壶只在拉瑟的档案里'(open, report) {
     const page = await near(open)
     await enter(page, HOME)
