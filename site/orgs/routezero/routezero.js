@@ -4,6 +4,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, pointOn, route } from '../../js/wires.js'
 import { Drive } from './drive.js'
 import { layoutFor, PRINTS, smoothPath } from './layout.js'
@@ -18,6 +19,7 @@ const LETTER = 1.1
 const ROLL = .12                       // 开场第几秒车开始往里开；车和烟自己走自己的表，见 drive.js
 const FRAME = { bundle: [.0279, .0273, .9263, .9169], open: [.0267, .0268, .8931, .8929] }      // 信封那两张图四边多留了一圈装影子：身子在图里的左、上、宽、高
 const SOUTH = '南境'                   // 她们要去的地方，照片上没有人
+const BIOS = await loadBios('routezero')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -408,6 +410,8 @@ class RouteZero {
     this.content = this.person
     const { sheet, data } = this
     const me = this.people.get(this.person)
+    const bio = BIOS[me.name]
+    const read = readingOf('routezero', me.name, false)
     const place = me.section === 'road' ? '' : data.sections[me.section].name
     const under = me.alias ? `本名${me.alias}` : me.full !== me.name ? `全名${me.full}` : me.late ? '已去世' : ''          // 点进来的名字在前、大，真名在后、小
     const row = (person, tie, href, nation) => {
@@ -422,8 +426,10 @@ class RouteZero {
     })
     const beyond = data.outside.filter(tie => tie.a === me.name).map(tie =>
       row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const lines = make('div', {}, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
-    const list = make('div', { className: 'list', tabIndex: -1 }, lines)
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => { this.fit(sheet) } })
+    const lines = make('div', {}, ...(bio ? [storyOf(bio, data, BIOS._words)] : []), ...groups, ...(rest ? [rest] : []))
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${me.name}的信` }, lines)
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -431,21 +437,19 @@ class RouteZero {
     }
     const view = make('div', { className: 'view' })
     view.style.backgroundImage = `url("${picture(`print-${me.section}`)}")`
-    const count = inside.length + beyond.length
-    sheet.classList.toggle('few', count <= 3)
     sheet.classList.toggle('faceless', !me.face)
     sheet.replaceChildren(
       make('div', { className: 'cast' }), make('div', { className: 'leaf' }),
       make('div', { className: 'who' },
         make('div', { className: 'print' }, view, ...(place ? [make('em', { className: 'tape', textContent: place })] : []), this.hex(me)),
-        make('h2', { textContent: me.name, tabIndex: -1 }), ...(under ? [make('small', { textContent: under })] : []), make('p', { textContent: me.why })),
+        make('h2', { textContent: me.name, tabIndex: -1 }), ...(under ? [make('small', { textContent: under })] : []), make('p', { textContent: me.why }), ...[factsOf(bio)].filter(Boolean)),
       make('div', { className: 'scroll' }, list, more('up'), more('down')), make('div', { className: 'sheen' }))
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    this.written = { lines, print: view.parentElement, face: view.parentElement.querySelector('.hex') }
-    list.addEventListener('scroll', mark, { passive: true })
+    this.written = { list, lines, read, print: view.parentElement, face: view.parentElement.querySelector('.hex') }
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
     sheet.mark = mark
     if (this.layout) this.fit(sheet)
   }
@@ -454,18 +458,20 @@ class RouteZero {
   fit(sheet) {
     const { u, mode, width, height, grow } = this.layout
     const tall = mode === 'tall'
-    const few = sheet.classList.contains('few')
     const w = tall ? width - 64 * u : 1060 * u * grow
     const top = tall ? 96 * u : 32 * u
     Object.assign(sheet.style, { width: `${w}px`, height: 'auto', top: '0px', left: '0px' })
     const text = sheet.querySelector('.list')
     const need = text.scrollHeight + (tall ? sheet.querySelector('.who').offsetHeight : 0) + (tall ? 84 : 72) * u
-    const h = Math.min(height - top - (tall ? 92 : 32) * u, Math.max((tall ? (few ? 640 : 760) : few ? 486 : 520) * u, sheet.querySelector('.who').offsetHeight + (tall ? 0 : 40 * u), need))
+    const h = Math.min(height - top - (tall ? 92 : 32) * u, Math.max((tall ? 640 : 486) * u, sheet.querySelector('.who').offsetHeight + (tall ? 0 : 40 * u), need))
     this.letter = { w, h, left: tall ? 32 * u : (width - w) / 2 + 64 * u, top: tall ? top : (height - h) / 2 }
     Object.assign(sheet.style, { left: `${this.letter.left}px`, top: `${this.letter.top}px`, height: `${h}px` })
     const envelope = (tall ? 360 : 470) * u
     this.letter.envelope = [this.letter.left - (tall ? 40 : 104) * u + envelope / 2, this.letter.top + h - envelope * (.72 - .915 / 2)]
     this.lay(this.envelope, FRAME.open, ...this.letter.envelope, envelope, .915)
+    const { list, lines, read } = this.written
+    list.scrollTop = read.top                                          // 量高矮时盒子撑开过，滚到哪会丢
+    Object.assign(this.written, { long: lines.offsetHeight, seen: Math.min(lines.offsetHeight, list.clientHeight) })
     sheet.mark?.()
   }
 
@@ -582,8 +588,8 @@ class RouteZero {
       put(this.sheet, 'opacity', smooth(.28, .36, read) * (this.old ? smooth(.06, .14, turn) : 1))
       const clock = this.old ? turn + .55 : read                       // 换人时字早就写好了，只再拍一次照片
       const shown = this.old ? 1 : smooth(.52, .92, read)
-      const { lines, print, face } = this.written
-      put(lines, 'clipPath', shown < 1 ? `inset(0 0 ${((1 - shown) * 100).toFixed(1)}% 0)` : '')
+      const { lines, read: { top }, long, seen, print, face } = this.written
+      put(lines, 'clipPath', shown < 1 ? `inset(0 0 ${Math.max(0, long - top - shown * seen).toFixed(1)}px 0)` : '')      // 只算露在外面的那一段，信再长也是同样快
       const slap = at(.85, .14, clock)
       put(print, 'transform', `rotate(-3deg) scale(${mix(1.2, 1, slap).toFixed(4)})`)
       put(print, 'opacity', smooth(.84, .88, clock))

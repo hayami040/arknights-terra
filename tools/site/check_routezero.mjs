@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { HERE, sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'routezero',
@@ -11,7 +12,7 @@ export const org = {
   ties: 15,
   hero: '嘉辛塔',
   partner: '珊比',
-  other: '时隙',
+  other: '伊娜拉',
   quiet: '乌露露',
   touch: ['珊比', '伊娜拉'],
   roads: [['时隙', '可露希尔'], ['时隙', '诗怀雅'], ['嘉辛塔', '莱伊'], ['时隙', '时隙的母亲']],
@@ -35,7 +36,9 @@ export const org = {
   },
   windowMore: `(v, wrong, name) => {
     const list = document.querySelector('.org .file .list'), sheet = probe.file(v)
-    if (list.scrollHeight > list.clientHeight + 2 && innerHeight >= 720) wrong.push(name + '的信要滚')
+    if (list.clientHeight < 200) wrong.push(name + '的信只露出 ' + list.clientHeight + ' 像素')
+    const pitch = parseFloat(getComputedStyle(list.querySelector('.story')).lineHeight), first = list.firstChild.getBoundingClientRect().top
+    for (const part of list.querySelectorAll('.story > *, li')) { const off = (part.getBoundingClientRect().top - first) % pitch; if (Math.min(off, pitch - off) > 1) { wrong.push(name + '的信里“' + part.textContent.slice(0, 6) + '”没写在横格上'); break } }
     if (sheet[0] < 0 || sheet[1] < 0 || sheet[2] > innerWidth || sheet[3] > innerHeight) wrong.push(name + '的信纸出了窗口')
     for (const q of list.querySelectorAll('q')) if (q.scrollWidth > q.clientWidth + 1) wrong.push(name + '的信里有一句原话放不下')
     const who = document.querySelector('.org .file .who').getBoundingClientRect(); if (who.bottom > sheet[3] + 1) wrong.push(name + '的介绍出了信纸')
@@ -50,6 +53,7 @@ const CALLED = { 珊比: ['塔妮'], 时隙: ['阿梅利亚'], 亨特: ['塔妮�
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '珊比', back: '时隙' }),
 
   async '零号公路（原话）：信里每一句都在原文里，说话的人也对'(open, report) {
     const page = await t.open(open, { reducedMotion: true })
@@ -80,6 +84,18 @@ export const tests = {
     }
     const note = skippedRaw ? `本机无 research/raw/，跳过 ${skippedRaw} 处剧情原文对照` : ''
     report(`${count} 处原话（${t.inside.length} 段关系各两头）`, count === t.inside.length * 2 && !wrong.length, [...wrong, note].filter(Boolean).join('；'))
+  },
+
+  async '零号公路（另外几人）：键盘按开，焦点落在新露出来的人上，再按就换成他的信'(open, report) {
+    const page = await t.open(open)
+    await t.enter(page, t.at('珊比', true))
+    const found = await t.tabTo(page, `e => e.classList.contains('unfold')`)
+    await page.key('Enter')
+    const first = await page.run(`document.activeElement.querySelector('b')?.textContent`)
+    report('Tab 到“另外几人”，Enter 展开', found && first === '时隙' && await page.run(`!document.querySelector('.org .unfold') && [...document.querySelectorAll('.org .list li')].every(li => !li.hidden)`), first)
+    await page.key('Enter')
+    report('再按 Enter，换成时隙的信，焦点落在名字上', await t.reached(page, t.at('时隙', true)) && await t.focused(page) === '时隙', await t.focused(page))
+    report('页面没有报错', !page.problems.length, page.problems.join('；'))
   },
 
   async '零号公路（公路）：线和概括都不进公路，车停在南境跟前'(open, report) {
