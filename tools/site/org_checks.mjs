@@ -2,6 +2,7 @@
 // 样板是 check_rhine.mjs。
 // 每一项还是真的鼠标、键盘、触摸。数字不信网页自己的数据，回到 research/factions/<国>.json 重新数一遍再比。
 import { readFileSync } from 'node:fs'
+import { cpus, loadavg } from 'node:os'
 import { join } from 'node:path'
 import { HERE, SITE, sleep } from './browser.mjs'
 
@@ -406,11 +407,11 @@ export function standardTests(org) {
       const calm = await t.open(open, { reducedMotion: true })
       await calm.run(`window.flown = false; { const { stage } = terra, paint = stage.paint.bind(stage); stage.paint = () => { flown ||= Boolean(stage.flight); paint() } }`)
       const from = Date.now(); await calm.run(`${t.doorElement}.click()`); await still(calm)
-      const took = Date.now() - from
+      const took = Date.now() - from, busy = loadavg()[0] > cpus().length * .5, limit = busy ? 6000 : 1500      // 机器忙时取图和画都慢，1.5 秒会误报；空的时候 28 家都不到 1.3 秒。放宽是用户 2026-12-31 定的
       const quiet = org.quiet ?? partner
       await calm.click(...await spotOf(calm, quiet)); const picked = await reached(calm, at(quiet))
       await calm.click(...await spotOf(calm, quiet)); const filed = await reached(calm, at(quiet, true))
-      report('减少动态效果：不推镜头，淡入进去，三层都到得了', !await calm.run('flown') && picked && filed && took < 1500, `进去用了 ${took} 毫秒（含取图）`)
+      report('减少动态效果：不推镜头，淡入进去，三层都到得了', !await calm.run('flown') && picked && filed && took < limit, `进去用了 ${took} 毫秒（含取图）${busy && took >= 1500 ? '；机器忙，按 6 秒算，要准数等空了单独跑' : ''}`)
       await calm.key('Escape'); await still(calm); await calm.key('Escape'); await still(calm); await calm.key('Escape')
       await t.outsideAgain(calm); await sleep(1000)
       report('减少动态效果：退得出来', await calm.run(`[...document.querySelectorAll('.org')].every(o => o.inert && getComputedStyle(o).opacity === '0')`) && !calm.problems.length, calm.problems.join('；'))
