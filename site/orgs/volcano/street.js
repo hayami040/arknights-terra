@@ -218,9 +218,16 @@ export class Street {
     return this.texture(data, { size: [size, size], format: 'RG8', layout: 'RG', tile: true, mip: true })
   }
 
-  /** 排队：一帧只往显卡里装一张，推进的半路上才不会顿一下 */
+  /** 排队：每帧按 6 毫秒预算分批往显卡里装，既不卡动画，也不白等整帧 */
   turn() {
-    return (this.queue = (this.queue ?? Promise.resolve()).then(() => new Promise(done => requestAnimationFrame(() => done()))))
+    return (this.queue = (this.queue ?? Promise.resolve()).then(() => {
+      if (this.frameStart && performance.now() - this.frameStart < 6) return
+      return new Promise(done => {
+        const go = () => { this.frameStart = performance.now(); done() }
+        if (document.hidden) setTimeout(go, 0)
+        else requestAnimationFrame(go)
+      })
+    }))
   }
 
   async take(name, options) {

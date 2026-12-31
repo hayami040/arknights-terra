@@ -9,6 +9,7 @@
 import { addressOf } from './marks.js'
 
 const LEAVES = 1600           // 兜底：收起动画没主动回报完时，最多这么久也拆掉（毫秒），中途又打开就不拆
+const CACHE = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'no-cache' : 'default'
 
 export class Places {
   /** nations 是 data/places.json：哪几国有；空的就什么都不取。onReady(国)：这一国的热点可以搭了 */
@@ -33,7 +34,7 @@ export class Places {
       new Promise((done, failed) => document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'places/places.css', onload: done, onerror: failed }))),
     ]).then(([module]) => { this.module = module })
     if (!this.loading.has(place)) {
-      const load = Promise.all([fetch(`data/places/${place}.json`, { cache: 'no-cache' }).then(answer => {
+      const load = Promise.all([fetch(`data/places/${place}.json`, { cache: CACHE, priority: 'high' }).then(answer => {
         if (!answer.ok) throw new Error(`${answer.status} data/places/${place}.json`)
         return answer.json()
       }), this.shared]).then(([data]) => {

@@ -69,7 +69,11 @@ function lookOver(book, id, root) {
       if (!element.complete && ownerOf(element.src) === id) watch(book, element, true)
       continue
     }
-    if (element instanceof SVGImageElement) found.add(element.href.baseVal)
+    if (element instanceof SVGImageElement) {
+      found.add(element.href.baseVal)
+      continue
+    }
+    if (element instanceof SVGElement && element.tagName !== 'svg') continue      // SVG 内部路径/遮罩不挂 CSS 背景图，跳过大量样式计算
     if (!element.checkVisibility()) continue
     for (const part of [undefined, '::before', '::after']) {
       const { backgroundImage, maskImage } = getComputedStyle(element, part)
@@ -88,6 +92,10 @@ function lookOver(book, id, root) {
 /** 这一家到了几个、一共要几个、齐了没有。root 是它搭好的画面 */
 export function arrivals(id, root) {
   const book = bookOf(id)
+  if (book.looked === -1) {             // 刚搭好先扫一遍，让页面和样式里的图尽早和 fetch 并行跟踪，不等 QUIET 过了才发现
+    lookOver(book, id, root)
+    book.looked = book.asked
+  }
   const settle = () => {
     for (const [image, arrived] of book.images) {
       if (!image.complete && image.loading !== 'lazy') continue

@@ -643,23 +643,32 @@ class Landship {
 
   /** 先取一打开就要看的，再取选了人才用得上的 */
   async fetchAll(first, later, grain) {
-    await Promise.all(first.map(([canvas, name]) => this.ready(canvas, image(`${name}-${grain}`))))
-    await Promise.all(later.map(([canvas, name]) => this.ready(canvas, image(`${name}-${grain}`))))
+    await Promise.all([
+      ...first.map(([canvas, name]) => this.ready(canvas, image(`${name}-${grain}`), 'high')),
+      ...later.map(([canvas, name]) => this.ready(canvas, image(`${name}-${grain}`), 'low')),
+    ])
     if (this.filed.value) this.apply()                         // 直接打开档案时，左边缩小的船等图到了再画
   }
 
-  /** 二十多张图排着队，一帧只画一张：挤在一起会卡一下。页面在后台时没有帧，过一会儿也放行 */
+  /** 二十多张图按每帧 6 毫秒预算分批画：既不挤在一帧里卡住，也不硬拖二十多帧。页面在后台时直接放行 */
   nextTurn() {
-    const frame = () => new Promise(done => { requestAnimationFrame(done); setTimeout(done, 80) })
-    return (this.queue = (this.queue ?? Promise.resolve()).then(frame))
+    return (this.queue = (this.queue ?? Promise.resolve()).then(() => {
+      if (this.frameStart && performance.now() - this.frameStart < 6) return
+      return new Promise(done => {
+        let called = false
+        const go = () => { if (called) return; called = true; this.frameStart = performance.now(); done() }
+        if (document.hidden) setTimeout(go, 0)
+        else { requestAnimationFrame(go); setTimeout(go, 80) }
+      })
+    }))
   }
 
   /** 图先解开、画到画布上：用 <img> 的话，浏览器要到开场那一帧才解，会卡一下 */
-  async ready(picture, src) {
+  async ready(picture, src, priority = 'auto') {
     if (picture.dataset.src === src) return
     picture.dataset.src = src
     try {
-      const answer = await fetch(src)
+      const answer = await fetch(src, { priority })
       if (!answer.ok) throw new Error(`${answer.status} ${src}`)
       const drawing = await createImageBitmap(await answer.blob())
       await this.nextTurn()

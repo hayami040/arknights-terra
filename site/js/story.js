@@ -3,6 +3,8 @@
 // 用法见 docs/人物档案/做法.md。原稿 research/people/<代号>.json，网页用的由 tools/site/build_people.py 出。
 
 const MANY = 6                // 关系超过几条就先只列最要紧的
+const CACHE = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'no-cache' : 'default'
+const BIOS_CACHE = new Map()  // 代号 → 取介绍的承诺，外壳和各家共用同一份，避免模块求值时串行等一次网络往返
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -10,19 +12,42 @@ const make = (tag, props = {}, ...children) => {
   return element
 }
 
-/** 这一家每个人的介绍。取不到也不挡着档案打开，只是没有介绍。各家在模块最上面 await 一次 */
-export const loadBios = code => fetch(new URL(`../data/people/${code}.json`, import.meta.url), { cache: 'no-cache' }).then(answer => (answer.ok ? answer.json() : {})).catch(() => ({}))
+/** 这一家每个人的介绍。取不到也不挡着档案打开，只是没有介绍。外壳会提前并行发起，各家顶层 await 直接命中同一份请求 */
+export const loadBios = code => {
+  if (!BIOS_CACHE.has(code)) {
+    const load = fetch(new URL(`../data/people/${code}.json`, import.meta.url), { cache: CACHE, priority: 'high' })
+      .then(answer => (answer.ok ? answer.json() : Promise.reject(new Error(answer.status))))
+      .catch(() => {
+        BIOS_CACHE.delete(code)
+        return {}
+      })
+    BIOS_CACHE.set(code, load)
+  }
+  return BIOS_CACHE.get(code)
+}
 
 // ---------- 介绍 ----------
 
 // 各家都会提到、折行时不拆成两行的词。一家自己的词写在它原稿的 "_words" 里；名单里的人自动加上
 const WHOLE = ['特里蒙', '罗德岛', '哥伦比亚', '谢拉格', '梅兰德', '莱塔尼亚', '维多利亚', '卡兹戴尔', '乌萨斯', '卡西米尔', '拉特兰', '叙拉古', '萨尔贡', '伊比利亚', '玻利瓦尔', '雷姆必拓', '米诺斯', '汐斯塔', '阿戈尔']
+const NAME_REGEX = new WeakMap()
+
+function namesPattern(data, words) {
+  let cached = NAME_REGEX.get(data)
+  if (!cached) {
+    const whole = [...new Set([...WHOLE, ...words, ...data.people.map(p => p.name), ...data.outside.map(tie => tie.b)])]
+      .filter(word => /^[\u4e00-\u9fff]{3,5}$/.test(word))
+      .sort((a, b) => b.length - a.length)
+    cached = whole.length ? new RegExp(`(${whole.join('|')})`) : null
+    NAME_REGEX.set(data, cached)
+  }
+  return cached
+}
 
 /** 小标题和段落，后面可以跟一句原话。人名、地名各包一层 .whole，行够长时不拆开 */
 export function storyOf({ bio, quote }, data, words = []) {
-  const whole = [...new Set([...WHOLE, ...words, ...data.people.map(p => p.name), ...data.outside.map(tie => tie.b)])].filter(word => /^[\u4e00-\u9fff]{3,5}$/.test(word)).sort((a, b) => b.length - a.length)
-  const names = new RegExp(`(${whole.join('|')})`)
-  const kept = text => text.split(names).map((part, i) => (i % 2 ? make('span', { className: 'whole', textContent: part }) : part))
+  const names = namesPattern(data, words)
+  const kept = text => (names ? text.split(names).map((part, i) => (i % 2 ? make('span', { className: 'whole', textContent: part }) : part)) : [text])
   return make('div', { className: 'story' },
     ...bio.flatMap(([title, ...paragraphs]) => [make('h3', { textContent: title }), ...paragraphs.map(text => make('p', {}, ...kept(text)))]),
     ...(quote ? [make('blockquote', { textContent: `“${quote}”` })] : []))

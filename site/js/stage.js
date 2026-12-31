@@ -85,12 +85,14 @@ export class Stage {
   // ---------- 窗口 ----------
 
   resize(width, height) {
+    const density = Math.min(2, window.devicePixelRatio || 1)
+    if (width === this.width && height === this.height && density === this.density) return
     this.width = width
     this.height = height
-    this.density = Math.min(2, window.devicePixelRatio || 1)
+    this.density = density
     this.painter.resize(width, height, this.density)
     if (this.place) {
-      this.fetchPictures(this.place)
+      if (!this.diving || this.pictures.entries.has(`${this.diving.id}/1`)) this.fetchPictures(this.place)
       if (this.flight) this.takeOff()
       else this.camera = this.restAt(this.place)
       this.paint()              // 改大小会清空画布，当场补画，拖窗口时才不闪
@@ -123,7 +125,7 @@ export class Stage {
     this.diving = this.inners.get(place) ?? null
     this.next = null
     this.camera = this.restAt(place)
-    this.fetchPictures(place)
+    if (!this.diving) this.fetchPictures(place)          // 直接打开建筑时不先下几兆推进图，等建筑开好再趁空备着
     this.moving = false
     this.wake()
     this.onRest(place)
@@ -188,16 +190,19 @@ export class Stage {
     if (near !== FAR) this.pictures.want(FAR, this.neededWidth(FAR))      // 直接打开某一国时，远景也得备着
     const inner = this.inners.get(place)
     const active = [...new Set([inner, this.diving, this.inners.get(this.expected)].filter(Boolean))]
-    const levels = active.flatMap(({ levels }) => levels)
-    const nearDepths = active.filter(d => d.nearDepth).map(d => `${d.id}/0`)
-    // 推进去的那几档都要放大着看，按窗口要的宽度取；前几档先取
-    if (inner?.nearDepth) this.pictures.wantDepth(`${inner.id}/0`, inner.nearDepth.file)
-    if (inner) for (const level of inner.levels) this.pictures.want(level.id, this.neededWidth(near), level.file, level.depth?.file ?? null)
+    const levels = this.smoothly ? active.flatMap(({ levels }) => levels) : []
+    const nearDepths = this.smoothly ? active.filter(d => d.nearDepth).map(d => `${d.id}/0`) : []
+    // 推进去的那几档只在会推镜头时才取；第一档正常优先级，其余放低，免得把建筑脚本和主图堵在队尾
+    if (inner && this.smoothly) {
+      if (inner.nearDepth) this.pictures.wantDepth(`${inner.id}/0`, inner.nearDepth.file)
+      inner.levels.forEach((level, i) => this.pictures.want(level.id, this.neededWidth(near), level.file, level.depth?.file ?? null, i === 0 ? 'auto' : 'low'))
+    }
     this.pictures.tidy(new Set([FAR, this.outside(this.place ?? near), near, ...this.shown.keys(), ...levels.map(level => level.id), ...nearDepths]))
   }
 
-  /** 推进这座建筑要的几档图齐了没有。取不到的也算，不把人关在外面 */
+  /** 推进这座建筑要的几档图齐了没有。不推镜头时不需要；取不到的也算，不把人关在外面 */
   stocked(place) {
+    if (!this.smoothly) return true
     const { id, levels, nearDepth } = this.inners.get(place)
     return [...levels.map(level => level.id), ...(nearDepth ? [`${id}/0`] : [])].every(key => {
       const entry = this.pictures.entries.get(key)
@@ -403,6 +408,7 @@ export class Stage {
   // ---------- 画 ----------
 
   paint() {
+    if (!this.camera) return
     const layers = (this.fading ? this.layersByFade() : this.layersByCamera()).filter(Boolean)
     if (layers.length) this.painter.paint(layers)
   }

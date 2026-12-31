@@ -26,5 +26,5 @@ for code in codes:
         sys.exit('\n'.join(wrong))
     out = PROJECT / f'site/data/people/{code}.json'
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({**({'_words': words} if words else {}), **{name: {k: v for k, v in one.items() if k != 'basis' and v} for name, one in people.items()}}, ensure_ascii=False, indent=1) + '\n', 'utf-8')
+    out.write_text(json.dumps({**({'_words': words} if words else {}), **{name: {k: v for k, v in one.items() if k != 'basis' and v} for name, one in people.items()}}, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf-8')
     print(f'{code}：{len(people)} 人有介绍，还缺 {"、".join(sorted(known - people.keys())) or "无"}')

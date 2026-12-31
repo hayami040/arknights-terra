@@ -11,6 +11,7 @@ import { FAR, Stage } from './stage.js'
 
 const BACK_HIDES_AFTER = 2600        // 鼠标不动多久以后，“回到泰拉”自己隐去（毫秒）
 const OPENING_AFTER = 600            // 点了建筑，等这么久图还没齐才写“正在打开”，快的时候不闪一下（毫秒）
+const DATA_CACHE = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'no-cache' : 'default'
 
 const main = document.querySelector('main')
 const back = document.querySelector('.back')
@@ -21,7 +22,7 @@ const [captionText, captionOther] = caption.querySelectorAll('span')
 const captionLink = caption.querySelector('a')
 
 const [atlas, orgList, placeList] = await Promise.all(['data/atlas.json', 'data/orgs.json', 'data/places.json'].map(async file => {
-  const answer = await fetch(file, { cache: 'no-cache' })      // 每次先问一声变了没有，重出数据后刷新就是新的
+  const answer = await fetch(file, { cache: DATA_CACHE, priority: 'high' })      // 本机每次先问一声变了没有；网上走浏览器缓存
   if (!answer.ok) throw new Error(`${answer.status} ${file}`)
   return answer.json()
 }))
@@ -43,9 +44,9 @@ const marks = new Marks({
   spots: places,
   onActive: showActive,
   onIntent: place => {
+    if (orgList[place]) orgs.warm(place).catch(() => {})
     stage.fetchPictures(place)
     places.fetch(stage.outside(place))
-    if (orgList[place]) orgs.warm(place).catch(() => {})
   },
 })
 
@@ -130,23 +131,32 @@ function depart(next) {
 // ---------- 等图到齐 ----------
 
 let waitTimer = 0
+let waitFrame = 0
 
 /** 里面的图齐了再叫 enter：先停在原地，旁边写着正在打开。不然镜头推到底，图没到，只剩一片底色。
-    不设最多等多久：网慢时一家要下半分钟到两分钟，到点放行就又是一片底色；不想等的人按 Esc、后退、点别处都能走 */
-function waitFor(id, enter) {
+    不设最多等多久：网慢时一家要下半分钟到两分钟，到点放行就又是一片底色；不想等的人按 Esc、后退、点别处都能走
+    needPush：是否要等推进去的那几档图；直接打开建筑地址时不用推镜头，只等里面自己的文件 */
+function waitFor(id, enter, { needPush = true } = {}) {
   const since = performance.now()
   let before = null                    // 这一家以前看过的不算，只数这一次的
   stage.expected = id
-  stage.fetchPictures(id)
-  orgs.prepare(id, wanted)
+  orgs.prepare(id, wanted)             // 先发脚本、数据和样式，再排推进用的大图，避免大图把模块堵在队尾
+  if (needPush) stage.fetchPictures(id)
+  const nextTick = () => {
+    if (document.hidden) waitTimer = setTimeout(look, 50)
+    else waitFrame = requestAnimationFrame(look)
+  }
   const look = () => {
-    const { done, asked, all } = orgs.progress()
+    waitTimer = 0
+    waitFrame = 0
+    if (orgs.expected !== id) return
+    const { done, asked, all } = orgs.progress(needPush)
     if (asked) before ??= done
     if (all) {
       stopWaiting()
       return enter()
     }
-    waitTimer = setTimeout(look, 50)
+    nextTick()
     if (performance.now() - since < OPENING_AFTER) return
     const [words, count] = opening.children
     if (!opening.classList.contains('shown')) words.textContent = `正在打开${orgList[id].city}`
@@ -159,6 +169,9 @@ function waitFor(id, enter) {
 
 function stopWaiting() {
   clearTimeout(waitTimer)
+  cancelAnimationFrame(waitFrame)
+  waitTimer = 0
+  waitFrame = 0
   orgs.forget()
   stage.expected = null
   opening.classList.remove('shown')
@@ -194,8 +207,11 @@ function arrived(place) {
   credit.classList.toggle('shown', place === FAR)
   orgs.rested(place)
   if (orgList[place]) {                // 停在建筑里面：这里没有地图的热点，焦点交给里面的界面
-    // 直接打开、刷新进来的不给焦点：给了，浏览器会在那个人身上多画一圈框
-    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => orgs.maybeEnter()))
+    // 直接打开、刷新进来的不给焦点：给了，浏览器会在那个人身上多画一圈框；也不用先下几兆推进动画图，打开以后再趁空备着退出用
+    if (firstArrival) waitFor(place, () => orgs.open(place, wanted, true).then(() => {
+      orgs.maybeEnter()
+      setTimeout(() => { if (stage.place === place && !stage.moving) stage.fetchPictures(place) }, 2200)
+    }), { needPush: false })
     else orgs.current?.view.focus()
     firstArrival = false
     return
@@ -454,7 +470,12 @@ for (const type of ['pointermove', 'pointerdown', 'keydown']) {
 
 // ---------- 开始 ----------
 
+let lastSize = ''
+
 function resize() {
+  const size = `${main.clientWidth}x${main.clientHeight}@${devicePixelRatio || 1}`
+  if (size === lastSize) return        // ResizeObserver 刚挂上会马上报一次同样的尺寸，不重复重算和取图
+  lastSize = size
   earlyClick = null                    // 图挪了位置，记着的那一点对不上了，宁可不补
   stage.resize(main.clientWidth, main.clientHeight)
   orgs.resize()
@@ -476,8 +497,11 @@ function watchDensity() {
 }
 
 document.title = titleOf(wanted)
-await places.fetch(wanted.place)?.catch(() => {})      // 直接打开的地址：先有数据，热点才一次搭齐
 resize()
+if (!wanted.org) {
+  if (wanted.place !== FAR) stage.fetchPictures(wanted.place)      // 进近景地址时，地图底图和普通建筑清单并发取
+  await places.fetch(wanted.place)?.catch(() => {})                // 直接打开近景的地址：先有数据，热点才一次搭齐
+}
 stage.jump(targetOf(wanted))
 new ResizeObserver(resize).observe(main)
 watchDensity()

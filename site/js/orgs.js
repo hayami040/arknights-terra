@@ -7,8 +7,10 @@
 
 import { arrivals } from './arrivals.js'
 import { addressOf } from './marks.js'
+import { loadBios } from './story.js'
 
 const LEAVES = 700            // 退出去以后多久把画面拆掉（毫秒），中途回来就不拆
+const CACHE = ['localhost', '127.0.0.1'].includes(location.hostname) ? 'no-cache' : 'default'
 
 export class Orgs {
   /** onFail(代号)：这一家打不开（文件没取到、它自己的代码出错），外面该退回近景 */
@@ -22,12 +24,13 @@ export class Orgs {
     this.state = null         // 该看谁
   }
 
-  /** 先取好，不画 */
+  /** 先取好，不画。人物介绍和脚本、数据、样式一起并发去取，免得模块里顶层 await 串行多等一次网络往返 */
   fetch(id) {
     if (!this.loading.has(id)) {
+      loadBios(id)
       const load = Promise.all([
         import(`../orgs/${id}/${id}.js`),
-        fetch(`data/orgs/${id}.json`, { cache: 'no-cache' }).then(answer => {
+        fetch(`data/orgs/${id}.json`, { cache: CACHE, priority: 'high' }).then(answer => {
           if (!answer.ok) throw new Error(`${answer.status} data/orgs/${id}.json`)
           return answer.json()
         }),
@@ -63,12 +66,12 @@ export class Orgs {
     }
   }
 
-  /** 等着的那一家到了几个文件、一共几个；all 是里面的和推进去的几档都齐了，可以走了 */
-  progress() {
+  /** 等着的那一家到了几个文件、一共几个；needPush 为真时还要等推进去的几档图都齐了，才算可以走 */
+  progress(needPush = true) {
     const { expected: id, current } = this
     if (!id || current?.id !== id) return { done: 0, asked: 0, all: false }
     const { done, asked, all } = arrivals(id, current.root)
-    return { done, asked, all: all && this.stage.stocked(id) }
+    return { done, asked, all: all && (!needPush || this.stage.stocked(id)) }
   }
 
   forget() {

@@ -149,7 +149,14 @@ export class Hall {
   }
 
   turn(run) {
-    this.queue = (this.queue ?? Promise.resolve()).then(() => new Promise(done => requestAnimationFrame(() => { run(); done() })))
+    this.queue = (this.queue ?? Promise.resolve()).then(() => {
+      if (this.frameStart && performance.now() - this.frameStart < 6) return run()
+      return new Promise(done => {
+        const go = () => { this.frameStart = performance.now(); run(); done() }
+        if (document.hidden) setTimeout(go, 0)
+        else requestAnimationFrame(go)
+      })
+    })
     return this.queue
   }
 
