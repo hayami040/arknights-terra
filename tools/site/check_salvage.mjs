@@ -1,5 +1,6 @@
 // 雷亚-伊比利亚的打捞的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'salvage',
@@ -36,6 +37,7 @@ const t = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '艾丽妮', back: '圣徒卡门' }),
   async '打捞（特有）：桥上不写字、没有头像的人、档案里的两个名字'(open, report) {
     const page = await t.open(open, { reducedMotion: true })
     await t.enter(page)

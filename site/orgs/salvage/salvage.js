@@ -7,6 +7,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { layoutFor } from './layout.js'
 import { MARK } from './marks.js'
 import { Plate } from './plate.js'
@@ -24,6 +25,8 @@ const SHEET = [21.6, 14.4]             // 横的海和云那几张图盖多大�
 const SHEET_TALL = [13.2, 17.6]
 const FACE_UP = .13                    // 头像比牌的中心高多少（占外接圆半径），和 medal.py 一致
 const FACE_WIDE = .655                 // 头像占牌宽几成
+
+const BIOS = await loadBios('salvage')          // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -174,7 +177,7 @@ class Salvage {
   /** 直接到位；减少动态效果时整层淡入一下 */
   jump(fade) {
     for (const part of [this.filed, ...this.look, ...this.springs]) part.set(part.target)
-    if (this.file) this.fill(this.person)
+    if (this.file) this.fill(this.person, this.content === this.person)
     this.edge.set(0)
     this.stretch()
     this.tallness.set(this.tallness.target)
@@ -274,11 +277,12 @@ class Salvage {
     const { board } = layout
     const q = this.scale = mode === 'tall' ? 1 : Math.min(1.25, Math.max(1, Math.min(width / 1440, height / 900)))
     root.style.setProperty('--q', q)
-    const wide = mode === 'tall' ? Math.min(width - 48, 860) : Math.min(board.width * q, width - 232 * q)
-    this.slot = { wide, top: mode === 'tall' ? 20 : 28, low: mode === 'tall' ? 76 : 28, tip: board.tip * (mode === 'tall' ? 1 : q), x: mode === 'tall' ? width / 2 : width - 36 * q - wide / 2 }
+    const wide = mode === 'tall' ? Math.min(width - (width < 560 ? 12 : 48), 672) : Math.min(board.width * q, width - 232 * q)          // 竖窗、横窗都按一行 38 个字收窄；手机上牌占满宽，一行才放得下二十来个字
+    const right = width - 36 * q - wide / 2                                  // 横窗放正中，左边给“收起档案”留 172；放不下就往右靠
+    this.slot = { wide, top: mode === 'tall' ? 20 : 28, low: mode === 'tall' ? 76 : 28, tip: board.tip * (mode === 'tall' ? 1 : q), x: mode === 'tall' ? width / 2 : Math.min(right, Math.max(width / 2, 172 + wide / 2)) }
     this.sheet.style.width = `${wide}px`
     this.plate.resize(wide, height - this.slot.top - this.slot.low, Math.min(2, density))
-    if (this.content) this.fill(this.content)
+    if (this.content) this.fill(this.content, true)
     this.measure()
     if (this.person) this.aim()
     this.look.forEach(spring => spring.set(spring.target))
@@ -337,9 +341,8 @@ class Salvage {
     const { slot, size: [, height] } = this
     const most = height - slot.top - slot.low
     const { sheet } = this
-    sheet.style.height = 'auto'
     const list = sheet.querySelector('.list')
-    const rows = list.scrollHeight
+    const rows = list.scrollHeight                   // 不用先松开高矮再量：一松开，读到的地方就丢了
     const who = sheet.querySelector('.who').offsetHeight
     const need = this.layout.mode === 'tall' ? who + rows + 28 : Math.max(who, rows + 12)
     this.tall = Math.min(most, Math.ceil(need + slot.tip * 2 + 30 * this.scale))
@@ -430,24 +433,30 @@ class Salvage {
 
   // ---------- 档案 ----------
 
-  fill(name) {
+  /** 左边是这个人，右边是介绍和关系，自己往下滚。same：还是刚才写着的那个人（换窗口大小），停在读到的地方 */
+  fill(name, same = false) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('salvage', name, same)
     this.content = name
     const row = (person, tie, href, more, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
-      this.portrait(person), make('b', { textContent: person?.name ?? tie.b }), make('small', { textContent: more ?? '' }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
+      this.portrait(person, 'portrait hex'), make('b', { textContent: person?.name ?? tie.b }), make('small', { textContent: more ?? '' }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
     const inside = this.tiesOf(name).map(tie => {
       const other = this.people.get(tie.a === name ? tie.b : tie.a)
       return row(other, tie, this.href({ person: other.name, file: true }), other.call)
     })
     const beyond = this.data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), '', tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const groups = [make('ul', {}, ...inside), make('ul', { className: 'beyond' }, ...beyond)].filter(group => group.children.length)
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => { this.measure(); this.stretch(); this.wake() } })
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${me.name}的档案` }, ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...groups, ...(rest ? [rest] : []))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
       return button
     }
     const section = this.data.sections[me.section]?.name
+    const facts = factsOf(bio)
     this.big = this.portrait(me, `portrait large${me.face ? '' : ' relief'}`)
     this.sheet.replaceChildren(
       make('div', { className: 'who' }, make('div', { className: 'seat' }, this.big), this.words = make('div', { className: 'words' },
@@ -455,14 +464,17 @@ class Salvage {
         ...(me.real ? [make('div', { className: 'real', textContent: me.real })] : []),
         ...(section ? [make('div', { className: 'office', textContent: section })] : []),
         make('p', { textContent: me.why }),
-        ...(me.fate ? [make('p', { textContent: me.fate })] : []))),
+        ...(me.fate ? [make('p', { textContent: me.fate })] : [])), ...(facts ? [facts] : [])),
       this.scroll = make('div', { className: 'scroll' }, list, more('up'), more('down')))
     this.mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', this.mark, { passive: true })
+    this.inks = [this.words, this.scroll, ...(facts ? [facts] : [])]
     this.measure()
+    list.scrollTop = read.top
+    this.mark()
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; this.mark() }, { passive: true })
     this.home = null
   }
 
@@ -629,9 +641,8 @@ class Salvage {
     this.big.style.transform = `translate(${mix(-box.x, 0, move)}px, ${mix(-box.y - w / 1.732 * FACE_UP, 0, move)}px) scale(${scale})`
     // 字
     const shown = smooth(.65, FILING, filed)
-    this.words.style.opacity = this.scroll.style.opacity = smooth(.62, .8, filed)
     const cut = shown < 1 ? `inset(-8px ${((1 - shown) * 100).toFixed(2)}% -8px -8px)` : 'none'
-    this.words.style.clipPath = this.scroll.style.clipPath = cut
+    for (const ink of this.inks) Object.assign(ink.style, { opacity: smooth(.62, .8, filed), clipPath: cut })
     sheet.style.visibility = 'visible'
   }
 

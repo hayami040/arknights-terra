@@ -11,8 +11,8 @@ const HEADS = new Set(['德·托莱多', '克莱门莎', '斐戴拉', '圣徒卡
 
 // 小牌宽 105 以上，嵌在里面的头像才有 68 宽
 export const STAGES = {
-  wide: { size: [1440, 900], centre: [720, 443], radius: [497, 315], gap: 90, off: [10, 20], plate: [122, 106], order: WIDE, k: 1, board: { width: 1120, tip: 46 } },
-  long: { size: [1280, 720], centre: [640, 354], radius: [442, 248], gap: 81, off: [0, 30], plate: [114, 105], order: WIDE, k: .9, board: { width: 1008, tip: 46 } },
+  wide: { size: [1440, 900], centre: [720, 443], radius: [497, 315], gap: 90, off: [10, 20], plate: [122, 106], order: WIDE, k: 1, board: { width: 976, tip: 46 } },
+  long: { size: [1280, 720], centre: [640, 354], radius: [442, 248], gap: 81, off: [0, 30], plate: [114, 105], order: WIDE, k: .9, board: { width: 976, tip: 46 } },
   tall: { size: [820, 1180], centre: [410, 555], radius: [279, 407], gap: 96, off: [10, 18], plate: [108, 105], order: TALL, k: .92, nudge: { 旅骨: -24, 流明: 26 }, board: { tip: 40 } },
 }
 
