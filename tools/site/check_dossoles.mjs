@@ -1,5 +1,6 @@
 // 多索雷斯界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 // 每个人在哪一处，次序同 scene.js
 const PLACE = `{ 迪亚兹: 0, 特克诺: 1, 雷内尔: 3, 马特奥: 3, 坎黛拉: 4, 龙舌兰: 5, 何塞: 6, 潘乔: 7, 羽毛笔: 7, 塔吉克: 8, 'U-Official': 9, 跃跃: 10, 红毛: 11 }`
@@ -58,6 +59,7 @@ const t = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '龙舌兰', back: '羽毛笔' }),
   async '多索雷斯（处境）：处境变过的七位，状态写在最前面，其余六位没有这一行'(open, report) {
     const page = await t.open(open, { reducedMotion: true })
     await t.enter(page)

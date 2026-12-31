@@ -7,6 +7,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { layoutFor, MORE, TAG } from './layout.js'
 import { ANCHOR, WORD } from './marks.js'
 import { SCENE } from './scene.js'
@@ -28,7 +29,7 @@ const BUILT = GROWN[0] + GROWN[1] + GROWN[2]          // 楼全长完是开场�
 const WIDTH = { 1: .016, 2: .0085, 3: .0085 }          // 路线的半宽，城里的长度
 const ENTRANCE = ['龙舌兰', '坎黛拉', '羽毛笔', '特克诺', '潘乔', '雷内尔', 'U-Official', '塔吉克', '何塞', '迪亚兹', '跃跃', '马特奥', '红毛']          // 开场从中间往外插
 const PRINTS = ['slums', 'slums', 'slums', 'gallery', 'mayor', 'trade', 'oldtown', 'liner', 'launch', 'stand', 'parasol', 'parasol']          // 档案表底淡印的那栋楼，次序同 scene.js 里的 place
-const TALLS = [0, 168, 270, 340, 404, 446, 478, 508]          // 表里一共几行，表身就给多高（设计稿像素）；再多的按每行该有的高度排
+const NARROW = 560                     // 窗口窄于这么多，关系的概括另起一行
 const BLACK = [.043, .043, .043]
 const RED = [.851, .082, .184]
 const PALE = [.639, .612, .565]
@@ -48,6 +49,8 @@ const glyph = ({ viewBox, d }, className) => draw('svg', { viewBox: viewBox.join
 const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d: 'M10 3 5 8l5 5' }))
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1.5 6 6l-4.5 4.5' }))
 const box = element => { const { offsetLeft: x, offsetTop: y, offsetWidth: w, offsetHeight: h } = element; return [x, y, x + w, y + h] }
+
+const BIOS = await loadBios('dossoles')
 
 export const mount = options => new View(options)
 
@@ -164,7 +167,7 @@ class View {
   }
 
   makeSheet() {
-    const list = make('div', { className: 'list', tabIndex: -1 })
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region' })
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -187,8 +190,9 @@ class View {
     this.mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
+      list.toggleAttribute('data-story', (list.querySelector(':scope > h3')?.offsetTop ?? 0) - list.scrollTop > 40)          // 黑表头还没贴到顶：上沿靠淡出收住
     }
-    list.addEventListener('scroll', this.mark, { passive: true })
+    list.addEventListener('scroll', () => { if (this.read) this.read.top = list.scrollTop; this.mark() }, { passive: true })
   }
 
   // ---------- 外壳叫的 ----------
@@ -431,47 +435,57 @@ class View {
 
   fill(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = this.read = readingOf('dossoles', name, this.content === name)
     this.content = name
     this.turning = this.filed.value > .9                          // 榜开着时换人，名条后面才拖色条
     const row = (other, label, tie, href, nation) => make('li', { className: tie.strength === 1 ? 'strong' : '' }, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(other), make('b', { textContent: label }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
     const inside = this.tiesOf(name).map(tie => { const other = this.people.get(tie.a === name ? tie.b : tie.a); return row(other, other.name, tie, this.href({ person: other.name, file: true })) })
     const beyond = this.data.outside.filter(tie => tie.a === name).map(tie => row(tie.face ? { name: tie.b, face: true } : null, tie.b, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    this.list.replaceChildren(make('h3', { textContent: this.data.name }), make('ul', {}, ...inside), ...(beyond.length ? [make('h3', { textContent: '其他地方' }), make('ul', { className: 'beyond' }, ...beyond)] : []))
-    this.list.scrollTop = 0
-    this.rows = [...this.list.querySelectorAll('h3, li')]
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const story = bio ? storyOf(bio, this.data, BIOS._words) : null
+    const rest = bio && foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => { this.rows = [...this.rows.filter(row => row.isConnected && row.localName !== 'li'), ...this.list.querySelectorAll('li')]; this.sizeSheet(true); this.apply() } })
+    this.facts = factsOf(bio)
+    this.list.replaceChildren(...(story ? [story] : []), make('h3', { textContent: this.data.name }), groups[0], ...(beyond.length ? [make('h3', { textContent: '其他地方' }), groups[1]] : []), ...(rest ? [rest] : []))
+    this.list.ariaLabel = `${name}的档案`
+    this.rows = [...(this.facts ? [this.facts] : []), ...(story?.children ?? []), ...this.list.querySelectorAll(':scope > h3, li:not([hidden])'), ...(rest ? [rest] : [])]
     this.name.textContent = name                                  // 点的那个名字在前、大，真名跟在后面
     this.real.textContent = me.real ?? ''
     this.who.replaceChildren(...(me.role ? [make('em', { textContent: me.role })] : []), make('p', { textContent: me.why }))
     this.portrait.replaceChildren(this.hex(me, 'hex large'))
     this.print.style.setProperty('--print', `url(${new URL(`img/print-${PRINTS[SCENE.wide.people[name].place]}.webp`, import.meta.url).href})`)
     this.sizeSheet()
+    this.list.scrollTop = read.top
+    this.mark()
   }
 
-  /** 表多高、摆在哪：有几行就多高，行少的把行和字一起放大；一屏放不下的在表里滚。数都是设计稿像素，最后乘 u */
+  /** 表多高、摆在哪：介绍加关系有多长就多高，一屏放不下的在表里滚。数都是设计稿像素，最后乘 u */
   sizeSheet(resized = false) {
     const { layout, sheet } = this
     const { u, width, height, mode, spare } = layout
     const wide = mode === 'wide'
     const [w, h] = [width / u, height / u]
-    const strong = this.list.querySelectorAll('li.strong').length
-    const count = this.list.querySelectorAll('li').length
-    const heads = this.list.querySelectorAll('h3').length * 34
-    const need = strong * 60 + (count - strong) * 41
-    const least = wide ? 72 : 356
-    const room = h - least - (wide ? 36 : 96)
-    const k = count < TALLS.length ? TALLS[count] / need : Math.max(.88, Math.min(1, (room - heads) / need))
-    const full = Math.min(heads + need * k, room)
-    const top = wide ? Math.max(least, (h - Math.max(full + 52, 404)) / 2 + 52) : least
     const left = wide ? 404 + Math.max(0, spare) * .2 : 32
     const board = wide ? 800 + Math.max(0, spare) * .4 : w - 64
+    sheet.toggleAttribute('data-narrow', width < NARROW)
+    if (this.facts) wide ? this.who.append(this.facts) : this.list.prepend(this.facts)          // 竖窗里介绍那块黑牌放不下基础档案，挪到正文前面
+    // 正文一行最多 38 个字，取整数个
+    const text = Math.max(16, Math.round(16 * u))
+    const pad = Math.max(12, (wide ? 32 : 24) * u)
+    for (const [key, value] of Object.entries({ '--text': `${text}px`, '--pad': `${pad}px`, '--column': `${Math.min(38, Math.floor((board * u - pad * 2) / text)) * text}px`, '--left': `${left * u}px`, '--board': `${board * u}px`, '--tall': '0px' })) sheet.style.setProperty(key, value)
+    const least = wide ? 72 : Math.max(356, 132 + this.who.offsetHeight / u + 64)
+    const room = h - least - (wide ? 36 : 96)
+    this.list.removeAttribute('data-tight')
+    const over = this.list.scrollHeight - room * u
+    this.list.toggleAttribute('data-tight', over > 0 && over < 32)
+    const full = Math.min(this.list.scrollHeight / u, room)
+    const top = wide ? Math.max(least, (h - Math.max(full + 52, 404)) / 2 + 52) : least
     const was = this.board.was
     const now = { top: top * u, tall: full * u }
     this.board.was = now
     if (was && this.turning && !resized) { this.shift.value += was.top - now.top; this.stretch.value *= was.tall / now.tall; this.shift.to(0); this.stretch.to(1) } else { this.shift.set(0); this.stretch.set(1) }
-    const big = k ** .75
-    const set = { '--k': k.toFixed(4), '--hex': Math.min(2.6, k).toFixed(4), '--strong': Math.max(1, Math.min(1.4, big)).toFixed(4), '--weak': Math.max(1, Math.min(1.5, big)).toFixed(4), '--top': `${top * u}px`, '--left': `${left * u}px`, '--board': `${board * u}px`, '--tall': `${full * u}px` }
-    for (const [key, value] of Object.entries(set)) sheet.style.setProperty(key, value)
+    for (const [key, value] of Object.entries({ '--top': `${top * u}px`, '--tall': `${full * u}px` })) sheet.style.setProperty(key, value)
     // 两块海面板：高低固定，换人时不跳；右边那块露在表外面的地方正中放锚
     this.band = wide ? { top: h * .125, bottom: h - 116, left: left + 96, right: left + board * .58 } : { top: 92, bottom: h - 128, left: w * .40, right: w * .60 }
     const [free, seat] = wide ? [w - left - board, [left + board + (w - left - board) / 2, h / 2]] : [this.band.bottom - top - full, [w * .80, (top + full + this.band.bottom) / 2]]
@@ -481,10 +495,8 @@ class View {
     if (!this.town) this.seas.forEach((sea, i) => Object.assign(sea.style, { top: `${this.band.top * u}px`, height: `${(this.band.bottom - this.band.top) * u}px`, width: `${(i ? w - this.band.right : this.band.left) * u}px` }))
     const r = (wide ? 112 : 96) * u
     const face = Math.max(top + 60, 214)                         // 头像和表头对齐，但不顶到左上角的标题
-    const inner = this.list.querySelector('ul').childElementCount
-    const bold = this.list.querySelector('ul').querySelectorAll('li.strong').length
     sheet.style.setProperty('--face', `${face * u}px`)
-    sheet.style.setProperty('--first', `${Math.min(full - 34, (bold * 60 + (inner - bold) * 41) * k) * u}px`)          // 淡印只印在上半截，不跨过第二条黑表头
+    sheet.style.setProperty('--first', `${Math.min(full, 420) * u}px`)          // 淡印只印在上半截
     this.seat = wide ? { x: 210 * u + spare * .1 * u, y: face * u, r } : { x: 140 * u, y: 206 * u, r }
     Object.assign(this.portrait.style, { width: `${r * 1.732}px`, height: `${r * 2}px` })
     this.mark()

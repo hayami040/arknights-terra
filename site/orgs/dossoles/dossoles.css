@@ -76,7 +76,7 @@
 .dossoles .leave { --leave-shade: none; --leave-arrow-shade: none; --ink: #0b0b0b; color: #0b0b0b; font-size: max(14px, calc(var(--u) * 15px)); font-weight: 600; }
 
 /* ---------- 排行榜 ---------- */
-.dossoles .file { position: absolute; inset: 0; z-index: 5; visibility: hidden; pointer-events: none; --k: 1; --hex: 1; --strong: 1; --weak: 1; }
+.dossoles .file { position: absolute; inset: 0; z-index: 5; visibility: hidden; pointer-events: none; }
 .dossoles .file > * { position: absolute; }
 .dossoles .sea { background: url(img/sea.webp) left top / calc(var(--u) * 780px); }
 .dossoles .sea.left { left: 0; }
@@ -100,45 +100,78 @@
 
 /* 表底：平黄，左上角一片渐渐稀掉的网点，右边淡印他所在的那栋楼。行的深浅是半透明的，压在上面 */
 .dossoles .board { z-index: 1; left: var(--left); top: var(--top); width: var(--board); height: var(--tall); background: #ffce02; pointer-events: auto; }
-.dossoles .print { position: absolute; inset: calc(var(--u) * 34px) 0 auto; height: var(--first); pointer-events: none; }
-.dossoles .print::before { content: ""; position: absolute; inset: 0 40% 0 0; background: radial-gradient(circle, #fff27a 30%, transparent 36%) 0 0 / calc(var(--u) * 8px) calc(var(--u) * 8px); mask: linear-gradient(112deg, rgb(0 0 0 / .8), transparent 62%); }
-.dossoles .print::after { content: ""; position: absolute; inset: calc(var(--u) * 8px) calc(var(--u) * 36px) calc(var(--u) * 6px) auto; width: 44%; background: var(--print) right center / contain no-repeat; opacity: .88; }
-.dossoles .list { position: absolute; inset: 0; overflow: auto; outline: none; scrollbar-width: none; display: grid; align-content: start; grid-template-columns: calc(var(--u) * 24px) calc(var(--u) * 44px * var(--hex)) minmax(calc(var(--u) * 92px), max-content) minmax(0, 1fr) auto auto calc(var(--u) * 24px); column-gap: 0; }
+.dossoles .print { position: absolute; inset: 0 0 auto; height: var(--first); pointer-events: none; }
+.dossoles .print::before { content: ""; position: absolute; inset: 0 40% 0 0; background: radial-gradient(circle, #fff27a 30%, transparent 36%) 0 0 / calc(var(--u) * 8px) calc(var(--u) * 8px); mask: radial-gradient(100% 100% at 0 0, rgb(0 0 0 / .62), transparent); }
+.dossoles .print::after { content: ""; position: absolute; inset: calc(var(--u) * 20px) calc(var(--u) * 14px) auto auto; width: calc(100% - var(--pad) - var(--column) - var(--u) * 14px); min-width: 20%; height: calc(var(--u) * 300px); background: var(--print) right top / contain no-repeat; opacity: .88; }
+.dossoles .list { position: absolute; inset: 0; overflow: auto; outline: none; scrollbar-width: none; overscroll-behavior: contain; container-type: inline-size; display: grid; align-content: start; grid-template-columns: calc(var(--u) * 24px) calc(var(--u) * 44px) minmax(calc(var(--u) * 92px), max-content) minmax(0, 1fr) auto auto calc(var(--u) * 24px); column-gap: 0; }
 .dossoles .list::-webkit-scrollbar { display: none; }
+.dossoles .list:focus-visible { outline: 3px solid var(--black); outline-offset: -3px; }
 .dossoles .list :is(ul, li, a) { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.dossoles .list li[hidden=""] { display: none; }
 .dossoles .list ul { list-style: none; }
-.dossoles .list h3 { grid-column: 1 / -1; position: sticky; z-index: 1; top: 0; box-sizing: border-box; height: calc(var(--u) * 34px); padding-left: calc(var(--u) * 24px); overflow: hidden; background: var(--black); color: var(--yellow); font-size: max(12px, calc(var(--u) * 15px)); font-weight: 600; line-height: calc(var(--u) * 34px); }
+
+/* 介绍。间距照 site/style.css 的“人物档案的介绍”；字一段段升上来，和下面的行同一个动作 */
+.dossoles .story { --story-text: #2e2708; grid-column: 1 / -1; margin: 0; padding: var(--pad) var(--pad) 48px; font-size: var(--text); color: var(--black); }
+.dossoles .list[data-tight] .story { padding-block: 20px 28px; }          /* 只差几行就能一屏放下的，收紧一点，不为十几像素让人滚 */
+.dossoles .story p { width: var(--column); margin: 0; }
+.dossoles .story h3 { margin: 32px 0 4px; }
+.dossoles .story h3:first-child { margin-top: 0; }
+.dossoles .story p + p { margin-top: 12px; }
+.dossoles .story blockquote { margin: 32px 0 0; font-size: calc(var(--text) * 1.25); font-weight: 600; }
+.dossoles .story > * { opacity: calc(1 - var(--rise, 0)); transform: translateY(calc(var(--rise, 0) * var(--u) * 24px)); }
+.dossoles .who .basics { --soft-text: #b9b29a; margin-top: calc(var(--u) * 16px); font-size: max(14px, calc(var(--u) * 14px)); }
+.dossoles .list .basics { --soft-text: #5f5110; grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); column-gap: 16px; padding: var(--pad) var(--pad) 0; opacity: calc(1 - var(--rise, 0)); }
+
+.dossoles .list > h3 { grid-column: 1 / -1; position: sticky; z-index: 1; top: 0; box-sizing: border-box; height: max(28px, calc(var(--u) * 34px)); padding-left: max(12px, calc(var(--u) * 24px)); overflow: hidden; background: var(--black); color: var(--yellow); font-size: max(13px, calc(var(--u) * 15px)); font-weight: 600; line-height: max(28px, calc(var(--u) * 34px)); }
+.dossoles .list > h3:has(+ .empty) { display: none; }
 .dossoles .list li { overflow: hidden; }
 .dossoles .list li:nth-child(even) { background: rgb(247 160 0 / .17); }
 .dossoles .list li.strong { background: rgb(255 246 32 / .44); }
 .dossoles .list li.strong:nth-child(even) { background: rgb(255 238 20 / .30); }
-.dossoles .list a { align-items: center; height: calc(var(--u) * 41px * var(--k)); color: var(--black); text-decoration: none; font-size: max(12px, calc(var(--u) * 15px * var(--weak))); line-height: 1.35; outline: 3px solid transparent; outline-offset: -3px; }
-.dossoles .list a.strong { height: calc(var(--u) * 60px * var(--k)); font-size: calc(var(--u) * 18px * var(--strong)); }
-.dossoles .list a > * { transform: translateY(calc(var(--rise, 0) * var(--u) * 41px * var(--k))); }          /* 字从自己那行的底边升上来，照假日 0:44.75 */
-.dossoles .list a.strong > * { transform: translateY(calc(var(--rise, 0) * var(--u) * 58px * var(--k))); }
-.dossoles .list .hex { grid-column: 2; justify-self: center; width: calc(var(--u) * 27.7px * var(--hex)); height: calc(var(--u) * 32px * var(--hex)); }
-.dossoles .list .strong .hex { width: calc(var(--u) * 39.8px * var(--hex)); height: calc(var(--u) * 46px * var(--hex)); }
+.dossoles .list a { align-items: center; min-height: max(40px, calc(var(--u) * 41px)); color: var(--black); text-decoration: none; font-size: max(14px, calc(var(--u) * 15px)); line-height: 1.35; outline: 3px solid transparent; outline-offset: -3px; }
+.dossoles .list a.strong { min-height: max(48px, calc(var(--u) * 60px)); font-size: max(15px, calc(var(--u) * 16px)); }
+.dossoles .list a > * { transform: translateY(calc(var(--rise, 0) * var(--u) * 41px)); }          /* 字从自己那行的底边升上来，照假日 0:44.75 */
+.dossoles .list a.strong > * { transform: translateY(calc(var(--rise, 0) * var(--u) * 58px)); }
+.dossoles .list .hex { grid-column: 2; justify-self: center; width: max(24px, calc(var(--u) * 27.7px)); height: max(27.7px, calc(var(--u) * 32px)); }
+.dossoles .list .strong .hex { width: max(30px, calc(var(--u) * 39.8px)); height: max(34.6px, calc(var(--u) * 46px)); }
 .dossoles .list b { grid-column: 3; padding: 0 1.1em 0 .8em; font-weight: 600; white-space: nowrap; }
-.dossoles .list .strong b { font-size: calc(var(--u) * 20px * var(--strong)); }
-.dossoles .list span { grid-column: 4; text-wrap: pretty; }
-.dossoles .list i { grid-column: 5; padding: 0 calc(var(--u) * 8px); font-size: max(12px, calc(var(--u) * 15px)); text-align: right; white-space: nowrap; }
+.dossoles .list .strong b { font-size: max(16px, calc(var(--u) * 18px)); }
+.dossoles .list a span { grid-column: 4; text-wrap: pretty; }
+.dossoles .list i { grid-column: 5; padding: 0 calc(var(--u) * 8px); font-size: max(13px, calc(var(--u) * 15px)); text-align: right; white-space: nowrap; }
 .dossoles .list .arrow { grid-column: 6; width: calc(var(--u) * 7px); height: calc(var(--u) * 11px); }
-.dossoles .list a:hover { background: rgb(255 255 255 / .42); }
-.dossoles .list a:focus-visible { outline-color: var(--black); }
+.dossoles .list :is(a, .unfold):hover { background: rgb(255 255 255 / .42); }
+.dossoles .list :is(a, .unfold):focus-visible { outline-color: var(--black); }
+.dossoles .list .unfold { grid-column: 1 / -1; box-sizing: border-box; min-height: max(48px, calc(var(--u) * 52px)); padding: 0 max(12px, calc(var(--u) * 24px)); font-size: max(14px, calc(var(--u) * 15px)); font-weight: 600; opacity: calc(1 - var(--rise, 0)); }
+.dossoles .list .unfold .arrow { margin-left: auto; }
 .dossoles .more { position: absolute; z-index: 2; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--black); color: var(--yellow); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
 .dossoles .more svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .dossoles .more.up { top: calc(var(--u) * 42px); }
+.dossoles .list[data-story] ~ .up { top: 8px; }
 .dossoles .more.down { bottom: 8px; }
 .dossoles .list[data-more-below] { mask-image: linear-gradient(to top, transparent 0, transparent 6px, #000 56px); }
+.dossoles .list[data-more-above][data-story] { mask-image: linear-gradient(to bottom, transparent 0, transparent 4px, #000 40px); }
+.dossoles .list[data-more-above][data-more-below][data-story] { mask-image: linear-gradient(to bottom, transparent 0, transparent 4px, #000 40px, #000 calc(100% - 56px), transparent calc(100% - 6px)); }
 .dossoles .list[data-more-above] ~ .up, .dossoles .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
 
 /* Safari 的 pretty 会把中文每一行都排短，退回普通折行 */
-@supports (hanging-punctuation: first) { .dossoles :is(.who p, .list span, .say) { text-wrap: wrap; } }
+@supports (hanging-punctuation: first) { .dossoles :is(.who p, .list a span, .say) { text-wrap: wrap; } }
 
 /* ---------- 竖窗 ---------- */
 .dossoles[data-mode="tall"] .brand { left: calc(var(--u) * 24px); top: calc(var(--u) * 20px); }
 .dossoles[data-mode="tall"] .ways { left: calc(var(--u) * 24px); bottom: calc(var(--u) * 18px); }
 .dossoles[data-mode="tall"] .who { left: calc(var(--u) * 248px); top: calc(var(--u) * 132px); width: auto; right: calc(var(--u) * 32px); }
+
+/* 手机：名字一行，概括另起一行 */
+.dossoles .file[data-narrow] .list { grid-template-columns: 12px 36px minmax(0, 1fr) auto auto 12px; }
+.dossoles .file[data-narrow] .list a { align-content: center; padding: 6px 0; }
+.dossoles .file[data-narrow] .list .hex { grid-row: 1 / 3; }
+.dossoles .file[data-narrow] .list b { padding: 0 0 0 10px; }
+.dossoles .file[data-narrow] .list a span { grid-column: 3 / 5; grid-row: 2; padding-left: 10px; font-size: 14px; }
+.dossoles .file[data-narrow] .list i { grid-column: 4; grid-row: 1; padding: 0 8px; }
+.dossoles .file[data-narrow] .list a .arrow { grid-column: 5; grid-row: 1; width: 7px; height: 11px; }
+.dossoles .file[data-narrow] .list .unfold .arrow { width: 7px; height: 11px; }
+.dossoles .file[data-narrow] .print::after { opacity: .6; }
+.dossoles .file[data-narrow] .bar h2 { font-size: 18px; line-height: calc(var(--u) * 48px); -webkit-text-stroke-width: .5px; }
 
 @media (prefers-reduced-motion: reduce) { .dossoles :is(.say, .say.shown, .more) { transition: none; } }
 @media (prefers-reduced-motion: no-preference) {
