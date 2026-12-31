@@ -5,6 +5,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { pointOn } from '../../js/wires.js'
 import { FIGURE, TOWERS, WORD } from './logos.js'
 import { inlay, ringOf, stageFor, wrongOf } from './stage.js'
@@ -16,10 +17,13 @@ const HOVER_CLOSE = 160
 const OPENING = 1.5              // 开场几秒
 const FILING = 1.1               // 打开档案几秒
 const TURNING = .5               // 档案里换人几秒
+const STAGGER = 12              // 人物页里头几段一段接一段地出，后面的跟着第 12 段
 const REMNANT = 'remnant'        // 巫王和残党：没有头像时用书 5_022 那枚图形，别人用双塔徽
 // 金线在地面上的宽度、画面上最细几个像素；强度 1 一种，2 和 3 一种
 const STRONG = [.0040, 3.6]
 const WEAK = [.0014, 1.4]
+
+const BIOS = await loadBios('twintowers')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -361,7 +365,9 @@ class View {
 
   fill(before) {
     const name = this.person
-    if (this.content === name && this.page.firstChild) return
+    if (this.content === name && (before.file || this.filed.value > 0)) return          // 合上以后再打开同一个人，从头看
+    const bio = BIOS[name]
+    const read = readingOf('twintowers', name, false)
     const me = this.people.get(name)
     this.ghost?.remove()
     this.ghost = null
@@ -371,6 +377,7 @@ class View {
       this.ghost.querySelectorAll('[tabindex], a').forEach(e => { e.tabIndex = -1 })
       this.ghost.querySelector('.flyer').style.cssText = this.flyer.style.cssText
       this.sheet.append(this.ghost)
+      this.ghost.querySelector('.list').scrollTop = this.page.querySelector('.list').scrollTop          // 淡掉的是刚才读到的那一段
       this.turn.set(0).to(1)
     } else this.turn.set(1)
     this.content = name
@@ -383,7 +390,8 @@ class View {
     const beyond = this.data.outside.filter(tie => tie.a === name).map(tie => row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
     const heading = make('h2', { textContent: name, tabIndex: -1 })
     heading.setAttribute('aria-label', me.full)
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', { className: 'inside' }, ...inside), make('ul', { className: 'beyond' }, ...beyond))
+    const groups = [make('ul', { className: 'inside' }, ...inside), make('ul', { className: 'beyond' }, ...beyond)]
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${name}的档案` }, ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), make('div', { className: 'rows' }, ...groups))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'instant' : 'smooth' }))
@@ -396,27 +404,32 @@ class View {
     this.page.replaceChildren(who, make('div', { className: 'scroll' }, list, more('up'), more('down')))
     this.bannerText.textContent = me.why
     this.flyer.replaceChildren(this.hex(me))
-    this.rows = [inside, beyond]
+    this.basics = factsOf(bio)
+    this.gather = () => { this.lines = [...this.page.querySelectorAll('.basics, .story > *, li, .unfold')].filter(line => !line.hidden) }
     this.mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', this.mark, { passive: true })
+    const rest = foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => { this.gather(); this.mark(); this.apply() } })
+    if (rest) list.append(rest)
     this.fitPage()
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; this.mark() }, { passive: true })
+    this.mark()
   }
 
-  /** 行多高：放得下就按设计稿，挤的时候收紧，再挤就自己滚 */
+  /** 介绍和关系一起滚的那一栏：横窗停在白塔左边，竖窗占满宽。字号取整数，一行才排得下整数个字 */
   fitPage() {
-    if (!this.size || !this.rows) return
+    if (!this.size || !this.page.firstChild) return
     const [, height] = this.size
     const { u, kind } = this.stage
     const tall = kind === 'tall'
-    const [inside, beyond] = this.rows.map(list => list.length)
-    const top = tall ? 400 * u : 360 * u
-    const space = height - top - (tall ? 92 : 84) * Math.max(u, .8)
-    const most = tall ? inside + beyond + (beyond ? .6 : 0) : Math.max(inside, beyond)
-    const row = Math.max(31, Math.min((tall ? 44 : 44) * Math.max(1, u), space / most))
-    for (const [name, value] of Object.entries({ '--row': `${row}px`, '--list': `${space}px` })) this.root.style.setProperty(name, value)
+    const space = height - (tall ? 400 : 314) * u - (tall ? 92 : 84) * Math.max(u, .8)
+    for (const [name, value] of Object.entries({ '--list': `${space}px`, '--read': `${Math.max(16, Math.round(16 * u))}px`, '--small': `${Math.max(14, Math.round(14 * u))}px` })) this.root.style.setProperty(name, value)
+    // 基础档案：横窗写在头像下面，黑塔右边；竖窗里那儿没有空处，放到介绍上面
+    const list = this.page.querySelector('.list')
+    if (this.basics) tall ? list.prepend(this.basics) : this.page.querySelector('.who').after(this.basics)
+    this.gather()
     const at = this.portrait()
     Object.assign(this.flyer.style, { width: `${at.w}px`, height: `${at.h}px` })
     this.mark?.()
@@ -526,7 +539,7 @@ class View {
     put(this.nav, 'opacity', smooth(.9, 1.3, this.open.value * OPENING))
     put(this.brand, 'opacity', smooth(.9, 1.3, this.open.value * OPENING))
     this.root.classList.toggle('paper', filed.value * FILING > .16)
-    if (!shown || !this.rows) return
+    if (!shown || !this.lines) return
     const calm = this.reducedMotion.matches
     const time = filed.value * FILING
     const turned = this.turn.value * TURNING
@@ -548,15 +561,12 @@ class View {
     put(this.banner, '--towers', calm ? 1 : smooth(.86, 1.0, time))          // 横幅停稳了，上面的金线塔才浮出来，不和纸上的错开
     const [who] = this.page.children
     put(who, 'opacity', Math.min(smooth(.20, .48, time), swap ? smooth(.08, .28, turned) : 1))
-    for (const [column, list] of this.rows.entries()) {
-      list.forEach((row, i) => {
-        const place = this.kind === 'tall' && column ? i + this.rows[0].length : i
-        const step = this.kind === 'tall' ? .022 : .030
-        const seen = Math.min(smooth(.35 + place * step, .53 + place * step, time), swap ? smooth(.10 + place * step * .5, .26 + place * step * .5, turned) : 1)
-        put(row, 'opacity', seen)
-        put(row, 'transform', seen < 1 && !calm ? `translateY(${((1 - seen) * 10).toFixed(1)}px)` : '')
-      })
-    }
+    this.lines.forEach((line, i) => {
+      const step = Math.min(i, STAGGER) * .026
+      const seen = Math.min(smooth(.35 + step, .53 + step, time), swap ? smooth(.10 + step * .5, .26 + step * .5, turned) : 1)
+      put(line, 'opacity', seen)
+      put(line, 'transform', seen < 1 && !calm ? `translateY(${((1 - seen) * 10).toFixed(1)}px)` : '')
+    })
     put(this.putBack, 'opacity', smooth(.6, 1, time))
     if (this.ghost) {
       put(this.ghost, 'opacity', 1 - smooth(0, .12, turned))

@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { HERE } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'twintowers',
@@ -50,6 +51,32 @@ export const org = {
 const t = toolsFor(org)
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '薇薇安娜', back: '塑心' }),
+
+  async '崔林特尔梅（双塔）：横窗里介绍和基础档案不压在画的双塔上，手机里横幅那句话写得全'(open, report) {
+    const page = await t.open(open, { reducedMotion: true })
+    await t.enter(page, t.at('薇薇安娜', true))
+    const wrong = []
+    for (const [width, height] of [[1440, 900], [1920, 1080], [1280, 720], [2100, 900]]) {
+      await page.size(width, height)
+      for (const name of t.ours) {
+        await t.show(page, name, true)
+        // 设计稿 1440×900 里量的：白塔塔脚最左 668，黑塔塔身最右 1072，塔脚的尖刺从 620 往下才伸出去
+        const seen = await page.run(`(() => { const { u } = ${t.VIEW}.stage, from = innerWidth / 2 - 720 * u, box = q => document.querySelector(q)?.getBoundingClientRect(), list = box('.twintowers .page:not(.ghost) .list'), basics = box('.twintowers .page:not(.ghost) > .basics'); return { list: (list.right - from) / u, basics: basics && [(basics.left - from) / u, basics.bottom / u] } })()`)
+        if (seen.list > 668) wrong.push(`${name} ${width}：字到 ${Math.round(seen.list)}`)
+        if (seen.basics && (seen.basics[0] < 1072 || seen.basics[1] > 620)) wrong.push(`${name} ${width}：基础档案 ${seen.basics.map(Math.round)}`)
+      }
+    }
+    report('20 个人、四种横窗都没有压着', !wrong.length, wrong.slice(0, 6).join('；'))
+    const cut = []
+    await page.size(390, 844)
+    for (const name of t.ours) {
+      await t.show(page, name, true)
+      const seen = await page.run(`(() => { const box = q => document.querySelector(q).getBoundingClientRect(), line = box('.twintowers .banner .line'), banner = box('.twintowers .banner'), face = box('.twintowers .flyer:not(.ghost *)'); return line.right <= face.left && line.top >= banner.top && line.bottom <= banner.bottom })()`)
+      if (!seen) cut.push(name)
+    }
+    report('390 宽的手机里，横幅那句话不出横幅，也不压在头像底下', !cut.length, cut.join('、'))
+  },
 
   async '崔林特尔梅（特有）：头像不小于莱茵的，线都在广场的石板上'(open, report) {
     const page = await t.open(open, { reducedMotion: true })

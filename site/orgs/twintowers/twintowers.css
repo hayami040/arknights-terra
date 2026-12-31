@@ -101,7 +101,7 @@
 .twintowers .print { position: absolute; top: calc(12px * var(--u)); left: calc(50vw - 92px * var(--u)); width: calc(549px * var(--u)); aspect-ratio: 1372 / 2178; }
 .twintowers .banner::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50vw - 228px * var(--u)); width: calc(549px * var(--u)); background: url(img/print-band.webp) 0 0 / 100% 100%; opacity: var(--towers, 1); }          /* 塔穿过横幅的那一段，浅金线，和纸上的版画对齐 */
 .twintowers[data-kind="tall"] .banner::after { content: none; }
-.twintowers[data-kind="tall"] .print { top: calc(16px * var(--u)); left: calc(50vw - 318px * var(--u)); width: calc(640px * var(--u)); }
+.twintowers[data-kind="tall"] .print { top: calc(16px * var(--u)); left: calc(50vw - 318px * var(--u)); width: calc(640px * var(--u)); mask-image: linear-gradient(#000 calc(300px * var(--u)), rgb(0 0 0 / .3) calc(400px * var(--u))); }          /* 竖窗里塔在字底下，没有空处可让：塔不挪，字盖着的那一段印得更浅 */
 .twintowers .banner { position: absolute; top: calc(226px * var(--u)); left: calc(96px * var(--u)); right: calc(40px * var(--u)); height: calc(56px * var(--u)); display: flex; align-items: center; border: 0 solid transparent; border-width: 0 calc(40px * var(--u)); border-image: url(img/banner.webp) 0 120 fill / 0 calc(40px * var(--u)) stretch; }
 .twintowers[data-kind="tall"] .banner { top: calc(262px * var(--u)); left: calc(20px * var(--u)); right: calc(14px * var(--u)); }
 .twintowers .line { margin: 0 0 0 calc(18px * var(--u)); color: #f3ecdf; font-size: max(13px, calc(16px * var(--u))); font-weight: 700; line-height: 1; white-space: nowrap; }
@@ -116,23 +116,48 @@
 .twintowers .full, .twintowers .fate { color: var(--olive); font-size: max(14px, calc(19px * var(--u))); font-weight: 700; white-space: nowrap; }
 .twintowers .fate { color: var(--ink); }
 .twintowers .who p { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.twintowers .scroll { position: absolute; top: calc(360px * var(--u)); left: calc(120px * var(--u)); right: calc(120px * var(--u)); height: var(--list); }
-.twintowers[data-kind="tall"] .scroll { top: calc(400px * var(--u)); left: calc(44px * var(--u)); right: calc(44px * var(--u)); }
-.twintowers .list { --above: 0px; --below: 0px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 0 calc(56px * var(--u)); height: 100%; overflow: auto; outline: none; scrollbar-width: none; mask-image: linear-gradient(transparent 0, transparent calc(var(--above) * .15), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .15), transparent 100%); }
-.twintowers[data-kind="tall"] .list { grid-template-columns: minmax(0, 1fr); align-content: start; gap: calc(var(--row) * .6); }
+.twintowers .scroll { position: absolute; top: calc(314px * var(--u)); left: calc(120px * var(--u) - 8px); right: calc(50vw + 58px * var(--u)); max-width: calc(var(--read) * 38 + 16px); height: var(--list); }          /* 右边停在白塔塔脚之前 */
+.twintowers[data-kind="tall"] .scroll { top: calc(400px * var(--u)); left: calc(44px * var(--u) - 8px); right: calc(44px * var(--u) - 8px); }
+.twintowers .list { --above: 0px; --below: 0px; max-height: 100%; padding: 0 8px; overflow: auto; outline: 2px solid transparent; outline-offset: -2px; container-type: inline-size; scrollbar-width: none; mask-image: linear-gradient(transparent 0, transparent calc(var(--above) * .15), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .15), transparent 100%); }
 .twintowers .list[data-more-above] { --above: 40px; }
 .twintowers .list[data-more-below] { --below: 56px; }
-.twintowers .list ul { margin: 0; padding: 0; list-style: none; }
-.twintowers .list ul:empty { display: none; }
-.twintowers .list a { display: grid; grid-template-columns: calc(var(--row) * .62) 5.2em minmax(0, 1fr) auto 8px; gap: 0 max(8px, calc(10px * var(--u))); align-items: center; height: var(--row); padding: 0 4px 0 2px; box-shadow: inset 0 -.5px 0 #b3aa96; font-size: max(13px, calc(15px * min(var(--u), 1.2))); white-space: nowrap; outline: 2px solid transparent; outline-offset: -2px; }
-.twintowers .list a:hover { background: rgb(219 189 132 / .20); }
-.twintowers .list a:focus-visible { outline-color: #938066; }
-.twintowers .list b { font-weight: 400; }
-.twintowers .list a.strong b { font-weight: 900; }
-.twintowers .list a > span { overflow: hidden; text-overflow: ellipsis; }
-.twintowers .list a > i { color: var(--olive); font-size: max(12px, calc(13px * min(var(--u), 1.2))); }
-.twintowers .list .hex { width: calc(var(--row) * .62); height: calc(var(--row) * .716); }
+.twintowers .list:focus-visible { outline-color: #938066; }
+
+/* 介绍和基础档案 */
+.twintowers .story { font-size: var(--read); --story-text: #45454c; }
+.twintowers .story blockquote { font-size: calc(var(--read) * 1.25); font-weight: 700; }
+.twintowers .basics { font-size: var(--small); --soft-text: var(--olive); }
+.twintowers .page > .basics { position: absolute; top: calc(382px * var(--u)); left: calc(100vw - 330px * var(--u)); }
+.twintowers .list .basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--small) * 10.5), 1fr)); column-gap: 16px; margin-bottom: 32px; }
+
+/* 关系：几列对着整张单子排，名字长短不一也不错位 */
+.twintowers .rows { display: grid; grid-template-columns: calc(var(--small) * 1.75) max-content minmax(0, 1fr) max-content 8px; }
+.twintowers .rows ul, .twintowers .rows li, .twintowers .rows a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.twintowers .rows, .twintowers .rows ul, .twintowers .rows li, .twintowers .rows a { column-gap: calc(var(--small) * .85); }
+.twintowers .rows ul { margin: 0; padding: 0; list-style: none; }
+.twintowers .rows li[hidden], .twintowers .rows ul:empty { display: none; }
+.twintowers .rows ul:not(:empty, .empty) + .beyond:not(:empty, .empty) { margin-top: 20px; }
+.twintowers .rows a { align-items: center; min-height: calc(var(--small) * 2.6); margin: 0 -8px; padding: 0 8px; font-size: var(--small); line-height: 1.4; outline: 2px solid transparent; outline-offset: -2px; }
+.twintowers .rows span { text-wrap: pretty; }
+.twintowers .rows b { font-weight: 400; white-space: nowrap; }
+.twintowers .rows .strong b { font-weight: 900; }
+.twintowers .rows i { justify-self: end; color: var(--olive); font-size: max(12px, calc(var(--small) - 2px)); white-space: nowrap; }
+.twintowers .list .hex { width: calc(var(--small) * 1.75); height: calc(var(--small) * 2.02); }
 .twintowers .list .arrow { justify-self: end; color: #8d846f; }
+.twintowers .unfold { width: calc(100% + 16px); margin: 4px -8px 0; padding: 0 8px; font-size: var(--small); }
+.twintowers .unfold .faces { flex: 1; }
+.twintowers .list :is(a, .unfold):hover { background: rgb(219 189 132 / .20); }
+.twintowers .list :is(a, .unfold):focus-visible { outline-color: #938066; }
+/* 手机：名字一行，概括另起一行 */
+@container (max-width: 440px) {
+  .twintowers .rows { grid-template-columns: calc(var(--small) * 1.75) minmax(0, 1fr) max-content 8px; }
+  .twintowers .rows a { padding-block: 8px; }
+  .twintowers .rows .hex { grid-row: 1 / 3; }
+  .twintowers .rows b { grid-area: 1 / 2; }
+  .twintowers .rows span { grid-area: 2 / 2 / 3 / 5; }
+  .twintowers .rows i { grid-area: 1 / 3; }
+  .twintowers .rows .arrow { grid-area: 1 / 4; }
+}
 .twintowers .more { position: absolute; left: 50%; display: grid; place-items: center; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; background: #fffdfa; color: var(--ink); box-shadow: 0 4px 12px rgb(60 52 40 / .24); cursor: pointer; opacity: 0; visibility: hidden; }
 .twintowers .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .twintowers .more.up { top: 0; }
@@ -141,7 +166,13 @@
 .twintowers .ghost .line.old { position: absolute; top: calc(226px * var(--u)); left: calc(136px * var(--u)); display: flex; align-items: center; height: calc(56px * var(--u)); }
 .twintowers[data-kind="tall"] .ghost .line.old { top: calc(262px * var(--u)); left: calc(60px * var(--u)); }
 
-@media (pointer: coarse) { .twintowers .list a { min-height: 40px; } }
+/* 手机：横幅里那句话折成两行，不再压在头像底下；横幅仍对着头像的中间 */
+@media (max-width: 560px) {
+  .twintowers[data-kind="tall"] .banner { top: calc(290px * var(--u) - 22px); height: 44px; }
+  .twintowers[data-kind="tall"] .banner .line { margin-right: calc(150px * var(--u) + 8px); line-height: 1.4; white-space: normal; text-wrap: balance; }
+  .twintowers[data-kind="tall"] .ghost .line.old { top: calc(290px * var(--u) - 22px); right: calc(204px * var(--u) + 8px); height: 44px; line-height: 1.4; white-space: normal; }
+}
+@media (pointer: coarse) { .twintowers .rows a { min-height: 40px; } }
 @media (prefers-reduced-motion: reduce) {
   .twintowers .brand, .twintowers .say, .twintowers .say.shown { transition: none; }
   .twintowers .plaza .dusk, .twintowers .figure, .twintowers .file { transition: opacity .2s; }
