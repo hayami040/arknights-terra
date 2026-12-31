@@ -1,5 +1,6 @@
 // 大骑士领界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'kawalerielki',
@@ -8,7 +9,7 @@ export const org = {
   ties: 71,
   hero: '临光',
   partner: '焰尾',
-  other: '白金',
+  other: '灰毫',
   quiet: '野鬃',
   touch: ['玛恩纳', '临光'],
   roads: [['临光', '闪灵'], ['临光', '流星'], ['临光', '塔露拉']],
@@ -49,6 +50,7 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '临光', back: '玛恩纳' }),
   async '大骑士领（线和字）：六种窗口，每人点一遍，线不压任何名字，露出来的够长'(open, report) {
     const { enter, HOME, VIEW } = toolsFor(org)
     const page = await toolsFor(org).open(open, { reducedMotion: true })

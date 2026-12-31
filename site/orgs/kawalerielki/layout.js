@@ -38,7 +38,8 @@ export function layoutFor(width, height, teams) {
   const above = kind.clear + Math.max(0, high - h) / 2
   const end = [centre - wide / close / 2, top - above / close, wide / close, high / close]
   const middle = width / 2
-  const sheet = { left: middle + kind.file[0] * u, top: (above + (tall ? 14 : 12)) * u, width: (kind.file[1] - kind.file[0]) * u }
+  const edge = Math.max(middle + kind.file[0] * u, 16)          // 手机上屏比窗口还宽，字离窗口边至少留 16
+  const sheet = { left: edge, top: (above + (tall ? 14 : 12)) * u, width: Math.min(middle + kind.file[1] * u, width - 16) - edge }
   sheet.height = Math.min(height - (tall ? 84 : 92) * Math.max(.8, u), (above + kind.file[2] - 30) * u) - sheet.top
   const font = Math.max(12, kind.font * u)
   const own = Math.max(14, (tall ? 17 : 21) * u)
@@ -47,7 +48,7 @@ export function layoutFor(width, height, teams) {
   const brand = screen.map(place)
   const people = SEATS[mode]
   return {
-    mode, tall, narrow: !tall && u < .78, u, width, height, font, r: kind.r * u, view, end, close, file: sheet, place, middle,
+    mode, tall, u, width, height, font, r: kind.r * u, view, end, close, file: sheet, place, middle,
     seats: Object.fromEntries(Object.entries(people).map(([name, spot]) => [name, place(spot)])),
     board: { x: at[0], y: at[1], font: own, box: [at[0] - half, at[1] - own * .60, at[0] + half, at[1] + own * .60] },
     screen: brand,

@@ -4,6 +4,7 @@
 
 import { mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { piece } from '../../js/wires.js'
 import { Hall } from './arena.js'
 import { BIG, footprint, layoutFor, nameOf, wind } from './layout.js'
@@ -40,6 +41,8 @@ const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'a
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 8, height: 12, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1 6.5 6l-5 5' }))
 const image = (name, className) => make('img', { src: picture(name), className, alt: '', draggable: false, decoding: 'async' })
 let serial = 0
+
+const BIOS = await loadBios('kawalerielki')
 
 export const mount = options => new Arena(options)
 
@@ -157,18 +160,17 @@ class Arena {
     this.listen()
   }
 
-  /** 吊屏上的字：左边是人，右面两列单子。屏本身是显卡画的 */
+  /** 吊屏上的字：左边是人和基础档案，右面是介绍，接着是关系，一起滚。屏本身是显卡画的 */
   makeBoard() {
     const more = way => {
       const button = make('button', { className: `more ${way}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, arrow())
       button.addEventListener('click', () => { const { list } = this.page; list.scrollBy({ top: (way === 'up' ? -.6 : .6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }) })
       return button
     }
-    this.heads = [make('b', { textContent: '五家的人' }), make('b', { textContent: '五家以外的人' })]
     this.left = make('div', { className: 'pane' })
     this.right = make('div', { className: 'pane' })
     this.reveal = make('div', { className: 'inner' }, make('div', { className: 'side' }, this.left),
-      make('div', { className: 'heads' }, ...this.heads), make('div', { className: 'main' }, this.right, more('up'), more('down')))
+      make('div', { className: 'main' }, this.right, more('up'), more('down')))
     return make('article', { className: 'file' }, make('div', { className: 'window' }, this.reveal))
   }
 
@@ -379,7 +381,6 @@ class Arena {
     const { u, r, font, board, screen: corners, file } = layout
     const { style } = this.root
     this.root.classList.toggle('tall', layout.tall)
-    this.root.classList.toggle('narrow', layout.narrow)
     for (const [name, value] of Object.entries({ '--u': `${u}px`, '--r': `${r}px`, '--font': `${font}px` })) style.setProperty(name, value)
     const [[left, top], [right], , [, bottom]] = corners
     for (const part of [this.brand, this.look]) Object.assign(part.style, { left: `${left}px`, top: `${top}px`, width: `${right - left}px`, height: `${bottom - top}px` })
@@ -512,12 +513,14 @@ class Arena {
     const beyond = this.data.outside.filter(tie => tie.a === me.name).map(tie =>
       row({ name: tie.b, face: tie.face }, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
     // 大字是刚才点的那个名字，真名在后面小一号
-    const name = make('h2', { tabIndex: -1, textContent: nameOf(me.name) })
+    const name = make('h2', { tabIndex: -1, textContent: nameOf(me.name), ariaLabel: me.full })
     const side = make('div', { className: 'who' }, this.hex(me), make('div', { className: 'team', textContent: this.teams[me.section] }), name, ...(me.full === nameOf(me.name) ? [] : [make('div', { className: 'full', textContent: me.full })]), make('p', { textContent: me.why }), )
-    const list = make('div', { className: 'list', tabIndex: -1 },
-      make('div', { className: 'column' }, make('h3', { textContent: '五家的人' }), make('ul', {}, ...inside)),
-      ...(beyond.length ? [make('div', { className: 'column beyond' }, make('h3', { textContent: '五家以外的人' }), make('ul', {}, ...beyond))] : []))
-    const page = { person: me.name, side, list, x: new Spring(turning ? 1 : 0, 9.5), rows: Math.max(inside.length, beyond.length), beyond: beyond.length > 0 }
+    const bio = BIOS[me.name]
+    const read = readingOf('kawalerielki', me.name, false)
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => this.edgesOf(page) })
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${me.full}的档案` }, ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...groups, ...(fold ? [fold] : []))
+    const page = { person: me.name, side, list, facts: factsOf(bio), x: new Spring(turning ? 1 : 0, 9.5) }
     for (const old of this.pages) {
       old.x.to(-1)
       old.side.inert = old.list.inert = true
@@ -527,28 +530,23 @@ class Arena {
     this.pages.push(page)
     this.left.prepend(side)                                                     // 新的放前面：找“现在这一页”总是第一个
     this.right.prepend(list)
-    list.addEventListener('scroll', () => this.edgesOf(page), { passive: true })
-    list.addEventListener('focusin', event => event.target.scrollIntoView?.({ block: 'nearest' }))
+    list.addEventListener('focusin', event => event.target !== list && event.target.scrollIntoView?.({ block: 'nearest' }))
     this.fit(page)
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { if (this.page === page) read.top = list.scrollTop; this.edgesOf(page) }, { passive: true })
+    this.edgesOf(page)
   }
 
-  /** 字按行数变大，把屏铺满，像真的比分牌 */
+  /** 正文一行最多 38 个字，取整数个；字号跟着屏放大。竖窗里人那一条放不下基础档案，挪到介绍前面 */
   fit(page) {
     if (!this.layout) return
-    const { u, tall, narrow, file } = this.layout
-    const single = tall || narrow          // 两列放不下：接成一列，往下滚
-    const { rows, list } = page
-    const kind = single ? 'plain' : rows <= 4 ? 'huge' : rows <= 8 ? 'large' : 'plain'
-    const least = Math.max(u, .86)
-    const room = file.height - 58 * u
-    const tallness = kind === 'huge' ? Math.min(170 * least, room / rows) : kind === 'large' ? Math.min(94 * least, room / rows) : single ? Math.max(30, 35 * least) : Math.max(29 * least, Math.min(46 * least, room / rows))
-    const font = Math.max(12, (rows > 13 || single ? 14 : 15) * u)
-    list.className = `list ${kind}`
-    for (const [name, value] of Object.entries({ '--row': tallness, '--text': font, '--column': single ? 0 : rows <= 8 ? 430 * u : font * 30.2 })) list.style.setProperty(name, `${value}px`)
-    if (page !== this.page) return
-    this.heads[1].hidden = !page.beyond
-    this.heads[1].style.left = `calc(${list.style.getPropertyValue('--column')} + ${26 * u}px)`
-    this.edgesOf(page)
+    const { u, tall, file } = this.layout
+    const { side, list, facts } = page
+    const text = Math.max(16, Math.round(16 * u))
+    const room = tall ? file.width - 12 * u : file.width - 380 * u
+    for (const [name, value] of Object.entries({ '--text': text, '--column': Math.min(38, Math.floor((room - 2) / text)) * text })) this.sheet.style.setProperty(name, `${value}px`)
+    if (facts) (tall ? list : side)[tall ? 'prepend' : 'append'](facts)
+    if (page === this.page) this.edgesOf(page)
   }
 
   /** 上面、下面还有没有内容：有才淡出、出箭头 */
