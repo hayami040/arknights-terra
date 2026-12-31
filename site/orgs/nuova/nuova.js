@@ -7,6 +7,7 @@ import { placeCaption } from '../../js/caption.js'
 import { lifted } from '../../js/inner.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { fileBox, layoutFor, shortOf } from './layout.js'
 import { SALUZZO, SIGN } from './logos.js'
@@ -44,6 +45,8 @@ const flicker = v => (v < .22 ? v / .22 * .72 : v < .40 ? mix(.72, .30, (v - .22
 
 /** 绕好的线，按窗口大小记着：“宽 高” → 人 → 线 */
 const WOVEN = new Map()
+
+const BIOS = await loadBios('nuova')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new Nuova(options)
 
@@ -477,6 +480,8 @@ class Nuova {
   addPage(name, slides) {
     const { data } = this
     const person = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('nuova', name, this.pages[0]?.name === name)
     const row = (hex, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       hex, make('b', { textContent: tie.name }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), arrow()))
     const inside = this.tiesOf(name).map(tie => {
@@ -485,7 +490,10 @@ class Nuova {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(this.hex({ name: tie.b, face: tie.face }, { small: true, crest: CREST[tie.b] ?? tie.place }), { ...tie, name: tie.b }, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    // 他的事接着他的关系，一起滚
+    const lists = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups: lists, arrow: arrow(), opened: () => this.fitPage(page) })
+    const list = make('div', { className: 'list', role: 'region', ariaLabel: `${person.full}的档案`, tabIndex: 0 }, ...(bio ? [storyOf(bio, data, BIOS._words)] : []), ...lists, ...(fold ? [fold] : []))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -502,8 +510,7 @@ class Nuova {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
-    const page = { name, element, name2, mark, slide: new Spring(slides ? 1 : 0, 9).to(0) }
+    const page = { name, element, list, facts: factsOf(bio), name2, mark, slide: new Spring(slides ? 1 : 0, 9).to(0) }
     if (slides) for (const old of this.pages) {
       old.slide.to(-1)
       old.element.inert = true
@@ -516,20 +523,26 @@ class Nuova {
     element.style.zIndex = this.sheets = (this.sheets ?? 0) + 1          // 后来的盖在上面
     this.paper.prepend(element)                   // 现在这一张排在最前，读屏和 Tab 先到它
     this.fitPage(page)
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { read.top = list.scrollTop; mark() }, { passive: true })
   }
 
-  /** 行少的纸就短，底下露出法庭；装不下的顶到头，单子自己滚 */
-  fitPage({ element, mark }) {
+  /** 字少的纸就短，底下露出法庭；装不下的顶到头，字自己滚 */
+  fitPage({ element, list, facts, mark }) {
     const { box, layout } = this
     if (!box) return
+    if (facts) box.phone ? list.prepend(facts) : element.querySelector('.words').append(facts)
     const foot = 34
+    const kept = list.scrollTop
     const high = name => parseFloat(getComputedStyle(element.querySelector(name)).height)          // 公章是 svg，没有 offsetHeight
-    const list = [...element.querySelectorAll('.list ul')].reduce((sum, ul, i) => sum + ul.offsetHeight + (i ? 24 : 0), 2)
-    const who = layout.tall ? Math.max(high('.where') + 14, high('.words') + high('.seal') + 12) : high('.where') + high('.words') + high('.seal') + 58
-    const need = box.inset + 10 + (layout.tall ? who + 34 + list : Math.max(who, list - 10))
+    element.style.height = '0px'                 // 先压到最矮，才量得出字有多高
+    const text = list.scrollHeight
+    const who = box.phone ? Math.max(high('.where') + high('.seal') + 16, high('.words')) : layout.tall ? Math.max(high('.where') + 14, high('.words') + high('.seal') + 12) : high('.where') + high('.words') + high('.seal') + 58
+    const need = box.inset + 10 + (layout.tall ? who + 34 + text : Math.max(who, text - 10))
     const whole = need + foot > box.height - box.inset
     element.style.height = whole ? '100%' : px(need + foot)
     element.style.setProperty('--foot', px(whole ? box.inset : foot))
+    list.scrollTop = kept
     mark()
   }
 
@@ -609,7 +622,8 @@ class Nuova {
 
     const box = this.box = fileBox(layout)
     Object.assign(this.paper.style, { left: px(box.left), top: px(box.top), width: px(box.width), height: px(box.height) })
-    this.paper.style.setProperty('--inset', px(box.inset))
+    for (const [name, value] of [['--inset', box.inset], ['--who', box.who], ['--read', box.text]]) this.paper.style.setProperty(name, px(value))
+    this.paper.classList.toggle('phone', box.phone)
     this.photo.resize({ width, height, strip: box.strip, density: Math.min(2, density) })
     for (const page of this.pages) this.fitPage(page)
 

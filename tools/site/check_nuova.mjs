@@ -1,5 +1,6 @@
 // 新沃尔西尼界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'nuova',
@@ -41,6 +42,7 @@ const short = name => name.replace(/（.*/, '')
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '斥罪', back: '伺夜' }),
   async '新沃尔西尼（特有）：招牌、机构名、天黑亮灯、信物'(open, report) {
     const page = await t.open(open)
     const names = Object.values(plan.sections).map(s => s.name)
