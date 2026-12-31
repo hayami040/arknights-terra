@@ -42,7 +42,8 @@ addEventListener('click', () => { returning = false }, true)
 /** 这个人读到哪了。same：现在开着的就是他（改窗口大小会重排同一个人）。滚动时把 top 写回来 */
 export function readingOf(code, name, same) {
   const key = `${code}/${name}`
-  if (!same && !returning) READ.delete(key)
+  // 外壳的后退监听登记在前，有的家当场就换内容，那时 returning 还没记上，所以再看一眼眼下是不是正在后退
+  if (!same && !returning && window.event?.type !== 'popstate') READ.delete(key)
   if (!READ.has(key)) READ.set(key, { top: 0, open: false })
   return READ.get(key)
 }
