@@ -4,7 +4,7 @@
 |---|---|
 | 代码：`site/` 里的脚本和样式、`tools/`、`art/` 和 `research/` 里的脚本、`打开地图.command` | [MIT](LICENSE) |
 | 自己画的东西：地形、城、各家界面里的场景和材质（做法在 `art/`，成品在 `site/img/`、`site/orgs/*/img/`、`docs/images/`） | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，只限自己画的部分 |
-| 自己写的文字：关系的概括、人物和地点的介绍、整理出来的名单（`research/`、`site/data/`、`README.md`） | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，只限自己写的部分 |
+| 自己写的文字：关系的概括、人物和地点的介绍、整理出来的名单（`research/`、`site/data/`、`README.md`） | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)，只限自己写的部分；地点介绍里加引号的原句不算，归鹰角网络 |
 | 龙门招牌用的字体：`site/orgs/lungmen/fonts/`、`art/orgs/lungmen/fonts/`，思源黑体的子集 | [SIL Open Font License 1.1](site/orgs/lungmen/fonts/LICENSE.txt) |
 | 拉特兰天使像的手：从 [Blender 官方的人体基础模型](https://www.blender.org/download/demo-files/)里取的，姿势和打光是自己做的 | 模型本身是 [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans)，模型文件没有放进仓库 |
 | 《明日方舟》的角色、干员头像、势力和组织的徽记、官方画面、游戏原文、世界观设定 | 归上海鹰角网络科技有限公司，不归这个项目授权，见下 |
@@ -22,7 +22,8 @@
 - 干员头像：官方原图，经 [PRTS](https://prts.wiki/) 取得，没有改画，只裁成六边形、加了边框。
 - 势力徽记：官方原图，经 PRTS 取得。各家界面里的组织标志，有一部分是照官方宣传片和设定集描的，不是官方的矢量原件。
 - 关系的依据：每条关系留了一句游戏原文和出处（哪位干员的档案、哪一关的剧情），在 `research/` 和 `site/data/` 里。成批的原文没有放进仓库。
-- 地理：照官方设定集《大地巡旅》核对过，书本身的扫描页和文字没有放进仓库。
+- 地理：照官方设定集《大地巡旅》核对过，书的扫描页没有放进仓库。
+- 地点介绍：一部分引了《大地巡旅》的原句，加了引号，多数在正文里点明出自这本书；游戏剧情多是转述，个别短句是原话。引的句子版权归鹰角网络，成篇的原文没有放进仓库。
 
 **[PRTS](https://prts.wiki/)** 是查游戏原文和取官方图的地方，它自己的内容许可以网站公示为准。
 
