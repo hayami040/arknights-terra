@@ -7,7 +7,7 @@ const PLANS = {
     chart: { x: 720, y: 474, r: 505, flat: .574, lens: .10, lift: .62, up: 1 },
     crest: [650, 709, 156],
     seats: { 乌尔比安: [250, 178], 布雷奥甘: [109, 334], 安哲拉: [106, 610], 斯卡蒂: [345, 480], 歌蕾蒂娅: [578, 576], 幽灵鲨: [430, 640], 深巡: [690, 330], 布兰都斯: [800, 470], 图利娅: [859, 314], 海霓: [946, 471], 安妮娅: [1080, 363], 卡西娅: [1130, 520], 帕波斯: [1000, 640], 阿维图斯: [790, 660], 克莱门莎: [280, 792], 玛利图斯: [1180, 792] },
-    file: { chart: { x: 372, y: 690, r: 236, flat: .1643, lens: .1986, lift: .62, up: 1 }, face: [292, 330, 113], page: [640, 104, 752, 760], row: 34, text: 14 },
+    file: { chart: { x: 372, y: 690, r: 236, flat: .1643, lens: .1986, lift: .62, up: 1 }, face: [292, 330, 113], page: [720, 104, 672, 760], row: 34, text: 14 },
   },
   small: {
     size: [1280, 720], radius: 40,
@@ -46,6 +46,8 @@ export function layoutFor(width, height) {
   const big = Math.max(1, Math.min(1.18, k))
   const down = chart(file.chart)
   const tip = onChart(down, TOWER[0], TOWER[1], TOWER[2] * down.r * down.up)
+  // 竖窗（手机）里那一页往下铺到按钮上面；一行正文最多 38 个字，页面的宽跟着它走
+  const tall = mode === 'tall' ? Math.max(file.page[3] * k, height - py - 80) : file.page[3] * k
   return {
     mode, width, height, k,
     radius: plan.radius * Math.max(.86, Math.min(1.25, k)),
@@ -54,9 +56,9 @@ export function layoutFor(width, height) {
     crest: [...at(plan.crest), plan.crest[2] * k, plan.chart.flat],
     tower: tower(chart(plan.chart)),
     file: {
-      chart: down, row: Math.round(file.row * big), text: Math.round(file.text * big),
+      chart: down, row: Math.round(file.row * big), text: Math.round(file.text * big), story: Math.round(16 * big),
       face: { x: fx, y: fy, r: file.face[2] * k }, tip,
-      page: { left: px, top: py, width: file.page[2] * k, height: file.page[3] * k },
+      page: { left: px, top: py, width: file.page[2] * k, height: tall },
     },
   }
 }

@@ -5,6 +5,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { Chart } from './chart.js'
 import { layoutFor, onChart } from './layout.js'
@@ -33,6 +34,8 @@ const draw = (tag, attributes = {}, ...children) => {
 }
 const back = () => draw('svg', { viewBox: '0 0 16 16', width: 16, height: 16, 'aria-hidden': 'true' }, draw('path', { d: 'M10 3 5 8l5 5' }))
 const arrow = () => draw('svg', { viewBox: '0 0 8 12', width: 6, height: 9, class: 'arrow', 'aria-hidden': 'true' }, draw('path', { d: 'M1.5 1 6.5 6l-5 5' }))
+
+const BIOS = await loadBios('milliarium')
 
 export const mount = options => new View(options)
 
@@ -409,6 +412,8 @@ class View {
 
   fill(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('milliarium', name, this.content === name)
     this.content = name
     const row = (other, tie, href, place) => {
       const nation = place === '没写' ? '' : place                      // 原文没写哪一国的，不写国名，也没处去
@@ -423,7 +428,15 @@ class View {
       return row(this.people.get(other), tie, this.href({ person: other, file: true }))
     })
     const beyond = this.data.outside.filter(tie => tie.a === name).map(tie => row(tie.face ? { name: tie.b, face: true } : null, tie, tie.place ? this.href({ place: tie.place, person: tie.person ? tie.b : null }) : null, tie.nation ?? ''))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const mark = () => {
+      list.toggleAttribute('data-more-above', list.scrollTop > 2)
+      list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
+    }
+    const fold = bio && foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: mark })
+    const facts = factsOf(bio)
+    const list = make('div', { className: 'list', role: 'region', tabIndex: 0, ariaLabel: `${me.full}的档案` },
+      ...(facts ? [facts] : []), ...(bio ? [storyOf(bio, this.data, BIOS._words)] : []), ...groups, ...(fold ? [fold] : []))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -435,11 +448,8 @@ class View {
     )
     const old = this.portrait.lastChild
     this.portrait.replaceChildren(...(old && this.filed.value > .4 && !this.reducedMotion.matches ? [old] : []), this.hex(me, 'hex large'))
-    const mark = () => {
-      list.toggleAttribute('data-more-above', list.scrollTop > 2)
-      list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
-    }
-    list.addEventListener('scroll', mark, { passive: true })
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { read.top = list.scrollTop; mark() }, { passive: true })
     mark()
   }
 
@@ -453,6 +463,7 @@ class View {
     root.style.setProperty('--r', `${layout.radius}px`)
     root.style.setProperty('--row', `${file.row}px`)
     root.style.setProperty('--text', `${file.text}px`)
+    root.style.setProperty('--story', `${file.story}px`)
     let i = 0
     const ways = this.order.map(name => [name, Math.hypot(layout.seats[name][0] - layout.chart.x - PLAZA[0] * layout.chart.r, layout.seats[name][1] - layout.chart.y - PLAZA[1] * layout.chart.r * layout.chart.flat)]).sort((a, b) => a[1] - b[1])
     for (const [name] of ways) this.face.get(name).late = i++ * .045

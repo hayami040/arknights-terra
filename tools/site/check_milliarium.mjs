@@ -1,5 +1,6 @@
 // 弥利亚留姆界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'milliarium',
@@ -26,6 +27,7 @@ const { VIEW, HOME, at, enter, still } = t
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '斯卡蒂', back: '歌蕾蒂娅' }),
 
   async '弥利亚留姆（特有）：状态、头像、档案里换人以后收起来选中谁'(open, report) {
     const page = await t.open(open)

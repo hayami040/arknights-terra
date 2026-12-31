@@ -65,30 +65,40 @@
 .milliarium .portrait .edge.plain { stroke-width: 1.4; }
 .milliarium .file { position: absolute; display: flex; flex-direction: column; box-sizing: border-box; padding: 56px 0 0 20px; color: var(--ink); }          /* 左上多出来的一圈放名字那块，遮罩才罩得到它 */
 .milliarium .file[inert] { pointer-events: none; }
-.milliarium .file::before { content: ""; position: absolute; inset: 56px 0 0 20px; background: rgb(190 176 126 / .9); }
+.milliarium .file::before { content: ""; position: absolute; inset: 56px 0 0 20px; background: rgb(190 176 126 / .94); }
 .milliarium .file.coming { -webkit-mask: linear-gradient(90deg, #000 calc(var(--come) * 130% - 30%), transparent calc(var(--come) * 130%)); mask: linear-gradient(90deg, #000 calc(var(--come) * 130% - 30%), transparent calc(var(--come) * 130%)); }
-.milliarium .who { position: relative; z-index: 1; display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 14px; align-self: flex-start; width: max-content; max-width: calc(100% - 12px); box-sizing: border-box; margin: -56px 0 0 -20px; min-height: 86px; padding: 14px 24px 12px 20px; background: #e6dcae; }
+.milliarium .who { flex: none; position: relative; z-index: 1; display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 14px; align-self: flex-start; width: max-content; max-width: calc(100% - 12px); box-sizing: border-box; margin: -56px 0 0 -20px; min-height: 86px; padding: 14px 24px 12px 20px; background: #e6dcae; }
 .milliarium .who h2 { margin: 0; font: 900 28px/34px "Songti SC", "STSong", serif; outline: none; white-space: nowrap; }
 .milliarium .who h2:focus-visible { text-decoration: underline 2px #1a6b6b; text-underline-offset: .2em; }
 .milliarium .who i { font-size: var(--text); }
 .milliarium .who p { grid-column: span 2; margin: 4px 0 0; font-size: var(--text); line-height: 1.57; text-wrap: pretty; }
-.milliarium .scroll { position: relative; display: flex; flex-direction: column; min-height: 0; padding: 20px 32px 20px; }
-.milliarium .list { overflow: auto; outline: none; scrollbar-width: none; overscroll-behavior: contain; --above: #000; --below: #000; -webkit-mask: linear-gradient(var(--above), #000 40px, #000 calc(100% - 56px), var(--below)); mask: linear-gradient(var(--above), #000 40px, #000 calc(100% - 56px), var(--below)); }
+.milliarium .scroll { container-type: inline-size; position: relative; display: flex; flex-direction: column; min-height: 0; padding: 24px 32px 20px; }
+.milliarium .scroll:has(.list:focus-visible) { outline: 2px solid #1a6b6b; outline-offset: -6px; }
+.milliarium .list { margin-inline: -8px; padding-inline: 8px; overflow: auto; outline: none; scrollbar-width: none; overscroll-behavior: contain; --above: #000; --below: #000; -webkit-mask: linear-gradient(var(--above), #000 40px, #000 calc(100% - 56px), var(--below)); mask: linear-gradient(var(--above), #000 40px, #000 calc(100% - 56px), var(--below)); }
 .milliarium .list::-webkit-scrollbar { display: none; }
 .milliarium .list[data-more-above] { --above: transparent; }
 .milliarium .list[data-more-below] { --below: transparent; }
 .milliarium .list ul { margin: 0; padding: 0; list-style: none; }
-.milliarium .list .beyond { margin-top: 18px; }
-.milliarium .list a { display: grid; grid-template-columns: 24px 5.2em minmax(0, 1fr) auto 8px; column-gap: 12px; align-items: center; height: var(--row); box-sizing: border-box; border-top: .5px solid #6f673f; font-size: var(--text); line-height: 20px; white-space: nowrap; outline: none; }
-.milliarium .list b { font-weight: 400; }
+.milliarium .list .beyond { margin-top: 16px; }
+.milliarium .list .empty { margin: 0; }
+/* 介绍接着基础档案，再接关系，一起滚。标题最深，正文浅一点，全靠远近分组，不画线 */
+.milliarium .list .basics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; max-width: calc(var(--story) * 38); margin-bottom: 32px; font-size: var(--text); }
+.milliarium .list .story { font-size: var(--story); --story-text: #2b3230; }
+.milliarium .story blockquote { font: 900 calc(var(--story) * 1.25)/1.5 "Songti SC", "STSong", serif; text-indent: -.5em; }          /* 宋体的左引号占一整格，字在右半边，往左收半格才和正文对齐 */
+.milliarium .list a { display: grid; grid-template-columns: 24px 5.2em minmax(0, 1fr) auto 8px; column-gap: 12px; align-items: center; min-height: var(--row); box-sizing: border-box; font-size: var(--text); line-height: 20px; outline: none; }
+.milliarium .list b { font-weight: 400; white-space: nowrap; }
 .milliarium .list a.strong b, .milliarium .list a.strong span { font-weight: 600; }
-.milliarium .list span { overflow: hidden; text-overflow: ellipsis; }
-.milliarium .list i { grid-column: 4; font-size: calc(var(--text) - 1px); color: #2f301c; }
-.milliarium .list .arrow { grid-column: 5; opacity: .55; }
+.milliarium .list a span { text-wrap: pretty; }
+.milliarium .list a i { grid-column: 4; font-size: calc(var(--text) - 1px); color: #2f301c; white-space: nowrap; }
+.milliarium .list a .arrow { grid-column: 5; opacity: .55; }
 .milliarium .list a:not([href]) { cursor: default; }
 .milliarium .list a:not([href]) .arrow { display: none; }
-.milliarium .list a[href]:hover, .milliarium .list a:focus-visible { background: rgb(230 220 174 / .8); }
-.milliarium .list a:focus-visible { box-shadow: inset 0 0 0 1.5px #1a6b6b; }
+.milliarium .list :is(a[href], .unfold):hover, .milliarium .list :is(a, .unfold):focus-visible { background: rgb(230 220 174 / .8); }
+.milliarium .list :is(a, .unfold):focus-visible { box-shadow: inset 0 0 0 1.5px #1a6b6b; outline: none; }
+.milliarium .list .unfold { margin-block-start: 4px; font-size: var(--text); }
+.milliarium .list :is(a, .unfold) { width: calc(100% + 16px); margin-inline: -8px; padding-inline: 8px; }          /* 指到、选中时的底色比字宽一圈 */
+.milliarium .unfold .faces { position: static; }          /* 首屏那层也叫 faces，铺满整屏 */
+.milliarium .unfold .arrow { flex: none; margin: 0 1px 0 auto; opacity: .55; }
 .milliarium .list .hex { width: 24px; height: 28px; }
 .milliarium .list .hex .edge { stroke: #2f6672; stroke-width: 9; }
 .milliarium .list .hex .edge.plain { stroke-width: 5; }
@@ -100,3 +110,15 @@
 .milliarium .list[data-more-above] ~ .more.up, .milliarium .list[data-more-below] ~ .more.down { opacity: 1; pointer-events: auto; }
 .milliarium .file[inert] .more { pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .milliarium .say, .milliarium .more { transition: none; } }
+
+/* 手机：一行关系写成两行，概括另起一行；基础档案排两列 */
+@container (max-width: 480px) {
+  .milliarium .list .basics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .milliarium .list a { grid-template: auto auto / 24px minmax(0, 1fr) auto 8px; row-gap: 0; padding-block: 8px; }
+  .milliarium .list a .hex { grid-row: 1 / 3; }
+  .milliarium .list a span { grid-area: 2 / 2 / 3 / 4; }
+  .milliarium .list a i { grid-area: 1 / 3; }
+  .milliarium .list a .arrow { grid-area: 1 / 4 / 3 / 5; }
+}
+.milliarium[data-mode="tall"] .scroll { padding-inline: max(16px, (100% - 38 * var(--story)) / 2); }          /* 竖窗里页面比 38 个字宽，正文居中 */
+@supports (hanging-punctuation: first) { .milliarium :is(.who p, .list a span) { text-wrap: wrap; } }
