@@ -57,13 +57,17 @@ export function layoutFor(width, height) {
   const [fx, fy] = place([x, y])
   const k = scale * u                                             // 片子里一个像素，在窗口里多大
   const low = height < 800
+  const narrow = width < 560                                      // 手机：旁边没有空地画东西
   const start = width < 1400 ? 292 : 336
+  const read = 16 * Math.min(38, Math.max(26, Math.floor((width - start - 92) * .575 / 16)))          // 写字的一栏多宽：整数个字，剩下的留给他那件东西
   const from = low ? 100 : 108
-  const page = tall
+  const page = narrow
+    ? { who: { left: 20, top: 92, width: width - 40 }, list: { left: 20, top: 300, width: width - 40, height: height - 390 } }
+    : tall
     ? { who: { left: 44, top: 112, width: 348 }, list: { left: 44, top: 324, width: width - 88, height: height - 324 - 92 } }
-    : { who: { left: 44, top: from, width: start - 44 - 32 }, list: { left: start, top: from, height: height - from - 40 } }
+    : { who: { left: 44, top: from, width: start - 44 - 32 }, list: { left: start, top: from, width: read, height: height - from - 40 } }
   return {
-    width, height, u, tall, low, page,
+    width, height, u, tall, low, narrow, page,
     name: Math.max(16 * u, 14), post: Math.max(12.5 * u, 12), radius: [Math.max(36 * u, 34), Math.max(41 * u, 39)],          // 头像不窄于 68，和莱茵首屏一样
     figure: { x: fx, y: fy, k },
     /** 像上的一点（片子坐标）在窗口里的位置 */
@@ -75,17 +79,16 @@ export function layoutFor(width, height) {
 // 窄的地方有几件可以往右边出去一点，出去的那一截不要紧
 const BLEED = { lemuen: .16, spuria: .10 }
 /**
- * 他那件东西放哪、多大。columns 是单子两列各占的 [左, 上, 右, 下]；picture 是整张图多大、东西本身占哪一块（四周还有辅助线）。
- * 字以外的空地是台阶形的：试每一级台阶右下的那块，哪块能放得最大就放哪。返回整张图的 [左, 上, 宽, 高]
+ * 他那件东西放哪、多大。text 是写字的那一栏占的 [左, 上, 右, 下]；picture 是整张图多大、东西本身占哪一块（四周还有辅助线）。
+ * 横窗试字的右边和下面，竖窗试名字右边和字的下面，哪块能放得最大就放哪。返回整张图的 [左, 上, 宽, 高]
  */
-export function fitThing({ width, height, tall, page }, columns, thing, { size: [w, h], core: [l, t, r, b] }) {
+export function fitThing({ width, height, tall, page }, text, thing, { size: [w, h], core: [l, t, r, b] }) {
   const [cw, ch] = [w * (r - l), h * (b - t)]
-  const [gap, edge] = [44, 40]
+  const [gap, edge] = [tall ? 44 : 52, 40]                          // 辅助线比东西本身往外伸出去一截，横窗里也不许碰到字
   const floor = height - (tall ? 100 : edge)
-  const lowest = Math.max(...columns.map(c => c[3]))
   const spots = tall
-    ? [[page.who.left + page.who.width + 28, 44, width - 32, page.list.top - 24], [44, lowest + gap, width - 44, floor]]
-    : [[Math.max(...columns.map(c => c[2])) + gap, edge, width - edge, floor], ...columns.map((c, i) => [i ? columns[i - 1][2] + gap : page.list.left, (i ? c[3] : lowest) + gap, width - edge, floor])]
+    ? [[page.who.left + page.who.width + 28, 44, width - 32, page.list.top - 24], [44, text[3] + gap, width - 44, floor]]
+    : [[text[2] + gap, edge, width - edge, floor], [page.list.left, text[3] + gap, width - edge, floor]]
   let best = null
   spots.forEach(([x0, y0, x1, y1], i) => {
     const spill = i || tall ? 0 : BLEED[thing] ?? 0

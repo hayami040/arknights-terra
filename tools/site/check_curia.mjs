@@ -1,5 +1,6 @@
 // 拉特兰城（教皇厅和公证所）界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 // 照 docs/次级势力/教皇厅和公证所/光环和信物_原文.md 另抄一份，不从网页代码里读：网页写错了才查得出来
 const FEELS = ['教宗', '薇尔丽芙', '蕾缪安', '空构', '见行者', '隐现', '奥伦', '信仰搅拌机', '安多恩']
@@ -36,8 +37,9 @@ export const org = {
     if (probe.hit(probe.boxOf(document.querySelector('.org .ways')), words)) wrong.push(name + '：按钮压住名字或介绍')
     if (probe.hit(words, list) || title.scrollWidth > title.clientWidth + 1) wrong.push(name + '：名字出了自己那一列')
     if ([...document.querySelectorAll('.org .list a, .org .list .what')].some(a => a.scrollWidth > a.clientWidth + 1)) wrong.push(name + '：有一行放不下')
-    const lists = [...document.querySelectorAll('.org .columns ul')].map(ul => [...ul.querySelectorAll('.line')].map(probe.boxOf)), p = probe.boxOf(v.sketch), c = v.core, core = [p[0] + (p[2] - p[0]) * c[0], p[1] + (p[3] - p[1]) * c[1], p[0] + (p[2] - p[0]) * c[2], p[1] + (p[3] - p[1]) * c[3]]
-    if (lists.flat().some(b => probe.hit(b, core, -4)) || probe.hit(words, core) || probe.hit(probe.boxOf(document.querySelector('.org .ways')), core)) wrong.push(name + '：手稿压住字')
+    const text = probe.boxOf(document.querySelector('.org .list')), basics = document.querySelector('.org .basics'), p = probe.boxOf(v.sketch), c = v.core, core = [p[0] + (p[2] - p[0]) * c[0], p[1] + (p[3] - p[1]) * c[1], p[0] + (p[2] - p[0]) * c[2], p[1] + (p[3] - p[1]) * c[3]]
+    if (basics && basics.closest('.who') && probe.hit(probe.boxOf(document.querySelector('.org .ways')), probe.boxOf(basics), -8)) wrong.push(name + '：按钮挨着基础档案')
+    if (probe.hit(text, core, -4) || probe.hit(words, core) || probe.hit(probe.boxOf(document.querySelector('.org .ways')), core)) wrong.push(name + '：手稿压住字')
     if (core[0] < 0 || core[1] < 0 || core[3] > innerHeight + 1 || (core[2] - innerWidth) / (core[2] - core[0]) > .2) wrong.push(name + '：手稿出了窗口')
     if (core[2] - core[0] < 150 && core[3] - core[1] < 150) wrong.push(name + '：手稿太小')
   }`,
@@ -62,6 +64,7 @@ const { open: openNear, enter, still, spotOf, VIEW, HOME, at } = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '送葬人', back: '蕾缪安' }),
   async '教皇厅（特有）：引线和关系线从不同时在，手稿画的是他自己那件'(open, report) {
     const page = await openNear(open)
     await enter(page)

@@ -1,16 +1,16 @@
 /* 拉特兰城。首屏是黑的，档案页是白的；.day 是白页铺过来以后。颜色各取自哪张官方图，见设计卡第 6 节。
    金色只有一个意思：两个人之间有共感（和选中的那个名字）；没有共感的线、圈是 --pale */
 .org.curia { --night: #07080a; --bone: #e9e6df; --bone-soft: #b3b1ab; --gold: #f0bf66; --glow: #f8d68f; --pale: #c9c6be; --paper: #fcfcfd; --shade: #eceef0; --ink-dark: #17181c; --ink-soft: #4b4e58; --hair: #b9bbc3; --blue: #3358d4;
-  overflow: hidden; background: var(--night); color: var(--bone); font: 400 15px/1.6 "PingFang SC", "Hiragino Sans GB", sans-serif; user-select: none; }
+  overflow: clip; background: var(--night); color: var(--bone); font: 400 15px/1.6 "PingFang SC", "Hiragino Sans GB", sans-serif; user-select: none; }
 .curia:lang(zh) { text-autospace: normal; }
 .curia :is(a, .label) { color: inherit; text-decoration: none; -webkit-user-drag: none; }
 .curia :is(i, em) { font-style: normal; }
 .curia img { position: absolute; display: block; max-width: none; pointer-events: none; }
-.curia :is(.night, .faces, .bonds, .leaf, .shade) { position: absolute; inset: 0; pointer-events: none; }
+.curia :is(.night, .bonds, .leaf, .shade), .curia > .faces { position: absolute; inset: 0; pointer-events: none; }
 .curia .figure img, .curia .bloom, .curia .art img { will-change: transform, opacity; }
 .curia .figure .out { filter: grayscale(1) brightness(.62); }          /* 灭了的大光环 */
 .curia .figure { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; pointer-events: none; }
-.curia :is(.faces, .bonds) { isolation: isolate; }          /* 里面的层次自己排，不越过白页 */
+.curia > :is(.faces, .bonds) { isolation: isolate; }          /* 里面的层次自己排，不越过白页 */
 .curia .marks { position: absolute; pointer-events: none; }
 .curia .shade { background: var(--night); opacity: 0; }
 
@@ -95,25 +95,29 @@
 .curia .words p { margin: 8px 0 0; font-size: 14px; line-height: 24px; text-wrap: pretty; }
 .curia[data-mode="tall"] .who { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 20px; align-items: start; }
 .curia[data-mode="tall"] .words { margin: 0; }
+.curia.narrow .who { grid-template-columns: 92px minmax(0, 1fr); gap: 16px; }
+.curia.narrow .hex.large { width: 92px; height: 106px; }
+.curia.narrow .art { display: none; }
 
-.curia .scroll { position: absolute; left: var(--list-left); top: var(--list-top); height: var(--list-height); width: max-content; max-width: calc(100% - var(--list-left) - 24px); }
-.curia[data-mode="tall"] .scroll { width: var(--list-width); }
-.curia .list { max-height: 100%; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.curia .scroll { position: absolute; left: calc(var(--list-left) - 8px); top: var(--list-top); width: calc(var(--list-width) + 16px); height: var(--list-height); container-type: inline-size; }
+.curia .list { box-sizing: border-box; max-height: 100%; padding: 0 8px; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
 .curia .list::-webkit-scrollbar { display: none; }
 .curia .list[data-more-above] { --above: 40px; }
 .curia .list[data-more-below] { --below: 56px; }
-/* 自己人一列、外面的人一列；一人两行，分组靠间距，不画线 */
-.curia .columns { display: grid; grid-auto-flow: column; grid-template-columns: minmax(0, auto) minmax(0, auto); justify-content: start; align-items: start; column-gap: 28px; }
-.curia[data-mode="tall"] .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* 介绍在前，关系接在后面：先自己人、再外面的人，分组靠间距，不画线 */
+.curia .story { --story-text: #3b3d45; }
+.curia .story h3 { font-weight: 600; }
+.curia .story blockquote { font-family: "Songti SC", "Source Han Serif SC", serif; font-weight: 600; }
+.curia .basics { --soft-text: #5d606a; margin-top: 20px; }
+.curia .list > .basics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 32px; }          /* 挪到单子最上面时排两列，少占几行 */
+.curia .kept { position: static; display: block; width: 100%; height: auto; max-height: 340px; margin-top: 32px; object-fit: contain; }
+.curia .beyond:not(.empty) { margin-top: 16px; }
+.curia .empty + .beyond { margin-top: 0; }
 .curia .list ul { margin: 0; padding: 0; list-style: none; }
-.curia .list a { --head: 40px; display: flex; align-items: center; gap: 12px; height: 62px; padding: 8px 12px 0 4px; border-radius: 4px; outline: 2px solid transparent; outline-offset: -2px; }
-.curia .list .beyond { padding-top: 3px; }          /* 两列第一行的名字对齐 */
+.curia .list a { --head: 40px; display: flex; align-items: center; gap: 12px; height: 62px; margin: 0 -8px; padding: 8px; border-radius: 4px; outline: 2px solid transparent; outline-offset: -2px; }
 .curia .beyond a { --head: 32px; height: 56px; }
-.curia .list .many { padding-top: 6px; }
-.curia .many a { height: 49px; }
 .curia.low .list a { height: 56px; }
-.curia.low .beyond a { height: 47px; }
-.curia.low .list .beyond { padding-top: 4px; }
+.curia.low .beyond a { height: 52px; }
 .curia .list a:hover { background: rgb(51 88 212 / .07); }
 .curia .list a:focus-visible { outline-color: var(--ink-dark); }
 .curia .list .hex { overflow: visible; flex: none; width: var(--head); height: calc(var(--head) * 1.1547); }
@@ -127,11 +131,15 @@
 .curia .list .arrow { flex: none; width: 5px; height: 9px; color: #8d909b; }
 .curia .list a:hover .arrow { color: var(--blue); }
 
-.curia .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--ink-dark); box-shadow: 0 2px 10px rgb(23 24 28 / .2); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+/* “另外几人”：头像照单子里的画法，小一号，后一枚压着前一枚 */
+.curia .unfold { height: 56px; margin-top: 8px; font-size: 14px; }
+.curia .unfold .hex { width: 28px; height: 32.3px; }
+
+.curia .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--ink-dark); box-shadow: 0 2px 10px rgb(23 24 28 / .2); cursor: pointer; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .18s, visibility 0s .18s; }          /* 一开始淡出就不接鼠标，免得盖住底下那一行 */
 .curia .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .curia .more.up { top: 0; }
 .curia .more.down { bottom: 0; }
-.curia .ready .list[data-more-above] ~ .up, .curia .ready .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+.curia .ready .list[data-more-above] ~ .up, .curia .ready .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; pointer-events: auto; transition: opacity .18s; }
 
 /* 标题和按钮，黑的白的都压得住 */
 .curia .brand { position: absolute; text-wrap: balance; left: 44px; top: 30px; display: flex; align-items: center; gap: 12px; margin: 0; font: 600 28px/46px "Songti SC", "Source Han Serif SC", serif; white-space: nowrap; outline: none; transition: color .16s; }

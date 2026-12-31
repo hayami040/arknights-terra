@@ -6,6 +6,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { piece, pointOn, route } from '../../js/wires.js'
 import { EMBLEM } from './emblem.js'
 import { LAYERS } from './layers.js'
@@ -48,6 +49,8 @@ const emblem = (box, className) => {
   const scale = Math.min(box[2] / w, box[3] / h)
   return draw('path', { class: className, d: EMBLEM.d, 'fill-rule': 'evenodd', transform: `translate(${box[0] + box[2] / 2 - (x + w / 2) * scale} ${box[1] + box[3] / 2 - (y + h / 2) * scale}) scale(${scale})` })
 }
+
+const BIOS = await loadBios('curia')          // 每个人的介绍，见 docs/人物档案/做法.md
 
 export const mount = options => new Curia(options)
 
@@ -180,6 +183,7 @@ class Curia {
     const before = { person: this.person, file: this.file }
     this.person = this.people.has(person) ? person : null
     this.file = Boolean(file && this.person)
+    if (this.file && !before.file && this.filed.value === 0) this.content = null          // 合上过的档案重新点开，从头写一遍，不停在上次滚到的地方
     this.heatUp(null)
     this.retarget()
     this.describe()
@@ -296,6 +300,7 @@ class Curia {
     const { layout, root } = this
     const { page } = layout
     root.dataset.mode = layout.tall ? 'tall' : 'wide'
+    root.classList.toggle('narrow', layout.narrow)
     root.classList.toggle('low', layout.low)
     const px = (name, value) => root.style.setProperty(name, `${value}px`)
     px('--name', layout.name)
@@ -588,6 +593,8 @@ class Curia {
 
   fill(name) {
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('curia', name, this.content === name)
     this.content = name
     const row = (other, label, tie, href, nation) => {
       const bond = shares(name, label)
@@ -602,7 +609,15 @@ class Curia {
     })
     const beyond = this.data.outside.filter(tie => tie.a === name).sort(strongFirst).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie.b, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('div', { className: 'columns' }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: `beyond${beyond.length > 12 ? ' many' : ''}` }, ...beyond)] : [])))
+    const ties = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const rest = foldRows({ rows: [...inside, ...beyond], read, groups: ties, arrow: arrow(), opened: () => mark() })
+    const story = bio ? [storyOf(bio, this.data, BIOS._words)] : []
+    // 手机上旁边没有空地，他那件东西接在单子后面，往下滚看得到
+    const { thing } = OWN[name]
+    const [wide, high] = THINGS[thing].size
+    const kept = this.layout.narrow ? [make('img', { className: 'kept', src: thingAt(thing), alt: '', width: wide, height: high, draggable: false })] : []
+    const list = make('div', { className: 'list', tabIndex: bio ? 0 : -1 }, ...story, make('div', { className: 'columns' }, ...ties, ...(rest ? [rest] : [])), ...kept)
+    if (bio) Object.assign(list, { role: 'region', ariaLabel: `${me.full}的档案` })
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: side === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -610,24 +625,48 @@ class Curia {
     }
     this.words = [make('h2', { textContent: name, tabIndex: -1 }), ...(me.full !== name ? [make('small', { textContent: me.full })] : []), make('em', { textContent: me.post }), make('p', { textContent: me.why })]
     this.portrait = this.hex(me, { className: 'hex large', bond: feels(name) }).picture
-    this.rows = list.querySelectorAll('li')
-    this.sheet.replaceChildren(make('div', { className: 'who' }, this.portrait, make('div', { className: 'words' }, ...this.words)), make('div', { className: 'scroll' }, list, more('up'), more('down')))
+    this.rows = [...list.querySelectorAll('.story > *, li, .unfold')]
+    const who = make('div', { className: 'who' }, this.portrait, make('div', { className: 'words' }, ...this.words))
+    const scroll = make('div', { className: 'scroll' }, list, more('up'), more('down'))
+    scroll.style.top = scroll.style.height = ''
+    this.sheet.replaceChildren(who, scroll)
+    this.placeBasics(factsOf(bio), who, list)
+    if (this.layout.narrow) {                              // 手机上名字和介绍占几行不一定，单子接着它往下排
+      const top = who.offsetTop + who.offsetHeight + 24
+      Object.assign(scroll.style, { top: `${top}px`, height: `${this.nav.offsetTop - 12 - top}px` })
+    }
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    const { top } = read
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
+    list.scrollTop = top
     mark()
     const { offsetLeft: x, offsetTop: y } = this.portrait.parentElement
     this.home = [x + this.portrait.clientWidth / 2, y + this.portrait.clientHeight / 2 + parseFloat(getComputedStyle(this.portrait).marginTop), this.portrait.clientWidth]
     this.hang(name)
   }
 
+  /** 基础档案写在名字底下；竖窗里那一块短，矮窗里会碰到左下角的按钮，就挪到单子最上面 */
+  placeBasics(basics, who, list) {
+    if (!basics) return
+    this.words.push(basics)
+    if (!this.layout.tall) {
+      who.lastChild.append(basics)
+      if (who.offsetTop + who.offsetHeight < this.nav.offsetTop - 16) return
+    }
+    list.prepend(basics)
+  }
+
   /** 他那件东西挂在字以外最宽敞的一块 */
   hang(name) {
     const { thing } = OWN[name]
-    const columns = [...this.sheet.querySelectorAll('.columns ul')].map(ul => { const r = ul.getBoundingClientRect(), o = this.root.getBoundingClientRect(); return [r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top] })
-    const [left, top, width, height] = fitThing(this.layout, columns, thing, THINGS[thing])
+    if (this.layout.narrow) return
+    const scroll = this.sheet.querySelector('.scroll'), list = scroll.firstChild
+    const { page } = this.layout
+    const text = [page.list.left, page.list.top, page.list.left + page.list.width, page.list.top + Math.min(list.scrollHeight, scroll.clientHeight)]
+    const [left, top, width, height] = fitThing(this.layout, text, thing, THINGS[thing])
     this.core = THINGS[thing].core
     for (const picture of [this.black, this.sketch]) Object.assign(picture.style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px` })
     if (this.hung === thing) return
