@@ -56,6 +56,12 @@
 .places h2 { margin: 0; width: max-content; max-width: 100%; font-size: 2.75em; font-weight: 900; line-height: 1.25; letter-spacing: .04em; text-wrap: balance; transform-origin: 0 0; outline: none; will-change: transform; }
 .places .what { margin: .5em 0 0; text-wrap: pretty; opacity: 0; font-weight: 700; color: rgb(246 238 221 / .72); }
 .places .entry .text { flex: 0 1 auto; min-height: 0; margin-top: 1.25em; opacity: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgb(246 238 221 / .4) transparent; }      /* 窗口很矮、字放不下时自己滚 */
+/* 还有内容的那一头化开，最边上留 8 像素全透明，半截的行不会露成一条细线 */
+.places .text[data-more-above], .places .text[data-more-below] { --fade-top: 0px; --fade-bottom: 0px; --clear-top: 0px; --clear-bottom: 0px;
+  mask-image: linear-gradient(to bottom, transparent var(--clear-top), #000 var(--fade-top), #000 calc(100% - var(--fade-bottom)), transparent calc(100% - var(--clear-bottom))); }
+.places .text[data-more-above] { --fade-top: 40px; --clear-top: 8px; }
+.places .text[data-more-below] { --fade-bottom: 56px; --clear-bottom: 8px; }
+.places .text:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 4px; }
 .places .text p { margin: 0; text-indent: 2em; text-align: justify; text-wrap: pretty; overflow-wrap: anywhere; }
 .places .text p:lang(zh) { text-spacing-trim: space-first; }
 

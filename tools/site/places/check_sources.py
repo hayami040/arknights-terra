@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""核对建筑档案：每条摘录是不是逐字出现在原文里；介绍的每一句有没有标依据，写到的年份依据里有没有。
+"""核对建筑档案：每条摘录是不是逐字出现在原文里；介绍的每一句有没有标依据，写到的年份依据里有没有，引号里的原句（9 个字以上）是不是逐字。
 
 用法（在项目文件夹里）：
   python3 -I tools/site/places/check_sources.py              # 二十国全查
@@ -32,6 +32,11 @@ cache = {}
 def norm(text):
     text = re.sub(r"'''?|<[^>]+>|\{\{[^{}|]*\|([^{}]*)\}\}", lambda m: m.group(1) or '', text)
     return re.sub(r'[\s\u3000\u202f“”"「」‘’\'…—\-~～•]+', '', text)
+
+
+def same(text):
+    """书的识别文字常把“莱”认成“菜”、“乌”认成“鸟”，比之前统一"""
+    return text.replace('菜', '莱').replace('鸟', '乌')
 
 
 def original(src):
@@ -81,6 +86,10 @@ def check_words(nation, places, errors):
                 errors.append(f'{where}：编号 {max(refs)} 超过了事实条数')
                 continue
             basis = ''.join(str(facts[code][n - 1].get('when', '')) + ''.join(e['q'] for e in facts[code][n - 1]['ev']) for n in refs)
+            for quote in re.findall(r'“([^”]{9,})”', sentence):
+                sources = {e['src'] for fact in facts[code] for e in fact['ev']}
+                if not any(same(norm(quote)).rstrip('。，') in same(part) for src in sources for part in original(src) or []):
+                    errors.append(f'{where}：引号里的话原文里没有逐字的 | {quote[:30]}')
             for year in re.findall(r'(\d{3,4})年', sentence):
                 if year not in basis:
                     errors.append(f'{where}：依据里没有 {year} 年')

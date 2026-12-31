@@ -104,6 +104,8 @@ class PlaceView {
     this.title = make('h2', { tabIndex: -1 })
     this.what = make('p', { className: 'what' })
     this.text = make('div', { className: 'text' })
+    this.text.setAttribute('role', 'region')
+    this.text.addEventListener('scroll', () => this.markMore(), { passive: true })
     this.entry = make('article', { className: 'entry' }, this.title, this.what, this.text)
     this.leave = make('a', { className: 'leave', href: this.href({}) })
     this.leave.innerHTML = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>'
@@ -296,8 +298,20 @@ class PlaceView {
     this.bright.style.filter = `brightness(${place.lift})`
     this.dusks[SIDES.findIndex(side => this.layout.dusk[side])].style.setProperty('--edge', `${this.layout.edge}px`)
     Object.assign(entry.style, { left: `${left}px`, top: `${top}px`, width: `${width}px`, maxHeight: `${room}px` })
+    this.text.setAttribute('aria-label', `${place.name}的介绍`)
+    this.markMore()
     this.titleBox = { left, top: top + this.title.offsetTop, height: this.title.offsetHeight }
     this.clearNames()
+  }
+
+  /** 字放不下、要滚的时候：哪一头还有内容，那一头就化开，不露出切了一半的行；滚得动才让键盘停上去 */
+  markMore() {
+    const { scrollTop, clientHeight, scrollHeight } = this.text
+    const longer = scrollHeight > clientHeight + 2
+    this.text.toggleAttribute('data-more-above', longer && scrollTop > 2)
+    this.text.toggleAttribute('data-more-below', longer && scrollTop + clientHeight < scrollHeight - 2)
+    if (longer) this.text.tabIndex = 0
+    else this.text.removeAttribute('tabindex')
   }
 
   /** 正文在这个宽度、这个字号下有多高 */
