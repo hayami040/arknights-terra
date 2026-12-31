@@ -52,9 +52,9 @@
 
 .menat .face { position: absolute; left: 0; top: 0; width: 0; height: 0; outline: none; pointer-events: auto; }
 .menat .faces[inert] .face { pointer-events: none; }
-.menat .face .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
-.menat .hex path { fill: transparent; stroke: var(--cream); stroke-width: 3; stroke-opacity: 0; }
-.menat .face:focus-visible .hex path { stroke-opacity: 1; }
+.menat .face .ring { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
+.menat .ring path { fill: transparent; stroke: var(--cream); stroke-width: 3; stroke-opacity: 0; }
+.menat .face:focus-visible .ring path { stroke-opacity: 1; }
 .menat .face > span { position: absolute; left: var(--nx); top: calc(var(--ny) - var(--on, 0) * var(--lift)); transform: translate(-50%, -50%); font-size: var(--font); line-height: 1.3; font-weight: 500; white-space: nowrap; text-shadow: 0 1px 3px rgb(0 0 0 / .8); }
 .menat .face.big > span { font-weight: 600; }
 .menat .face.past > span { top: var(--ny); color: #dcfff5; text-shadow: 0 0 8px rgb(0 40 34 / .9), 0 1px 3px rgb(0 30 26 / .9); }
@@ -89,7 +89,8 @@
 .menat .file { position: absolute; overflow: hidden; color: var(--ink); pointer-events: none; }
 .menat .roll { position: absolute; inset: 0; isolation: isolate; }
 .menat .paper { position: absolute; z-index: -1; left: 0; top: 0; width: 100%; height: 100%; }
-.menat .print { position: absolute; display: grid; grid-template-rows: auto minmax(0, 1fr); padding: calc(var(--s) * 38px) calc(var(--s) * 40px) calc(var(--s) * 26px); pointer-events: auto; }
+.menat .paper.longer { mask-image: linear-gradient(to bottom, transparent 12%, #000 22%); }          /* 只要夹子以下的那一段，接缝处慢慢盖上去 */
+.menat .print { position: absolute; display: grid; grid-template-rows: auto minmax(0, 1fr); padding: calc(var(--s) * 38px) var(--edge) calc(var(--s) * 26px); pointer-events: auto; }
 .menat .print::before { content: ""; position: absolute; z-index: -2; inset: 4px 8px 0; background: #d9ccb8; }          /* 纸底下垫一层纸色，图晚到也不会只剩字 */
 .menat .rod { position: absolute; top: 0; pointer-events: none; }
 .menat .rod img { display: block; width: 100%; height: auto; }
@@ -100,15 +101,24 @@
 .menat .full { overflow-wrap: anywhere; }
 
 .menat .scroll { position: relative; min-width: 0; min-height: 0; margin-top: calc(var(--s) * 14px); display: grid; grid-template-rows: minmax(0, 1fr); }
-.menat .list { min-height: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.menat .list { container-type: inline-size; min-height: 0; overflow: auto; scrollbar-width: none; outline: none; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
 .menat .list::-webkit-scrollbar { display: none; }
 .menat .list[data-more-above] { --above: 40px; }
 .menat .list[data-more-below] { --below: 56px; }
-.menat .list { display: grid; grid-template-columns: calc(var(--s) * 34px) max-content minmax(0, 1fr) auto 8px; align-content: start; }
-.menat .list ul, .menat .list li, .menat .list .row { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
-.menat .list, .menat .list ul, .menat .list li, .menat .list .row { column-gap: calc(var(--s) * 16px); }
+/* 基础档案三列两行；介绍和关系排在下面，同一条左边 */
+.menat .basics { grid-template-columns: repeat(3, auto); display: grid; justify-content: start; column-gap: 40px; margin-bottom: 32px; font-size: max(14px, calc(var(--s) * 14px)); --soft-text: var(--soft); }
+.menat .basics div { grid-template-columns: 4.6em auto; }
+.menat .story { font-size: var(--read); --story-text: #4b3e30; }
+.menat .story:first-child { margin-top: 18px; }          /* 没有基础档案的人，介绍和上面的全名也要隔开 */
+.menat .rows { display: grid; grid-template-columns: calc(var(--s) * 34px) max-content minmax(0, 1fr) auto 8px; align-content: start; font-size: max(14px, calc(var(--s) * 15px)); }
+.menat .rows ul, .menat .rows li, .menat .rows .row { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.menat .rows, .menat .rows ul, .menat .rows li, .menat .rows .row { column-gap: calc(var(--s) * 16px); }
+.menat .rows li[hidden=""] { display: none; }
+.menat .unfold { gap: 16px; font-size: max(14px, calc(var(--s) * 15px)); }
+.menat .unfold .faces { position: static; }
+.menat .unfold .gem { width: calc(var(--s) * 24px); height: calc(var(--s) * 27.71px); }
 .menat .list ul { list-style: none; margin: 0; padding: 0; }
-.menat .list .beyond { margin-top: calc(var(--s) * 14px); }
+.menat .list .beyond:not(.empty) { margin-top: calc(var(--s) * 14px); }
 .menat .row { align-items: center; min-height: calc(var(--s) * 42px); outline: 2px solid transparent; outline-offset: -2px; }
 .menat .gem { display: block; width: calc(var(--s) * 32px); height: calc(var(--s) * 36.95px); }
 .menat .gem .edge { fill: #a9608c; }
@@ -125,11 +135,11 @@
 .menat a.row:hover .arrow { color: var(--violet); }
 .menat a.row:focus-visible { outline-color: var(--violet); }
 
-.menat .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff6e6; color: var(--ink); box-shadow: 0 4px 12px rgb(60 44 30 / .3); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
+.menat .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff6e6; color: var(--ink); box-shadow: 0 4px 12px rgb(60 44 30 / .3); cursor: pointer; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .18s, visibility 0s .18s; }          /* 正在隐去时也不能挡住底下那一行 */
 .menat .more svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .menat .more.up { top: 0; }
 .menat .more.down { bottom: 0; }
-.menat .list[data-more-above] ~ .up, .menat .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; transition: opacity .18s; }
+.menat .list[data-more-above] ~ .up, .menat .list[data-more-below] ~ .down { opacity: 1; visibility: inherit; pointer-events: auto; transition: opacity .18s; }
 
 /* Safari 的 pretty 会把中文每一行都排短，退回普通折行（和 site/style.css 里同一条） */
 @supports (hanging-punctuation: first) { .menat :is(.why, .row span, .say span) { text-wrap: wrap; } }
@@ -137,19 +147,20 @@
 /* ---------- 竖窄窗 ---------- */
 
 .menat[data-mode="tall"] :is(.brand, .ways) { left: clamp(16px, 4.8vw, 40px); }
-.menat[data-mode="tall"] .print { padding: calc(var(--s) * 28px) calc(var(--s) * 28px) calc(var(--s) * 20px); }
+.menat[data-mode="tall"] .print { padding: calc(var(--s) * 28px) var(--edge) calc(var(--s) * 20px); }
 .menat[data-mode="tall"] .row { min-height: calc(var(--s) * 37px); }
 .menat[data-mode="tall"] .gem { width: calc(var(--s) * 29px); height: calc(var(--s) * 33.5px); }
-.menat[data-mode="tall"] .list { grid-template-columns: calc(var(--s) * 31px) max-content minmax(0, 1fr) auto 8px; }
+.menat[data-mode="tall"] .rows { grid-template-columns: calc(var(--s) * 31px) max-content minmax(0, 1fr) auto 8px; }
 .menat[data-mode="tall"] h2 { font-size: max(16px, calc(var(--u) * 26px)); }
 @media (max-width: 640px) {
-  .menat[data-mode="tall"] .print { padding: 24px 16px 18px; }
+  .menat[data-mode="tall"] .print { padding: 24px var(--edge) 18px; }
   .menat[data-mode="tall"] .why { font-size: 16px; }
-  .menat[data-mode="tall"] .list { grid-template-columns: 28px minmax(0, 1fr) auto 8px; column-gap: 10px; }
+  .menat[data-mode="tall"] .rows { grid-template-columns: 28px minmax(0, 1fr) auto 8px; column-gap: 10px; }
+  .menat .basics { grid-template-columns: repeat(2, auto); column-gap: 24px; }
   .menat[data-mode="tall"] .row { padding: 5px 0; column-gap: 10px; }
   .menat[data-mode="tall"] .row .gem { grid-row: 1 / 3; width: 28px; height: 32.3px; }
   .menat[data-mode="tall"] .row b { grid-column: 2; }
-  .menat[data-mode="tall"] .row span { grid-area: 2 / 2; font-size: 14px; }
+  .menat[data-mode="tall"] .row span { grid-area: 2 / 2; font-size: 14px; text-wrap: balance; }
   .menat[data-mode="tall"] .row i { grid-area: 1 / 3 / 3 / 4; }
   .menat[data-mode="tall"] .row .arrow { grid-area: 1 / 4 / 3 / 5; }
   .menat[data-mode="tall"] .ways { grid-auto-flow: column; gap: 20px; }

@@ -1,6 +1,7 @@
 // 米纳特哈玛仪界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { sleep } from './browser.mjs'
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 const PAST = ['路加萨尔古斯', '祖拜尔', '祖拜尔的姐姐']
 const LOOSE = ['娜仁图亚', '缇缇的父亲', '贝赫努']              // 原文没写归哪一方的
@@ -49,10 +50,11 @@ export const org = {
     if (probe.hit(sheet, probe.boxOf(v.brand))) wrong.push(name + '的导览页压住标题')
     if (probe.hit(sheet, probe.boxOf(probe.name(v)))) wrong.push(name + '的导览页压住石墩上的名字')
     if (probe.hit(sheet, [crystal[0] - crystal[2] * .87, crystal[1] - crystal[2], crystal[0] + crystal[2] * .87, crystal[1] + crystal[2]])) wrong.push(name + '的导览页压住水晶')
-    if (list.scrollHeight > list.clientHeight + 1) wrong.push(name + '的单子要滚动')
-    const last = probe.rows(v).at(-1).link.getBoundingClientRect()
-    if (last.bottom > sheet[3] - 8) wrong.push(name + '的最后一行贴到铜杆')
-    for (const { link } of probe.rows(v)) if (!tall && link.querySelector('span').offsetHeight > parseFloat(getComputedStyle(link).fontSize) * 2) wrong.push(name + '的单子有折行：' + link.querySelector('b').textContent)
+    if (probe.hit(sheet, probe.boxOf(document.querySelector('.org .ways')))) wrong.push(name + '的导览页压住回去的路')
+    const top = list.scrollTop; list.scrollTop = 1e6
+    if (Math.max(...[...list.querySelectorAll('li:not([hidden]), .unfold')].map(e => e.getBoundingClientRect().bottom)) > sheet[3] - 8) wrong.push(name + '翻到底，最后一行贴到铜杆')
+    list.scrollTop = top
+    for (const { link } of probe.rows(v).filter(({ link }) => !link.parentElement.hidden)) if (!tall && link.querySelector('span').offsetHeight > parseFloat(getComputedStyle(link).fontSize) * 2) wrong.push(name + '的单子有折行：' + link.querySelector('b').textContent)
   }`,
   resized: `v => { const [x, , wide] = v.layout.booth.paper, r = v.print.getBoundingClientRect(); return Math.abs(r.left - x) < 1 && Math.abs(r.width - wide) < 1 && Math.abs(r.bottom - v.bottom) < 1.5 && document.querySelector('canvas.hall').width === Math.round(innerWidth * Math.min(2, devicePixelRatio)) }`,
   withoutWebgl: `v => v.hall === null && !v.plain.hidden && v.canvas.hidden && v.root.classList.contains('bare')`,
@@ -60,6 +62,7 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '缇缇', back: '佩佩' }),
   async '米纳特（特有）：古今分得开，没写归属的不说归属'(open, report) {
     const t = toolsFor(org)
     const page = await t.open(open)

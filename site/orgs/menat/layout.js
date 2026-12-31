@@ -29,7 +29,7 @@ export function layoutFor(width, height) {
   const { crystal, name, posts, bar, paper, most } = plan.file
   const booth = {
     crystal: [...place(crystal[0], crystal[1]), crystal[2] * u], name: place(...name),
-    paper: [x0 + paper[0] * u, y0 + (bar + 12) * u, (paper[1] - paper[0]) * u], most: Math.min(y0 + most * u, height - (mode === 'tall' ? 96 : 16)), posts: posts.map(x => x0 + x * u),
+    paper: [x0 + paper[0] * u, y0 + (bar + 12) * u, (paper[1] - paper[0]) * u], most: mode === 'tall' ? height - (width <= 640 ? 64 : 116) : Math.min(y0 + most * u, height - 16), posts: posts.map(x => x0 + x * u),
   }
   return { mode, u, s: clamp(mode === 'tall' ? Math.max(u, .95) : u, .86, 1.45), width, height, x0, y0, plan, people, groups, booth, era: { at: place(...plan.era), font: Math.max(12, title * u) }, tip: place(...plan.tip) }
 }

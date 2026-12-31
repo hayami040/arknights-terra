@@ -5,6 +5,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn } from '../../js/wires.js'
 import { Hall } from './hall.js'
 import { bondsOf, hexBox, layoutFor, mirrored, nameBox } from './layout.js'
@@ -21,7 +22,11 @@ const THERE = .74                      // 走到几成就开始放纸
 const BREATH = 1000 / 34               // 停稳以后画面自己动，一秒三十帧就够
 const UNKNOWN = '没写'                  // 关系文件里没写是哪国人的，不写国名，也没有地方可去
 const FLAT = [253 / 255, 245 / 255, 225 / 255]                // 推进到最后那块屋顶的颜色，和名单里的 colour 一样
+const PAPER = 660                       // 竖窗那张纸的图有多高（设计稿的单位）
+const LINE = 38                         // 介绍一行几个字，纸上的字都收在这么宽的一栏里
 const STROKES = [['haze', 20], ['halo', 9], ['core', 4.2], ['heart', 2.1], ['spark', .9]]          // 一条光线五层，从外到里，各多粗
+
+const BIOS = await loadBios('menat')     // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -113,7 +118,7 @@ class Menat {
   /** 列表里的小六角：头像，或者他水晶里刻的那件东西。person 是 null 时是外面没有头像的人 */
   hex(person) {
     const outer = hexagon([0, 0, 100, 115.47])
-    const image = draw('svg', { viewBox: '0 0 100 115.47', class: 'gem', 'aria-hidden': 'true' }, draw('path', { d: outer, class: person ? 'edge' : 'unknown' }))
+    const image = draw('svg', { viewBox: '0 0 100 115.47', class: 'gem hex', 'aria-hidden': 'true' }, draw('path', { d: outer, class: person ? 'edge' : 'unknown' }))
     if (!person) return image
     const id = `gem-${Math.random().toString(36).slice(2, 9)}`
     const src = person.face ? `people/${encodeURIComponent(person.name)}.webp` : `img/gem-${this.numbers.get(person.name)}.webp`
@@ -124,7 +129,7 @@ class Menat {
 
   makeFace(person) {
     // 水晶已经在大厅的图里，这里只有名字和一个看不见的六角：点得到，键盘走到时描一圈
-    const ring = draw('svg', { viewBox: '0 0 100 115.47', class: 'hex', 'aria-hidden': 'true' }, draw('path', { d: hexagon([-3, -3.5, 103, 118.97]) }))
+    const ring = draw('svg', { viewBox: '0 0 100 115.47', class: 'ring', 'aria-hidden': 'true' }, draw('path', { d: hexagon([-3, -3.5, 103, 118.97]) }))
     const name = make('span', { textContent: person.name })
     const more = make('em', {}, '导览页', arrow())
     const link = make('a', { className: 'face', draggable: false }, ring, name, more)
@@ -194,6 +199,9 @@ class Menat {
     root.style.setProperty('--u', layout.u)
     root.style.setProperty('--s', layout.s)
     root.dataset.mode = layout.mode
+    const size = Math.max(16, Math.round(layout.s * 16)), [, , wide] = layout.booth.paper                                  // 字号取整数，一行才排得下整数个字
+    root.style.setProperty('--read', `${size}px`)
+    root.style.setProperty('--edge', `${Math.max(width <= 640 ? 16 : layout.s * (layout.mode === 'tall' ? 28 : 40), (wide - LINE * size) / 2).toFixed(2)}px`)
     for (const [name, { link }] of this.face) {
       const { x, y, r, name: [nx, ny], font, lift, big, past } = layout.people[name]
       for (const [key, value] of Object.entries({ r, font, lift, nx: nx - x, ny: ny - y })) link.style.setProperty(`--${key}`, `${value.toFixed(2)}px`)
@@ -213,7 +221,7 @@ class Menat {
     this.readyMirror()
     this.paths.clear()
     if (this.person && !this.file) this.routeTies(this.person)
-    if (this.content) { this.fill(this.content); this.long.set(this.long.target) }
+    if (this.content) { this.fill(this.content, true); this.long.set(this.long.target) }
     if (this.hot) this.placeSay(this.hot)
     this.apply()
     this.prepare()
@@ -245,6 +253,7 @@ class Menat {
     if (person && !filed && this.layout) this.routeTies(person)
     if (person && this.layout) this.fetchStand(person)
     if (filed && !before.file) this.near = person                 // 从大厅走过去，镜头对着谁
+    if (filed && !before.file) this.fresh = true                  // 放回去以后再打开同一个人，从头看
     this.filed.to(filed ? 1 : 0)
   }
 
@@ -413,13 +422,17 @@ class Menat {
       stage.dataset.mode = mode
       stage.replaceChildren(this.ground = picture(`${mode}-booth.webp`, 'ground'), this.stands = make('div', { className: 'stands' }))
       this.paperImage = picture(`${mode}-paper.webp`, 'paper')
-      this.roll.replaceChildren(this.paperImage, this.print)
+      this.paperMore = picture(`${mode}-paper.webp`, 'paper longer')           // 竖窗的纸放得比图长，下面接一张
+      this.roll.replaceChildren(this.paperImage, this.paperMore, this.print)
       this.rod.replaceChildren(picture(`${mode}-rod.webp`, ''))
       this.shown = null
       this.plain.replaceChildren(...(this.hall ? [] : [picture(`${mode}-day.webp`, 'noon'), picture(`${mode}-lit.webp`, 'dusk')]))
     }
-    const crop = mode === 'tall' ? { stand: [290, 120, 240, 230], paper: [30, 410, 760, 660], rod: [30, 760] } : { stand: [150, 300, 280, 280], paper: [500, 60, 920, 800], rod: [500, 920] }
+    const crop = mode === 'tall' ? { stand: [290, 120, 240, 230], paper: [30, 410, 760, Math.max(PAPER, (booth.most + 20 - y0) / u - 410)], rod: [30, 760] } : { stand: [150, 300, 280, 280], paper: [500, 60, 920, 800], rod: [500, 920] }
     this.crop = crop
+    this.paperMore.hidden = crop.paper[3] <= PAPER
+    for (const image of [this.paperImage, this.paperMore]) image.style.height = mode === 'tall' ? `${PAPER * u}px` : ''
+    this.paperMore.style.top = `${PAPER * .62 * u}px`
     for (const element of [this.ground, ...this.plain.children]) spot(element, -left, -top, w + left + right, h + top + bottom)
     spot(this.stands, ...crop.stand)
     spot(this.sheet, crop.paper[0], crop.paper[1], crop.paper[2], crop.paper[3])
@@ -454,9 +467,12 @@ class Menat {
     image.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' }).finished.then(done, done)
   }
 
-  fill(name) {
+  /** 纸上写谁。same：还是他，只是窗口变了要重排 */
+  fill(name, same = false) {
     const { data, layout, print } = this
     const person = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('menat', name, same)
     this.content = name
     this.stand(name)
     const row = (other, tie, href, nation) => {
@@ -472,7 +488,9 @@ class Menat {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie => row(tie.face ? { name: tie.b, face: true } : null, tie, tie.place && this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
     const side = [person.era === 'past' ? '千年前' : data.sections[person.section]?.name, person.fate].filter(Boolean).join('，')          // 归哪一方，后来怎样
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    // 基础档案、介绍、关系在同一栏里，一起滚
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${name}的导览页` }, ...[factsOf(bio), bio && storyOf(bio, data, BIOS._words)].filter(Boolean), make('div', { className: 'rows' }, ...groups))
     const more = which => {
       const button = make('button', { className: `more ${which}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, draw('svg', { viewBox: '0 0 12 8', width: 12, height: 8 }, draw('path', { d: which === 'down' ? 'M1 1.5 6 6.5l5-5' : 'M1 6.5 6 1.5l5 5' })))
       button.addEventListener('click', () => list.scrollBy({ top: (which === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -485,20 +503,27 @@ class Menat {
       make('div', { className: 'who' }, make('p', { className: 'why', textContent: person.why }), ...(facts.length ? [make('p', { className: 'facts' }, ...(person.full !== name ? [make('span', { className: 'full', textContent: person.full })] : []), ...(side ? [make('span', { className: 'side', textContent: side })] : []))] : [])),
       make('div', { className: 'scroll' }, list, more('up'), more('down')),
     )
-    // 先放开量一量字要多高，再定纸放多长
-    const most = layout.booth.most - layout.booth.paper[1]
-    print.style.height = 'auto'
-    const height = Math.min(most, Math.ceil(print.offsetHeight))
-    print.style.height = `${height}px`
-    this.bottom = layout.booth.paper[1] + height
-    const long = this.bottom - this.hang
-    this.paste.value < .02 ? this.long.set(long) : this.long.to(long)
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    const rest = foldRows({ rows: [...inside, ...beyond], read, groups, arrow: arrow(), opened: () => { const { scrollTop } = list; this.cut(); list.scrollTop = scrollTop; mark(); this.wake() } })
+    if (rest) list.append(rest)
+    this.cut()
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
     mark()
+  }
+
+  /** 先放开量一量字要多高，再定纸放多长：短的收矮，长的放到底再滚 */
+  cut() {
+    const { layout, print } = this
+    print.style.height = 'auto'
+    const height = Math.min(layout.booth.most - layout.booth.paper[1], Math.ceil(print.offsetHeight))
+    print.style.height = `${height}px`
+    this.bottom = layout.booth.paper[1] + height
+    const long = this.bottom - this.hang
+    this.paste.value < .02 ? this.long.set(long) : this.long.to(long)
   }
 
   // ---------- 每一帧 ----------
@@ -550,13 +575,15 @@ class Menat {
   /** 纸上换内容：旧的先卷上去，再写新的，走到跟前了往下放 */
   turnPages() {
     const wanted = this.file ? this.person : null
-    if (wanted && this.content !== wanted && this.paste.value === 0) this.fill(wanted)
+    if (wanted && (this.content !== wanted || this.fresh) && this.paste.value === 0) this.fill(wanted)
+    this.fresh = false
     this.paste.to(wanted && this.content === wanted && this.filed.value >= THERE ? 1 : 0)
   }
 
   /** 不演，直接到位；fade 时画面淡一下（系统开了“减少动态效果”） */
   jump(fade) {
-    if (this.file && this.layout && this.content !== this.person) this.fill(this.person)
+    if (this.file && this.layout && (this.content !== this.person || this.fresh)) this.fill(this.person)
+    this.fresh = false
     for (const spring of this.springs) spring.set(spring.target)
     this.pulse.set(1)
     this.filed.set(this.file ? 1 : 0)
