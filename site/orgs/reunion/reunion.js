@@ -215,6 +215,7 @@ class View {
     this.heatUp(null)
     const mine = this.person ? this.tiesOf(this.person) : []
     const near = new Set([this.person, ...mine.flatMap(tie => [tie.a, tie.b])])
+    if (this.file && !before.file && this.filed.value === 0) this.content = null       // 合上以后再打开同一个人，也从头看
     this.filed.to(this.file ? 1 : 0)
     this.calm.to(LIVELY[this.file ? 2 : this.person ? 1 : 0])
     for (const [name, tag] of this.tag) {
@@ -307,7 +308,7 @@ class View {
     for (const tie of this.tie) tie.curve = null
     this.ready = false
     this.dress()
-    if (this.content) this.fill(this.content)
+    if (this.content) this.fill(this.content, true)
     if (this.person && !this.file) this.routeTies(this.tiesOf(this.person))
     this.prepare()
     if (this.hot) this.placeSay(this.hot)
@@ -480,9 +481,9 @@ class View {
 
   // ---------- 名册 ----------
 
-  fill(name) {
+  fill(name, same = false) {
     this.content = name
-    fillRoster(this, name)
+    fillRoster(this, name, same)
   }
 
   /** 换内容：旧的字先淡掉，再写新的，等册子摊开（或者那一页翻过去）再显出来 */

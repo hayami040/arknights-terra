@@ -1,5 +1,6 @@
 // 整合运动界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 export const org = {
   id: 'reunion',
@@ -39,6 +40,7 @@ export const org = {
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '塔露拉', back: '弑君者', box: '.reunion .page .list' }),
 
   async '整合运动（头像）：该是谁的脸就是谁的脸，看得清'(open, report) {
     const t = toolsFor(org)
@@ -94,6 +96,8 @@ export const tests = {
     for (const name of t.ours) {
       await t.enter(page, t.at(name, true))
       const extra = t.plan.extra[name] ?? {}
+      // 关系多的先收起，国名要在全部展开以后看
+      await page.run(`document.querySelector('.reunion .unfold')?.click()`)
       const now = await page.run(`({ place: [...document.querySelectorAll('.reunion .place span')].map(e => e.textContent), nations: [...document.querySelectorAll('.reunion .beyond i')].map(e => [e.textContent, !e.classList.contains('quiet')]), more: document.querySelector('.reunion .else')?.getAttribute('href') ?? null })`)
       if (now.place.join() !== [extra.role, extra.now].filter(Boolean).join()) wrong.push(`${name}的身份和下落是“${now.place}”`)
       const order = now.nations.map(([nation]) => nation)
