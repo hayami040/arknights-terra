@@ -26,7 +26,7 @@
 .council .snow { position: absolute; inset: 0; background: #eef1f6; }
 .council .sign { fill: currentColor; }
 .council .snow img + img { mask-image: linear-gradient(to right, #000 93%, transparent), linear-gradient(to bottom, #000 93%, transparent); mask-composite: intersect; }
-.council .titles, .council .bonds, .council .faces { position: absolute; inset: 0; pointer-events: none; }
+.council .titles, .council .bonds, .council > .faces { position: absolute; inset: 0; pointer-events: none; }
 
 /* ---------- 家名 ---------- */
 
@@ -38,7 +38,7 @@
 /* ---------- 人 ---------- */
 
 .council .face { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: auto; outline: none; }
-.council .faces[inert] .face { pointer-events: none; }
+.council > .faces[inert] .face { pointer-events: none; }
 .council .face .hex { position: absolute; left: calc(var(--r) * -.866); top: calc(var(--r) * -1); width: calc(var(--r) * 1.732); height: calc(var(--r) * 2); overflow: visible; }
 .council .hex .ground { fill: #2a2622; }
 .council .face .ground { fill: #221f1c; }
@@ -94,28 +94,52 @@
 .council .why { margin-top: calc(var(--u) * 12px); font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.65; text-wrap: pretty; }
 .council .fate { margin-top: calc(var(--u) * 8px); font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.65; color: var(--soft); text-wrap: pretty; }
 .council .scroll { position: absolute; }
-.council .list { position: absolute; inset: 0; overflow: auto; scrollbar-width: none; outline: none; display: grid; align-content: start; grid-template-columns: max(24px, calc(var(--u) * 26px)) max-content minmax(0, 1fr) max-content 16px; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
+.council .list { position: absolute; inset: 0; padding: 0 8px; overflow: auto; scrollbar-width: none; outline: 2px solid transparent; outline-offset: 2px; container-type: inline-size; --above: 0px; --below: 0px; mask-image: linear-gradient(to bottom, transparent 0, transparent calc(var(--above) * .1), #000 var(--above), #000 calc(100% - var(--below)), transparent calc(100% - var(--below) * .1), transparent 100%); }
 .council .list::-webkit-scrollbar { display: none; }
 .council .list[data-more-above] { --above: 40px; }
 .council .list[data-more-below] { --below: 56px; }
+.council .list:focus-visible { outline-color: var(--ink); }
+
+/* 介绍：写在雪上，标题最深，正文退一点 */
+.council .story { font-size: var(--read); --story-text: #343f4f; }
+.council .story blockquote { font-size: calc(var(--read) * 1.25); }
+.council .basics { font-size: var(--small); --soft-text: var(--soft); }
+.council .who .basics { margin-top: calc(var(--u) * 20px); }
+.council .list .basics { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--small) * 10.5), 1fr)); column-gap: 16px; margin-bottom: 32px; }
+
 /* 几列对着整张单子排，名字长短不一也不错位 */
-.council .list ul, .council .list li, .council .list a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
-.council .list, .council .list ul, .council .list li, .council .list a { column-gap: calc(var(--u) * 14px); }
-.council .list ul { list-style: none; margin: 0; padding: 0; }
-.council .list .beyond { margin-top: calc(var(--u) * 24px); }
-.council .list li { text-wrap: pretty; }
-.council .list a { align-items: center; min-height: max(32px, calc(var(--u) * 37px)); padding: 0 8px; margin: 0 -8px; outline: 2px solid transparent; outline-offset: -2px; font-size: max(14px, calc(var(--u) * 16px)); line-height: 1.4; }
-.council .list { padding: 0 8px; }
+.council .rows { display: grid; grid-template-columns: calc(var(--small) * 1.7) max-content minmax(0, 1fr) max-content 16px; }
+.council .rows ul, .council .rows li, .council .rows a { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.council .rows, .council .rows ul, .council .rows li, .council .rows a { column-gap: calc(var(--small) * .9); }
+.council .rows li[hidden] { display: none; }
+.council .rows ul { list-style: none; margin: 0; padding: 0; }
+.council .rows .beyond { margin-top: 20px; }
+.council .rows .empty { margin: 0; }
+.council .rows li { text-wrap: pretty; }
+.council .rows a { align-items: center; min-height: calc(var(--small) * 2.6); padding: 0 8px; margin: 0 -8px; outline: 2px solid transparent; outline-offset: -2px; font-size: var(--small); line-height: 1.4; }
 .council .list .hex { width: 100%; height: auto; }
 .council .list .edge { stroke: #8c99a8; stroke-width: 8; }
 .council .list .unknown { fill: #ccd4de; }
-.council .list b { font-weight: 400; white-space: nowrap; }
-.council .list .strong b { font-weight: 600; }
-.council .list i { font-size: max(12px, calc(var(--u) * 14px)); color: var(--soft); white-space: nowrap; }
-.council .list .arrow { grid-column: 5; color: var(--soft); }
-.council .list a:hover { background: rgb(255 255 255 / .75); }
-.council .list a:hover .arrow { color: var(--ink); }
-.council .list a:focus-visible { outline-color: var(--ink); }
+.council .rows b { font-weight: 400; white-space: nowrap; }
+.council .rows .strong b { font-weight: 600; }
+.council .rows i { font-size: max(12px, calc(var(--small) - 2px)); color: var(--soft); white-space: nowrap; }
+.council .rows .arrow { grid-column: 5; color: var(--soft); }
+/* 手机：概括另起一行，写在名字底下，不挤成四五行 */
+@container (max-width: 480px) {
+  .council .rows a { padding-block: 6px; row-gap: 2px; }
+  .council .rows b { grid-column: 2 / 4; }
+  .council .rows i { grid-column: 4; }
+  .council .rows span { grid-area: 2 / 2 / 3 / -1; }
+  .council .story blockquote { text-wrap: wrap; }
+  .council .rows :is(.hex, .arrow) { grid-row: 1; }
+}
+.council .list .unfold { min-height: calc(var(--small) * 3); margin: 4px -8px 0; padding: 0 8px; width: calc(100% + 16px); font-size: var(--small); }
+.council .unfold .faces { flex: 1; }
+.council .unfold .hex { width: calc(var(--small) * 1.7); }
+.council .unfold .arrow { color: var(--soft); }
+.council .list :is(a, .unfold):hover { background: rgb(255 255 255 / .75); }
+.council .list :is(a, .unfold):hover .arrow { color: var(--ink); }
+.council .list :is(a, .unfold):focus-visible { outline-color: var(--ink); }
 
 .council .more { position: absolute; left: 50%; width: 32px; height: 32px; margin-left: -16px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--ink); box-shadow: 0 4px 12px rgb(60 74 96 / .24); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .18s, visibility 0s .18s; }
 .council .more.up { top: 0; }

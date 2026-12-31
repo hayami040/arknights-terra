@@ -26,6 +26,7 @@ export function layoutFor(width, height) {
   const [left, top] = [(width - w * u) / 2, (height - h * u) / 2]
   const place = ([x, y]) => [left + x * u, top + y * u]
   const tall = mode === 'tall'
+  const [read, small] = [Math.max(16, Math.round(16 * u)), Math.max(14, Math.round(14 * u))]          // 正文、单子的字号，取整数，一行才排得下整 38 个字
   return {
     mode, u, width, height,
     hall: [left - pad[0] * u, top - pad[1] * u, (w + pad[0] + pad[2]) * u, (h + pad[1] + pad[3]) * u],
@@ -42,12 +43,17 @@ export function layoutFor(width, height) {
     who: face => (tall
       ? { left: (face ? 444 : 300) * u, top: 74 * u, width: width - (face ? 444 : 300) * u - 36 * u }
       : { left: (face ? 208 : 64) * u, top: 514 * u, width: (face ? 330 : 440) * u }),
-    // 单子上下居中，长到放不下才顶满：关系少的人，字也落在画面中段，不挤在顶上。tallest 是整张单子有多高
-    list: tallest => {
-      const [first, last] = tall ? [320 * u, height - 136] : [64 * u, height - 40 * u]
+    read, small,
+    // 名字那一栏最低写到哪：横窗到窗口底边留一点，竖窗到单子上沿为止
+    floor: tall ? 320 * u : height - 28 * u,
+    // 介绍和单子一样宽：一行正好 38 个字。上下居中，长到放不下才顶满：关系少的人，字也落在画面中段，不挤在顶上。
+    // tallest 是里面的字有多高，under 是名字那一栏写到哪（竖窗里字多时，单子往下让）
+    list: (tallest, under) => {
+      const [first, last] = tall ? [Math.max(320 * u, under + 24 * u), height - 136] : [64 * u, height - 40 * u]
       const room = last - first
       const high = Math.min(room, tallest)
-      return { left: (tall ? 40 : 600) * u, top: tall ? first : first + (room - high) / 2, width: tall ? width - 80 * u : Math.min(width - 656 * u, 780 * u), height: high }
+      const wide = Math.min(tall ? width - 80 * u : width - 672 * u, read * 38 + 16)
+      return { left: tall ? (width - wide) / 2 : 640 * u, top: tall ? first : first + (room - high) / 2, width: wide, height: high }
     },
   }
 }

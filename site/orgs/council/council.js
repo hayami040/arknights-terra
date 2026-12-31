@@ -6,6 +6,7 @@
 import { placeCaption } from '../../js/caption.js'
 import { clamp01, mix, Run, settle, smooth, Spring } from '../../js/motion.js'
 import { hexagon } from '../../js/shapes.js'
+import { factsOf, foldRows, loadBios, readingOf, storyOf } from '../../js/story.js'
 import { edgeOf, piece, pointOn, route } from '../../js/wires.js'
 import { CRESTS } from './crests.js'
 import { Dust } from './dust.js'
@@ -22,6 +23,8 @@ const HEX = [0, 0, 100, 115.47]
 // 太长的名字折成两行
 const BREAKS = { 佩尔罗契家老家主: ['佩尔罗契家', '老家主'], '奥拉维尔·希瓦艾什': ['奥拉维尔·', '希瓦艾什'], '伊丽莎白·希瓦艾什': ['伊丽莎白·', '希瓦艾什'] }
 const STAGGER = 12                     // 档案里头几行一行接一行地出，后面的跟着第 12 行
+
+const BIOS = await loadBios('council')      // 每个人的介绍，见 docs/人物档案/做法.md
 
 const make = (tag, props = {}, ...children) => {
   const element = Object.assign(document.createElement(tag), props)
@@ -155,6 +158,7 @@ class View {
     this.person = this.people.has(person) ? person : null
     this.file = Boolean(file && this.person)
     this.heatUp(null)
+    if (this.file && !before.file && this.filed.value === 0 && this.content === this.person && this.layout) this.fill(this.person, false)          // 合上以后再打开同一个人，也从头看
     this.retarget()
     this.describe()
     if (instant || this.reducedMotion.matches) this.jump(!instant)
@@ -387,9 +391,12 @@ class View {
 
   // ---------- 档案 ----------
 
-  fill(name) {
+  /** same：现在写着的就是他，只是窗口变了要重排 */
+  fill(name, same = this.content === name) {
     const { data, sheet, layout } = this
     const me = this.people.get(name)
+    const bio = BIOS[name]
+    const read = readingOf('council', name, same)
     this.content = name
     const row = (other, label, tie, href, nation) => make('li', {}, make('a', { href, className: tie.strength === 1 ? 'strong' : '', draggable: false },
       this.hex(other, true), make('b', { textContent: label }), make('span', { textContent: tie.summary }), ...(nation ? [make('i', { textContent: nation })] : []), forward()))
@@ -399,7 +406,8 @@ class View {
     })
     const beyond = data.outside.filter(tie => tie.a === name).map(tie =>
       row(tie.face ? { name: tie.b, face: true } : null, tie.b, tie, this.href({ place: tie.place, person: tie.person ? tie.b : null }), tie.nation))
-    const list = make('div', { className: 'list', tabIndex: -1 }, make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : []))
+    const groups = [make('ul', {}, ...inside), ...(beyond.length ? [make('ul', { className: 'beyond' }, ...beyond)] : [])]
+    const list = make('div', { className: 'list', tabIndex: 0, role: 'region', ariaLabel: `${name}的档案` }, ...(bio ? [storyOf(bio, data, BIOS._words)] : []), make('div', { className: 'rows' }, ...groups))
     const more = side => {
       const button = make('button', { className: `more ${side}`, type: 'button', tabIndex: -1, ariaHidden: 'true' }, chevron(side === 'down' ? 'M3 6l5 5 5-5' : 'M3 10l5-5 5 5', ''))
       button.addEventListener('click', () => list.scrollBy({ top: (side === 'down' ? .6 : -.6) * list.clientHeight, behavior: this.reducedMotion.matches ? 'auto' : 'smooth' }))
@@ -408,21 +416,30 @@ class View {
     // 点的是哪个名字就把哪个写在前面，全名（real）、已故写在下面一行；别的下落写在介绍后面
     const gone = me.fate === '已故'
     const known = [me.real, gone ? me.fate : ''].filter(Boolean).map(textContent => make('span', { textContent }))
-    sheet.replaceChildren(
-      make('div', { className: 'who' }, make('h2', { textContent: name, tabIndex: -1 }), ...(known.length ? [make('div', { className: 'known' }, ...known)] : []), make('p', { className: 'why', textContent: me.why }), ...(me.fate && !gone ? [make('p', { className: 'fate', textContent: me.fate })] : [])),
-      make('div', { className: 'scroll' }, list, more('up'), more('down')),
-    )
+    const who = make('div', { className: 'who' }, make('h2', { textContent: name, tabIndex: -1 }), ...(known.length ? [make('div', { className: 'known' }, ...known)] : []), make('p', { className: 'why', textContent: me.why }), ...(me.fate && !gone ? [make('p', { className: 'fate', textContent: me.fate })] : []))
+    const scroll = make('div', { className: 'scroll' }, list, more('up'), more('down'))
+    sheet.replaceChildren(who, scroll)
     const put = (element, box) => Object.entries(box).forEach(([side, value]) => { element.style[side] = `${value}px` })
-    put(sheet.children[0], layout.who(me.face))
-    put(sheet.children[1], layout.list(Infinity))
-    const place = layout.list([...list.children].reduce((sum, ul) => sum + ul.offsetHeight + (parseFloat(getComputedStyle(ul).marginTop) || 0), 0))
-    put(sheet.children[1], place)
-    this.rows = [...list.querySelectorAll('li')]
+    put(who, layout.who(me.face))
+    const basics = factsOf(bio)
+    if (basics) {                                                          // 基础档案写在名字底下；底下放不下（矮窗、手机）就挪到单子的最上面
+      who.append(basics)
+      if (who.offsetTop + who.offsetHeight > layout.floor) list.prepend(basics)
+    }
+    const fit = () => {
+      put(scroll, layout.list(0, 0))
+      put(scroll, layout.list(list.scrollHeight, who.offsetTop + who.offsetHeight))
+      this.rows = [...list.querySelectorAll('.basics, .story > *, li, .unfold')].filter(line => !line.hidden)
+    }
     const mark = () => {
       list.toggleAttribute('data-more-above', list.scrollTop > 2)
       list.toggleAttribute('data-more-below', list.scrollTop + list.clientHeight < list.scrollHeight - 2)
     }
-    list.addEventListener('scroll', mark, { passive: true })
+    const rest = foldRows({ rows: [...inside, ...beyond], read, groups, arrow: forward(), opened: () => { const { top } = read; fit(); list.scrollTop = top; mark(); this.apply() } })
+    if (rest) list.append(rest)
+    fit()
+    list.scrollTop = read.top
+    list.addEventListener('scroll', () => { if (list.isConnected) read.top = list.scrollTop; mark() }, { passive: true })
     mark()
   }
 
@@ -432,6 +449,8 @@ class View {
     this.layout = layoutFor(width, height)
     const { layout, root } = this
     root.style.setProperty('--u', layout.u)
+    root.style.setProperty('--read', `${layout.read}px`)
+    root.style.setProperty('--small', `${layout.small}px`)
     root.dataset.mode = layout.mode
     const sharp = layout.hall[2] * density > (layout.mode === 'wide' ? 2160 : 1332) * 1.15 ? '2x' : '1x'
     const { mode } = layout

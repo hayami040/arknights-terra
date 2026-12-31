@@ -1,5 +1,6 @@
 // 三族议会界面的自测，由 check.mjs 自动找到、一起跑。各家都要过的在 org_checks.mjs，这里只写这一家是谁、画面上的东西怎么找，和它自己特有的几样。
 import { otherOf, standardTests, toolsFor } from './org_checks.mjs'
+import { storyTests } from './story_checks.mjs'
 
 const LATE = ['前任大长老', '奥拉维尔·希瓦艾什', '伊丽莎白·希瓦艾什', '卢卡·布朗陶']          // 已故的四位，有关时才露面
 const FIRST = ['初雪', '阿德颂', '耶拉', '银灰', '崖心', '切斯特', '菈塔托丝', '休露丝', '尤卡坦', '莫希', '阿克托斯', '佩尔罗契家老家主', '古罗', '瓦莱丝', '雪猎', '灵知', '锏', '角峰', '讯使']
@@ -41,6 +42,7 @@ const tools = toolsFor(org)
 
 export const tests = {
   ...standardTests(org),
+  ...storyTests(org, { long: '银灰', back: '初雪' }),
   async '三族议会（特有）：大殿、家徽、没有头像的人'(open, report) {
     const { VIEW, HOME, at, enter } = tools
     const page = await tools.open(open)
