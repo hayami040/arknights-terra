@@ -73,7 +73,7 @@ export const tests = {
       const wrong = Object.entries(seen).filter(([name, inside]) => inside !== PAST.includes(name)).map(([name]) => name)
       report(`${width}×${height}：倒悬的水晶里正好是千年前的三位`, !wrong.length, wrong.join('、'))
     }
-    await page.size(1440, 900)
+    await page.size(1440, 900); await sleep(250); await t.still(page)      // 不等就量，下面量头像时版面可能还是上一个窗口的
     const said = []
     for (const name of LOOSE) { await t.show(page, name, true); if (await page.run(`Object.values(${t.VIEW}.data.sections).some(s => document.querySelector('.org .print .side')?.textContent.includes(s.name))`)) said.push(name) }
     report('娜仁图亚、缇缇的父亲、贝赫努的导览页上不写归哪一方', !said.length, said.join('、'))
