@@ -1,9 +1,13 @@
 // 建筑里面的界面走一遍要多少帧：推进、选人、换人、打开档案、换档案、放回、退出。用法：
 //   node tools/site/perf_org.mjs <代号> [--slow 4] [--size 1440x900]
-// 点谁照 check_<代号>.mjs 里写的 hero、partner、other。量之前先看机器忙不忙（uptime），别人在渲染时量不准。
+// 点谁照 check_<代号>.mjs 里写的 hero、partner、other。别人在渲染、自测时量不准，所以会自己排队：
+// 等机器空下来才开始量，量的时候有别的活插进来，这次的数不算、自动重量（规矩在 line.sh）。
 import { cpus, loadavg } from 'node:os'
 import { closeBrowser, openPage, sleep } from './browser.mjs'
 import { probeSource, toolsFor } from './org_checks.mjs'
+import { lineUp } from './line.mjs'
+
+await lineUp('perf')
 
 const flag = (name, normal) => { const i = process.argv.indexOf(`--${name}`); return i < 0 ? normal : process.argv.splice(i, 2)[1] }
 const slow = Number(flag('slow', 1))

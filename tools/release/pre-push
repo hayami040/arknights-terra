@@ -1,0 +1,23 @@
+#!/bin/sh
+# 推送闸门。git 每次推送前自己会跑这一段：这一版没有“可以推”的记录，就不让推。
+# 推到 GitHub 等于公开，推到 main 等于网页上线，所以每次都要先问用户。
+# 装法：cp tools/release/pre-push .git/hooks/pre-push && chmod +x .git/hooks/pre-push（tools/release/test.sh 会查装没装、是不是这一份）
+# 它防的是手滑：帮手顺手推了、推的那一版没测过。不是锁，别用 --no-verify 绕过去。
+REC="$(git rev-parse --absolute-git-dir)/release"
+field() { sed -n "s/^$1=//p" "$REC/allowed" 2>/dev/null | head -1; }
+while read -r lref lsha rref rsha; do
+  case "$lsha" in *[!0]*) ;; *) echo "推送闸门：不让从这里删 GitHub 上的分支（$rref）。" >&2; exit 1;; esac
+  [ "$(field commit)" = "$lsha" ] && continue
+  short="$(git rev-parse --short "$lsha")"
+  {
+    echo "推送闸门：$short 这一版没有“可以推”的记录，没有推。"
+    echo "  推送等于发布，要先问用户。顺序是："
+    echo "  1. tools/release/test.sh            在这一版原样取出的一份上跑整套自测（约 20 多分钟，放后台）"
+    echo "  2. 把结果和这次要推的内容告诉用户，等用户说可以"
+    echo "  3. tools/release/allow.sh \"<用户的原话>\"   记下这一版可以推"
+    echo "  4. 再推一次"
+    [ -n "$(field commit)" ] && echo "  现有的记录是给 $(git rev-parse --short "$(field commit)" 2>/dev/null) 的，之后又提交过，要重新走一遍。"
+  } >&2
+  exit 1
+done
+exit 0

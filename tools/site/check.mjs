@@ -3,10 +3,14 @@
 //   node tools/site/check.mjs 数量 键盘   只跑名字里带这些字的；写一家的代号（如 rhine）就跑那一家的全部
 //   node tools/site/check.mjs --map      只跑地图自己的，不跑各家建筑里面的
 //   node tools/site/check.mjs --serial   一项一项跑，查问题时用（可以和名字一起写）
+// 会自己排队：全机同时最多 2 份自测，前面有人就等（规矩在 line.sh）。
 // 每项打一行“过”或“没过”，不管谁先跑完都按固定的顺序打；有没过的，退出码是 1。
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { closeBrowser, HERE, openPage, SITE, sleep } from './browser.mjs'
+import { lineUp } from './line.mjs'
+
+await lineUp('test')
 
 const PROJECT = join(HERE, '../..')
 const atlas = JSON.parse(readFileSync(join(PROJECT, 'site/data/atlas.json')))
