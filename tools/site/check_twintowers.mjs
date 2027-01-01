@@ -49,6 +49,11 @@ export const org = {
 }
 
 const t = toolsFor(org)
+/** 改完窗口大小，等界面照新窗口重新排过再量：页面要到下一帧才重排，马上量，量到的是上一个窗口的比例（时过时不过） */
+const sized = async (page, width, height) => {
+  await page.size(width, height)
+  await page.until(`(() => { const { container } = terra.orgs, [w, h] = ${t.VIEW}.size; return w === container.clientWidth && h === container.clientHeight })()`)
+}
 export const tests = {
   ...standardTests(org),
   ...storyTests(org, { long: '薇薇安娜', back: '塑心' }),
@@ -58,7 +63,7 @@ export const tests = {
     await t.enter(page, t.at('薇薇安娜', true))
     const wrong = []
     for (const [width, height] of [[1440, 900], [1920, 1080], [1280, 720], [2100, 900]]) {
-      await page.size(width, height)
+      await sized(page, width, height)
       for (const name of t.ours) {
         await t.show(page, name, true)
         // 设计稿 1440×900 里量的：白塔塔脚最左 668，黑塔塔身最右 1072，塔脚的尖刺从 620 往下才伸出去
@@ -69,7 +74,7 @@ export const tests = {
     }
     report('20 个人、四种横窗都没有压着', !wrong.length, wrong.slice(0, 6).join('；'))
     const cut = []
-    await page.size(390, 844)
+    await sized(page, 390, 844)
     for (const name of t.ours) {
       await t.show(page, name, true)
       const seen = await page.run(`(() => { const box = q => document.querySelector(q).getBoundingClientRect(), line = box('.twintowers .banner .line'), banner = box('.twintowers .banner'), face = box('.twintowers .flyer:not(.ghost *)'); return line.right <= face.left && line.top >= banner.top && line.bottom <= banner.bottom })()`)
